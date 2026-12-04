@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Simplified for 16-32px: no dashed branches, one snow sparkle, plain base, heavier strokes. -->
+  <g transform="translate(32 27) scale(0.46)">
+    <defs><clipPath id="glass"><circle r="48"/></clipPath></defs>
+    <circle r="48" fill="#EEEDFE"/>
+    <path d="M-46 15 Q0 3 46 15 Q44 31 32 38 Q0 50 -32 38 Q-44 31 -46 15Z" fill="#CECBF6" clip-path="url(#glass)"/>
+    <g fill="none" stroke-linecap="round" stroke-width="6" stroke="#3C3489">
+      <path d="M0 34 L0 15 Q11 8 16 -2 Q21 -9 26 -14"/>
+    </g>
+    <circle cx="27" cy="-15" r="7" fill="#EF9F27"/>
+    <path d="M-20 -34 L-16.5 -24.5 L-7 -21 L-16.5 -17.5 L-20 -8 L-23.5 -17.5 L-33 -21 L-23.5 -24.5Z" fill="#7F77DD"/>
+    <circle r="48" fill="none" stroke="#534AB7" stroke-width="5"/>
+    <path d="M-32 42 L32 42 L40 66 L-40 66 Z" fill="#534AB7" stroke="#534AB7" stroke-width="4" stroke-linejoin="round"/>  </g>
+</svg>
