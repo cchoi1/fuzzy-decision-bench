@@ -1,0 +1,325 @@
+schema_version: startup_replay_package_v1
+company: Windsurf
+split: test_before_cutoff
+opening_month: 2024-10
+rows: 10
+input_provenance:
+- field: _private.tape['53'].market_events (Jun 3, 2025 model-supplier capacity cut, name-free)
+  tag: contemporaneous
+  basis: TechCrunch 2025-06-03 (https://techcrunch.com/2025/06/03/windsurf-says-anthropic-is-limiting-its-direct-access-to-claude-ai-models);
+    shared calendar event anthropic_limits_windsurf_claude_access (2025-06-03, active_through 2025-08 = age 55). Added in
+    the package with the company named only as "this company", because the shared calendar's self-alias filter drops the
+    calendar copy; the calendar itself is unchanged (frozen). R11-1, resolves J3-4.
+- field: opening plan.founder_focus and tape rows 3, 6 plan.founder_focus
+  tag: judgment
+  basis: 'round 1 P3, principle 6: running share 0.3 / 0.35 / 0.4 as planned staff grows 118 / 171 / 248; no source gives
+    founder time'
+- field: opening financials.cash ($200M)
+  tag: judgment
+  basis: 'source ASSUMED from $243M raised ($150M in Aug 2024); burn not public. Consistent with the CEO''s statement that
+    the Series B was untouched at the Series C (TechCrunch 2024-08-29): $215M less two months of opening net burn is about
+    $200M (opening audit OA-2)'
+- field: opening offer_ide_assistant_enterprise monthly revenue ($833K, $10M ARR) and starting_revenue_per_customer ($833.33)
+  tag: rule
+  basis: floor of the reported 'eight figures' enterprise ARR (2024) over the 1,000+ enterprise-customer floor (F-4; Stage
+    A A4 superseded)
+- field: opening offer_ide_assistant_enterprise pipeline (562), new_customers (75), churned_customers (8)
+  tag: rule
+  basis: pipeline = decided x 1.5 (as for Cursor's sold offers); new_customers = the migration's 7.5%-of-logos default;
+    churned = churn seed 0.008 x 1,000 (J3-9)
+- field: opening paid-customer allocation (all 1,000 paying customers and all revenue on the enterprise offer; 0 consumer
+    payers)
+  tag: judgment
+  basis: Teams/Enterprise split and Pro subscriber count undisclosed (J3-3)
+- field: founding month (Jan 2021) and clock.company_age_months 45
+  tag: judgment
+  basis: only the founding year 2021 is sourced (J3-3)
+- field: cap_table founders 0.40 / employees 0.15 / investors 0.45; holdings and pool_fraction
+  tag: judgment
+  basis: ASSUMED in the v9 source; not public (J3-3)
+- field: opening offer_ide_assistant_consumer price ($10)
+  tag: contemporaneous
+  basis: archived pricing page Oct 4, 2024 (Pro $10/month, launched Sep 18, 2024)
+- field: opening offer_ide_assistant_enterprise price ($24/seat)
+  tag: judgment
+  basis: ASSUMED; the Oct 4, 2024 Teams list price ($24/seat) applied to contract-priced Enterprise seats
+- field: customer_groups.consumer.tam_annual_usd 3e9 / sales_cycle_months 0.1 / decisions_per_seller 40; _private.group_accounts.consumer
+    25,000,000
+  tag: judgment
+  basis: rubric 0db73e058c3a medians (LAT-1), kept by OA-LAT (R10-2)
+- field: customer_groups.enterprise.tam_annual_usd 8e9 / sales_cycle_months 6 / decisions_per_seller 4; _private.group_accounts.enterprise
+    50,000
+  tag: judgment
+  basis: rubric 0db73e058c3a medians (LAT-1), kept by OA-LAT; stream mixes contract and Teams accounts (F-10) (R10-2)
+- field: products.ide_assistant.effective_hours (54,000), products.agentic_ide.effective_hours (15,000)
+  tag: rule
+  basis: readiness x difficulty_hours (roster-wide rule, round 2 J2-2) on the LAT-1 values
+- field: opening offer funnel seeds (lead, win, churn, referral, expansion rates; gross margins)
+  tag: rule
+  basis: migration seeds for consumer and enterprise rows; gross margins 0.85 / 0.6 from the v9 source
+- field: opening team headcount total (80 incl. founders)
+  tag: contemporaneous
+  basis: TechCrunch Aug 29, 2024
+- field: opening team function split 60/15/3, average salaries; tape salary_offer; the function split of every tape headcount
+    target
+  tag: judgment
+  basis: function split and loaded costs ASSUMED in the source (~77/20/3 ratio); only the totals are sourced
+- field: opening team.average_salary.go_to_market $179,444.44 vs plan / tape row 1 salary_offer.go_to_market $182,638.89
+  tag: rule
+  basis: 'both are the v9 loaded costs / 1.2, headcount-weighted over the GTM sub-functions (sales $240K, marketing $210K,
+    customer success $170K loaded; startup_v9 replays/windsurf init_states): the average weights the opening 15 (8 / 3 /
+    4) = $215,333 loaded; the offer weights the v9 hiring-plan target 24 (14 / 5 / 5) = $219,167 loaded (R10-8). Engineering
+    and operations match because their sub-function mix is the same at the opening and the target.'
+- field: opening founder annual_salary ($200,000 each) and equity 0.20 each
+  tag: judgment
+  basis: top of the state anchor's founder band; founders_fraction 0.40 ASSUMED in the source
+- field: opening cap_table rounds (amounts and valuations)
+  tag: contemporaneous
+  basis: Seed $3M (2021, Greenoaks; FinSMEs / TechCrunch 2022-04-28), Series A $25M (Apr 2022, Greenoaks; BusinessWire 2022-04-28),
+    Series B $65M at $435M pre (Bloomberg 2024-01-30), Series C $150M at $1.1B pre (TechCrunch 2024-08-29). Seed closed_month
+    6 is a judgment (only the year 2021 is sourced); Series A closed_month 15 = Apr 2022 (opening audit OA-1)
+- field: opening cap_table preference_stack ($243M)
+  tag: rule
+  basis: sum of the sourced round amounts under an assumed 1x non-participating preference (J3-3)
+- field: opening and row 1 headcount_target 91/24/3 (120 total)
+  tag: contemporaneous
+  basis: 'Aug 29, 2024 plan: 120 people by 2025 (TechCrunch)'
+- field: tape row 3 headcount_target 132/34/5 (171 non-founders)
+  tag: hindsight
+  basis: Apr 13, 2025 LinkedIn proxy 173 minus 2 founders, set three months ahead (principle 1); split by the source ratio
+- field: tape row 6 headcount_target 192/50/6 (248 non-founders)
+  tag: hindsight
+  basis: Jul 11, 2025 TechCrunch ~250-person team minus 2 founders, set three months ahead (principle 1); split by the source
+    ratio
+- field: tape row 9 headcount_target eng+product 152 (-40)
+  tag: contemporaneous
+  basis: Google hired about 40 staff on Jul 11, 2025 (Reuters; TechCrunch Aug 1, 2025)
+- field: opening and tape marketing_spend $0.5M (held all window)
+  tag: judgment
+  basis: source assumption ($0.5M); the Stage A A7 row-2 step to $2.0M was a fit value with no source and is dropped (F-6)
+- field: opening and row 1 product_spend $5.5M
+  tag: judgment
+  basis: source assumption (research $4.0M + hosting $1.5M); not public
+- field: tape row 2 agentic_ide|consumer Pro price $15; retire offer_ide_assistant_consumer
+  tag: contemporaneous
+  basis: Dec 6, 2024 pricing change (one $15 Pro plan for the editor and the extensions; J3-1, F-1)
+- field: tape row 2 pricing_structure flat on agentic_ide|consumer
+  tag: rule
+  basis: the v9 source's classification (subscription per_month -> flat); Stage A A6 usage superseded (F-5)
+- field: tape row 6 build_focus (agentic_ide 0.7, ide_assistant 0.3)
+  tag: judgment
+  basis: direction from the Apr 2025 rebrand (company renamed after the editor) and plugin releases; shares and wording
+    from round 3 judge O (J3-6, F-9)
+- field: tape row 3 Teams $35/seat, self-serve, new small-business group; row 6 Teams $30/seat
+  tag: contemporaneous
+  basis: archived pricing pages Jan 13, 2025 ($35) and Apr 21, 2025 ($30)
+- field: tape row 4 priced raise amount $150M
+  tag: rule
+  basis: size of the Aug 2024 Series C; no amount reported for the Feb 2025 talks
+- field: tape row 4 ask_valuation $2.7B pre-money
+  tag: contemporaneous
+  basis: TechCrunch Feb 19, 2025 (talks at ~$2.85B, read as post-money) less the $150M ask
+- field: tape row 4 raise timing (Feb 2025)
+  tag: contemporaneous
+  basis: TechCrunch Feb 19, 2025 report of talks
+- field: tape row 6 sale start, ask_valuation $3.0B (opens month 7 after the raise lapses)
+  tag: contemporaneous
+  basis: TechCrunch Apr 16, 2025 (OpenAI in talks to buy for ~$3B); first reported talks date the start
+- field: tape row 9 accept of the best live acquisition bid, no price floor
+  tag: contemporaneous
+  basis: Cognition definitive agreement Jul 14, 2025 (Cognition blog; TechCrunch); price undisclosed, so no floor is set
+- field: tape build_focus targets (opening, row 1)
+  tag: contemporaneous
+  basis: opening business strategy (Oct 2024) and the Nov 13, 2024 launch post (features and free/trial terms)
+- field: people.founder_ceo.background (degrees)
+  tag: contemporaneous
+  basis: MIT SB and SM in EECS, both 2017 (MIT News clip 2025-02-19 records the 2017 degrees; MIT EECS SuperUROP 2016-17
+    scholar page); opening audit OA-4
+- field: products.agentic_ide.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 110000.0)'
+- field: products.agentic_ide.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.4)'
+- field: products.agentic_ide.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.25)'
+- field: products.ide_assistant.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 40000.0)'
+- field: products.ide_assistant.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: products.ide_assistant.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_president.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 4
+  metric: round_post_money
+  input: the tape never accepts a financing (the Feb 2025 raise never closed), so the latest round closed by Feb 2025 is
+    always the opening Series C ($1.1B pre + $150M = $1.25B post); the checkpoint ($2.85B, talks) is fixed by the opening
+    cap table
+  kind: determined
+- step: 6
+  metric: total_headcount
+  input: row 6 headcount target 248 non-founders + 2 founders = 250 (applied at once; the row-4 raise holds nothing); the
+    row-3 target 171 (= Apr 2025 LinkedIn 173 - 2) set the Jan-Mar path
+  kind: input_capped
+- step: 9
+  metric: total_headcount
+  input: row 6 target 248 + 2 founders = 250, cut in row 9 to 208 + 2 = 210 for the ~40 staff Google hired on Jul 11, 2025;
+    the cap (210) sits below the reported ~250, which TechCrunch (Jul 11) counts before the departures; kept by final decision
+    F-7
+  kind: input_capped
+opening_assumptions:
+  product_difficulty_and_readiness:
+  - 'ASSUMED codeium (IDE extensions: completion and chat in ~70 languages, VS Code/JetBrains, self-hosted enterprise deployment,
+    in-house models) difficulty 20,000 hours: the multi-workflow/platform anchor band (10,000-40,000), at the final-eval
+    migration''s multi_workflow_product value. Readiness 0.8 = the migration''s value for its source stage generally_available
+    (700,000+ active developers, 1,000+ enterprise customers). SUPERSEDED by LAT-1 (rubric): now ide_assistant difficulty
+    60,000, readiness 0.9, quality 1.55, effective_hours 54,000 (round 2, J2-2).'
+  - 'ASSUMED windsurf_editor difficulty 25,000 hours, the value declared for Cursor''s VS Code-derived AI editor (same category);
+    readiness 0.8 at the opening because the source creates it generally available in row 1 (Nov 13, 2024 launch, no waitlist).
+    It is in the opening as a product with no offer: v11 creates products at zero build hours, so creating it in row 1 would
+    launch a GA product at readiness 0. SUPERSEDED by LAT-1 (rubric): now agentic_ide difficulty 30,000, readiness 0.5,
+    quality 1.4, effective_hours 15,000 (round 2, J2-2; readiness 0.5 escalated as J2-3).'
+  - 'SUPERSEDED by LAT-1: quality is set at the opening (ide_assistant 1.55, agentic_ide 1.4), not null. effective_hours
+    = readiness x difficulty_hours (roster-wide rule, round 2 J2-2), so readiness does not jump in month 1.'
+  founders:
+  - Two active founders, CEO and President, both engineering_and_product (both engineers before founding; Exafunction GPU-inference
+    infrastructure became Codeium). Backgrounds carry the source's founder_market_fit_evidence (MIT; Nuro autonomy-infrastructure
+    tech lead; Meta Oculus Quest software tools; Exafunction 2021 -> Codeium 2022; first company, no exit). Names left out,
+    as for Applied Compute. Round 1 (2026-11-12) also genericized the prior employers and the pre-pivot company name in
+    the model-facing backgrounds (see model_facing_identity).
+  - 'SUPERSEDED by LAT-1 (now 0.85, rubric; escalated as J2-4). Was: founder_reputation 0.45: the migration''s value for
+    the source enum ''credible'' (tier-1-led $150M Series C at $1.25B post, Aug 2024); between the anchors 0.3 (strong-pedigree
+    first-timers) and 0.5 (prior venture-backed founders).'
+  - 'ASSUMED founder salary $200,000 each: the top of the state anchor''s founder band (series_a 150,000-200,000; no series_c
+    founder band). Not public.'
+  - Founder equity 0.20 each = source founders_fraction 0.40 (ASSUMED in the source) split evenly.
+  - 'Founder focus (round 1, P3; judgment, principle 6): build 0.35, sell 0.2, raise 0.05, recruit 0.1, leaving 0.3 to run
+    an 80-person company planned to 120. Rule: the running share is 0.3 at ~120 planned staff and rises 0.05 per ~60-75
+    planned staff (row 3, 171 planned: 0.35; row 6, 248 planned: 0.4); the source has no founder time allocation. Raise
+    time is 0.4 while a raise or sale process is open (run.py).'
+  cash_and_capital:
+  - 'Cash $200M (source ASSUMED: $243M raised, $150M of it in Aug 2024; burn not public).'
+  - 'Cap table from the source: founders 0.40 / employees 0.15 / investors 0.45 (ASSUMED there); rounds $3M seed (2021,
+    Greenoaks; closed month 6 is a judgment, only the year is sourced) and $25M Series A (Apr 2022, Greenoaks with Founders
+    Fund, closed month 15; opening audit OA-1 replaced the $28M aggregate at month 24), Series B $65M at $435M pre, Series
+    C $150M at $1.1B pre ($1.25B post); preference stack $243M.'
+  - Investor relationships (General Catalyst, Kleiner Perkins, Greenoaks) have no v11 field and are not carried.
+  offers_and_pricing:
+  - 'offer_codeium_consumer: Pro at $10/month (launched Sep 18, 2024), flat, self-serve, 0 paying customers (subscriber
+    count undisclosed, as in the source). ASSUMED lead_rate 1,000/month, the geometric middle of the self-serve anchor ''hundreds
+    to thousands''; re-judged as a level in month 1. Win 0.30, churn 0.08, referral 0.05: the migration''s consumer seeds.
+    Gross margin 0.85 from the source.'
+  - 'offer_ide_assistant_enterprise (was offer_codeium_enterprise). Current values (final decisions 2026-11-12, F-4): $833,333/month,
+    $833.33 per customer (~34.7 seats at $24), $10M ARR, the floor of ''eight figures''; the Stage A A4 value ($1,666.66
+    per customer, ~69 seats, $20M) is superseded. Derivation: the source''s aggregate enterprise revenue $833,333/month
+    (floor of ''eight figures'' ARR) over ASSUMED 1,000 paying customers (''1,000+ enterprise customers'', Aug 2024, a floor;
+    the source asserted no count because its July 2025 ''350+'' uses another definition) = $833/customer/month, kept as
+    starting_revenue_per_customer. per_seat at $24/seat (the only listed seat price: Teams $24/seat on the Oct 4, 2024 pricing
+    page; Enterprise by contract; ASSUMED Enterprise seats list at least that), i.e. ~34.7 seats per account (audit fix
+    2026-10-19, rule 6: before, the $833 account bill was written as the seat price), motion sold (source field_sales).
+    Seeds from the migration''s enterprise row: churn 0.008, win 0.20, referral 0.01, expansion 0.015; new customers 75/month
+    (the migration''s 7.5%-of-logos default; no growth source); pipeline = decided x 1.5 as for Cursor''s sold offers. Gross
+    margin 0.6 from the source.'
+  - 'Customer group traits: consumer TAM $3B, sales cycle 0.1 months, 40 decisions per seller, 25,000,000 group accounts;
+    enterprise TAM $8B, sales cycle 6 months, 4 decisions per seller, 50,000 group accounts. Rubric 0db73e058c3a medians
+    (LAT-1), kept by OA-LAT. The enterprise stream holds both contract and self-serve Teams accounts (split undisclosed,
+    F-10), so its per-seller capacity describes the contract share.'
+  - 'Tape prices: the agentic IDE Pro $15/month from row 2 (Dec 6, 2024), one Pro plan covering the editor and the extensions
+    (per the source), so row 2 retires the extensions'' $10 Pro offer (0 payers) and agentic_ide|consumer carries the plan
+    (J3-1, F-1). pricing_structure flat, the source''s classification (F-5; Stage A A6 usage superseded); the credit allowances
+    could not be re-verified (archive and blog URLs unreachable on 2026-10-18). Windsurf Teams $35/seat (row 3), per_seat,
+    self-serve, new group ''Small teams and startups''; $30 (row 6).'
+  other:
+  - Business strategy = the source pitch plus count-free pre-cutoff context (round 2, J2-6; no counts or results), namely
+    a large free individual user base, paying enterprise customers described by sector (large defense, real-estate and computer-hardware
+    companies; round 1 removed the customer names), a paid Pro tier, the agentic IDE in development. The counts (700,000+
+    developers, 1,000+ enterprises, eight-figure ARR, $10 Pro) live only in the structured opening fields.
+  - 'Team: 80 people (sourced) in the source''s ASSUMED function split; v11 functions eng+product 62 (60 staff + 2 founders),
+    go_to_market 15 (sales 8, marketing 3, customer success 4), operations_and_admin 3. Salaries = headcount-weighted loaded
+    cost / 1.2. Strength now 0.8 / 0.7 / 0.5 by function and morale 0.8 (LAT-1, rubric; was 0.55 from source talent_quality
+    ''solid'').'
+  - 'Plan: hiring target 120 by 2025 at the opening and row 1 (source); from row 3 the targets follow the reported headcount
+    path (round 1, P2: 173 by Apr 2025, 250 by Jul 2025); spend $500k marketing, $5.5M product (research $4.0M + hosting
+    $1.5M); G&A $300k folded into per-employee overhead (port.py convention).'
+  - 'Market tape: the source''s exogenous tape (climate selective, sector in favor, dated events) unchanged.'
+source_assumptions:
+- Founding month assumed January 2021; only the year is sourced. Company age and product ids follow from it.
+- Opening enterprise revenue is $833K/month ($10M ARR, the floor of the reported 'eight figures'), as in the source; Stage
+  A A4's $1.67M/month ($20M) was a fit value with no independent source and is superseded (F-4). Provenance note (opening
+  audit 2026-11-27, OA-5) - the earlier cross-check "Sacra ~$12M at end-2024" could not be re-found; the current Sacra page
+  (accessed 2026-11-27) gives no 2024 dollar figure, so the opening rests on "eight figures" (TechCrunch 2024-08-29) alone.
+  Value unchanged.
+- 'Opening cash $200M assumed: $243M raised in total, $150M of it in Aug 2024; burn is not public. Cross-check (opening
+  audit OA-2): the CEO said the $65M Series B was untouched when the $150M Series C closed (TechCrunch 2024-08-29), so at
+  least $215M was unspent at end-Aug 2024; less two months (Sep-Oct) of the opening net burn ($7.55M) that is about $200M,
+  so the value stands.'
+- Headcount split across functions, loaded costs and non-payroll spend are assumed; only the 80 total is sourced.
+- Ownership fractions are assumed; round amounts and the Series B/C valuations are sourced.
+- 'Feb 2025 raise ask assumed at $150M (the size of the Aug 2024 Series C, rule): no amount was reported. Round 1 (P5):
+  ask_valuation $2.7B pre-money = the reported ~$2.85B valuation in talks (TechCrunch Feb 19, 2025, read as post-money)
+  less the $150M ask; principle 1 (the reported talks are the best evidence of the price management sought).'
+- 'The Feb 2025 raise carries no accept: the round never closed (management moved to the OpenAI sale instead). v11 has no
+  stop; the raise lapses after month 6 and the sale opens in month 7.'
+- 'Not encoded (opening audit OA-3): the Dec 6, 2024 pricing post also introduced Pro Ultimate at $60/month (unlimited user
+  prompts, 3,000 flow actions); Pro $15 carries 500 user-prompt and 1,500 flow-action credits (Windsurf blog 2024-12-06).
+  Only the $15 Pro plan is an offer (user decision 2026-11-27 on R10-5: keep the single $15 offer; the $60 Pro Ultimate
+  tier stays not encoded). The post''s line that the free IDE-extension tier continues concerns the free tier and does not
+  contradict the single paid Pro plan on the archived pricing page, so the row-2 offer text is unchanged.'
+- Pro $15/month applies from row 2 (Dec 6, 2024 pricing change). The Nov 2024 free launch is stated only in the row-1 build
+  target; no $0 offer is created (conversion.dropped_and_rewritten; round 2, J2-7).
+- 'Opening codeium consumer stream: Pro at $10/month (launched Sep 18, 2024) with 0 paid logos and $0 revenue, because paid
+  subscriber numbers were not disclosed two weeks after launch; all opening revenue stays on the enterprise stream.'
+- 'Row 2 retires the extensions'' consumer offer (0 payers, $0 revenue) and creates agentic_ide|consumer at $15: from Dec
+  6, 2024 the pricing page lists a single Pro plan covering both the editor and the extensions, so one offer carries the
+  plan and no paying user is counted twice (J3-1, F-1).'
+- 'Windsurf Teams (product_m45 enterprise/small_business, self_serve, standard_onboarding) is dated to row 3 (Jan 2025):
+  the archived pricing page shows no Teams plan on Jan 2, 2025 and Teams at $35/user/month on Jan 13, 2025.'
+- Investor tiers (tier_1) for General Catalyst, Kleiner Perkins and Greenoaks are assumed; TechCrunch names them, not their
+  tier.
+- 'Hiring plan (round 1, P2; supersedes the 120-held and 240-cadence versions): 120 by 2025 (Aug 2024 stated plan) at the
+  opening and row 1; row 3 (Jan 2025) 171 non-founders = the Apr 2025 ~173 (LinkedIn proxy) minus 2 founders; row 6 (Apr
+  2025) 248 = the Jul 2025 ~250 (TechCrunch Jul 11) minus 2 founders; each set about three months ahead of its reported
+  date (AGENTS.md principle 1). Function split keeps the source''s ASSUMED ratio (~77% eng+product, ~20% go-to-market, ~3%
+  ops): 132/34/5 and 192/50/6. Row 9 (Jul 2025) cuts eng+product by 40 (192 -> 152): the ~40 staff Google hired on Jul 11,
+  2025 (Reuters, TechCrunch). The engine models the cut as a layoff (severance for the most recent hires), not a move to
+  another employer; the severance is small next to cash.'
+source_not_encodable:
+- 'OpenAI agreement (signed May 2025 at ~$3B, lapsed unclosed Jul 11, 2025): the May signature is not encoded, because v11
+  closes every signed sale the month after signing and has no closing risk or exclusivity expiry (round 2, J2-1). The sale
+  process asks ~$3B from month 7, and nothing signs until the row-9 Cognition accept.'
+- 'Google license fee (~$2.4B, Jul 11, 2025, non-exclusive license, no equity): v11 has no licensing action, and a won partnership
+  never brings revenue; most of the fee went to shareholders (TechCrunch Aug 1, 2025). Not encoded; cash is not adjusted.'
+- 'CEO and co-founder departing to Google (Jul 11, 2025): the engine refuses part_ways that leaves no active founder ("use
+  shut_down"), and both founders left. Not encoded, rather than encoding one departure arbitrarily. The ~40 staff who went
+  with them are encoded as the row-9 headcount cut. The interim CEO (an existing business lead, not in the opening people)
+  is not encoded.'
+- 'Layoffs of ~30 (late Jul 2025) and the 9-month-pay buyout offer (Aug 2025): actions of the acquirer after the Jul 14
+  signing, and in v11 the signed sale closes and ends the episode in month 10. Not encoded as Windsurf management actions.'
+- 'Apr 2025 rebrand (company renamed after the editor) and Apr 2025 plugin feature releases: no v11 representation needed.'

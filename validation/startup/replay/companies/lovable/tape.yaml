@@ -1,0 +1,371 @@
+schema_version: startup_replay_tape_v1
+company: Lovable
+opening_month: 2024-09
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Stop users losing work and momentum while iterating on larger generated apps: a bad edit is hard to
+        undo, big projects load slowly, the AI changes code before the user has agreed what to change, and dependency
+        installs fail.'
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 7500000.0
+      accept_at: 0.0
+- month: 2
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 11
+        go_to_market: 0
+        operations_and_admin: 2
+    build_focus:
+    - product_id: app_builder
+      target: 'Let non-engineers ship a complete app, not only a front end: generated apps need sign-in, stored data
+        and third-party API connections without hand-written backend code, the backend connection needs to be reliable,
+        and users need to change one element without re-prompting the whole page.'
+      share: 1.0
+  decisions:
+  - name: set_strategy
+    args:
+      product_strategy: 'Open the product to everyone as a builder that produces the whole app, front end and backend:
+        a user describes an app in plain language, gets a working web app with sign-in, data storage and AI features through a hosted-database integration,
+        and refines it by pointing at elements; then widen what the generated backends can do.'
+  - name: set_offer
+    args:
+      offer_id: offer_app_builder_consumer
+      price: 20.0
+      pricing_structure: usage
+- month: 3
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Remove the reasons generated apps stall before launch: users need social sign-in, real-time data, file
+        storage and server-side logic (payments, email, AI calls) without leaving the builder, a faster way to restyle
+        many elements at once, and a quicker start than a blank prompt.'
+      share: 1.0
+  decisions: []
+- month: 4
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 14
+        go_to_market: 1
+        operations_and_admin: 3
+      salary_offer:
+        operations_and_admin: 108333.33
+        engineering_and_product: 127355.07
+        go_to_market: 112500.0
+      marketing_spend: 50000.0
+      product_spend: 210000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 15000000.0
+- month: 5
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.1
+      raise: 0.1
+      recruit: 0.2
+    build_focus:
+    - product_id: app_builder
+      target: 'Help users debug and secure the backends they generate: server-side errors are invisible to them,
+        access rules and roles are easy to get wrong, sign-up flows cannot be customized, and long-running or real-time
+        tasks are not supported.'
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 6
+  decisions: []
+- month: 7
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 33
+        go_to_market: 3
+        operations_and_admin: 7
+      salary_offer:
+        operations_and_admin: 120833.33
+        engineering_and_product: 142892.16
+        go_to_market: 125000.0
+    build_focus:
+    - product_id: app_builder
+      target: 'Let teams build together and fix problems without breaking working code: shared workspaces and projects,
+        a chat agent that plans, debugs and inspects logs and data without editing code, a security check before
+        publishing, direct code editing for technical users, and custom domains.'
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: offer_app_builder_consumer
+      price: 25.0
+- month: 8
+  decisions: []
+- month: 9
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 51
+        go_to_market: 5
+        operations_and_admin: 12
+      salary_offer:
+        operations_and_admin: 120833.33
+        engineering_and_product: 142892.16
+        go_to_market: 125000.0
+      marketing_spend: 500000.0
+      product_spend: 1150000.0
+    build_focus:
+    - product_id: app_builder
+      target: 'Cut the number of prompts a user needs to get a working change: an agent that plans and acts on its
+        own, searching the codebase, reading files on demand, inspecting logs, searching the web, generating images
+        and fixing its own errors.'
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 150000000.0
+- month: 10
+  plan:
+    founder_focus:
+      build: 0.3
+      sell: 0.1
+      raise: 0.1
+      recruit: 0.2
+    build_focus:
+    - product_id: app_builder
+      target: 'Make the autonomous agent reliable enough to be the default for new users (multi-file edits, web search,
+        image generation and editing, codebase search, self-correction), while keeping the previous mode for users
+        who prefer it.'
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 11
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 87
+        go_to_market: 10
+        operations_and_admin: 21
+    build_focus:
+    - product_id: app_builder
+      target: Give users the newest frontier coding model, OpenAI's GPT-5, inside the builder, free for a short preview.
+      share: 0.2
+    - product_id: app_builder
+      target: 'Make the autonomous agent reliable enough to be the default for new users (multi-file edits, web search,
+        image generation and editing, codebase search, self-correction), while keeping the previous mode for users
+        who prefer it.'
+      share: 0.8
+  decisions: []
+- month: 12
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Remove the need for a separate backend provider and AI-provider account: a built-in managed backend
+        (database, user sign-in, access rules, integrations; a free allowance then usage-based) and built-in AI features
+        such as chatbots, summarization, translation and image generation with no API keys.'
+      share: 1.0
+  decisions: []
+- month: 13
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Let users build online stores and start apps from anywhere: an e-commerce-platform integration that
+        creates and publishes a store from a prompt (storefront, product pages, checkout), and a build-from-link API
+        with an embeddable build button.'
+      share: 1.0
+  decisions: []
+- month: 14
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.15
+      raise: 0.1
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 100
+        go_to_market: 17
+        operations_and_admin: 27
+      salary_offer:
+        operations_and_admin: 120833.33
+        engineering_and_product: 142892.16
+        go_to_market: 125000.0
+      marketing_spend: 1500000.0
+      product_spend: 2450000.0
+    build_focus:
+    - product_id: app_builder
+      target: 'Let users build from the tools where their work already lives: connectors to Notion, Linear, Jira,
+        Confluence and n8n, workspace themes, editing several elements at once, and built-in image generation.'
+      share: 1.0
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: 'The company sells a self-serve AI software-creation platform that turns natural-language
+        instructions into working web applications. Individual makers and founders who pay self-serve remain the
+        core; next are product, design and operations teams inside larger companies that build internal tools and
+        prototypes, sold directly with security, administration and support.'
+  - name: set_offer
+    args:
+      product_id: app_builder
+      customer: Product, design and operations teams inside mid-size and large companies that build internal tools,
+        prototypes and customer-facing apps without waiting on engineering, and need security review, admin controls
+        and support before rolling out.
+      customer_unit: company
+      price: 3000.0
+      price_basis: recurring
+      pricing_structure: per_seat
+      motion: sold
+    bind:
+      offer: app_builder|enterprise
+      group: enterprise
+  - name: start_process
+    args:
+      kind: priced
+      amount: 330000000.0
+- month: 15
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Reduce wasted builds from vague first prompts: a chat mode to shape an idea before any code is written,
+        and an agent that asks clarifying questions before it builds.'
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 16
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Let users hand off longer work and trust the result: a plan mode, queued prompts while the agent works
+        in the background, automated in-browser testing of the user''s app, and one-prompt Google sign-in for apps
+        on the built-in backend.'
+      share: 1.0
+  decisions: []
+- month: 17
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: Let users charge money for the apps they build without wiring up a payment provider themselves.
+      share: 1.0
+  decisions: []
+- month: 18
+  plan:
+    founder_focus:
+      build: 0.15
+      sell: 0.15
+      raise: 0.1
+      recruit: 0.15
+    budget:
+      headcount_target:
+        operations_and_admin: 46
+        engineering_and_product: 141
+        go_to_market: 27
+      salary_offer:
+        operations_and_admin: 137500.0
+        engineering_and_product: 155710.96
+        go_to_market: 141666.67
+  decisions: []
+- month: 19
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Let users build away from a desktop: an iOS and Android app with voice or text prompting, where the
+        agent keeps building in the background, notifies on completion and syncs projects with desktop.'
+      share: 1.0
+  decisions: []
+- month: 20
+  plan:
+    budget:
+      headcount_target:
+        operations_and_admin: 63
+        engineering_and_product: 197
+        go_to_market: 38
+      salary_offer:
+        operations_and_admin: 141666.67
+        engineering_and_product: 159905.66
+        go_to_market: 145833.33
+  decisions: []
+- month: 21
+  plan:
+    budget:
+      marketing_spend: 4000000.0
+      product_spend: 5300000.0
+    build_focus:
+    - product_id: app_builder
+      target: 'Make usage costs predictable for users and their teams: one credit balance for building and running
+        apps (backend and AI usage) and a usage dashboard by member, project, service and model.'
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 300000000.0
+- month: 22
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Let the apps users publish work inside AI assistants such as ChatGPT and Claude through company-hosted,
+        OAuth-protected MCP servers, and meet the AIUC-1 security and reliability standard that company buyers ask
+        for.'
+      share: 1.0
+  decisions: []
+- month: 23
+  plan:
+    budget:
+      headcount_target:
+        operations_and_admin: 95
+        engineering_and_product: 296
+        go_to_market: 57
+      salary_offer:
+        operations_and_admin: 141666.67
+        engineering_and_product: 159913.79
+        go_to_market: 145833.33
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: pursue_customer
+    args:
+      customer: A wafer-scale AI chip company that sells fast model-inference capacity
+      ask: partnership
+      partnership_kind: supply
+      terms: Dedicated fast inference capacity for the builder, migrated in phases starting with latency-sensitive
+        workloads, to cut response times; commercial and technical collaboration, economics to be negotiated.
+- month: 24
+  plan:
+    build_focus:
+    - product_id: app_builder
+      target: 'Make the software users generate easier to explain and easier to trust, so company teams can review
+        what an app does before they rely on it.'
+      share: 1.0
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:app_builder|enterprise>
+      customer: A large CRM and workplace-messaging software company
+      ask: partnership
+      partnership_kind: distribution
+      terms: Let apps and agents built on the platform run inside the partner's CRM and workplace-messaging products,
+        so their business users can build and use them where they already work.
+- month: 25
+  decisions: []
+- month: 26
+  decisions: []

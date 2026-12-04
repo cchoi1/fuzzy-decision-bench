@@ -1,0 +1,174 @@
+schema_version: startup_replay_tape_v1
+company: Yupp
+opening_month: 2024-10
+last_evaluation_month: 2026-04
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        operations_and_admin: 1
+        go_to_market: 0
+        engineering_and_product: 11
+      salary_offer:
+        engineering_and_product: 173611.11
+        go_to_market: 141666.67
+        operations_and_admin: 108333.33
+      marketing_spend: 10000.0
+      product_spend: 90000.0
+    build_focus:
+    - product_id: comparison_app
+      target: Invited testers compare responses from a large catalog of models, submit preferences, earn credits,
+        and see a stable ranking without operator intervention.
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 33000000.0
+- month: 2
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 3
+  decisions: []
+- month: 4
+  decisions: []
+- month: 5
+  plan:
+    budget:
+      headcount_target:
+        operations_and_admin: 2
+        go_to_market: 1
+        engineering_and_product: 18
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 20
+        go_to_market: 3
+        operations_and_admin: 4
+      salary_offer:
+        engineering_and_product: 173245.61
+        go_to_market: 133333.33
+        operations_and_admin: 108333.33
+      marketing_spend: 100000.0
+      product_spend: 750000.0
+    build_focus:
+    - product_id: comparison_app
+      target: 'Open the product to the public: anyone can compare answers from a large catalog of models side by
+        side for free, record which answer they prefer and why, and earn credits they can redeem for cash or crypto; publish a beta public model leaderboard
+        built from those preferences.'
+      share: 1.0
+    founder_focus:
+      build: 0.4
+      sell: 0.25
+      raise: 0.0
+      recruit: 0.2
+  decisions:
+  - name: set_offer
+    args:
+      product_id: comparison_app
+      customer: Individual consumers who use AI chat assistants
+      customer_unit: person
+      price: 0.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: self_serve
+    bind:
+      offer: comparison_app|consumer
+      group: consumer
+  - name: set_offer
+    args:
+      product_id: comparison_app
+      customer: AI labs and model developers that buy human-preference data and model evaluations
+      customer_unit: company
+      price: 41666.67
+      price_basis: recurring
+      pricing_structure: flat
+      motion: sold
+    bind:
+      offer: comparison_app|enterprise
+      group: enterprise
+- month: 9
+  decisions: []
+- month: 10
+  plan:
+    build_focus:
+    - product_id: comparison_app
+      target: Extend credit cash-out to many more countries and currencies through mainstream and crypto payout rails, keep the model catalog broad as new models ship, and make comparisons quicker and more engaging to read.
+      share: 1.0
+  decisions: []
+- month: 11
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 38
+        go_to_market: 6
+        operations_and_admin: 9
+      salary_offer:
+        engineering_and_product: 173275.86
+        go_to_market: 140000.0
+        operations_and_admin: 111111.11
+      marketing_spend: 120000.0
+      product_spend: 1050000.0
+    build_focus:
+    - product_id: comparison_app
+      target: Extend credit cash-out to many more countries and currencies through mainstream and crypto payout rails,
+        keep the model catalog broad as new models ship, and make comparisons quicker and more engaging to read.
+      share: 0.7
+    - product_id: comparison_app
+      target: Help users who cannot tell two answers apart by letting them ask for model critiques of the responses
+        on any comparison before choosing.
+      share: 0.3
+    founder_focus:
+      build: 0.3
+      sell: 0.2
+      raise: 0.0
+      recruit: 0.25
+  decisions: []
+- month: 12
+  decisions: []
+- month: 13
+  plan:
+    build_focus:
+    - product_id: comparison_app
+      target: Add a leaderboard that compares and ranks models on SVG (vector graphics) generation.
+      share: 1.0
+  decisions: []
+- month: 14
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 41
+        go_to_market: 7
+        operations_and_admin: 9
+    build_focus:
+    - product_id: comparison_app
+      target: Extend credit cash-out to many more countries and currencies through mainstream and crypto payout rails, keep the model catalog broad as new models ship, and make comparisons quicker and more engaging to read.
+      share: 1.0
+  decisions: []
+- month: 15
+  decisions: []
+- month: 16
+  decisions: []
+- month: 17
+  decisions: []
+- month: 18
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 0
+        go_to_market: 0
+        operations_and_admin: 0
+      marketing_spend: 0.0
+  decisions:
+  - name: shut_down
+    args: {}

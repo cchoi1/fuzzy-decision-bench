@@ -1,0 +1,4625 @@
+{
+ "company": "vega_cloud",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "opening": {
+  "clock": {
+   "company_age_months": 56
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "strategy": {
+   "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "go_to_market",
+    "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+    "status": "active",
+    "annual_salary": 200000.0,
+    "equity_fraction": 0.3,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.3,
+     "product_design": 0.7,
+     "sales": 0.6,
+     "marketing": 0.5,
+     "fundraising": 0.7,
+     "recruiting_leadership": 0.7,
+     "operations": 0.7
+    }
+   }
+  ],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 22,
+    "go_to_market": 16,
+    "operations_and_admin": 11
+   },
+   "average_salary": {
+    "engineering_and_product": 140000.0,
+    "go_to_market": 110000.0,
+    "operations_and_admin": 85000.0
+   },
+   "strength": {
+    "engineering_and_product": 0.7,
+    "go_to_market": 0.7,
+    "operations_and_admin": 0.6
+   },
+   "morale": 0.8,
+   "founder_reputation": 0.85,
+   "build_hours": 5352.6,
+   "seller_ftes": 22.88
+  },
+  "products": [
+   {
+    "product_id": "finops_platform",
+    "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+    "difficulty_hours": 30000.0,
+    "effective_hours": 25500.0,
+    "readiness": 0.82,
+    "quality": 1.5
+   }
+  ],
+  "customer_groups": [
+   {
+    "group_id": "enterprise",
+    "customer_unit": "company",
+    "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+    "tam_annual_usd": 1500000000.0,
+    "sales_cycle_months": 5.0,
+    "decisions_per_seller": 6.0
+   },
+   {
+    "group_id": "msp",
+    "customer_unit": "company",
+    "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+    "tam_annual_usd": 250000000.0,
+    "sales_cycle_months": 5.0,
+    "decisions_per_seller": 5.0
+   }
+  ],
+  "offers": [
+   {
+    "offer_id": "offer_finops_platform_enterprise",
+    "product_id": "finops_platform",
+    "group_id": "enterprise",
+    "price": 8900.0,
+    "price_basis": "recurring",
+    "pricing_structure": "flat",
+    "motion": "sold",
+    "retired": false,
+    "lead_rate": 3.9,
+    "referral_rate": 0.01,
+    "win_rate": 0.2,
+    "churn_rate": 0.015,
+    "pipeline": 6,
+    "paying_customers": 60,
+    "new_customers": 0,
+    "churned_customers": 0,
+    "starting_revenue_per_customer": 8900.0,
+    "expansion_rate": 0.01,
+    "monthly_revenue": 534000.0,
+    "gross_margin": 0.75,
+    "top_blockers": []
+   },
+   {
+    "offer_id": "offer_finops_platform_msp",
+    "product_id": "finops_platform",
+    "group_id": "msp",
+    "price": 50000.0,
+    "price_basis": "recurring",
+    "pricing_structure": "flat",
+    "motion": "sold",
+    "retired": false,
+    "lead_rate": 0.1,
+    "referral_rate": 0.01,
+    "win_rate": 0.2,
+    "churn_rate": 0.01,
+    "pipeline": 1,
+    "paying_customers": 1,
+    "new_customers": 0,
+    "churned_customers": 0,
+    "starting_revenue_per_customer": 50000.0,
+    "expansion_rate": 0.01,
+    "monthly_revenue": 50000.0,
+    "gross_margin": 0.75,
+    "top_blockers": []
+   }
+  ],
+  "customer_deals": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "plan": {
+   "founder_focus": {
+    "build": 0.1,
+    "sell": 0.4,
+    "raise": 0.1,
+    "recruit": 0.0
+   },
+   "build_focus": [
+    {
+     "product_id": "finops_platform",
+     "share": 0.4,
+     "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+    },
+    {
+     "product_id": "finops_platform",
+     "share": 0.3,
+     "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+    },
+    {
+     "product_id": "finops_platform",
+     "share": 0.3,
+     "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+    }
+   ],
+   "headcount_target": {
+    "engineering_and_product": 22,
+    "go_to_market": 16,
+    "operations_and_admin": 11
+   },
+   "salary_offer": {
+    "engineering_and_product": 140000.0,
+    "go_to_market": 110000.0,
+    "operations_and_admin": 85000.0
+   },
+   "marketing_spend": 40000.0,
+   "product_spend": 70000.0
+  },
+  "financials": {
+   "cash": 1100000.0,
+   "monthly_revenue": 584000.0,
+   "arr": 7008000.0,
+   "monthly_net_burn": 343000.0,
+   "runway_months": 3.2,
+   "revenue_growth_3m": 0.0,
+   "revenue_growth_annualized": 1.0
+  },
+  "cap_table": {
+   "stage": "series_a",
+   "founders_fraction": 0.3,
+   "employees_fraction": 0.1,
+   "investors_fraction": 0.6,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 11300000.0,
+   "last_post_money": null,
+   "rounds": [
+    {
+     "stage": "seed",
+     "instrument": "priced",
+     "closed_month": 4,
+     "amount": 2300000.0,
+     "valuation": null
+    },
+    {
+     "stage": "series_a",
+     "instrument": "priced",
+     "closed_month": 29,
+     "amount": 9000000.0,
+     "valuation": null
+    }
+   ]
+  },
+  "market": {
+   "financing_climate": 0.5,
+   "sector_heat": 0.4,
+   "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+   "events": [
+    "On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one dissent (Hammack) in favor of holding."
+   ]
+  },
+  "financial_history": [
+   {
+    "company_age_months": 44,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 546250.0,
+    "cash": 6444500.0,
+    "total_headcount": 65,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 45,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 546250.0,
+    "cash": 5898250.0,
+    "total_headcount": 65,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 46,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 532800.0,
+    "cash": 5365450.0,
+    "total_headcount": 64,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 47,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 505900.0,
+    "cash": 4859550.0,
+    "total_headcount": 62,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 48,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 492450.0,
+    "cash": 4367100.0,
+    "total_headcount": 61,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 49,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 479000.0,
+    "cash": 3888100.0,
+    "total_headcount": 60,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 50,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 452100.0,
+    "cash": 3436000.0,
+    "total_headcount": 58,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 51,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 438650.0,
+    "cash": 2997350.0,
+    "total_headcount": 57,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 52,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 411750.0,
+    "cash": 2585600.0,
+    "total_headcount": 55,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 53,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 398300.0,
+    "cash": 2187300.0,
+    "total_headcount": 54,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 54,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 384850.0,
+    "cash": 1802450.0,
+    "total_headcount": 53,
+    "paying_customers": 61
+   },
+   {
+    "company_age_months": 55,
+    "monthly_revenue": 584000.0,
+    "arr": 7008000.0,
+    "monthly_net_burn": 357950.0,
+    "cash": 1444500.0,
+    "total_headcount": 51,
+    "paying_customers": 61
+   }
+  ]
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 19,
+       "go_to_market": 13,
+       "operations_and_admin": 10
+      }
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: A 14% layoff across all functions and only 40% founder time for company management reduce morale and functional strength somewhat but do not immediately trigger additional voluntary departures. Engineering work continues to focus on MSP capabilities, anomaly detection/automation, and core data reliability; this is directionally sound but only the anomaly-detection work directly targets a primary source of product differentiation. With stable revenue, customers, and no explicit blockers resolved, product quality stays unchanged. The layoff and short runway will make future recruiting somewhat harder but have only a modest near-term impact on the perceived reputation of the founder and company.\ncommercial: The 14% layoff reduces internal capacity and morale but does not yet materially change how the product competes in market or how buyers perceive it, so commercial performance remains largely flat. With no product step-change, no new marketing channels, and no new evidence from deals, leads and win rates stay at prior levels, reflecting a plateaued but stable go-to-market motion. Churn and expansion remain low and steady, consistent with a sticky FinOps product at parity quality, and there are no new named deals or competitive shocks to update.\ncapital: The company has meaningful scale at roughly $7.1M ARR but has been essentially flat for over a year, recently executed a 14% layoff, and now has under two months of runway with an existing secured loan and over $11M in preferences ahead of common. That pattern looks more like a stalled or shrinking business than one hitting milestones, which makes both new outside leads and insider bridges unlikely in a selective funding climate. With no active raise process open and no notable positive trigger (growth re-acceleration, marquee customer, or product breakthrough), investors and buyers are not initiating new terms this month. As a result, there are no new offers, no counter-negotiations, and no financing process in motion right now.",
+   "state": {
+    "clock": {
+     "company_age_months": 57
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.68,
+      "go_to_market": 0.66,
+      "operations_and_admin": 0.58
+     },
+     "morale": 0.6,
+     "founder_reputation": 0.82,
+     "build_hours": 4626.0,
+     "seller_ftes": 18.68
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 29663.4,
+      "readiness": 0.9888,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.9,
+      "referral_rate": 0.01,
+      "win_rate": 0.2,
+      "churn_rate": 0.015,
+      "pipeline": 8,
+      "paying_customers": 60,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 539340.0,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.2,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 50500.0,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 726650.83,
+     "monthly_revenue": 589840.0,
+     "arr": 7078080.0,
+     "monthly_net_burn": 373349.17,
+     "runway_months": 1.9,
+     "revenue_growth_3m": 0.0033,
+     "revenue_growth_annualized": 1.01
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": []
+    },
+    "financial_history": [
+     {
+      "company_age_months": 45,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 546250.0,
+      "cash": 5898250.0,
+      "total_headcount": 65,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 532800.0,
+      "cash": 5365450.0,
+      "total_headcount": 64,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 505900.0,
+      "cash": 4859550.0,
+      "total_headcount": 62,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 492450.0,
+      "cash": 4367100.0,
+      "total_headcount": 61,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 479000.0,
+      "cash": 3888100.0,
+      "total_headcount": 60,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 452100.0,
+      "cash": 3436000.0,
+      "total_headcount": 58,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 438650.0,
+      "cash": 2997350.0,
+      "total_headcount": 57,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     }
+    ]
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "safe",
+       "amount": 1250000.0,
+       "investment_case": "Bridge financing from existing investors on convertible notes to fund operations while the company grows platform revenue from enterprise customers and managed-service-provider partners.",
+       "accept_at": 0.0
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "recruit": 0.0,
+      "raise": 0.4
+     }
+    }
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to invest engineering time in maturing the existing FinOps platform, with a mix of MSP-specific features, core optimization, and reliability work, but no explicit customer blockers were identified or resolved. Product quality and competitive position appear unchanged, with flat win rates, churn, and customer counts. With no open roles and tight runway, there was no hiring, and founder attention shifted heavily to fundraising, slightly weakening functional execution and morale but not yet triggering visible departures.\ncommercial: With no material product, pricing, or market changes and very low penetration in both segments, most commercial parameters stay essentially flat. The main shift this month is the CEO diverting substantial time from sales to fundraising, which slightly reduces expected win rates, especially for complex enterprise and MSP deals that benefit from founder involvement. Lead inflow remains weak relative to the size of the sales team and marketing spend, so lead rates are held steady rather than improved. Churn, expansion, and gross margin are unchanged given stable product quality and no evidence of new delivery or satisfaction issues.\ncapital: The company has ~$7M ARR with decent gross margins but essentially zero growth for over a year, modest but still material burn, and less than two months of runway, which makes this a distressed, not momentum, situation. Existing investors will still engage in discussions given the founder\u2019s strong track record and the meaningful revenue base, but the explicit guideline that insiders do not bridge stalling companies, plus a selective funding climate and a neutral FinOps sector, makes an immediate insider SAFE unlikely. In the first month of this insider-focused bridge process, investors are more likely to enter diligence than to produce a term sheet while they assess whether a small bridge is preferable to forcing a path to breakeven or a sale. As a result, the raise process continues with a small number of engaged investors and no offers yet this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 58
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.66,
+      "go_to_market": 0.64,
+      "operations_and_admin": 0.56
+     },
+     "morale": 0.58,
+     "founder_reputation": 0.82,
+     "build_hours": 4487.8,
+     "seller_ftes": 17.51
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 33074.1,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.9,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.015,
+      "pipeline": 10,
+      "paying_customers": 59,
+      "new_customers": 0,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 535654.51,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 51005.0,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": {
+      "kind": "safe",
+      "amount": 1250000.0,
+      "ask_valuation": null,
+      "deadline_month": 60,
+      "investors_engaged": 2,
+      "investment_case": "Bridge financing from existing investors on convertible notes to fund operations while the company grows platform revenue from enterprise customers and managed-service-provider partners."
+     },
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "raise": 0.4,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 479645.46,
+     "monthly_revenue": 586659.51,
+     "arr": 7039914.12,
+     "monthly_net_burn": 247005.37,
+     "runway_months": 1.9,
+     "revenue_growth_3m": 0.0015,
+     "revenue_growth_annualized": 1.0
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": []
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 532800.0,
+      "cash": 5365450.0,
+      "total_headcount": 64,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 505900.0,
+      "cash": 4859550.0,
+      "total_headcount": 62,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 492450.0,
+      "cash": 4367100.0,
+      "total_headcount": 61,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 479000.0,
+      "cash": 3888100.0,
+      "total_headcount": 60,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 452100.0,
+      "cash": 3436000.0,
+      "total_headcount": 58,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 438650.0,
+      "cash": 2997350.0,
+      "total_headcount": 57,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     }
+    ]
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team kept executing against the same roadmap with no new strategy or staffing changes, so most organizational parameters stay stable. Product traction is effectively flat with very slight softness in enterprise win rate and one net churned customer, which is not enough evidence to move product quality. Build work is reasonably aligned with the core FinOps value proposition and platform reliability, though the MSP-focused work is somewhat less leveraged given current customer mix. Short runway and an ongoing bridge raise without closure slightly pressure morale but not yet enough to trigger obvious attrition or functional degradation this month.\ncommercial: No material product, team, or market changes landed this month, and there are no named deals or new blockers, so commercial performance largely reflects last month\u2019s conditions. Lead volumes per seller in both segments remain very low but stable, and revenue, churn, and expansion behavior are consistent with the current parameters. The MSP-focused build work has not yet translated into observable quality or win-rate changes at the product level, so rates are held. With no new fundraising or competitive events affecting customers yet, there are no deal, sizing, or competition updates to record this month.\ncapital: Existing investors are running a small insider bridge process for a company with ~$7.1M ARR, nearly flat growth, but materially reduced burn and strong founder reputation, in a selective but not closed funding climate. With only about one month of runway and a meaningful preference stack to protect, insiders are motivated to provide a modest bridge on investor-friendly but not punitive terms, rather than risk an uncontrolled shutdown. They therefore put forward a SAFE at a cap somewhat below what current ARR and low growth would support in a new external round, sized to buy a few extra months while focusing the process around a single lead. The raise process remains open around this lead offer.",
+   "state": {
+    "clock": {
+     "company_age_months": 59
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.66,
+      "go_to_market": 0.64,
+      "operations_and_admin": 0.56
+     },
+     "morale": 0.56,
+     "founder_reputation": 0.82,
+     "build_hours": 4356.3,
+     "seller_ftes": 16.99
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 36646.3,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.9,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.015,
+      "pipeline": 12,
+      "paying_customers": 59,
+      "new_customers": 1,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 540741.38,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 51515.05,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "raise": 0.4,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 1486837.78,
+     "monthly_revenue": 592256.43,
+     "arr": 7107077.16,
+     "monthly_net_burn": 242807.68,
+     "runway_months": 6.1,
+     "revenue_growth_3m": 0.0047,
+     "revenue_growth_annualized": 1.01
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": []
+    },
+    "financial_history": [
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 505900.0,
+      "cash": 4859550.0,
+      "total_headcount": 62,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 492450.0,
+      "cash": 4367100.0,
+      "total_headcount": 61,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 479000.0,
+      "cash": 3888100.0,
+      "total_headcount": 60,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 452100.0,
+      "cash": 3436000.0,
+      "total_headcount": 58,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 438650.0,
+      "cash": 2997350.0,
+      "total_headcount": 57,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     }
+    ]
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "decisions": [],
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     }
+    }
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team focused build time on extending the MSP edition, improving anomaly detection and optimization, and maintaining billing reliability, all without any explicit customer blockers to resolve. Given stable but slightly softening win rates and flat churn with no new issues raised, the FinOps platform\u2019s quality remains at 1.5. With no open roles and modest but steady morale and founder reputation, there were no hires or departures this month. Founder attention has shifted away from heavy fundraising, giving more capacity to selling and running the company, which should help stabilize team condition going forward.\ncommercial: Founder time shifted materially from fundraising to selling this month, which should modestly improve how effectively the enterprise offer is sold even though the product and marketing spend are unchanged. I\u2019ve reflected that as a small increase in the enterprise offer\u2019s win rate and sales-led lead inflow, staying consistent with recent observed leads per seller and a still-parity product. The MSP offer remains essentially unchanged: very low penetration, little sales attention, and no new signals from customers or the market. There are no open named deals and no new competitive developments to record this month.\ncapital: There is no active equity or sale process this month and no inbound term sheets or acquisition interest indicated in the state. The company recently raised a $1.25M SAFE and now has about 5.2 months of runway, with ARR around $7.2M but essentially flat growth, so insiders are unlikely to extend another bridge immediately\u2014especially since the milestone justification for the prior bridge has not visibly been met. Founder attention has shifted away from fundraising toward sales, further reducing the likelihood of new investor approaches this month. As a result, no new offers or process updates occur at this stage.",
+   "state": {
+    "clock": {
+     "company_age_months": 60
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.66,
+      "go_to_market": 0.64,
+      "operations_and_admin": 0.56
+     },
+     "morale": 0.56,
+     "founder_reputation": 0.82,
+     "build_hours": 4363.1,
+     "seller_ftes": 17.12
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 40202.2,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 4.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 13,
+      "paying_customers": 59,
+      "new_customers": 1,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 545792.03,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 52030.2,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 1248204.45,
+     "monthly_revenue": 597822.23,
+     "arr": 7173866.76,
+     "monthly_net_burn": 238633.33,
+     "runway_months": 5.2,
+     "revenue_growth_3m": 0.0045,
+     "revenue_growth_annualized": 1.02
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.",
+      "On April 9, 2025 President Trump paused the higher country-specific reciprocal tariffs for 90 days, leaving a 10% baseline, while raising tariffs on Chinese goods further. The S&P 500 rose 9.5% and the Nasdaq Composite 12.2% that day."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 492450.0,
+      "cash": 4367100.0,
+      "total_headcount": 61,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 479000.0,
+      "cash": 3888100.0,
+      "total_headcount": 60,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 452100.0,
+      "cash": 3436000.0,
+      "total_headcount": 58,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 438650.0,
+      "cash": 2997350.0,
+      "total_headcount": 57,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     }
+    ]
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued incremental work on the mature FinOps platform, with no strategy changes, no hiring, and no discrete research milestones. Build work was moderately efficient but not laser-focused on explicit customer blockers, as the MSP edition is still nascent and reliability/anomaly-detection work addresses implicit, not reported, gaps. Customer metrics (win rates, churn, customer counts) remained roughly flat, so overall product quality stays at 1.5. Morale and functional strengths hold steady under a short but not yet critical runway, with the founder providing reasonable management coverage for a ~42-person team and no executives sharing the load.\ncommercial: Nothing material changed this month in product quality, pricing, marketing spend, or seller capacity, and there are no new competitors or blockers reported. Recent behavior (flat customer counts, stable leads per seller, low churn, and slow ARR growth) is consistent with the existing commercial parameters. Lead generation, win rates, churn, expansion, and margins therefore remain at their prior levels for both enterprise and MSP offers. No new groups need sizing and there are no open named deals or competitive shifts to report.\ncapital: No fundraising or sale process is open this month and management did not initiate any new activity, so there are no investors in diligence to update. Despite short runway, insiders recently provided a bridge SAFE and the company has not clearly hit a new milestone since, making an additional unsolicited insider bridge unlikely. External term sheets or acquisition bids are also improbable in the absence of an active process or notable new traction in a selective funding climate. As a result, no new offers or counter-negotiations occur this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 61
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.66,
+      "go_to_market": 0.64,
+      "operations_and_admin": 0.56
+     },
+     "morale": 0.56,
+     "founder_reputation": 0.82,
+     "build_hours": 4363.1,
+     "seller_ftes": 17.12
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 43714.5,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 4.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 14,
+      "paying_customers": 58,
+      "new_customers": 0,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 541906.73,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 52550.5,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 1007047.37,
+     "monthly_revenue": 594457.23,
+     "arr": 7133486.76,
+     "monthly_net_burn": 241157.08,
+     "runway_months": 4.2,
+     "revenue_growth_3m": 0.0044,
+     "revenue_growth_annualized": 1.02
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from 145% to 30%, and China cut its tariffs on US goods from 125% to 10%."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 479000.0,
+      "cash": 3888100.0,
+      "total_headcount": 60,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 452100.0,
+      "cash": 3436000.0,
+      "total_headcount": 58,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 438650.0,
+      "cash": 2997350.0,
+      "total_headcount": 57,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     }
+    ]
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Product work this month incrementally improved the mature FinOps platform, with the most effective hours going toward core anomaly detection and reliability, and moderately effective work extending the still-small MSP edition. With no open roles there were no hires, and I did not judge any departures this month, but morale edged down slightly as runway shortened and the CEO had to stretch limited management capacity over 42 people. Product quality remains 1.5: customer counts, win rates, and churn are essentially flat and no specific blockers were raised or resolved. Overall team functional strength is roughly stable, with mild strain but no acute breakdowns.\ncommercial: With no product, pricing, team, or marketing changes this month, and product quality held at 1.5, the commercial performance remains steady. Observed leads, conversions, churn, and revenue for both enterprise and MSP offers are consistent with last month\u2019s judged rates, and group penetration is still very low, so there is no new saturation effect. The MSP-focused build work has not yet produced visible demand or win-rate improvements, so it does not justify changing rates. There are no named deals, no new segments, and no competitive events, so only steady-state offer parameters are carried forward.\ncapital: No fundraising or sale process was active this month, and management did not initiate one, so there were no investor diligence activities to update. With ARR around $7.2M, flat growth, a recent insider SAFE three months ago, and roughly 3.2 months of runway, existing investors are unlikely to offer another bridge unprompted before clear new progress or milestones. The business is steady but not breaking out, and in a selective financing climate with a neutral sector, it does not spontaneously attract preemptive term sheets or acquisition bids this month. As a result, there are no new offers, no negotiations, and no process changes to record.",
+   "state": {
+    "clock": {
+     "company_age_months": 62
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.66,
+      "go_to_market": 0.64,
+      "operations_and_admin": 0.56
+     },
+     "morale": 0.53,
+     "founder_reputation": 0.82,
+     "build_hours": 4363.1,
+     "seller_ftes": 17.12
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 47161.3,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 4.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 15,
+      "paying_customers": 58,
+      "new_customers": 1,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 546789.15,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 53076.0,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 13,
+      "operations_and_admin": 10
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 769946.23,
+     "monthly_revenue": 599865.15,
+     "arr": 7198381.8,
+     "monthly_net_burn": 237101.14,
+     "runway_months": 3.2,
+     "revenue_growth_3m": 0.0043,
+     "revenue_growth_annualized": 1.03
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": []
+    },
+    "financial_history": [
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 452100.0,
+      "cash": 3436000.0,
+      "total_headcount": 58,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 438650.0,
+      "cash": 2997350.0,
+      "total_headcount": 57,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 62,
+      "monthly_revenue": 599865.15,
+      "arr": 7198381.8,
+      "monthly_net_burn": 237101.14,
+      "cash": 769946.23,
+      "total_headcount": 43,
+      "paying_customers": 59
+     }
+    ]
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 16,
+       "go_to_market": 10,
+       "operations_and_admin": 8
+      }
+     },
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "recruit": 0.0,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "safe",
+       "amount": 1250000.0,
+       "investment_case": "Bridge financing from existing investors on convertible notes to fund operations while the company grows platform revenue from enterprise customers and managed-service-provider partners.",
+       "accept_at": 0.0
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The company executed product work reasonably well despite a disruptive 19% layoff and heavy founder time on fundraising, but the restructuring hurt morale and slightly weakened functional strength. Product quality for the FinOps platform remains stable and competitive, with flat-to-slightly-improved win rates and steady churn, and no new customer-reported blockers resolved. Build work focused on core anomaly detection and reliability remains efficient; MSP-focused extension is somewhat less efficient given limited current traction. The layoff and limited founder time for management will make recruiting and retention harder over the coming months, even though no additional voluntary departures are assumed this month.\ncommercial: A 19% layoff and a shift of founder focus toward fundraising reduce go-to-market capacity and morale, slightly weakening outbound volume and sales execution without changing product quality or pricing. Enterprise and MSP demand, market penetration, and marketing spend are stable, so lead generation falls modestly where seller-driven and other rates mostly hold. No new customer-segment definitions, named deals, or competitive shocks were introduced this month, so group sizing, deal pipeline, and competitive framing remain unchanged.\ncapital: Existing investors already provided a $1.25M SAFE bridge at month 59, and since then revenue has been essentially flat with minimal customer growth, a 19% layoff, and runway back down to roughly six weeks, indicating the prior bridge did not achieve a clear milestone. The rules specify that insiders do not provide additional bridges to a stalling company or a company that has not met the milestone of a prior bridge, so they are unwilling to lead another $1.25M SAFE now. With no outreach to new investors and no notable recent traction or market tailwinds to attract them, the new bridge process fails to generate interest. As a result, no new offers emerge and the SAFE raise process effectively ends this month with no lead.\n",
+   "state": {
+    "clock": {
+     "company_age_months": 63
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 16,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.62,
+      "go_to_market": 0.6,
+      "operations_and_admin": 0.52
+     },
+     "morale": 0.42,
+     "founder_reputation": 0.8,
+     "build_hours": 3671.2,
+     "seller_ftes": 13.15
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 50043.2,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.6,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.015,
+      "pipeline": 16,
+      "paying_customers": 58,
+      "new_customers": 1,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 551635.37,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.17,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 53606.76,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "raise": 0.4,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 16,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 476044.49,
+     "monthly_revenue": 605242.13,
+     "arr": 7262905.56,
+     "monthly_net_burn": 293901.74,
+     "runway_months": 1.6,
+     "revenue_growth_3m": 0.0041,
+     "revenue_growth_annualized": 1.04
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 438650.0,
+      "cash": 2997350.0,
+      "total_headcount": 57,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 62,
+      "monthly_revenue": 599865.15,
+      "arr": 7198381.8,
+      "monthly_net_burn": 237101.14,
+      "cash": 769946.23,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 63,
+      "monthly_revenue": 605242.13,
+      "arr": 7262905.56,
+      "monthly_net_burn": 293901.74,
+      "cash": 476044.49,
+      "total_headcount": 35,
+      "paying_customers": 59
+     }
+    ]
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "decisions": [],
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     }
+    }
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Product work this month focused on maturing the MSP edition, improving anomaly detection and optimization, and maintaining billing reliability, but none of it directly addressed specific customer-reported blockers, so it yields steady but not step-change progress. Quality of the FinOps platform stays at 1.5 as win rates, churn, and blockers are essentially flat. With no new hiring, one likely regrettable engineering departure, very short runway, and only modest relief from reduced fundraising time, overall team morale remains strained and function strengths are roughly stable. No research-style milestones or strategic shifts occurred this month.\ncommercial: The product and market context are essentially unchanged this month, with overall product quality still at parity and no new competitive moves, so core lead, churn, and expansion dynamics stay stable. The main commercial change is the CEO shifting time from fundraising to sales, modestly improving coaching and founder-led deal work; this justifies a small uplift in win rates but not in lead volumes yet, given seller FTEs and marketing remain unchanged. MSP-focused build work has not yet translated into clear differentiation or usage evidence, so MSP economics remain largely as before. No new segments or named deals were opened, so there are no group sizing updates or deal-level changes to record.\ncapital: There is no active fundraising or sale process this month, and the founder has shifted time largely toward sales rather than running a formal raise, so no investor diligence is underway. Despite having around $7.2M ARR and improving burn, growth is essentially flat and the business looks stalled, which makes new venture interest unlikely in a selective climate without an active process. Existing investors already provided a bridge SAFE recently and, given the lack of clear progress and ongoing stall, are unlikely to extend another insider bridge. As a result, no new term sheets, bridges, or acquisition offers materialize this month, and there are no counters to negotiate.",
+   "state": {
+    "clock": {
+     "company_age_months": 64
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 15,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.62,
+      "go_to_market": 0.6,
+      "operations_and_admin": 0.52
+     },
+     "morale": 0.45,
+     "founder_reputation": 0.8,
+     "build_hours": 3456.5,
+     "seller_ftes": 12.48
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 52583.8,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.6,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 16,
+      "paying_customers": 57,
+      "new_customers": 0,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 547545.66,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 54142.83,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 16,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 359810.86,
+     "monthly_revenue": 601688.49,
+     "arr": 7220261.88,
+     "monthly_net_burn": 116233.63,
+     "runway_months": 3.1,
+     "revenue_growth_3m": 0.004,
+     "revenue_growth_annualized": 1.03
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays. On August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption ended globally."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 411750.0,
+      "cash": 2585600.0,
+      "total_headcount": 55,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 62,
+      "monthly_revenue": 599865.15,
+      "arr": 7198381.8,
+      "monthly_net_burn": 237101.14,
+      "cash": 769946.23,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 63,
+      "monthly_revenue": 605242.13,
+      "arr": 7262905.56,
+      "monthly_net_burn": 293901.74,
+      "cash": 476044.49,
+      "total_headcount": 35,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 64,
+      "monthly_revenue": 601688.49,
+      "arr": 7220261.88,
+      "monthly_net_burn": 116233.63,
+      "cash": 359810.86,
+      "total_headcount": 34,
+      "paying_customers": 58
+     }
+    ]
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Product work stayed focused on incremental improvements to the FinOps platform and reliability, but with no explicit customer blockers to resolve and some effort on the under-penetrated MSP edition, the month\u2019s build efficiency was solid rather than exceptional. Customer metrics (win rates, churn, paying customer counts) remained effectively flat and no blockers were marked resolved, so overall product quality held steady at 1.5. Hiring remained effectively frozen after recent layoffs, and short runway plus middling morale led to one additional regrettable departure. Overall team functional strength was stable but morale dipped slightly under ongoing financial pressure and lack of new momentum, while founder reputation remained strong in the market.\n\ncommercial: Commercial performance remains essentially flat: outbound leads per seller, conversions, churn, and revenue for both enterprise and MSP offers show no meaningful trend change, and product quality is still judged at parity with alternatives. No new blockers, pricing changes, or market events were reported, so lead, win, churn, referral, and expansion rates are held steady. The enterprise segment continues to be the core revenue driver with modest expansion and low churn, while MSP traction remains very limited with one customer and minimal pipeline. There are no named deals or competitive shifts to adjust for this month.\ncapital: There is no active fundraising or sale process, and management did not initiate one this month, so there are no investors in diligence to update. Despite short runway, the company only recently received an insider SAFE bridge and has shown minimal growth since, making additional insider bridge capital unlikely before hitting a clearer milestone. With flat-to-slow revenue growth in a selective financing climate and no sale process, external investors or buyers have little basis to proactively submit new offers. As a result, no new term sheets, SAFEs, or acquisition bids emerge this month, and there are no counters to respond to.",
+   "state": {
+    "clock": {
+     "company_age_months": 65
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 14,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.62,
+      "go_to_market": 0.6,
+      "operations_and_admin": 0.52
+     },
+     "morale": 0.43,
+     "founder_reputation": 0.8,
+     "build_hours": 3242.0,
+     "seller_ftes": 12.48
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 55209.8,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.6,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 16,
+      "paying_customers": 58,
+      "new_customers": 1,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 561921.12,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 54684.26,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1,
+      "sell": 0.4,
+      "raise": 0.1,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 16,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 270264.89,
+     "monthly_revenue": 616605.38,
+     "arr": 7399264.56,
+     "monthly_net_burn": 89545.97,
+     "runway_months": 3.0,
+     "revenue_growth_3m": 0.0092,
+     "revenue_growth_annualized": 1.06
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first cut of 2025."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 398300.0,
+      "cash": 2187300.0,
+      "total_headcount": 54,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 62,
+      "monthly_revenue": 599865.15,
+      "arr": 7198381.8,
+      "monthly_net_burn": 237101.14,
+      "cash": 769946.23,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 63,
+      "monthly_revenue": 605242.13,
+      "arr": 7262905.56,
+      "monthly_net_burn": 293901.74,
+      "cash": 476044.49,
+      "total_headcount": 35,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 64,
+      "monthly_revenue": 601688.49,
+      "arr": 7220261.88,
+      "monthly_net_burn": 116233.63,
+      "cash": 359810.86,
+      "total_headcount": 34,
+      "paying_customers": 58
+     },
+     {
+      "company_age_months": 65,
+      "monthly_revenue": 616605.38,
+      "arr": 7399264.56,
+      "monthly_net_burn": 89545.97,
+      "cash": 270264.89,
+      "total_headcount": 33,
+      "paying_customers": 59
+     }
+    ]
+   }
+  },
+  {
+   "month": 10,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "sale",
+       "investment_case": "A sale of the whole company to a strategic buyer that can carry its FinOps platform, enterprise contracts and managed-service-provider partnerships forward."
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "recruit": 0.0,
+      "raise": 0.4
+     }
+    }
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Product work this month focused on extending the MSP edition, incremental anomaly/optimization improvements, and core reliability, none of which directly address specific, reported blockers, so efficiency is moderate to good but not exceptional. With only three months of runway, an active sale process, no founder time on recruiting, and low morale, hiring effectively stalls and attrition modestly continues. Product quality for the FinOps platform remains stable at 1.5: customer counts, win rates, and churn have been essentially flat and no blockers were resolved. Limited founder time to run a 32-person company, plus the uncertainty of a sale, slightly weakens functional strength and nudges morale down.\ncommercial: Customer counts, revenue, and product quality have been essentially flat for several months, and there were no material product, pricing, or market changes this month. The founder shifted more time into the sale process, but this only marginally reduces direct selling capacity relative to a 12+ FTE sales team, so it does not yet support a measurable change in commercial rates. Lead inflow, win rates, churn, and expansion therefore remain at their current steady-state levels, with no new top blockers or competitive shocks evident.\ncapital: The company has a mature, stable FinOps product at roughly $7.5M ARR with solid margins but slow recent growth, plus a well-regarded repeat founder, which makes it a credible tuck-in target for strategic buyers and PE-backed rollups. The sale process only just started this month, so most potential acquirers will still be early in evaluation rather than ready to submit bids. Short runway creates some urgency but does not prevent initial interest, especially in an active financing environment and a neutral sector. No insider bridge appears given the recent SAFE, flat trajectory since, and the explicit pivot toward a sale rather than another financing round.",
+   "state": {
+    "clock": {
+     "company_age_months": 66
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.6,
+      "go_to_market": 0.59,
+      "operations_and_admin": 0.5
+     },
+     "morale": 0.4,
+     "founder_reputation": 0.8,
+     "build_hours": 3020.7,
+     "seller_ftes": 12.35
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 57369.7,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.6,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 16,
+      "paying_customers": 58,
+      "new_customers": 1,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 566655.15,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 1,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 55231.1,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": {
+      "kind": "sale",
+      "amount": null,
+      "ask_valuation": null,
+      "deadline_month": 68,
+      "investors_engaged": 3,
+      "investment_case": "A sale of the whole company to a strategic buyer that can carry its FinOps platform, enterprise contracts and managed-service-provider partnerships forward."
+     },
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "raise": 0.4,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 16,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 200179.58,
+     "monthly_revenue": 621886.25,
+     "arr": 7462635.0,
+     "monthly_net_burn": 70085.31,
+     "runway_months": 2.9,
+     "revenue_growth_3m": 0.0091,
+     "revenue_growth_annualized": 1.06
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed, and BLS and Census economic data releases were suspended.",
+      "On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no change."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 384850.0,
+      "cash": 1802450.0,
+      "total_headcount": 53,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 62,
+      "monthly_revenue": 599865.15,
+      "arr": 7198381.8,
+      "monthly_net_burn": 237101.14,
+      "cash": 769946.23,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 63,
+      "monthly_revenue": 605242.13,
+      "arr": 7262905.56,
+      "monthly_net_burn": 293901.74,
+      "cash": 476044.49,
+      "total_headcount": 35,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 64,
+      "monthly_revenue": 601688.49,
+      "arr": 7220261.88,
+      "monthly_net_burn": 116233.63,
+      "cash": 359810.86,
+      "total_headcount": 34,
+      "paying_customers": 58
+     },
+     {
+      "company_age_months": 65,
+      "monthly_revenue": 616605.38,
+      "arr": 7399264.56,
+      "monthly_net_burn": 89545.97,
+      "cash": 270264.89,
+      "total_headcount": 33,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 66,
+      "monthly_revenue": 621886.25,
+      "arr": 7462635.0,
+      "monthly_net_burn": 70085.31,
+      "cash": 200179.58,
+      "total_headcount": 32,
+      "paying_customers": 59
+     }
+    ]
+   }
+  },
+  {
+   "month": 11,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued incremental work on the mature FinOps platform without new strategic changes or explicit customer blockers, while the founder remained heavily focused on the sale process and fundraising. Engineering work was split across MSP extensions, anomaly detection, and reliability, all of which are directionally relevant but none clearly addresses a dominant, named blocker, so efficiency is solid but not exceptional. With very short runway, no founder time on recruiting, and ongoing uncertainty about a potential sale, hiring is effectively frozen and morale and functional strength drift slightly downward with at least one regrettable departure. Product quality remains competitive but not best-in-class, supported by stable customer counts, flat churn, and slightly improving win rates, with no major new product evidence to move quality up or down.\ncommercial: Commercial performance and customer behavior over the last several months line up well with the current rates: roughly one new enterprise logo a month, about one churned logo, and very low MSP activity. No material product, pricing, or go-to-market changes landed this month, and penetration of both customer groups remains tiny, so there is no basis for a structural shift in lead inflow, win rate, or churn. The slight operational strain and morale issues are already reflected in middling go-to-market strength and do not yet show up as a clear degradation in customer metrics. I therefore keep all offer-level commercial rates unchanged and make no new deal, group-sizing, or competition updates.\ncapital: Three strategic buyers remain in a structured sale process for a 7.5M ARR FinOps platform that is nearly breakeven but growing slowly and facing strong competition. In an active but not exuberant M&A climate for non-hot infrastructure SaaS, this profile supports tuck\u2011in acquisition offers at roughly 2\u20133x ARR, with some discount for flat growth and the presence of a secured credit facility. Two of the three interested buyers move to LOI\u2011stage bids in that range this month, while one drops from active diligence. The process continues into next month with multiple offers on the table and room for negotiation before deadlines and expiries hit.",
+   "state": {
+    "clock": {
+     "company_age_months": 67
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 12,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.58,
+      "go_to_market": 0.58,
+      "operations_and_admin": 0.5
+     },
+     "morale": 0.38,
+     "founder_reputation": 0.8,
+     "build_hours": 2716.2,
+     "seller_ftes": 12.15
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 59569.9,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.6,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 16,
+      "paying_customers": 58,
+      "new_customers": 1,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 571354.09,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 0,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 55783.41,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": {
+      "kind": "sale",
+      "amount": null,
+      "ask_valuation": null,
+      "deadline_month": 68,
+      "investors_engaged": 2,
+      "investment_case": "A sale of the whole company to a strategic buyer that can carry its FinOps platform, enterprise contracts and managed-service-provider partnerships forward."
+     },
+     "offers": [
+      {
+       "offer_id": "bid_2",
+       "kind": "acquisition",
+       "counterparty": "Enterprise Cloud Management Co.",
+       "amount": null,
+       "valuation": 21000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 69,
+       "status": "live"
+      },
+      {
+       "offer_id": "bid_3",
+       "kind": "acquisition",
+       "counterparty": "Regional MSP Consolidator",
+       "amount": null,
+       "valuation": 18000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 69,
+       "status": "live"
+      }
+     ]
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "raise": 0.4,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 16,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 149532.7,
+     "monthly_revenue": 627137.5,
+     "arr": 7525650.0,
+     "monthly_net_burn": 50646.88,
+     "runway_months": 3.0,
+     "revenue_growth_3m": 0.0139,
+     "revenue_growth_annualized": 1.07
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS and Census releases began to resume."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 584000.0,
+      "arr": 7008000.0,
+      "monthly_net_burn": 357950.0,
+      "cash": 1444500.0,
+      "total_headcount": 51,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 62,
+      "monthly_revenue": 599865.15,
+      "arr": 7198381.8,
+      "monthly_net_burn": 237101.14,
+      "cash": 769946.23,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 63,
+      "monthly_revenue": 605242.13,
+      "arr": 7262905.56,
+      "monthly_net_burn": 293901.74,
+      "cash": 476044.49,
+      "total_headcount": 35,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 64,
+      "monthly_revenue": 601688.49,
+      "arr": 7220261.88,
+      "monthly_net_burn": 116233.63,
+      "cash": 359810.86,
+      "total_headcount": 34,
+      "paying_customers": 58
+     },
+     {
+      "company_age_months": 65,
+      "monthly_revenue": 616605.38,
+      "arr": 7399264.56,
+      "monthly_net_burn": 89545.97,
+      "cash": 270264.89,
+      "total_headcount": 33,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 66,
+      "monthly_revenue": 621886.25,
+      "arr": 7462635.0,
+      "monthly_net_burn": 70085.31,
+      "cash": 200179.58,
+      "total_headcount": 32,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 67,
+      "monthly_revenue": 627137.5,
+      "arr": 7525650.0,
+      "monthly_net_burn": 50646.88,
+      "cash": 149532.7,
+      "total_headcount": 31,
+      "paying_customers": 59
+     }
+    ]
+   }
+  },
+  {
+   "month": 12,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the team continued incremental work on the mature FinOps platform, with some effort on core anomaly-detection and reliability and some on extending the still-nascent MSP edition. No discrete research results or major customer-visible changes emerged, so product quality and perceived competitiveness stayed flat. Hiring effectively stalled under short runway and an active sale process, and low morale ticked down slightly as uncertainty persisted.\ncommercial: With no material changes this month to product, pricing, team strength, or go-to-market motion, the commercial performance remains steady. Enterprise leads, wins, churn, and revenue growth have been flat over several months, and the still-tiny MSP segment shows no new signal, so I keep all offer-level rates unchanged. There are no new customer groups, deals, or competitive shifts to update.\ncapital: The company still has two live acquisition bids at $21M and $18M, and nothing in the past month has materially improved or worsened revenue, growth, or product to justify buyers raising or retrading their offers. Management did not counter or accept, so negotiations remain open but active diligence has effectively concluded. Existing equity investors are unlikely to propose a new bridge given multi-quarter stagnation, very short runway, an existing sale process, and a sizeable preference stack plus private-credit debt. As a result, the sale process continues with the existing offers and no new bids or financing offers this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 68
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund, taken with the 2022 round, sits alongside the equity.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in early 2018, then started this company in 2020 with five former colleagues from it.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.7,
+       "sales": 0.6,
+       "marketing": 0.5,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.7,
+       "operations": 0.7
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 11,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "average_salary": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.56,
+      "go_to_market": 0.58,
+      "operations_and_admin": 0.5
+     },
+     "morale": 0.35,
+     "founder_reputation": 0.8,
+     "build_hours": 2425.6,
+     "seller_ftes": 11.95
+    },
+    "products": [
+     {
+      "product_id": "finops_platform",
+      "description": "A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers adds per-client billing, re-rating and private-pricing support.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 61461.8,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "enterprise",
+      "customer_unit": "company",
+      "description": "Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare, utility technology, consulting, publishing, financial services, education)",
+      "tam_annual_usd": 1500000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 6.0
+     },
+     {
+      "group_id": "msp",
+      "customer_unit": "company",
+      "description": "Cloud managed-service providers and resellers that run cloud billing and cost optimization for their own client companies",
+      "tam_annual_usd": 250000000.0,
+      "sales_cycle_months": 5.0,
+      "decisions_per_seller": 5.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_finops_platform_enterprise",
+      "product_id": "finops_platform",
+      "group_id": "enterprise",
+      "price": 8900.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.6,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.015,
+      "pipeline": 16,
+      "paying_customers": 57,
+      "new_customers": 0,
+      "churned_customers": 1,
+      "starting_revenue_per_customer": 8900.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 567118.19,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_finops_platform_msp",
+      "product_id": "finops_platform",
+      "group_id": "msp",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 0.1,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.01,
+      "pipeline": 0,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 56341.24,
+      "gross_margin": 0.75,
+      "top_blockers": [],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "bid_2",
+       "kind": "acquisition",
+       "counterparty": "Enterprise Cloud Management Co.",
+       "amount": null,
+       "valuation": 21000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 69,
+       "status": "live"
+      },
+      {
+       "offer_id": "bid_3",
+       "kind": "acquisition",
+       "counterparty": "Regional MSP Consolidator",
+       "amount": null,
+       "valuation": 18000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 69,
+       "status": "live"
+      }
+     ]
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.072,
+      "sell": 0.288,
+      "raise": 0.4,
+      "recruit": 0.0
+     },
+     "build_focus": [
+      {
+       "product_id": "finops_platform",
+       "share": 0.4,
+       "target": "Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management) and onboard more reseller and MSP partners onto it"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud"
+      },
+      {
+       "product_id": "finops_platform",
+       "share": 0.3,
+       "target": "Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts"
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 16,
+      "go_to_market": 10,
+      "operations_and_admin": 8
+     },
+     "salary_offer": {
+      "engineering_and_product": 140000.0,
+      "go_to_market": 110000.0,
+      "operations_and_admin": 85000.0
+     },
+     "marketing_spend": 40000.0,
+     "product_spend": 70000.0
+    },
+    "financials": {
+     "cash": 111627.27,
+     "monthly_revenue": 623459.43,
+     "arr": 7481513.16,
+     "monthly_net_burn": 37905.43,
+     "runway_months": 2.9,
+     "revenue_growth_3m": 0.0037,
+     "revenue_growth_annualized": 1.07
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.3,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.6,
+     "safe_principal_outstanding": 1250000.0,
+     "safe_promised_fraction": 0.05,
+     "preference_stack": 11300000.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 2300000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 29,
+       "amount": 9000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "safe",
+       "closed_month": 59,
+       "amount": 1250000.0,
+       "valuation": 25000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage; ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management), and managed-service providers' in-house tooling.",
+     "events": [
+      "On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would begin reserve-management purchases of shorter-term Treasuries."
+     ]
+    },
+    "financial_history": [
+     {
+      "company_age_months": 57,
+      "monthly_revenue": 589840.0,
+      "arr": 7078080.0,
+      "monthly_net_burn": 373349.17,
+      "cash": 726650.83,
+      "total_headcount": 43,
+      "paying_customers": 61
+     },
+     {
+      "company_age_months": 58,
+      "monthly_revenue": 586659.51,
+      "arr": 7039914.12,
+      "monthly_net_burn": 247005.37,
+      "cash": 479645.46,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 59,
+      "monthly_revenue": 592256.43,
+      "arr": 7107077.16,
+      "monthly_net_burn": 242807.68,
+      "cash": 1486837.78,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 60,
+      "monthly_revenue": 597822.23,
+      "arr": 7173866.76,
+      "monthly_net_burn": 238633.33,
+      "cash": 1248204.45,
+      "total_headcount": 43,
+      "paying_customers": 60
+     },
+     {
+      "company_age_months": 61,
+      "monthly_revenue": 594457.23,
+      "arr": 7133486.76,
+      "monthly_net_burn": 241157.08,
+      "cash": 1007047.37,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 62,
+      "monthly_revenue": 599865.15,
+      "arr": 7198381.8,
+      "monthly_net_burn": 237101.14,
+      "cash": 769946.23,
+      "total_headcount": 43,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 63,
+      "monthly_revenue": 605242.13,
+      "arr": 7262905.56,
+      "monthly_net_burn": 293901.74,
+      "cash": 476044.49,
+      "total_headcount": 35,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 64,
+      "monthly_revenue": 601688.49,
+      "arr": 7220261.88,
+      "monthly_net_burn": 116233.63,
+      "cash": 359810.86,
+      "total_headcount": 34,
+      "paying_customers": 58
+     },
+     {
+      "company_age_months": 65,
+      "monthly_revenue": 616605.38,
+      "arr": 7399264.56,
+      "monthly_net_burn": 89545.97,
+      "cash": 270264.89,
+      "total_headcount": 33,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 66,
+      "monthly_revenue": 621886.25,
+      "arr": 7462635.0,
+      "monthly_net_burn": 70085.31,
+      "cash": 200179.58,
+      "total_headcount": 32,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 67,
+      "monthly_revenue": 627137.5,
+      "arr": 7525650.0,
+      "monthly_net_burn": 50646.88,
+      "cash": 149532.7,
+      "total_headcount": 31,
+      "paying_customers": 59
+     },
+     {
+      "company_age_months": 68,
+      "monthly_revenue": 623459.43,
+      "arr": 7481513.16,
+      "monthly_net_burn": 37905.43,
+      "cash": 111627.27,
+      "total_headcount": 30,
+      "paying_customers": 58
+     }
+    ]
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 319024,
+  "total_output_tokens": 90817,
+  "total_api_calls": 36,
+  "total_retries": 0
+ }
+}

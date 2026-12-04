@@ -1,0 +1,183 @@
+schema_version: startup_replay_package_v1
+company: Humans&
+split: test_after_cutoff
+opening_month: 2025-09
+opening_cutoff_date: '2025-09-30'
+rows: 14
+input_provenance:
+- field: financials.cash
+  tag: rule
+  basis: 'Rule (decision F-2, replaces the Stage 1 value): months of opening burn until the first round closes. Opening
+    plan at full staffing = payroll $591.7k (13 x $375k, 2 x $208.3k, 5 founders x $125k, x1.2 / 12) + overhead $22.5k (15
+    x $1.5k) + product $270k + marketing $5k = $889.2k a month, x 4 months (rows 1-4; seed announced 2026-01-20) = $3.56M,
+    + recruiting 0.15 x salary for the 15 hires = $0.79M; total $4.35M. Nothing disclosed (source assumed $3M).'
+- field: people.founder_ceo.background / people.founder_professor.background
+  tag: contemporaneous
+  basis: 'Opening audit 2026-11-27 (OA-9/OA-10). CEO personal site, Wayback snapshot 2025-08-22 (zelikman.me: "Previously,
+    I was a Ph.D. candidate at Stanford, advised by Nick Haber and Noah Goodman"; at xAI; first author of Quiet-STaR, COLM
+    2024, co-authored with the early-Google co-founder); STaR arXiv 2203.14465 (2022, first author). Professor: LawZero
+    team page, Wayback snapshot 2025-07-08 ("Since 2024 ... also a Research Scientist at Google DeepMind where he focuses
+    on AI safety and language model post-training"). xAI dates 2024-2025 from the same site.'
+- field: people.founder_research.background (Grok) / people.founder_professor.background (Gemini wording)
+  tag: hindsight
+  basis: 'OA-13/OA-14 (opening audit 2026-11-27, amended source rule: pre-opening events from later dated sources). Ex-xAI
+    co-founder "helped develop the Grok chatbot" at xAI before founding in Sep 2025 (TechCrunch 2026-01-20); professor on
+    Gemini''s post-training team (Forbes, 2025-10-31, Spanish edition forbesargentina.com n80853), consistent with the LawZero
+    snapshot 2025-07-08 (Google DeepMind post-training since 2024).'
+- field: people.founder_google.background
+  tag: hindsight
+  basis: 'Pre-opening facts from later sources (amended source rule, OPENING_AUDIT_EDIT_RULES Amendment; ledger R10-4):
+    Google''s seventh employee who helped build its first advertising systems (TechCrunch 2026-01-20) and AdWords/AdSense
+    (Forbes 2025-10-31).'
+- field: people.founder_post_training.background
+  tag: hindsight
+  basis: 'Pre-opening facts from a later source (amended source rule; ledger R10-4): reinforcement learning and post-training
+    of Claude models at Anthropic (TechCrunch 2026-01-20).'
+- field: market.competitor_summary (Safe Superintelligence)
+  tag: contemporaneous
+  basis: OA-11. SSI $2B at $32B, Apr 2025 (builtinsf 2025-04-15, as cited in the Flapping Airplanes package); public before
+    the 2025-09-30 cutoff.
+- field: people.*.annual_salary
+  tag: judgment
+  basis: 'Source assumption: $150k loaded per founder, salary = loaded / 1.2.'
+- field: plan.product_spend / plan.marketing_spend (opening)
+  tag: judgment
+  basis: 'Source assumption: $275k a month non-payroll (research $150k, hosting $100k, G&A $20k, marketing $5k).'
+- field: plan.founder_focus (opening, row 5, row 13)
+  tag: judgment
+  basis: No source allocation. Sums to 0.8 so 0.2 is left to run the company (principle 6); recruit falls once the launch
+    team is hired, build rises at the API release. run.py moves raise to 0.4 while a raise is open.
+- field: plan.headcount_target (opening)
+  tag: hindsight
+  basis: Launch-team size reported 2026-01-20 (TechCrunch; value kept in ground_truth step 4) minus 5 founders = 15 non-founders
+    (13 engineering and research, 2 operations, after the source's 18/2 split). No later dated report (aggregator ranges
+    only, low reliability), so the target is held at 15 for the rest of the window.
+- field: plan.salary_offer (opening)
+  tag: judgment
+  basis: 'Engineering: $450k loaded (salary $375,000), the source assumption for engineering/research offers and the roster
+    convention for an early frontier lab (periodic_labs $450k loaded); replaces the Stage 1 value (decision F-3). Operations:
+    $250k loaded (source assumption).'
+- field: tape row 1 start_process ask_valuation $4B pre-money
+  tag: rule
+  basis: 'Forbes 2025-10-31: $1B at about $5B (contemporaneous figure), basis not stated; read as post-money by decision
+    rule 1 (F-1, convention since v9), so pre = $5B - $1B = $4B. Not determined: the ask differs from the realized round
+    (decision F-1).'
+- field: tape row 1 start_process amount
+  tag: contemporaneous
+  basis: 'Forbes 2025-10-31: in talks to raise $1B at about $5B (row 1 = Oct 2025). The reported talks are the best evidence
+    of what was being raised at the row; the realized round (ground truth) is not used as the ask.'
+- field: tape row 2 respond accept
+  tag: hindsight
+  basis: The company took its seed (ground truth step 4); run.py signs the best live sheet from row 2 on.
+- field: tape row 1 budget product_spend $25M / marketing_spend $50k
+  tag: judgment
+  basis: 'Audit 2026-10-19: the company said most of the seed goes to compute; no figure disclosed. Held until the round
+    closes and scaled by raised / $1B asked.'
+- field: tape rows 4 / 10 build targets (launch post Jan 2026, NVFP4 post Jul 2026)
+  tag: hindsight
+  basis: humansand.ai launch post 2026-01-20; humansand.ai/blogs NVFP4 post 2026-07-10. Written as intentions.
+- field: tape row 10 part_ways founder_post_training
+  tag: hindsight
+  basis: Co-founder (post-training research, ex-Anthropic) last day Jul 29, 2026, exit announced on X Jul 30 (RuntimeWire
+    2026-07-30, single-source; ground_truth step 10). Row 10 = 2026-07. Ledger R11-1.
+- field: tape rows 11-12 user-simulation product and research preview
+  tag: hindsight
+  basis: Company model card 2026-09-10 (source in ground_truth step 12) (application-gated preview, academic credit grants).
+    Created in row 11 so the row-12 build focus binds; no price published, so no offer.
+- field: tape rows 11-14 collaboration-model build targets
+  tag: hindsight
+  basis: 'Company API launch post 2026-10-20 (source in ground_truth step 13): multi-party collaboration model through a
+    paid Agents API (OpenAI Agents API format), no waitlist. Rows 11-12 state the intention only.'
+- field: tape row 13 API offer price $250 a month, usage, self_serve
+  tag: judgment
+  basis: Third-party list price (llmreference.com) $1.00 / $5.20 per million input / output tokens; no official price page
+    found. $250 is an assumed typical developer team's monthly bill (same level as the thinking_machines API offer); customer_unit
+    team.
+- field: tape row 12 social-assistant product (created before its Oct 2026 launch so the row-13 build focus binds)
+  tag: hindsight
+  basis: 'Company launch post 2026-10-22 (source in ground_truth step 13): social assistant over iMessage, SMS and web,
+    US/CA/AU, powered by the collaboration model. No price disclosed, so it is created as a product with no offer.'
+- field: _private.holdings (0.18 per founder) / _private.pool_fraction (0.1)
+  tag: judgment
+  basis: Equal founder split and a 10% pool assumed; no source.
+- field: tape row 5 build target (model training)
+  tag: hindsight
+  basis: Research agenda in the company launch post 2026-01-20 (long-horizon and multi-agent RL, memory, user understanding);
+    written as an intention.
+- field: strategy.business_strategy (opening) and the row-1 m1 product text
+  tag: hindsight
+  basis: Company thesis as stated in the 2026-01-20 launch post and the Forbes 2025-10-31 description, written as the founding
+    intent; that the intent dates from the Sep 2025 founding is judgment (J3-4).
+- field: tape rows 1-2 build target (internal model)
+  tag: judgment
+  basis: Research agenda of the launch post written as a first internal-model goal; no dated plan (J3-4).
+- field: tape row 12 build split 0.5 user-simulation / 0.5 collaboration model
+  tag: judgment
+  basis: Two concurrent workstreams, no source allocation; split assumed equal (J3-4).
+- field: tape rows 13-14 build targets and the 0.6 / 0.4 split
+  tag: judgment
+  basis: Intentions around the Oct 2026 API and social-assistant launches (ground_truth step 13 sources); split assumed.
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.3)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+- field: people.founder_google.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.4)'
+- field: people.founder_post_training.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_research.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_professor.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+input_determined_checkpoints:
+- step: 4
+  metric: total_headcount
+  input: plan.headcount_target (opening) 15 non-founders + 5 founders = 20
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Sep 2025, company age 0 (founded Sep 2025), cutoff 2025-09-30. Only the five co-founders, their pre-existing
+  careers, and the founding thesis are in the opening; nothing about the company was public until 2025-10-31.'
+- 'Founders: all five in engineering_and_product, no other staff (source: 5 heads in engineering, all founders).'
+- Founder backgrounds restored from the source's founder_market_fit_evidence (the migration keeps only coarse enums); names
+  left out, labs and the STaR paper kept. Opening audit 2026-11-27 (OA-9/OA-10), the CEO is a PhD candidate (not a completed
+  PhD), first author of STaR and Quiet-STaR; the professor co-founder's Google DeepMind post-training role since 2024 and
+  co-advising of the CEO.
+- Founder pay ASSUMED $150,000 loaded each (source assumption), salary = loaded / 1.2.
+- 'founder_reputation 0.75, morale 0.8, team strength and founder skills: set by the frozen rubric (ledger LAT-1, latents/out/humans_and/ratings.yaml);
+  re-rated by the OA-LAT rubric rerun 2026-11-27, which supersedes the LAT-1 value 0.8; the earlier hand-set 0.4 / 0.7 values
+  are superseded.'
+- 'Founder focus ASSUMED {''build'': 0.45, ''sell'': 0.0, ''raise'': 0.1, ''recruit'': 0.25} at the opening (sums to 0.8,
+  leaving 0.2 to run the company; principle 6). Row 5 (Feb 2026, after the launch team is in place) moves to build 0.6 /
+  recruit 0.2; row 13 (Oct 2026, first API release) to build 0.65 / recruit 0.15. No source allocation (judgment).'
+- 'Opening cash $4,350,000 of founder capital (nothing disclosed; the source assumed $3M), no round, cumulative raised 0.
+  Derived by rule: the opening plan at full staffing (about $889k a month) for the four months until the seed closes (announced
+  2026-01-20, row 4), plus one-time recruiting costs for the 15 hires (about $794k).'
+- 'Opening hiring plan: non-founder target engineering_and_product 13 / operations_and_admin 2 (15 = the team size reported
+  at the Jan 2026 launch, minus the five founders; the figure is kept in ground_truth step 4), offers $375,000 / $208,333
+  salary ($450k / $250k loaded). Set at founding because the launch team was assembled during the seed talks, before the
+  round was announced; payroll of about $0.6M a month is affordable from opening cash for the 4 months until the seed can
+  close (principle 6).'
+- No product at the opening (none disclosed); row 1 creates it and the world model judges its difficulty.
+- 'Opening non-payroll spend: source $275k a month (research $150k, hosting $100k, G&A $20k, marketing $5k) migrated to
+  product spend minus per-employee overhead plus marketing, so the authored burn is kept.'
+- 'Competitor summary from the source''s pre-opening competitors (OpenAI, Anthropic, Google DeepMind, Thinking Machines
+  Lab with its Jul 2025 $2B seed) plus Safe Superintelligence ($2B at $32B, Apr 2025; OA-11, as in the sibling frontier-lab
+  packages): all public before the cutoff.'

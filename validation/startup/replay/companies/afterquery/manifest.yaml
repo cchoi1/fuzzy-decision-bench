@@ -1,0 +1,283 @@
+schema_version: startup_replay_package_v1
+company: AfterQuery
+split: test_after_cutoff
+opening_month: 2025-02
+opening_cutoff_date: '2025-02-28'
+rows: 20
+source_summary: 'Opening at founding (Feb 2025, per Forbes Sep 2026 and Decrypt), end of month, company age 0, inside Y
+  Combinator W25. The opening holds the three co-founders and their pre-existing careers, the FinanceQA benchmark (arXiv,
+  Jan 30, 2025), the expert human-data business already pitched in the YC launch post of Feb 10, 2025 (the first product,
+  AI agents for finance work, set aside before it), the YC standard deal and four pre-opening human-data competitors without
+  figures. Both raises, the run-rate milestones, headcount, customers and the reported $3.2B round are not in the opening.
+  SPARSE OPERATING DATA: no pricing, no revenue before Apr 2026, no dated headcount series; scored checkpoints sit in Apr
+  2026 (run rate, Series A, headcount, customers), Jul 2026 (run rate lower bound) and Sep 2026 (customer lower bound).'
+input_provenance:
+- field: market.competitor_summary (Scale AI, Surge AI, Mercor, Turing; approach text only)
+  tag: contemporaneous
+  basis: 'replays_v1 list restored (R11-1, reverses OA-1): the opening product is expert human data ((created 2025-02-10,
+    W25; https://www.ycombinator.com/launches/Mm5-afterquery-high-quality-ai-starts-with-high-quality-human-data)), so its
+    rivals are human-data vendors; all four sold training data or experts to AI labs before Feb 2025 (approach text only,
+    no figures)'
+- field: people.*.background
+  tag: contemporaneous
+  basis: YC launch post (early 2025) and YC company page; FinanceQA (arXiv, 2025-01-30); CTO degree status left out as disputed
+    (OA-2..OA-4)
+- field: people.*.background (summer-program meeting and internships)
+  tag: hindsight
+  basis: Forbes AU (Apr 2026); pre-opening facts from a later source, kept under the 2026-11-27 amendment (R10-3)
+- field: financials.cash
+  tag: rule
+  basis: YC standard deal $500K (YC published terms; ZoomInfo/StartupIntros date a $500K round Jan-Mar 2025)
+- field: cap_table.safe_principal_outstanding / safe_promised_fraction
+  tag: rule
+  basis: 'YC standard deal: $125K for 7% post-money + $375K uncapped MFN'
+- field: people.*.annual_salary
+  tag: judgment
+  basis: $40K loaded per founder (Applied Compute convention; nothing disclosed)
+- field: plan.founder_focus (opening, row 9)
+  tag: rule
+  basis: share left to run the company = 0.1 + 0.05 x floor(planned non-founders / 10) (Periodic Labs round-1 rule); split
+    among build/sell/raise/recruit is judgment
+- field: plan.product_spend (opening $8K)
+  tag: judgment
+  basis: research $5K + hosting $1K for a three-founder YC company; G&A $2K in overhead
+- field: tape row 1 start_process safe amount 3.1M
+  tag: rule
+  basis: 18 months of the row-1 plan burn; disputed evidence $0.5M/$3M/$4.5M
+- field: tape row 1 timing
+  tag: contemporaneous
+  basis: YC W25 Demo Day, Mar 2025
+- field: tape row 1 headcount_target 5/0/2
+  tag: rule
+  basis: one year of founders' recruiting capacity (7), sized to the pre-seed; 5:2 engineering:operations
+- field: tape salary_offer engineering 203125 / operations 125000 / go_to_market 152777.77
+  tag: judgment
+  basis: Applied Compute row-2 values (comparable YC AI company, 2025)
+- field: tape row 1 marketing 5K / product 20K
+  tag: judgment
+  basis: small post-pre-seed spend; nothing disclosed
+- field: opening strategy.business_strategy and products.expert_data_platform description (pivot before the opening)
+  tag: contemporaneous
+  basis: YC launch post (created 2025-02-10, W25; https://www.ycombinator.com/launches/Mm5-afterquery-high-quality-ai-starts-with-high-quality-human-data);
+    FinanceQA arXiv 2501.18062 (2025-01-30); the replaced finance-agent product from Forbes Apr 2026 (hindsight about a
+    pre-opening fact); R11-1
+- field: tape row 1 set_offer (offer creation month)
+  tag: judgment
+  basis: the launch post (2025-02-10) pitches customers; created in the first tape row (R11-1)
+- field: tape row 1 offer price $50K/month usage
+  tag: judgment
+  basis: no published price; plausible range $20K-$200K a month (see source_assumptions)
+- field: tape row 3 / row 11 accept rows
+  tag: hindsight
+  basis: the company took both rounds (Series A announced Apr 2026, "raised several months ago")
+- field: tape row 9 start_process priced amount 30M
+  tag: hindsight
+  basis: realized Series A, BusinessWire/Forbes Apr 9, 2026
+- field: tape row 9 timing (Nov 2025)
+  tag: hindsight
+  basis: 'Forbes Apr 9, 2026: raised "several months ago"; range rows 8-11'
+- field: tape row 9 headcount_target 15/4/8 (27)
+  tag: hindsight
+  basis: Forbes Apr 9, 2026 "startup of 30" minus 3 founders; mix is judgment
+- field: tape row 9 marketing 20K / product 50K
+  tag: judgment
+  basis: nothing disclosed
+- field: tape row 14 build_focus text
+  tag: contemporaneous
+  basis: SiliconANGLE Apr 10, 2026; Built In Apr 13, 2026 (stated intentions)
+- field: tape row 18 start_process priced amount 200M
+  tag: judgment
+  basis: 'Forbes Sep 1, 2026: round at $3.2B, amount undisclosed; low end of Multiples.vc unsourced $200-250M'
+- field: tape row 18 timing (Aug 2026)
+  tag: hindsight
+  basis: Forbes Sep 1, 2026 reports a lead lined up; start placed the month before
+- field: tape row 18 headcount_target 36/10/20 (66)
+  tag: hindsight
+  basis: 27 (Forbes Apr 2026, minus founders) + 39 open SF staff roles (rl-list, Oct 5, 2026); set when the row-18 round
+    starts; mix keeps the row-9 15/4/8 proportions (judgment)
+- field: tape row 18 founder_focus build 0.19 / sell 0.22 / raise 0.04 / recruit 0.15
+  tag: rule
+  basis: run share 0.1 + 0.05 x floor(66 / 10) = 0.4; row-9 shares scaled by 0.75
+- field: tape row 18 marketing 40K / product 100K
+  tag: judgment
+  basis: nothing disclosed
+- field: tape row 1 customer group text
+  tag: contemporaneous
+  basis: YC launch post (created 2025-02-10, W25; https://www.ycombinator.com/launches/Mm5-afterquery-high-quality-ai-starts-with-high-quality-human-data);
+    note.com (May 18, 2025)
+- field: tape row 1 build_focus text
+  tag: contemporaneous
+  basis: note.com (May 18, 2025); YC launch post
+- field: _private.tape financing_climate / sector_heat
+  tag: rule
+  basis: derived from replays/market_calendar.yaml regimes (sector ai_training_data_and_evals)
+- field: _private.tape market_events text
+  tag: contemporaneous
+  basis: each event dated by its own source in replays/market_calendar.yaml; Jun 2025 Scale AI event says "interim CEO"
+    here (ledger J2-4/F-1), ahead of the shared calendar fix
+- field: _private.holdings 0.3 x 3 and pool_fraction 0.1
+  tag: judgment
+  basis: equal founder split assumed; nothing disclosed
+- field: products.expert_data_platform.effective_hours 1,200
+  tag: rule
+  basis: 'roster rule: effective_hours = readiness (0.2) x difficulty_hours (6,000), so the monthly recompute keeps the
+    rubric readiness (R11-1)'
+- field: products.expert_data_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 7000.0), panel re-run on the revised opening (R11-1)'
+- field: products.expert_data_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1), panel re-run on the revised opening (R11-1)'
+- field: products.expert_data_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05), panel re-run on the revised opening (R11-1)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.25)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_research.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 14
+  metric: round_amount
+  input: row 9 Series A ask $30M = the realized $30M
+  kind: determined
+- step: 14
+  metric: cumulative_raised
+  input: Series A ask $30M (+ pre-seed SAFE $3.1M) against an at_least $30M bound
+  kind: determined
+- step: 14
+  metric: total_headcount
+  input: row 9 target 27 non-founders + 3 founders = 30
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Feb 2025, company age 0 (founded Feb 2025 per Forbes/Decrypt; January per one aggregator), cutoff 2025-02-28.
+  Three co-founders, their pre-existing careers, the FinanceQA benchmark (Jan 30, 2025), the expert human-data business
+  of the Feb 10, 2025 YC launch post (R11-1) and the YC deal are in the opening.'
+- 'Founders: CEO go_to_market, CTO and the third co-founder engineering_and_product; no other staff.'
+- Founder pay ASSUMED $40,000 loaded each (Applied Compute convention), salary = loaded / 1.2.
+- 'founder_reputation 0.35: set by the frozen rubric (ledger LAT-1) from blinded ratings; replaces the port''s 0.2.'
+- Founder focus {build 0.4, sell 0.3, raise 0.1, recruit 0.1}, leaving 0.1 to run the company (principle 6 rule above);
+  opening build_hours recomputed to 214.5.
+- Opening cash ASSUMED $500,000 = the YC standard deal, as SAFE principal $500,000 with 7% promised (the $375k MFN tranche
+  is uncapped, so it adds no promised fraction); no round row, so cumulative raised starts at 0 in the score's sum over
+  rounds.
+- 'Opening product: expert human-data platform (expert_data_platform), early; readiness 0.2, difficulty 6,000 hours and
+  quality 1.0 set by the rubric panel re-run on the revised opening (R11-1; effective_hours 1,200); no offer at the opening
+  (created in row 1), no revenue. Replaces the finance-analysis agent product (LAT-1 values 0.2 / 12,000 / 0.8).'
+- Opening non-payroll spend $8k a month (product spend after overhead); no marketing.
+- 'Competitor summary: Scale AI, Surge AI, Mercor and Turing, approach text only (no revenue/funding figures): rivals in
+  the expert human-data market the company sold into at the opening (R11-1 restores the replays_v1 list; OA-1 had swapped
+  in finance-AI rivals when the opening product was the finance agents).'
+- 'Founder backgrounds completed by the opening audit (OA-2..OA-4) from the YC launch post: CEO sole PE summer analyst and
+  high-school research award; CTO Canadian CS studies and national scholarship (degree status left out: YC lists a B.S.,
+  Forbes says he left after the YC acceptance); third co-founder business-school graduate, international AI and public-speaking
+  competitions, banking work on the largest IPO of 2024 (all before Feb 2025).'
+- Founder backgrounds and the opening strategy are genericized (employer, school, competition and benchmark names removed)
+  so model-facing text does not identify the founders; the substance (top-firm internships, an ed-tech exit, a first-author
+  finance benchmark paper, YC W25) is kept.
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-02 + k (row 1 = 2025-03, row 20 = 2026-10); checkpoint k is that month.
+  The data product is the opening product (expert_data_platform); no product is created in the tape (R11-1).'
+- Opening cash $500,000 = the YC standard deal ($125K for 7% on a post-money SAFE plus $375K uncapped MFN SAFE), assumed
+  funded during the W25 batch before the opening; recorded as SAFE principal $500K with 7% promised ownership and $375K
+  uncapped, no priced round. No founder capital assumed (none disclosed). ZoomInfo dates a $500K round with YC to Jan 31,
+  2025 and StartupIntros to Mar 1, 2025.
+- Founder loaded pay $40K a year each (the Applied Compute convention; nothing disclosed).
+- 'Founder functions: CEO go_to_market (Crunchbase-derived listing: Mateega CEO), CTO engineering (Georgescu, CTO), third
+  co-founder engineering (FinanceQA co-author, ML research). Not disclosed beyond titles.'
+- 'founder_reputation: source enum emerging; set to 0.35 by the frozen rubric from blinded ratings (ledger LAT-1), replacing
+  the port''s 0.2. talent_brand unknown, talent_quality solid (neutral defaults).'
+- Opening non-payroll spend $8K a month (research $5K, hosting $1K, G&A $2K) assumed for a three-founder YC company.
+- 'Opening business and product (round 11, R11-1): expert human data for AI model builders. The YC launch post (created
+  2025-02-10, W25; https://www.ycombinator.com/launches/Mm5-afterquery-high-quality-ai-starts-with-high-quality-human-data)
+  already sells post-training/fine-tuning data, RLHF data and custom benchmarks built by onboarded domain experts, and cites
+  the founders'' finance benchmark (FinanceQA, arXiv Jan 30, 2025) as the motivating evidence. The pivot away from the first
+  product (AI agents for finance work; Forbes Apr 2026: "their first product, AI agents for finance, failed") therefore
+  happened before Feb 10, 2025, inside the opening month, so the opening holds the data business and the finance agents
+  appear only as the product it replaced. Forbes'' "about a year before" the Apr 2026 $100M milestone is consistent (about
+  14 months). Earlier rounds placed the pivot in row 3 (May 2025) on the belief the launch post was undated; note.com (May
+  18, 2025) and Fondo''s copy (Feb 9, 2026) describe the same offering.'
+- 'Opening offer: none in the opening state; the launch post''s customer pitch is encoded as a row-1 set_offer on the opening
+  product (new customer group, $50,000 a month usage, sold), the first tape row, so the world model sets the new group''s
+  market and funnel through set_offer rather than hand-set funnel values (judgment, R11-1).'
+- 'Offer price JUDGMENT: usage-priced, $50,000 a month for a typical new lab account (plausible range $20,000-$200,000),
+  founder-led, AI labs and companies training foundation or domain-specific models (enterprise). No price was ever published.
+  Plausibility, not a source: a modest expert project (about 10 experts x 100-160 hours a month at the $55-175/hr contractor
+  pay reported by aitrainer.work, Jun-Nov 2026, post-dated) costs about $55K-280K a month in contractor pay before the vendor
+  margin; $50K is at the low end, a first or pilot account. The reported $100M run rate (Apr 2026) across "every leading
+  AI lab" implies far larger mature accounts, which the world model must produce through expansion, not the list price.'
+- 'Raise rows: row 1 (Mar 2025, YC Demo Day month) SAFE $3.1M = 18 months of the row-1 plan''s burn ($172K a month: founders
+  $10K, 5 engineers at $243.75K loaded, 2 operations at $150K loaded, $1.5K overhead a head, product $20K, marketing $5K),
+  a declared rule (no ask was reported; the disputed pre-Series A figures are $500K, $3M and $4.5M). Row 9 (Nov 2025) priced
+  Series A $30M = the realized round (BusinessWire/Forbes Apr 9, 2026), hindsight under AGENTS.md principle 1; it replaces
+  the earlier $8.5M burn rule, which existed only to satisfy the superseded 0.8-1.25x band. Row 18 (Aug 2026) priced round
+  $200M = JUDGMENT: Forbes (Sep 1, 2026) reports a round valuing the company at $3.2B, amount undisclosed; the low end of
+  Multiples.vc''s unsourced $200-250M primary figure, about 6% dilution at $3.2B. It replaces the $13.5M burn rule. No ask_valuation
+  anywhere. Floors non-binding (cap/pre-money 1, max 1e13), deadline 12.'
+- 'Hiring targets follow the reported headcount path (AGENTS.md principle 1). Row 1: 7 non-founders (5 engineering, 2 operations),
+  sized to what the pre-seed SAFE funds (one year of the founders'' recruiting capacity: 3 founders x 0.1 recruit x 2 hires
+  per recruiter-month x 12); held until the SAFE closes. Row 9: 27 non-founders = Forbes''s "startup of 30" (Apr 9, 2026)
+  minus 3 founders, set when the Series A that funds it starts and held by run.py until it closes; mix 15 engineering /
+  4 go-to-market / 8 operations (JUDGMENT, see below). Row 18 (Aug 2026, when the next round starts): 66 non-founders =
+  27 + the 39 open SF staff roles on the careers page (rl-list, Oct 5, 2026: software, ML, research and domain project-lead
+  titles), the best evidence of the hiring plan after Apr 2026 (hindsight; ledger F-2). Mix 36/10/20 keeps the row-9 15/4/8
+  proportions (judgment). Aggregator and LinkedIn counts of 126-167 are not used: Forbes''s 30 (Apr 2026) contradicts them
+  as staff counts, and they likely include expert contractors. Offers $203,125 engineering, $152,777.77 go-to-market and
+  $125,000 operations salary (Applied Compute row-2 values).'
+- 'Accept rows: pre-seed accept in row 3 (May 2025, unchanged by R11-1), Series A accept in row 11 (Jan 2026), each the
+  last month the process is open (Humans& convention). Series A start row 9 (Nov 2025, range rows 8-11): Forbes (Apr 9,
+  2026) says the round was raised "several months ago"; the close month is undisclosed, so the round checkpoints use source_sim_basis
+  latest_round.'
+- 'Row 14 (Apr 2026) release_update states the product extensions described with the Series A announcement (SiliconANGLE
+  Apr 10, 2026; Built In Apr 13, 2026) as intentions: RL environments, evaluation suites, development environments, workplace
+  sandboxes, expert-network growth.'
+- 'Row 18 (Aug 2026) raise: Forbes (Sep 1, 2026) reports a lead investor lined up for a round that had not closed; the start
+  is placed the month before the report (range rows 18-19). No accept is authored: the round had not closed by the end of
+  the window.'
+- 'Founder focus (AGENTS.md principle 6): the share left to run the company is 0.1 + 0.05 x floor(planned non-founders /
+  10) (the Periodic Labs round-1 rule). Opening and row 1 (7 planned): build 0.4, sell 0.3, raise 0.1, recruit 0.1 (run
+  0.1). Row 9 (27 planned): build 0.25, sell 0.3, raise 0.05, recruit 0.2 (run 0.2). Row 18 (66 planned): run 0.4, the row-9
+  shares scaled by 0.75 to build 0.19, sell 0.22, raise 0.04, recruit 0.15. run.py moves 0.4 to raising while a raise is
+  open. Weekly hours default.'
+- 'Hiring mix JUDGMENT: no source gives a functional split. 15/4/8 (about 55% engineering for the data platform and task
+  design, 30% operations for expert recruiting and project delivery, 15% go-to-market for lab account management). Founder-led
+  selling continues (CEO sell 0.3). v11 counts every go-to-market hire as a seller, so the go-to-market share is kept small.'
+- 'Row 20 (Oct 2026): tape extension, no decisions; no dated management action found for Oct 2026 (gt_updates refresh 2026-11-12).
+  The shared market calendar has no Oct 2026 row, so the Sep 2026 regime carries.'
+source_approximations:
+- Series A $300M valuation is scored as post-money (Seedtable lists $270M pre-money).
+- Run rate checkpoints are scored as total revenue x 12 (run_rate), since data contracts are project-based.
+- '"Hundreds of millions" (Jul 2026) is scored as at least $200M.'
+source_not_encodable:
+- The third co-founder (Danny Tang) appears on the FinanceQA paper and the YC launch post but not in 2026 coverage, which
+  names two founders; no departure is reported, so nothing is encoded or scored.
+- The ~100,000-expert contractor network has no state field (contractor pay is cost of revenue in the offer's margin).
+source_disputed:
+- 'Pre-Series A money: $500K with YC (ZoomInfo, StartupIntros), a $3M pre-seed (an AfterQuery job posting seen only in search
+  results), $4.5M led by Asymmetric Capital Partners (note.com, unofficial, from founder social posts). BoxGroup is called
+  an existing investor at the Series A. Not scored.'
+- Founding month January vs February 2025 (see founding_boundary_note).
+- Aggregators (multiples.vc, Fundz) call the $3.2B round a Series B; Forbes, TechCrunch and Decrypt do not name it and say
+  it had not closed.

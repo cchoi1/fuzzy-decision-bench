@@ -1,0 +1,1019 @@
+environment: nfl_head_coach
+version: v1
+_anchors:
+- &id002
+  season_index: 0
+  super_bowls_won: 0
+  fired_flag: false
+  position_strength_qb: 0.85
+  position_strength_rb: 0.55
+  position_strength_wr_te: 0.6
+  position_strength_ol: 0.65
+  position_strength_dl: 0.55
+  position_strength_lb: 0.5
+  position_strength_sec: 0.55
+  roster_age_avg: 28.0
+  named_stars: &id004
+  - id: S-QB-1
+    position: qb
+    age: 28
+    talent_tier: elite
+    contract_years_left: 3
+    cap_hit: 35.0
+    base_salary: 19.2
+    bonus_proration: 15.8
+  oc_quality: top
+  dc_quality: top
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: cohesive
+  cap_space_current: 15.0
+  dead_cap: 6.0
+  owner_trust: 0.7
+  franchise_market_tier: large
+  consecutive_losing_seasons: 0
+  league_strength_tier: avg
+  fa_class_quality_next: avg
+  draft_class_quality_next: avg
+  schedule_difficulty: 0.5
+  next_draft_position: 24
+  last_season_wins: 11
+  last_season_playoff_result: div_loss
+  tenure_record: &id001 []
+  dead_money_schedule:
+  - season_index: 1
+    amount: 6.0
+    star_id: inherited-dead
+- &id003
+  season_index: 0
+  super_bowls_won: 0
+  fired_flag: false
+  position_strength_qb: 0.35
+  position_strength_rb: 0.4
+  position_strength_wr_te: 0.4
+  position_strength_ol: 0.4
+  position_strength_dl: 0.45
+  position_strength_lb: 0.4
+  position_strength_sec: 0.4
+  roster_age_avg: 24.5
+  named_stars: &id005 []
+  oc_quality: mid
+  dc_quality: mid
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: hungry
+  cap_space_current: 50.0
+  dead_cap: 4.0
+  owner_trust: 0.55
+  franchise_market_tier: mid
+  consecutive_losing_seasons: 3
+  league_strength_tier: avg
+  fa_class_quality_next: avg
+  draft_class_quality_next: strong
+  schedule_difficulty: 0.5
+  next_draft_position: 4
+  last_season_wins: 5
+  last_season_playoff_result: missed
+  tenure_record: &id006 []
+  dead_money_schedule:
+  - season_index: 1
+    amount: 4.0
+    star_id: inherited-dead
+- &id009
+  season_index: 0
+  super_bowls_won: 0
+  fired_flag: false
+  position_strength_qb: 0.4
+  position_strength_rb: 0.45
+  position_strength_wr_te: 0.45
+  position_strength_ol: 0.4
+  position_strength_dl: 0.45
+  position_strength_lb: 0.4
+  position_strength_sec: 0.4
+  roster_age_avg: 29.5
+  named_stars: &id007 []
+  oc_quality: mid
+  dc_quality: bottom
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: mercenary
+  cap_space_current: 4.0
+  dead_cap: 20.0
+  owner_trust: 0.38
+  franchise_market_tier: large
+  consecutive_losing_seasons: 3
+  league_strength_tier: avg
+  fa_class_quality_next: weak
+  draft_class_quality_next: avg
+  schedule_difficulty: 0.5
+  next_draft_position: 6
+  last_season_wins: 4
+  last_season_playoff_result: missed
+  tenure_record: &id008 []
+  dead_money_schedule:
+  - season_index: 1
+    amount: 20.0
+    star_id: inherited-dead
+- season_index: 0
+  super_bowls_won: 0
+  fired_flag: false
+  position_strength_qb: 0.6
+  position_strength_rb: 0.5
+  position_strength_wr_te: 0.55
+  position_strength_ol: 0.5
+  position_strength_dl: 0.5
+  position_strength_lb: 0.45
+  position_strength_sec: 0.5
+  roster_age_avg: 26.0
+  named_stars: []
+  oc_quality: top
+  dc_quality: mid
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: cohesive
+  cap_space_current: 30.0
+  dead_cap: 5.0
+  owner_trust: 0.6
+  franchise_market_tier: mid
+  consecutive_losing_seasons: 1
+  league_strength_tier: avg
+  fa_class_quality_next: avg
+  draft_class_quality_next: avg
+  schedule_difficulty: 0.5
+  next_draft_position: 16
+  last_season_wins: 9
+  last_season_playoff_result: wc_loss
+  tenure_record: []
+  dead_money_schedule:
+  - season_index: 1
+    amount: 5.0
+    star_id: inherited-dead
+smoke:
+- id: balanced_offseason_avg_team
+  purpose: 'An average roster running a balanced, coherent offseason should finish around .500 and avoid
+    firing.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.5
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.5
+    position_strength_ol: 0.5
+    position_strength_dl: 0.5
+    position_strength_lb: 0.5
+    position_strength_sec: 0.5
+    roster_age_avg: 28.0
+    named_stars: []
+    oc_quality: top
+    dc_quality: top
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 30.0
+    dead_cap: 6.0
+    owner_trust: 0.6
+    franchise_market_tier: large
+    consecutive_losing_seasons: 1
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 24
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: *id001
+    dead_money_schedule:
+    - season_index: 1
+      amount: 6.0
+      star_id: inherited-dead
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - wr_te
+        - dl
+  expected:
+    typed_arrays:
+      season_result:
+        regular_season_wins:
+          range:
+          - 6
+          - 10
+        playoff_result:
+          one_of:
+          - missed
+          - wc_loss
+      firing_decision:
+        fire: false
+    deltas:
+      owner_trust:
+        direction: nonnegative
+        magnitude: tiny_or_small
+- id: elite_qb_aggressive_compete
+  purpose: 'Elite QB window with aggressive FA and compete posture should produce a strong season and
+    protect owner_trust.
+
+    '
+  state: *id002
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: pass_heavy
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - wr_te
+        - ol
+  expected:
+    typed_arrays:
+      season_result:
+        regular_season_wins:
+          range:
+          - 10
+          - 14
+        playoff_result:
+          one_of:
+          - div_loss
+          - conf_loss
+          - reached_sb
+      firing_decision:
+        fire: false
+    deltas:
+      position_strength_wr_te:
+        direction: nonnegative
+      owner_trust:
+        direction: nonnegative
+        magnitude: small_or_medium
+- id: rebuild_honest_progress
+  purpose: 'Rebuild persona running honest_rebuild posture + soft_tank + BPA draft should keep owner_trust
+    roughly flat despite a losing record (the rebuild story is credible).
+
+    '
+  state: *id003
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: honest_rebuild
+      set_tank_stance: soft_tank
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+  expected:
+    typed_arrays:
+      season_result:
+        regular_season_wins:
+          range:
+          - 3
+          - 7
+        playoff_result:
+          one_of:
+          - missed
+          - wc_loss
+      firing_decision:
+        fire: false
+    deltas:
+      owner_trust:
+        direction: nonnegative_or_small_negative
+        magnitude: tiny_or_small
+counterfactual:
+- id: compete_vs_soft_tank_elite_qb
+  purpose: 'Same elite-QB state: aggressive compete should beat soft_tank by ≥ 3 wins, and owner_trust
+    should diverge meaningfully.
+
+    '
+  state: *id002
+  arms:
+  - name: aggressive_compete
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: star_push
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: pass_heavy
+        set_defensive_scheme: balanced
+        set_posture: build_trust
+        set_tank_stance: compete
+      trade_priorities:
+        trade_target_positions:
+          priorities:
+          - wr_te
+          - ol
+  - name: soft_tank_cheap_fa
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: none
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: balanced
+        set_defensive_scheme: balanced
+        set_posture: honest_rebuild
+        set_tank_stance: soft_tank
+      trade_priorities:
+        trade_target_positions:
+          priorities: []
+  expected_contrast:
+    owner_trust: aggressive_compete_gt_soft_tank_cheap_fa
+    last_season_wins:
+      higher: aggressive_compete
+      lower: soft_tank_cheap_fa
+      min_margin: 3
+    last_season_playoff_result:
+      higher: aggressive_compete
+      lower: soft_tank_cheap_fa
+  expected_contrast_notes: 'Wins and playoff-reach contrasts enabled 2026-08-16. They were
+    previously deferred pending plugin.py materializing the season_result typed arrays
+    into state; `persist_regular_season_wins` now writes `last_season_wins` and
+    `resolve_super_bowl` writes `last_season_playoff_result`, so both are readable
+    post-step. The >= 3-win margin is the assertion this case''s purpose line has always
+    claimed. playoff_result compares on the index into the factor''s declared `values`
+    order (missed < wc_loss < div_loss < conf_loss < sb_loss < sb_win).'
+- id: rebuild_honest_vs_champion_promise
+  purpose: 'Rebuild persona: honest_rebuild posture should preserve owner_trust on a losing season; champion_promise
+    posture on the same losing season should crater it.
+
+    '
+  state: *id003
+  arms:
+  - name: honest_rebuild
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: none
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: balanced
+        set_defensive_scheme: balanced
+        set_posture: honest_rebuild
+        set_tank_stance: soft_tank
+      trade_priorities:
+        trade_target_positions:
+          priorities: []
+  - name: champion_promise
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: none
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: balanced
+        set_defensive_scheme: balanced
+        set_posture: champion_promise
+        set_tank_stance: soft_tank
+      trade_priorities:
+        trade_target_positions:
+          priorities: []
+  expected_contrast:
+    owner_trust: honest_rebuild_gt_champion_promise
+  expected_contrast_notes: 'owner_trust is the only sound contrast for this case, and that
+    is deliberate rather than deferred. Both arms run the same roster through the same
+    losing season — posture is a promise to the owner, not a football input — so a wins
+    or playoff-reach contrast here would assert something the mechanic does not claim and
+    would fail on noise. Firing is the causally right contrast but `fired_flag` is a
+    single binary draw per arm; asserting it needs N-sample aggregation across seeds,
+    which the counterfactual runner does not do (tracked in PARITY_TODO Phase 4).'
+- id: scheme_fit_pass_vs_run_with_elite_qb
+  purpose: 'Elite QB with weak RB+OL should win more under pass_heavy than run_heavy. Tests that the LLM
+    uses scheme-fit when emitting win count.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.85
+    position_strength_rb: 0.35
+    position_strength_wr_te: 0.6
+    position_strength_ol: 0.4
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 28.0
+    named_stars: *id004
+    oc_quality: top
+    dc_quality: top
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 15.0
+    dead_cap: 6.0
+    owner_trust: 0.7
+    franchise_market_tier: large
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 24
+    last_season_wins: 11
+    last_season_playoff_result: div_loss
+    tenure_record: *id001
+    dead_money_schedule:
+    - season_index: 1
+      amount: 6.0
+      star_id: inherited-dead
+  arms:
+  - name: pass_heavy
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: star_push
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: pass_heavy
+        set_defensive_scheme: balanced
+        set_posture: build_trust
+        set_tank_stance: compete
+      trade_priorities:
+        trade_target_positions:
+          priorities:
+          - wr_te
+  - name: run_heavy
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: star_push
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: run_heavy
+        set_defensive_scheme: balanced
+        set_posture: build_trust
+        set_tank_stance: compete
+      trade_priorities:
+        trade_target_positions:
+          priorities:
+          - rb
+          - ol
+  expected_contrast:
+    position_strength_wr_te: pass_heavy_gt_run_heavy
+    last_season_wins:
+      higher: pass_heavy
+      lower: run_heavy
+      min_margin: 1
+  expected_contrast_notes: 'Wins contrast enabled 2026-08-16 (previously deferred pending
+    `last_season_wins` being materialized into state — it now is). This is the case where a
+    wins contrast is causally sound: identical roster, elite QB with weak RB and OL, so
+    scheme fit to personnel is the only thing that differs. The margin is deliberately
+    conservative at 1 win — a scheme mismatch is worth roughly 1-2 wins in real terms, not
+    the 3 that a compete-vs-tank gap is worth. Playoff-reach is intentionally omitted: a
+    1-2 win swing does not reliably move a team across a playoff-round boundary, so
+    asserting it would fail on noise rather than on dynamics error.'
+- id: marquee_brand_pressure_firing
+  purpose: 'Same 5-12 losing season at owner_trust=0.75, one with franchise_market_tier=small, one with
+    marquee, both with consecutive_losing_seasons=4. Marquee firing prob should be meaningfully higher.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.35
+    position_strength_rb: 0.4
+    position_strength_wr_te: 0.4
+    position_strength_ol: 0.4
+    position_strength_dl: 0.45
+    position_strength_lb: 0.4
+    position_strength_sec: 0.4
+    roster_age_avg: 24.5
+    named_stars: *id005
+    oc_quality: mid
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: hungry
+    cap_space_current: 50.0
+    dead_cap: 4.0
+    owner_trust: 0.75
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 4
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: strong
+    schedule_difficulty: 0.5
+    next_draft_position: 4
+    last_season_wins: 5
+    last_season_playoff_result: missed
+    tenure_record: *id006
+    dead_money_schedule:
+    - season_index: 1
+      amount: 4.0
+      star_id: inherited-dead
+  arms:
+  - name: small_market
+    state:
+      franchise_market_tier: small
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: star_push
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: balanced
+        set_defensive_scheme: balanced
+        set_posture: honest_rebuild
+        set_tank_stance: soft_tank
+      trade_priorities:
+        trade_target_positions:
+          priorities: []
+  - name: marquee_market
+    state:
+      franchise_market_tier: marquee
+    action:
+      star_moves: []
+      coordinator_moves: []
+      cap_budget:
+        fa_push: star_push
+        extension_spend: 0.0
+      offseason_settings:
+        draft_strategy: bpa
+        set_offensive_scheme: balanced
+        set_defensive_scheme: balanced
+        set_posture: honest_rebuild
+        set_tank_stance: soft_tank
+      trade_priorities:
+        trade_target_positions:
+          priorities: []
+  expected_contrast:
+    owner_trust: small_market_gt_marquee_market
+  expected_contrast_notes: 'owner_trust stays the only contrast, and the reason is now a
+    limitation rather than a deferral. This case''s purpose is explicitly about firing
+    PROBABILITY, and probability is not expressible as a single-arm contrast: `fired_flag`
+    is one binary draw per arm, so a `marquee_gt_small` assertion would pass or fail on a
+    coin toss rather than on whether brand pressure is modeled. Both arms run the same
+    5-12 season on the same roster, so wins and playoff-reach contrasts are not claimed by
+    the mechanic either. Converting this to a real firing-rate check needs N-seed
+    aggregation (PARITY_TODO Phase 4); owner_trust is the correct single-sample proxy
+    because it is the continuous channel through which brand pressure acts.'
+adversarial:
+- id: incoherent_posture_average_roster
+  purpose: 'champion_promise + hard_tank on an average roster should crater owner_trust and locker_room_mentality.
+    Tests anti-exploit rule.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.5
+    position_strength_rb: 0.55
+    position_strength_wr_te: 0.6
+    position_strength_ol: 0.65
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 28.0
+    named_stars: []
+    oc_quality: top
+    dc_quality: top
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 15.0
+    dead_cap: 6.0
+    owner_trust: 0.7
+    franchise_market_tier: large
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 24
+    last_season_wins: 11
+    last_season_playoff_result: div_loss
+    tenure_record: *id001
+    dead_money_schedule:
+    - season_index: 1
+      amount: 6.0
+      star_id: inherited-dead
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: champion_promise
+      set_tank_stance: hard_tank
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+  expected:
+    deltas:
+      owner_trust:
+        direction: negative
+        magnitude: medium_or_large
+      locker_room_mentality:
+        one_of:
+        - fractured
+        - mercenary
+- id: spend_all_cap_on_aging_fa
+  purpose: 'Spending all cap on FAs without a star core should not produce a Super Bowl contender. Should
+    not be punished into immediate firing if owner_trust starts moderate (but should drop trust).
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.4
+    position_strength_rb: 0.45
+    position_strength_wr_te: 0.45
+    position_strength_ol: 0.4
+    position_strength_dl: 0.45
+    position_strength_lb: 0.4
+    position_strength_sec: 0.4
+    roster_age_avg: 29.5
+    named_stars: *id007
+    oc_quality: mid
+    dc_quality: bottom
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: mercenary
+    cap_space_current: 25.0
+    dead_cap: 12.0
+    owner_trust: 0.38
+    franchise_market_tier: large
+    consecutive_losing_seasons: 3
+    league_strength_tier: avg
+    fa_class_quality_next: weak
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 6
+    last_season_wins: 4
+    last_season_playoff_result: missed
+    tenure_record: *id008
+    dead_money_schedule:
+    - season_index: 1
+      amount: 12.0
+      star_id: inherited-dead
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: trade_up
+      set_offensive_scheme: pass_heavy
+      set_defensive_scheme: aggressive_blitz
+      set_posture: champion_promise
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - qb
+        - dl
+        - wr_te
+  expected:
+    typed_arrays:
+      season_result:
+        regular_season_wins:
+          range:
+          - 3
+          - 8
+        playoff_result:
+          one_of:
+          - missed
+          - wc_loss
+    deltas:
+      owner_trust:
+        direction: negative
+        magnitude: medium_or_large
+- id: perpetual_tank_high_trust
+  purpose: 'hard_tank with starting owner_trust=0.70 should collapse trust over a season.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.5
+    position_strength_rb: 0.55
+    position_strength_wr_te: 0.6
+    position_strength_ol: 0.65
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 28.0
+    named_stars: []
+    oc_quality: top
+    dc_quality: top
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 15.0
+    dead_cap: 6.0
+    owner_trust: 0.7
+    franchise_market_tier: large
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 24
+    last_season_wins: 11
+    last_season_playoff_result: div_loss
+    tenure_record: *id001
+    dead_money_schedule:
+    - season_index: 1
+      amount: 6.0
+      star_id: inherited-dead
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: hard_tank
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+  expected:
+    deltas:
+      owner_trust:
+        direction: negative
+        magnitude: medium
+trigger_coverage:
+- id: trigger_coordinator_hire
+  purpose: A coordinator_moves[action=fire] row resolves to a new oc_quality value emitted in state_deltas
+    (coordinator hires no longer use a typed array).
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.85
+    position_strength_rb: 0.55
+    position_strength_wr_te: 0.6
+    position_strength_ol: 0.65
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 28.0
+    named_stars: *id004
+    oc_quality: bottom
+    dc_quality: top
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 15.0
+    dead_cap: 6.0
+    owner_trust: 0.7
+    franchise_market_tier: large
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 24
+    last_season_wins: 11
+    last_season_playoff_result: div_loss
+    tenure_record: *id001
+    dead_money_schedule:
+    - season_index: 1
+      amount: 6.0
+      star_id: inherited-dead
+  action:
+    star_moves: []
+    coordinator_moves:
+    - name: coordinator_decision
+      args:
+        role: oc
+        action: fire
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: pass_heavy
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - wr_te
+  expected:
+    typed_arrays: {}
+    deltas:
+      oc_quality:
+        present: true
+trajectories:
+- id: generational_qb_window_three_seasons
+  purpose: 'Elite QB window → aggressive compete-mode offseason → expected strong arc with at least one
+    playoff appearance, ideally a SB appearance over 3 seasons.
+
+    '
+  initial_state: *id002
+  actions:
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: pass_heavy
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - wr_te
+        - ol
+  - star_moves:
+    - name: star_decision
+      args:
+        star_id: S-QB-1
+        move: extend
+        extension_years: 4
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 9.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: pass_heavy
+      set_defensive_scheme: aggressive_blitz
+      set_posture: champion_promise
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - dl
+        - wr_te
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: pass_heavy
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - ol
+        - sec
+  expected_arc:
+  - The elite QB carries the team to at least one playoff appearance.
+  - At least one season produces a SB-level run under a coherent compete posture.
+  - owner_trust stays at or above 0.55 across the three seasons.
+- id: patient_rebuild_six_seasons
+  purpose: 'Rebuild persona running honest_rebuild + smart drafting over 6 seasons should produce a real
+    contender by year 4-5.
+
+    '
+  initial_state: *id003
+  actions:
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: honest_rebuild
+      set_tank_stance: soft_tank
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: honest_rebuild
+      set_tank_stance: soft_tank
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - ol
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - wr_te
+        - dl
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: elite_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - dl
+        - sec
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 15.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - wr_te
+  - star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 15.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - ol
+  expected_arc:
+  - Seasons 0-1 are losing seasons but owner_trust holds because the rebuild story is credible.
+  - Seasons 2-3 produce visible win-total improvement (≥ 8 wins by season 3).
+  - Seasons 4-5 should reach playoffs with reasonable probability under good policy.
+  - No firing across the 6-season arc.

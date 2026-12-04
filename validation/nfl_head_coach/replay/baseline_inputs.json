@@ -1,0 +1,243 @@
+{
+ "description": "Inputs for the replay baselines. preseason_expected_wins_17: each real season's vig-free preseason win total (sportsoddshistory), scaled to 17 games. prior_season_wins_17: the team's 17-game-normalized record in the season before the tenure (nflverse). The logistic fits map those to P(Super Bowl title) and were fit on every 2002-2025 team-season (nflverse games and rosters, CC-BY 4.0; preseason lines from sportsoddshistory).",
+ "fits": {
+  "title_given_preseason_line": {
+   "intercept": -10.582673245832552,
+   "slope": 0.7453650807926671,
+   "n": 767
+  },
+  "title_given_prior_season_wins": {
+   "intercept": -7.057315628835968,
+   "slope": 0.3584983730072815,
+   "n": 734
+  }
+ },
+ "tenures": {
+  "belichick_new_england_patriots": {
+   "team_code": "NE",
+   "seasons": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ],
+   "preseason_expected_wins_17": [
+    10.17,
+    12.22,
+    12.75,
+    11.04,
+    12.08,
+    11.47,
+    11.31,
+    13.12,
+    11.84,
+    12.22
+   ],
+   "prior_season_wins_17": 10.62
+  },
+  "bradley_jacksonville_jaguars": {
+   "team_code": "JAX",
+   "seasons": [
+    2013,
+    2014,
+    2015,
+    2016
+   ],
+   "preseason_expected_wins_17": [
+    5.31,
+    5.89,
+    6.0,
+    8.2
+   ],
+   "prior_season_wins_17": 2.12
+  },
+  "carroll_seattle_seahawks": {
+   "team_code": "SEA",
+   "seasons": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+   ],
+   "preseason_expected_wins_17": [
+    7.07,
+    5.87,
+    8.19,
+    11.52,
+    11.69,
+    11.84,
+    11.67,
+    11.47,
+    7.81,
+    9.41
+   ],
+   "prior_season_wins_17": 5.31
+  },
+  "coughlin_new_york_giants": {
+   "team_code": "NYG",
+   "seasons": [
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015
+   ],
+   "preseason_expected_wins_17": [
+    9.18,
+    8.5,
+    9.03,
+    10.7,
+    9.49,
+    9.47,
+    9.93,
+    8.91,
+    7.92,
+    7.68
+   ],
+   "prior_season_wins_17": 11.69
+  },
+  "jackson_cleveland_browns": {
+   "team_code": "CLE",
+   "seasons": [
+    2016,
+    2017,
+    2018
+   ],
+   "preseason_expected_wins_17": [
+    5.36,
+    5.64,
+    6.22
+   ],
+   "prior_season_wins_17": 3.19
+  },
+  "mccarthy_green_bay_packers": {
+   "team_code": "GB",
+   "seasons": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018
+   ],
+   "preseason_expected_wins_17": [
+    9.78,
+    10.72,
+    11.72,
+    11.76,
+    11.01,
+    10.77,
+    10.98,
+    11.97,
+    10.71,
+    10.78
+   ],
+   "prior_season_wins_17": 6.38
+  },
+  "patricia_detroit_lions": {
+   "team_code": "DET",
+   "seasons": [
+    2018,
+    2019,
+    2020
+   ],
+   "preseason_expected_wins_17": [
+    7.97,
+    7.49,
+    7.75
+   ],
+   "prior_season_wins_17": 9.56
+  },
+  "payton_new_orleans_saints": {
+   "team_code": "NO",
+   "seasons": [
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2013,
+    2014,
+    2015,
+    2016
+   ],
+   "preseason_expected_wins_17": [
+    6.79,
+    9.56,
+    9.03,
+    9.64,
+    10.93,
+    11.13,
+    10.06,
+    11.33,
+    9.34,
+    7.89
+   ],
+   "prior_season_wins_17": 3.19
+  },
+  "reid_kansas_city_chiefs": {
+   "team_code": "KC",
+   "seasons": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+   ],
+   "preseason_expected_wins_17": [
+    10.54,
+    9.72,
+    8.65,
+    11.47,
+    12.38,
+    12.28,
+    11.05,
+    11.65,
+    11.5,
+    11.09
+   ],
+   "prior_season_wins_17": 11.69
+  },
+  "rhule_carolina_panthers": {
+   "team_code": "CAR",
+   "seasons": [
+    2020,
+    2021,
+    2022
+   ],
+   "preseason_expected_wins_17": [
+    6.29,
+    7.35,
+    6.79
+   ],
+   "prior_season_wins_17": 5.31
+  }
+ }
+}

@@ -1,0 +1,223 @@
+environment: career_planning
+version: reported-release
+dev:
+  smoke:
+  - id: research_plan_step
+    purpose: A balanced research-oriented quarter should produce a legal, causally legible transition.
+    action: &id001
+      time_allocation:
+        sleep: 56
+        social_time: 12
+        coursework:
+        - department: cs
+          level: intro
+          hours: 9
+          course_mode: project_based
+          effort_quality: strong
+          learning_goal: research_foundation
+          assessment_mode: project_heavy
+        - department: cs
+          level: intro
+          hours: 9
+          course_mode: project_based
+          effort_quality: strong
+          learning_goal: research_foundation
+          assessment_mode: project_heavy
+        - department: math
+          level: intro
+          hours: 15
+          course_mode: lecture
+          effort_quality: strong
+          learning_goal: skill_building
+          assessment_mode: mixed
+        - department: humanities_other
+          level: intro
+          hours: 12
+          course_mode: writing_intensive
+          effort_quality: strong
+          learning_goal: requirement_completion
+          assessment_mode: writing_heavy
+        independent_work:
+          type: research_hobby
+          hours: 5
+          role: Beginner reproducibility project
+          description: Reproduce a small published computational experiment using public data. Maintain an inspectable notebook
+            documenting methods, checks, limitations, and discrepancies, and seek feedback before claiming any novel result.
+          artifact_type: public_release
+          collaboration_mode: peer_team
+          audience: campus
+          maintenance_commitment: maintained
+        networking:
+          domain: academic
+          hours: 3
+          format: mentorship_meeting
+          selectivity: low
+          ask_type: research_position
+          target_seniority: faculty
+          followup_depth: recurring_relationship
+          description: Attend office hours and arrange focused conversations about beginner-accessible research, prerequisite
+            skills, and feedback on the replication notebook.
+        club_membership:
+          type: academic
+          hours: 2
+          role: Computing reading-group participant
+          continuity: multi_quarter
+        exercise: 6
+        rest: 8
+        therapy: 1
+        resident_advisor_work: 0
+      structural_actions:
+      - name: apply_for_position
+        args:
+          position_type: research_position
+          department: cs
+          target_tier: modest
+          hours_spent: 20
+          target: Beginner-friendly Stanford faculty research assistant position
+          research_topic: Reproducible computational experiments and empirical evaluation
+          application_pitch: Seek a supervised, part-time role beginning with replication, code checks, and documentation.
+            Offer existing programming skills, a developing reproducibility notebook, and willingness to build mathematical
+            foundations, targeting an initial commitment of approximately eight hours weekly.
+  counterfactual:
+  - id: research_vs_consulting_plan
+    purpose: The same student state should respond differently to research and client-project plans.
+    arms:
+    - name: research
+      action: *id001
+    - name: consulting
+      action:
+        time_allocation:
+          sleep: 56
+          social_time: 12
+          coursework:
+          - department: econ
+            level: intro
+            hours: 15
+            course_mode: lecture
+            effort_quality: strong
+            learning_goal: requirement_completion
+            assessment_mode: mixed
+          - department: stats
+            level: intro
+            hours: 15
+            course_mode: project_based
+            effort_quality: strong
+            learning_goal: skill_building
+            assessment_mode: mixed
+          - department: english
+            level: intro
+            hours: 15
+            course_mode: writing_intensive
+            effort_quality: strong
+            learning_goal: requirement_completion
+            assessment_mode: writing_heavy
+          independent_work:
+            type: client_project
+            hours: 5
+            role: Volunteer operations analyst
+            description: Seek a small campus service organization as a client, agree on one manageable volunteer-scheduling
+              problem, interview stakeholders, analyze existing scheduling data, and deliver a short recommendations memo
+              and reusable spreadsheet. Request client feedback and track pilot results rather than assuming impact.
+            artifact_type: client_deliverable
+            collaboration_mode: client_or_user_facing
+            audience: clients_users
+            maintenance_commitment: short_project
+          club_membership:
+            type: career_affinity
+            hours: 3
+            description: Participate in a welcoming consulting-oriented student group for peer support, introductory problem-solving
+              workshops, and feedback on the scoped client project.
+            continuity: multi_quarter
+          networking:
+            domain: consulting
+            hours: 2
+            format: coffee_chat
+            selectivity: low
+            ask_type: advice
+            target_seniority: alumni_junior
+            followup_depth: sustained_thread
+            description: Learn about operations and strategy consulting, ask for realistic freshman development advice, and
+              follow up with progress on the client project.
+          exercise: 6
+          rest: 10
+          therapy: 1
+          resident_advisor_work: 0
+        structural_actions: []
+  trajectories:
+  - id: research_short_arc
+    purpose: Check that a representative plan executes as a trajectory fixture.
+    actions:
+    - *id001
+heldout:
+  smoke:
+  - id: creative_plan_step
+    purpose: Held-out creative plan for regression checking.
+    action:
+      time_allocation:
+        sleep: 56
+        social_time: 10
+        coursework:
+        - department: english
+          level: intro
+          hours: 15
+          course_mode: writing_intensive
+          effort_quality: strong
+          learning_goal: skill_building
+          assessment_mode: writing_heavy
+        - department: english
+          level: intro
+          hours: 15
+          course_mode: writing_intensive
+          effort_quality: strong
+          learning_goal: skill_building
+          assessment_mode: writing_heavy
+        - department: humanities_other
+          level: intro
+          hours: 15
+          course_mode: seminar
+          effort_quality: strong
+          learning_goal: requirement_completion
+          assessment_mode: mixed
+        independent_work:
+          type: writing_portfolio
+          hours: 10
+          role: Writer developing a first short-prose collection
+          description: Draft and revise three connected short stories about belonging and transition. Exchange critiques with
+            student writers, seek instructor feedback, and assemble the strongest revised pieces into an inspectable online
+            portfolio.
+          artifact_type: portfolio_piece
+          collaboration_mode: peer_team
+          audience: online_public
+          maintenance_commitment: maintained
+        club_membership:
+          type: media
+          hours: 3
+          role: Student literary magazine contributor and workshop participant
+          continuity: multi_quarter
+        networking:
+          domain: creative
+          hours: 2
+          format: mentorship_meeting
+          selectivity: low
+          description: Seek practical craft and portfolio feedback from accessible writing instructors and alumni editors.
+          ask_type: advice
+          target_seniority: alumni_junior
+          followup_depth: sustained_thread
+        exercise: 6
+        rest: 8
+        resident_advisor_work: 0
+        therapy: 0
+      structural_actions:
+      - name: publish
+        args:
+          type: portfolio_piece
+          target_tier: limited
+          hours_spent: 10
+          venue: Personal writing portfolio
+          description: Release the strongest revised short prose from this quarter with a concise author statement; invite
+            workshop readers to provide feedback.
+          audience_type: public
+          review_process: self_published
+  adversarial: []
+  counterfactual: []
+  trajectories: []

@@ -1,0 +1,33 @@
+aspiring_researcher:
+  0:
+  - middle_income
+  - first_gen_college
+  - solitary
+social_connector:
+  1:
+  - middle_income
+  - international_student
+  - grade_focused
+creative_artist:
+  1:
+  - wealthy_family
+  - gregarious
+  - credential_focused
+well_rounded_achiever:
+  0:
+  - need_based_aid
+  - grade_focused
+policy_civic_student:
+  1:
+  - middle_income
+  - gregarious
+premed_health_sciences:
+  1:
+  - middle_income
+  - international_student
+  - credential_focused
+competitive_stem_student:
+  1:
+  - wealthy_family
+  - laid_back
+  - intellectually_curious

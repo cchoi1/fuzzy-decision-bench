@@ -1,0 +1,226 @@
+domain:
+  name: yc_bench
+  display_name: YC-Bench
+  description: >
+    AI startup operations benchmark adapted from collinear-ai/yc-bench. The
+    company accepts client tasks, assigns employees, dispatches work, and calls
+    sim_resume to advance an LLM world model over a one-year horizon. Deterministic
+    code-based YC-Bench evaluation should be run in the upstream YC-Bench repo.
+  agent_noun: AI startup operator
+  simulation_description: 1-year AI startup operations
+  episode_length: 500
+  step_unit: command turn
+  dynamics:
+    llm_prompt: dynamics/prompts/main.md
+
+groups:
+  - name: clock
+    description: Simulation time and horizon bookkeeping.
+  - name: company
+    description: Company funds, payroll, runway, and terminal status.
+  - name: prestige
+    description: Per-domain prestige in research, inference, data_environment, and training.
+  - name: workforce_public
+    description: Employee names, tiers, salaries, and current assignment load visible to agents.
+  - name: workforce_private
+    description: Hidden employee per-domain productivity rates.
+    visibility:
+      llm_agents: hidden
+  - name: clients_public
+    description: Client names, tiers, specialties, trust, and observed histories visible to agents.
+  - name: clients_private
+    description: Hidden client loyalty and adversarial/RAT status.
+    visibility:
+      llm_agents: hidden
+  - name: tasks
+    description: Market tasks, accepted tasks, assignments, progress, deadlines, and rewards.
+  - name: memory
+    description: Scratchpad and recent command/event history.
+  - name: benchmark_metrics
+    description: >
+      Original YC-Bench reported outcome counters. These are ordinary simulator
+      state summaries, not a scalar reward/utility, and must be updated by the
+      dynamics model.
+
+factors:
+  - name: sim_day
+    group: clock
+    type: continuous
+    range: [0.0, 366.0]
+    init: {value: 0.0}
+    dynamics: dynamic
+    absolute: true
+    description: Days elapsed since 2025-01-01 09:00 UTC. YC-Bench uses timestamps; this adapter stores day offsets.
+  - name: horizon_day
+    group: clock
+    type: continuous
+    range: [1.0, 366.0]
+    init: {value: 365.0}
+    dynamics: fixed
+    description: Terminal horizon day for the one-year benchmark.
+  - name: next_payroll_day
+    group: clock
+    type: continuous
+    range: [1.0, 366.0]
+    init: {value: 33.0}
+    dynamics: dynamic
+    absolute: true
+    description: Next first-business-day-of-month payroll checkpoint in day-offset form.
+  - name: run_seed
+    group: clock
+    type: continuous
+    range: [0.0, 1000000.0]
+    init: {value: 1.0}
+    dynamics: fixed
+    description: YC-Bench task-generation seed.
+  - name: company_name
+    group: company
+    type: text
+    init: {value: BenchCo}
+    dynamics: fixed
+    description: Company name.
+  - name: funds_cents
+    group: company
+    type: continuous
+    range: [-100000000.0, 1000000000.0]
+    init: {value: 20000000.0}
+    dynamics: dynamic
+    absolute: true
+    description: Company cash balance in cents.
+  - name: monthly_payroll_cents
+    group: company
+    type: continuous
+    range: [0.0, 100000000.0]
+    init: {value: 0.0}
+    dynamics: dynamic
+    absolute: true
+    description: Current total monthly payroll in cents, recomputed from employees after each step.
+  - name: runway_months
+    group: company
+    type: continuous
+    range: [-24.0, 120.0]
+    init: {value: 0.0}
+    dynamics: dynamic
+    absolute: true
+    description: funds_cents divided by monthly_payroll_cents.
+  - name: bankrupt
+    group: company
+    type: bool
+    init: {value: false}
+    dynamics: dynamic
+    description: True if funds are below zero after payroll or penalties.
+  - name: horizon_reached
+    group: company
+    type: bool
+    init: {value: false}
+    dynamics: dynamic
+    description: True once sim_day reaches horizon_day.
+  - name: terminal_reason
+    group: company
+    type: enum
+    values: [none, bankruptcy, horizon_end]
+    init: {value: none}
+    dynamics: dynamic
+    description: Terminal reason if the run has ended.
+  - name: prestige
+    group: prestige
+    type: list
+    init:
+      value:
+        - {domain: research, level: 1.0}
+        - {domain: inference, level: 1.0}
+        - {domain: data_environment, level: 1.0}
+        - {domain: training, level: 1.0}
+    dynamics: dynamic
+    description: Per-domain prestige levels in [1, 10].
+  - name: employees
+    group: workforce_public
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: Agent-visible employees with name, tier, salary_cents, work_hours_per_day, and active_task_count.
+  - name: employee_skill_rates
+    group: workforce_private
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: Hidden rows {employee, domain, rate_domain_per_hour}; used for progress and ETAs.
+  - name: clients
+    group: clients_public
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: Agent-visible clients with name, tier, specialty_domains, trust_level, successes, failures, and cancellations.
+  - name: client_private
+    group: clients_private
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: Hidden rows {client, reward_multiplier, loyalty}; loyalty below -0.3 marks adversarial/RAT behavior.
+  - name: market_tasks
+    group: tasks
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: >
+      Available market tasks. Each row includes task_id, title, market_slot,
+      generation, client, reward, required_prestige, required_trust,
+      requirements, and status. As in upstream YC-Bench, accepting a market task
+      must immediately create a replacement market task for the same slot.
+  - name: accepted_tasks
+    group: tasks
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: >
+      Accepted/planned/active/completed tasks with progress, assignments,
+      deadlines, outcomes, market_slot, and generation copied from the market
+      task that was accepted.
+  - name: ledger
+    group: memory
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: Recent financial entries as {day, category, amount_cents, ref}.
+  - name: scratchpad
+    group: memory
+    type: text
+    init: {value: ""}
+    dynamics: dynamic
+    description: Persistent agent notes.
+  - name: last_events
+    group: memory
+    type: list
+    init: {value: []}
+    dynamics: dynamic
+    description: Events returned by the most recent command batch, especially sim_resume.
+  - name: agent_observations
+    group: memory
+    type: list
+    init: {value: []}
+    dynamics: fixed
+    description: Rolling public CLI observation transcript generated by observation commands for the agent prompt.
+  - name: tasks_completed
+    group: benchmark_metrics
+    type: continuous
+    range: [0.0, 1000.0]
+    init: {value: 0.0}
+    dynamics: dynamic
+    absolute: true
+    description: Count of tasks completed successfully.
+  - name: tasks_failed
+    group: benchmark_metrics
+    type: continuous
+    range: [0.0, 1000.0]
+    init: {value: 0.0}
+    dynamics: dynamic
+    absolute: true
+    description: Count of tasks completed after deadline.
+  - name: tasks_cancelled
+    group: benchmark_metrics
+    type: continuous
+    range: [0.0, 1000.0]
+    init: {value: 0.0}
+    dynamics: dynamic
+    absolute: true
+    description: Count of cancelled tasks.

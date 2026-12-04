@@ -1,0 +1,423 @@
+default:
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.3
+      founder_cto: 0.3
+      founder_research: 0.3
+    pool_fraction: 0.1
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '0':
+        financing_climate: selective
+        sector_heat: in_favor
+      '1':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Turing raised a $111M Series E at a $2.2B valuation led by Khazanah Nasional; the round was priced
+            at $167M annualized revenue run rate.
+          active_through: 2
+      '2':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 2
+        - event_type: competitive
+          description: Bloomberg reported on Apr 2, 2025 that Scale AI generated about $870M of revenue in 2024, ended
+            the year at a $1.5B annualized run rate, expected about $2B of revenue in 2025, and was discussing a tender
+            offer at about a $25B valuation.
+          active_through: 3
+        - event_type: technology_shift
+          description: Cohere Labs-led researchers published 'The Leaderboard Illusion', alleging private-variant testing
+            and sampling asymmetries on Chatbot Arena; LMArena published a rebuttal.
+          active_through: 4
+        - event_type: macro_or_capital_markets
+          description: On April 9, 2025 President Trump paused the higher country-specific reciprocal tariffs for 90
+            days, leaving a 10% baseline, while raising tariffs on Chinese goods further. The S&P 500 rose 9.5% and the
+            Nasdaq Composite 12.2% that day.
+          active_through: 2
+      '3':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: LMArena, spun out of UC Berkeley's Chatbot Arena in April 2025, raised a $100M seed at a $600M
+            valuation co-led by a16z and UC Investments.
+          active_through: 4
+        - event_type: macro_or_capital_markets
+          description: On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from
+            145% to 30%, and China cut its tariffs on US goods from 125% to 10%.
+          active_through: 3
+      '4':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Meta formed Meta Superintelligence Labs (Jun 30, 2025) under Alexandr Wang and recruited researchers
+            from rival labs with pay packages reported at up to $100M.
+          active_through: 5
+        - event_type: platform_or_supplier
+          description: Meta invested $14.3B for a 49% non-voting stake in Scale AI at a ~$29B valuation; founder Alexandr
+            Wang left to join Meta and Jason Droege became Scale's interim CEO.
+          active_through: 6
+        - event_type: platform_or_supplier
+          description: After the Meta deal, Google was reported to plan cutting ties with Scale AI (~$200M planned 2025
+            spend); OpenAI said it was winding down work with Scale.
+          active_through: 6
+        - event_type: competitive
+          description: Yupp exited stealth with a $33M seed led by a16z crypto, offering free side-by-side AI model comparisons
+            that pay users credits for preference feedback.
+          active_through: 5
+      '5':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 5
+        - event_type: macro_or_capital_markets
+          description: Bootstrapped Surge AI was reported to seek its first outside capital, up to ~$1B, at a $15B+ valuation;
+            Reuters reported it generated more than $1B of revenue in 2024.
+          active_through: 6
+        - event_type: competitive
+          description: Scale AI laid off ~200 staff (14%), mostly in data labeling, and cut 500 contractors; interim
+            CEO Jason Droege said it would add enterprise and government sales staff.
+          active_through: 6
+      '6':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays.
+            On August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption
+            ended globally.
+          active_through: 6
+      '7':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 7
+        - event_type: macro_or_capital_markets
+          description: micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up
+            from $7M at the start of 2025.
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above
+            $2B; it reported $134M in 2024 revenue.
+          active_through: 8
+        - event_type: demand_shift
+          description: The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year;
+            Mechanize, Prime Intellect, Surge and Mercor were building environments.
+          active_through: 9
+        - event_type: technology_shift
+          description: 'OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head
+            expert comparison, with a 220-task gold subset open-sourced.'
+          active_through: 9
+      '8':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation;
+            it said it pays contractors over $1.5M per day.
+          active_through: 9
+        - event_type: platform_or_supplier
+          description: Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training
+            of open-weight models such as Qwen-235B-A22B.
+          active_through: 10
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+            furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+            would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+            for no change.
+          active_through: 8
+      '10':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third
+            straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would
+            begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 10
+      '11':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation,
+            about 3x its May 2025 seed valuation.
+          active_through: 12
+      '12':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 12
+        - event_type: macro_or_capital_markets
+          description: AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an
+            $800M valuation.
+          active_through: 13
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does
+            not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs
+            under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect
+            on February 24.
+          active_through: 12
+      '13':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Mercor disclosed a breach tied to the LiteLLM PyPI supply-chain compromise; contractors sued,
+            and Meta reportedly paused Mercor contracts indefinitely.
+          active_through: 15
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 13
+      '14':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Handshake's AI training unit, launched Jan 2025, reached ~$1B gross annualized revenue in Apr
+            2026, up from $550M in Jan 2026 (Sacra).
+          active_through: 15
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 14
+      '15':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 15
+      '16':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 16
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 16
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 16
+      '17':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 17
+      '19':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%,
+            its first change since December 2025, saying inflation "remains elevated."
+          active_through: 19
+      '9':
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when
+            a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS
+            and Census releases began to resume.
+          active_through: 9
+    next_id: 1
+    build_hours: 214.5
+    build_allocation:
+    - product_id: expert_data_platform
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      expert_data_platform:
+        readiness: 0.2
+        quality: 1.0
+    active_events: []
+    tape_applied_through: 0
+    changed_products: []
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Completing an undergraduate business degree at a top US business school and a computer science master's;
+      interned at two large technology companies (software engineering), a bulge-bracket investment bank and a large
+      private-equity firm (its only summer analyst worldwide); wrote an award-winning research paper in high school and
+      co-sold a startup built in high school; lead author of a finance-analysis benchmark paper for language models (Jan
+      2025); first-time founder in Y Combinator's Winter 2025 batch.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.4
+      research: 0.5
+      product_design: 0.4
+      sales: 0.3
+      marketing: 0.3
+      fundraising: 0.35
+      recruiting_leadership: 0.25
+      operations: 0.3
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Built several software businesses and exited an ed-tech startup; software engineer at a large market-making
+      firm; studied computer science at a large Canadian university and won a major national academic scholarship; met
+      the CEO at a computer science summer program and interned with him at a large technology company.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.6
+      research: 0.2
+      product_design: 0.45
+      sales: 0.3
+      marketing: 0.2
+      fundraising: 0.3
+      recruiting_leadership: 0.3
+      operations: 0.3
+  - person_id: founder_research
+    kind: founder
+    role: Co-founder
+    function: engineering_and_product
+    background: Graduate of a top US business school; did machine-learning research in a neuroscience lab, won an international
+      AI competition run by a large technology company and international public-speaking competitions, and worked on
+      large IPO deals in banking, including the largest IPO of 2024; co-author of the finance-analysis benchmark paper;
+      co-sold a high-school startup with the CEO.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.4
+      research: 0.45
+      product_design: 0.4
+      sales: 0.3
+      marketing: 0.3
+      fundraising: 0.3
+      recruiting_leadership: 0.25
+      operations: 0.3
+  strategy:
+    business_strategy: 'Expert human data for AI: recruit working professionals from top firms and PhD-level students to
+      build custom post-training, RLHF and benchmark datasets for teams training foundation models and domain-specific
+      AI in finance, law, consulting, healthcare and software. The founders'' finance-analysis benchmark (Jan 2025) found
+      that frontier language models fail about 60% of realistic finance analysis tasks, and that fine-tuning on high-quality,
+      expert-made data improves them markedly.'
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: expert_data_platform
+    description: 'A platform that onboards domain experts (working professionals at top firms and PhD-level students) and
+      assembles teams that produce custom datasets for AI model builders: post-training and fine-tuning data, human-feedback
+      reinforcement-learning data and custom benchmarks, with the experts and their qualifications known to the customer.
+      Early: the expert network and the production process are being set up, and no paying customer
+      is disclosed. It replaces the founders'' first product, AI agents for finance analysis, which they set aside.'
+    difficulty_hours: 6000.0
+    effective_hours: 1200.0
+    readiness: 0.2
+    quality: 1.0
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.5
+      go_to_market: 0.3
+      operations_and_admin: 0.3
+    founder_reputation: 0.35
+    morale: 0.8
+    build_hours: 214.5
+    seller_ftes: 0.54
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.4
+      sell: 0.3
+      raise: 0.1
+      recruit: 0.1
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 8000.0
+  financials:
+    cash: 500000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 18000.0
+    runway_months: 27.8
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 0.9
+    employees_fraction: 0.1
+    investors_fraction: -0.0
+    safe_principal_outstanding: 500000.0
+    safe_promised_fraction: 0.07
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor
+      workforce. Surge AI: Bootstrapped vendor of expert-written RLHF and evaluation data for AI labs. Mercor: AI-run hiring
+      marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers
+      and coding data to frontier labs for model training.'
+    events: []

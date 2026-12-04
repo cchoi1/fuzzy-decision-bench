@@ -1,0 +1,262 @@
+schema_version: startup_replay_ground_truth_v1
+company: Wafer
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-08
+  factors: []
+- step: 2
+  evaluation_month: 2025-09
+  factors: []
+- step: 3
+  evaluation_month: 2025-10
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 4000000
+    evidence: '$4M seed led by Fifty Years with Liquid2, Y Combinator and angels; announced on the company blog on 2026-04-14.
+      The close month is not disclosed: the investors are absent from the homepage archived 2025-09-05/06 and listed on
+      it from 2025-10-29, so the round closed by end of October 2025. Instrument and valuation not disclosed.'
+    confidence: company_reported
+    sources:
+    - &id001
+      url: https://www.wafer.ai/blog/seed-round
+      published_at: '2026-04-14'
+    - url: https://web.archive.org/web/20251029103707/https://www.wafer.ai/
+      published_at: '2025-10-29'
+    - url: https://web.archive.org/web/20250905143243/https://www.herdora.com/
+      published_at: '2025-09-05'
+    - &id002
+      url: https://sacra.com/c/wafer-ai/
+      published_at: 2026-09
+    - &id006
+      url: https://cryptobriefing.com/wafer-raises-40m-200m-valuation/
+      published_at: '2026-09-01'
+    source_sim_basis: latest_round
+- step: 4
+  evaluation_month: 2025-11
+  factors: []
+- step: 5
+  evaluation_month: 2025-12
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 3
+    evidence: Company team page (archived 2025-12-24) lists the two founders and one member of technical staff. Team pages
+      can omit interns.
+    confidence: company_reported
+    sources:
+    - url: https://web.archive.org/web/20251224031746/https://wafer.ai/team
+      published_at: '2025-12-24'
+- step: 6
+  evaluation_month: 2026-01
+  factors: []
+- step: 7
+  evaluation_month: 2026-02
+  factors: []
+- step: 8
+  evaluation_month: 2026-03
+  factors: []
+- step: 9
+  evaluation_month: 2026-04
+  factors: []
+- step: 10
+  evaluation_month: 2026-05
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 270000
+    evidence: 'DERIVED, not reported: Superb Crew (2026-09-06) reports "30x revenue growth over three months" (attributed
+      to reports) ending at about $8M ARR (Aug 2026), which implies about $8M / 30 = $0.27M three months earlier, about
+      May 2026, the month the pay-per-token serverless API first appears on the homepage (archived 2026-05-05). Month and
+      level are both approximate.'
+    confidence: derived_from_press_reported
+    sources:
+    - &id003
+      url: https://superbcrew.com/wafer-raises-40m-in-series-a-funding-round/
+      published_at: '2026-09-06'
+    - url: https://web.archive.org/web/20260505083005/https://wafer.ai/
+      published_at: '2026-05-05'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 5
+    evidence: Company team page (archived 2026-05-05) lists two founders and three members of technical staff; the seed
+      post (2026-04-14) is signed by the same five people.
+    confidence: company_reported
+    sources:
+    - url: https://web.archive.org/web/20260505083300/https://wafer.ai/team
+      published_at: '2026-05-05'
+    - *id001
+- step: 11
+  evaluation_month: 2026-06
+  factors: []
+- step: 12
+  evaluation_month: 2026-07
+  factors: []
+- step: 13
+  evaluation_month: 2026-08
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 8000000
+    evidence: 'About $8M annualized revenue as of August 2026, reached about three to four months after the inference cloud
+      launched (Wing, an investor: "approximately $8 million in annualized revenue"; Sacra estimate as of Aug 2026; ARR
+      Club listing 2026-09-02). Usage-billed inference revenue, annualized.'
+    confidence: company_reported
+    sources:
+    - &id004
+      url: https://www.wing.vc/content/investing-in-wafer
+      published_at: '2026-09-01'
+    - *id002
+    - url: https://www.arr.club/wafer
+      published_at: '2026-09-02'
+    - *id003
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 7
+    evidence: 'Company team page (archived 2026-08-08): two founders, three technical staff, one growth and one operations
+      hire.'
+    confidence: company_reported
+    sources:
+    - url: https://web.archive.org/web/20260808190925/https://wafer.ai/team
+      published_at: '2026-08-08'
+- step: 14
+  evaluation_month: 2026-09
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 40000000
+    evidence: $40M Series A co-led by Marathon Management Partners and Chemistry, with Wing, AMD Ventures, Outset Capital,
+      Fifty Years and Y Combinator; announced 2026-09-01. Close month not disclosed (July-September covered by the checkpoint
+      window).
+    confidence: company_reported
+    sources:
+    - &id005
+      url: https://dealroom.co/news/148174-wafer-raises-40m-series-a-to-automate-ai-inference-optimisation/
+      published_at: '2026-09-01'
+    - *id004
+    - url: https://pulse2.com/wafer-raises-40-million-series-a-to-scale-ai-inference-optimization-platform/
+      published_at: '2026-09-04'
+    - *id003
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: at_least
+    value: 200000000
+    evidence: Valuation reported as about $200M "or higher" / "north of $200M" (The Information via Dealroom, CryptoBriefing,
+      Sacra). Pre- or post-money basis is not stated; scored as at least $200M post-money, which holds under either reading.
+    confidence: press_reported
+    sources:
+    - *id005
+    - *id006
+    - *id002
+    - *id003
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 44000000
+    evidence: 'Total disclosed funding about $44M (Sacra; Dealroom lists $44M raised): the $4M seed plus the $40M Series
+      A. Superb Crew says near $44.5M, which adds the $0.5M Y Combinator deal (held in the opening as SAFE principal, not
+      a round).'
+    confidence: company_reported
+    sources:
+    - *id002
+    - *id005
+    - *id003
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact
+    value: 2
+    evidence: Emilio Andere (CEO) and Steven Arellano (CTO) named as co-founders at the Series A.
+    confidence: company_reported
+    sources:
+    - *id004
+    - url: https://web.archive.org/web/20260921205354/https://wafer.ai/team
+      published_at: '2026-09-21'
+  - metric: unscored
+    source_path: unmapped.headcount_press
+    relation: reported
+    value: under 10 (8-10; about seven at peak scaling)
+    evidence: Superb Crew says a team of under 10 / around 8-10; the company team page archived 2026-09-21 lists 10 people.
+      The two disagree by one or two, so this month is context only.
+    confidence: press_reported
+    sources:
+    - *id003
+    - url: https://web.archive.org/web/20260921205354/https://wafer.ai/team
+      published_at: '2026-09-21'
+    unscored_reason: 'context only: no score.py metric, or a figure the sources do not support'
+  - metric: unscored
+    source_path: unmapped.seed_valuation_step_up
+    relation: reported
+    value: Series A about 50x the seed valuation
+    evidence: CryptoBriefing and Superb Crew report the Series A as about a 50x step-up on the seed valuation; no seed valuation
+      is disclosed and $200M / 50 = $4M would equal the seed amount, so the claim is not usable.
+    confidence: press_reported
+    sources:
+    - *id006
+    - *id003
+    unscored_reason: 'context only: no score.py metric, or a figure the sources do not support'
+  - metric: unscored
+    source_path: unmapped.acquisition_offers
+    relation: reported
+    value: declined acquisition offers from cloud and inference providers
+    evidence: The Information (via Dealroom, CryptoBriefing, Sacra) reports acquisition offers that the company turned down
+      before the Series A; no counterparties, values or dates.
+    confidence: press_reported
+    sources:
+    - *id005
+    - *id006
+    - *id002
+    unscored_reason: 'context only: no score.py metric, or a figure the sources do not support'
+- step: 15
+  evaluation_month: 2026-10
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 14
+    evidence: 'Company team page (archived 2026-10-03): two founders, seven technical staff and five sales, operations and
+      administrative staff.'
+    confidence: company_reported
+    sources:
+    - url: https://web.archive.org/web/20261003173234/https://wafer.ai/team
+      published_at: '2026-10-03'
+- step: 16
+  evaluation_month: 2026-11
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 21
+    evidence: Y Combinator company page lists team size 21 (fetched 2026-11-20; self-reported, undated field).
+    confidence: company_reported
+    sources:
+    - &id007
+      url: https://www.ycombinator.com/companies/herdora
+      published_at: '2026-11-20'
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact
+    value: 2
+    evidence: Both co-founders listed as active on the Y Combinator company page (fetched 2026-11-20).
+    confidence: company_reported
+    sources:
+    - *id007
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Active on the Y Combinator company page (fetched 2026-11-20); the company was hiring and operating its inference
+      cloud.
+    confidence: company_reported
+    sources:
+    - *id007

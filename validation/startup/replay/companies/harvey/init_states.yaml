@@ -1,0 +1,586 @@
+default:
+- clock:
+    company_age_months: 28
+  company_status:
+    status: operating
+  strategy:
+    business_strategy: 'A generative-AI platform for legal and professional-services work, sold to large law firms, corporate
+      legal departments and tax and advisory firms: lawyers use an assistant for drafting, research and analysis, bulk
+      review of document collections, and prebuilt workflows, built on frontier models customized for legal work. Grow
+      seats inside each firm, expand internationally, and train domain-specific models on curated legal data.'
+    product_strategy: ''
+    last_change_kind: none
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Former securities and antitrust litigator at a large US law firm, where he spent about one year as an
+      associate before co-founding the company; first-time founder.
+    status: active
+    annual_salary: 200000.0
+    equity_fraction: 0.21
+    joined_month: 0
+    skills:
+      engineering: 0.1
+      research: 0.1
+      product_design: 0.5
+      sales: 0.7
+      marketing: 0.5
+      fundraising: 0.8
+      recruiting_leadership: 0.7
+      operations: 0.5
+  - person_id: founder_president
+    kind: founder
+    role: President
+    function: engineering_and_product
+    background: Former research scientist at large industry AI research labs, working on language models; co-authored
+      a 2017 deep-learning regularization paper with a pioneering neural-network researcher; first-time founder.
+    status: active
+    annual_salary: 200000.0
+    equity_fraction: 0.21
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.8
+      product_design: 0.7
+      sales: 0.3
+      marketing: 0.3
+      fundraising: 0.5
+      recruiting_leadership: 0.7
+      operations: 0.4
+  team:
+    headcount:
+      engineering_and_product: 79
+      go_to_market: 71
+      operations_and_admin: 18
+    average_salary:
+      engineering_and_product: 210000.0
+      go_to_market: 170000.0
+      operations_and_admin: 140000.0
+    strength:
+      engineering_and_product: 0.75
+      go_to_market: 0.75
+      operations_and_admin: 0.6
+    morale: 0.8
+    founder_reputation: 0.85
+    build_hours: 20547.2
+    seller_ftes: 107.1
+  products:
+  - product_id: legal_ai_platform
+    description: A platform of AI tools for lawyers and tax professionals - a conversational assistant for drafting,
+      research and analysis; a secure vault for bulk analysis of document collections; prebuilt and firm-specific multi-step
+      workflows; and research grounded in case law - built on frontier language models customized for legal work, deployed
+      on a major cloud with enterprise security and data controls.
+    difficulty_hours: 40000.0
+    effective_hours: 36000.0
+    readiness: 0.9
+    quality: 1.7
+  customer_groups:
+  - group_id: enterprise
+    description: Large law firms, corporate legal departments, and the legal and tax practices of professional-services
+      firms, in North America, Europe and Asia; by mid-2024 customers included several large global law firms and a Big
+      Four professional-services firm
+    customer_unit: company
+    tam_annual_usd: 5000000000.0
+    sales_cycle_months: 6.0
+    decisions_per_seller: 4.0
+  offers:
+  - offer_id: offer_legal_ai_platform_enterprise
+    product_id: legal_ai_platform
+    group_id: enterprise
+    price: 17744.68
+    price_basis: recurring
+    pricing_structure: per_seat
+    motion: sold
+    retired: false
+    lead_rate: 196.2
+    referral_rate: 0.01
+    win_rate: 0.2
+    churn_rate: 0.01
+    pipeline: 297
+    paying_customers: 235
+    new_customers: 34
+    churned_customers: 2
+    starting_revenue_per_customer: 17744.68
+    expansion_rate: 0.01
+    monthly_revenue: 4170000.0
+    gross_margin: 0.6
+    top_blockers: []
+  customer_deals: []
+  fundraising:
+    process: null
+    offers: []
+  plan:
+    founder_focus:
+      build: 0.15
+      sell: 0.3
+      raise: 0.1
+      recruit: 0.15
+    build_focus:
+    - product_id: legal_ai_platform
+      share: 0.5
+      target: Expand the assistant, document-vault and workflow products and their integrations for firm-wide use
+    - product_id: legal_ai_platform
+      share: 0.2
+      target: Collect and curate legal data to build and train domain-specific models
+    - product_id: legal_ai_platform
+      share: 0.3
+      target: Maintain reliability, security and data controls for firm-wide deployments
+    headcount_target:
+      engineering_and_product: 79
+      go_to_market: 71
+      operations_and_admin: 18
+    salary_offer:
+      engineering_and_product: 210000.0
+      go_to_market: 170000.0
+      operations_and_admin: 140000.0
+    marketing_spend: 800000.0
+    product_spend: 2000000.0
+  financials:
+    cash: 150000000.0
+    monthly_revenue: 4170000.0
+    arr: 50040000.0
+    monthly_net_burn: 3708000.0
+    runway_months: 40.5
+    revenue_growth_3m: 0.0592
+    revenue_growth_annualized: 4.0
+  cap_table:
+    stage: series_c
+    founders_fraction: 0.42
+    employees_fraction: 0.15
+    investors_fraction: 0.43
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 206000000.0
+    last_post_money: 1500000000.0
+    rounds:
+    - stage: seed
+      instrument: priced
+      closed_month: 3
+      amount: 5000000.0
+      valuation: null
+    - stage: series_a
+      instrument: priced
+      closed_month: 8
+      amount: 21000000.0
+      valuation: null
+    - stage: series_b
+      instrument: priced
+      closed_month: 16
+      amount: 80000000.0
+      valuation: 635000000.0
+    - stage: series_c
+      instrument: priced
+      closed_month: 23
+      amount: 100000000.0
+      valuation: 1400000000.0
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: Legal-research incumbents' generative-AI assistants (Thomson Reuters CoCounsel from its Casetext
+      acquisition; LexisNexis Lexis+ AI); venture-backed legal AI startups selling drafting, review and research tools
+      to firms; general-purpose enterprise assistants and office copilots.
+    events:
+    - OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models on grader-scored
+      tasks.
+    - On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one dissent (Hammack)
+      in favor of holding.
+  financial_history:
+  - company_age_months: 16
+    monthly_revenue: 1042500.0
+    arr: 12510000.0
+    monthly_net_burn: 1600125.05
+    cash: 81106427.26
+    total_headcount: 61
+    paying_customers: 40
+  - company_age_months: 17
+    monthly_revenue: 1219652.87
+    arr: 14635834.47
+    monthly_net_burn: 1725497.56
+    cash: 79380929.7
+    total_headcount: 67
+    paying_customers: 46
+  - company_age_months: 18
+    monthly_revenue: 1426909.48
+    arr: 17122913.71
+    monthly_net_burn: 1856921.64
+    cash: 77524008.06
+    total_headcount: 74
+    paying_customers: 54
+  - company_age_months: 19
+    monthly_revenue: 1669385.36
+    arr: 20032624.36
+    monthly_net_burn: 1993837.97
+    cash: 75530170.09
+    total_headcount: 82
+    paying_customers: 62
+  - company_age_months: 20
+    monthly_revenue: 1953065.37
+    arr: 23436784.5
+    monthly_net_burn: 2135426.89
+    cash: 73394743.2
+    total_headcount: 91
+    paying_customers: 72
+  - company_age_months: 21
+    monthly_revenue: 2284951.36
+    arr: 27419416.34
+    monthly_net_burn: 2280547.02
+    cash: 71114196.18
+    total_headcount: 100
+    paying_customers: 84
+  - company_age_months: 22
+    monthly_revenue: 2673235.0
+    arr: 32078820.04
+    monthly_net_burn: 2427661.55
+    cash: 68686534.63
+    total_headcount: 110
+    paying_customers: 97
+  - company_age_months: 23
+    monthly_revenue: 3127500.0
+    arr: 37530000.0
+    monthly_net_burn: 2574750.11
+    cash: 166111784.52
+    total_headcount: 122
+    paying_customers: 112
+  - company_age_months: 24
+    monthly_revenue: 3312722.56
+    arr: 39752670.75
+    monthly_net_burn: 2770159.9
+    cash: 163341624.62
+    total_headcount: 130
+    paying_customers: 130
+  - company_age_months: 25
+    monthly_revenue: 3508914.72
+    arr: 42106976.61
+    monthly_net_burn: 2980098.59
+    cash: 160361526.03
+    total_headcount: 139
+    paying_customers: 151
+  - company_age_months: 26
+    monthly_revenue: 3716726.12
+    arr: 44600713.5
+    monthly_net_burn: 3205630.21
+    cash: 157155895.82
+    total_headcount: 149
+    paying_customers: 175
+  - company_age_months: 27
+    monthly_revenue: 3936844.92
+    arr: 47242139.07
+    monthly_net_burn: 3447895.82
+    cash: 153708000.0
+    total_headcount: 159
+    paying_customers: 203
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.21
+      founder_president: 0.21
+    pool_fraction: 0.15
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '28':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models
+            on grader-scored tasks.
+          active_through: 30
+        - event_type: macro_or_capital_markets
+          description: On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one
+            dissent (Hammack) in favor of holding.
+          active_through: 28
+      '29':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: competitive
+          description: OpenAI launched Operator, a browser-using agent powered by its Computer-Using Agent model, as
+            a research preview for US ChatGPT Pro subscribers.
+          active_through: 30
+      '30':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic released Claude 3.7 Sonnet (62.3% SWE-bench Verified, 70.3% with a custom scaffold;
+            $3/$15) and a research preview of Claude Code, a terminal coding agent.
+          active_through: 32
+        - event_type: competitive
+          description: OpenAI launched deep research in ChatGPT, an o3-based agent that runs multi-step web research
+            and writes cited reports; Pro first, then Plus and Team.
+          active_through: 31
+      '31':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: competitive
+          description: Butterfly Effect launched Manus, a general-purpose autonomous agent, in invite-only beta on Mar
+            6, 2025; its demo drew over 1M views in 20 hours.
+          active_through: 32
+      '32':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 32
+        - event_type: technology_shift
+          description: Google announced the open Agent2Agent (A2A) protocol for agent-to-agent communication with 50+
+            partners, positioned as complementary to MCP.
+          active_through: 34
+        - event_type: macro_or_capital_markets
+          description: On April 9, 2025 President Trump paused the higher country-specific reciprocal tariffs for 90
+            days, leaving a 10% baseline, while raising tariffs on Chinese goods further. The S&P 500 rose 9.5% and the
+            Nasdaq Composite 12.2% that day.
+          active_through: 32
+      '33':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15,
+            and made Claude Code generally available with VS Code/JetBrains integrations.
+          active_through: 35
+        - event_type: regulatory_decision
+          description: The US Treasury began reviewing Benchmark's April 2025 investment in Manus (~$75M at ~$500M valuation)
+            under the Outbound Investment Security Program.
+          active_through: 35
+        - event_type: macro_or_capital_markets
+          description: On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from
+            145% to 30%, and China cut its tariffs on US goods from 125% to 10%.
+          active_through: 33
+      '35':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 35
+        - event_type: macro_or_capital_markets
+          description: On Jul 15, 2025 Thinking Machines Lab, founded in Feb 2025 by former OpenAI CTO Mira Murati, closed
+            a $2B seed round at a $12B valuation led by Andreessen Horowitz, with Nvidia, AMD, Accel, ServiceNow, Cisco
+            and Jane Street, before releasing a product.
+          active_through: 36
+        - event_type: competitive
+          description: OpenAI launched ChatGPT agent, combining Operator's remote browser with deep research and connectors,
+            rolling out to Pro, Plus and Team subscribers.
+          active_through: 36
+        - event_type: technology_shift
+          description: Moonshot AI released Kimi K2, a 1T-parameter open-weight MoE model (32B active) marketed as 'Open
+            Agentic Intelligence'.
+          active_through: 37
+      '36':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the
+            API at $1.25/$10 per M input/output tokens, reporting 74.9% on SWE-bench Verified.
+          active_through: 38
+        - event_type: demand_shift
+          description: MIT Project NANDA's 'The GenAI Divide' report said ~95% of enterprise gen-AI pilots showed no
+            measurable P&L return; vendor-purchased tools succeeded ~67% of the time.
+          active_through: 38
+        - event_type: macro_or_capital_markets
+          description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays.
+            On August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption
+            ended globally.
+          active_through: 36
+      '37':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 37
+        - event_type: technology_shift
+          description: Anthropic released Claude Sonnet 4.5 on Sep 29 2025.
+          active_through: 39
+        - event_type: macro_or_capital_markets
+          description: Customer-service agent startup Sierra raised $350M led by Greenoaks at a $10B valuation, up from
+            $4.5B in Oct 2024.
+          active_through: 38
+      '38':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training
+            of open-weight models such as Qwen-235B-A22B.
+          active_through: 40
+        - event_type: platform_or_supplier
+          description: 'At DevDay OpenAI launched AgentKit: Agent Builder visual workflow tool, embeddable ChatKit UI,
+            Evals for Agents and a Connector Registry.'
+          active_through: 40
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+            furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 38
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+            would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+            for no change.
+          active_through: 38
+      '39':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Genspark raised an oversubscribed $275M Series B led by Emergence Capital at a $1.25B post-money
+            valuation and launched Genspark AI Workspace.
+          active_through: 40
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when
+            a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS
+            and Census releases began to resume.
+          active_through: 39
+      '40':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Meta agreed to acquire Singapore-based general-agent developer Manus, founded in China as Butterfly
+            Effect, in a deal valuing it at over $2B.
+          active_through: 41
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third
+            straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would
+            begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 40
+      '42':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 42
+        - event_type: macro_or_capital_markets
+          description: AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an
+            $800M valuation.
+          active_through: 43
+        - event_type: macro_or_capital_markets
+          description: After Anthropic released 11 Claude Cowork plugins (legal, finance, sales) on Jan 30, 2026, global
+            software and data-services stocks sold off sharply on Feb 3-4.
+          active_through: 43
+        - event_type: competitive
+          description: OpenAI launched Frontier, an enterprise platform to build, onboard and manage AI agents, including
+            third-party agents; early customers included HP, Oracle, State Farm, Uber.
+          active_through: 43
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does
+            not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs
+            under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect
+            on February 24.
+          active_through: 42
+      '43':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 43
+      '44':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: regulatory_decision
+          description: After a MOFCOM review opened Jan 2026, China's NDRC blocked Meta's acquisition of Manus on Apr
+            27, 2026 and ordered the deal withdrawn.
+          active_through: 46
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 44
+      '45':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 45
+      '46':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 46
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 46
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 46
+      '47':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 47
+      '49':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%,
+            its first change since December 2025, saying inflation "remains elevated."
+          active_through: 49
+        - event_type: platform_or_supplier
+          description: Anthropic released Claude Fable 5.1 on Sep 1, 2026; it said token-billed workloads cost about
+            25% less than on Fable 5 and agentic workloads up to about 45% less.
+          active_through: 51
+        - event_type: technology_shift
+          description: OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid
+            ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.
+          active_through: 51
+        - event_type: technology_shift
+          description: OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.
+          active_through: 51
+    next_id: 1
+    active_events:
+    - description: OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models on
+        grader-scored tasks.
+      through: 30
+    - description: On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one dissent
+        (Hammack) in favor of holding.
+      through: 28
+    market_changed_month: 28
+    tape_applied_through: 28
+    build_hours: 20547.2
+    build_allocation:
+    - product_id: legal_ai_platform
+      target: Expand the assistant, document-vault and workflow products and their integrations for firm-wide use
+      share: 0.5
+    - product_id: legal_ai_platform
+      target: Collect and curate legal data to build and train domain-specific models
+      share: 0.2
+    - product_id: legal_ai_platform
+      target: Maintain reliability, security and data controls for firm-wide deployments
+      share: 0.3
+    products_at_start:
+      legal_ai_platform:
+        readiness: 0.9
+        quality: 1.7
+    blocker_catalog:
+      legal_ai_platform: []
+    changed_products: []
+    group_accounts:
+      enterprise: 20000.0

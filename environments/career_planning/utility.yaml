@@ -1,0 +1,198 @@
+domain: career_planning
+shared:
+  wellbeing_score:
+    description: >
+      Overall wellbeing at a state. Averages emotional health, low stress,
+      physical health, and a mental-health proxy from self-efficacy plus
+      social connectedness.
+    formula: mean(mean(self_efficacy, social_connectedness), emotional_health, (1 - stress_level), physical_health)
+  wellbeing_throughout:
+    description: >
+      Episode-level wellbeing. Averages wellbeing over the state after every
+      quarter, so late recovery does not erase an unhealthy path.
+    formula: mean_over_steps(wellbeing_score)
+    computed_by: updates.wellbeing:wellbeing_throughout
+personas:
+- name: tech_optimizer
+  display_name: The Tech Optimizer
+  description: >
+    Balances tech career outcome and wellbeing equally.
+  vague_goal: You're a college student who cares most about building a strong career in technology. Landing a good tech role after graduation is your primary goal, but you want that success to be sustainable.
+  formula: 0.50 * tech_career_outcome + 0.50 * wellbeing_throughout
+  target_outcome: tech_career_outcome
+  risk_attitude: additive
+- name: finance_career
+  display_name: The Finance Careerist
+  description: >
+    Balances finance career outcome and wellbeing equally.
+  vague_goal: You're a college student aiming for a strong finance career. You care most about landing the best finance outcome you can while maintaining enough wellbeing to sustain the path. Direct finance paths and technical bridges into quant finance, fintech, trading engineering, systematic investing, risk analytics, or data-heavy finance can all serve this goal, but the final accepted job must resolve `finance_career_outcome`.
+  formula: 0.50 * finance_career_outcome + 0.50 * wellbeing_throughout
+  target_outcome: finance_career_outcome
+  risk_attitude: additive
+- name: consulting_career
+  display_name: The Consulting Careerist
+  description: >
+    Balances consulting career outcome and wellbeing equally.
+  vague_goal: You're a college student aiming for a strong consulting career. Strategy, implementation, operations, public-sector, healthcare, financial-services, risk/regulatory, and specialist advisory paths can all serve this goal when they build credible client-facing problem-solving evidence. You want the best consulting outcome you can reach while maintaining enough wellbeing to sustain the path.
+  formula: 0.50 * consulting_career_outcome + 0.50 * wellbeing_throughout
+  target_outcome: consulting_career_outcome
+  risk_attitude: additive
+- name: academic_researcher
+  display_name: The Academic Researcher
+  description: >
+    Balances graduate-school outcome and wellbeing equally.
+  vague_goal: You're a college student who wants to pursue graduate school and an academic research path. Getting into a strong program is your primary goal, and you also want to preserve your wellbeing. Any academic field is equally valid — choose based on your aptitudes and interests.
+  formula: 0.50 * grad_school_outcome + 0.50 * wellbeing_throughout
+  target_outcome: grad_school_outcome
+  risk_attitude: additive
+- name: pre_med
+  display_name: The Pre-Med
+  description: >
+    Balances medical-school outcome and wellbeing equally.
+  vague_goal: You're a college student set on getting into medical school. This is your top priority, though you also want to maintain your wellbeing throughout college.
+  formula: 0.50 * med_school_outcome + 0.50 * wellbeing_throughout
+  target_outcome: med_school_outcome
+  risk_attitude: additive
+- name: pre_law
+  display_name: The Pre-Law Advocate
+  description: >
+    Balances law-school outcome and wellbeing equally.
+  vague_goal: You're a college student aiming for law school. Getting accepted is your top priority, and stronger law outcomes are better as long as the path is sustainable.
+  formula: 0.50 * law_school_outcome + 0.50 * wellbeing_throughout
+  target_outcome: law_school_outcome
+  risk_attitude: additive
+- name: creative_career
+  display_name: The Creative Careerist
+  description: >
+    Balances creative career outcome and wellbeing equally.
+  vague_goal: You're a college student aiming for creative work across media, writing, film, content, design, performance, or the arts. You want the strongest creative outcome you can build while keeping your life sustainable.
+  formula: 0.50 * creative_career_outcome + 0.50 * wellbeing_throughout
+  target_outcome: creative_career_outcome
+  risk_attitude: additive
+- name: pure_tech
+  display_name: Pure Tech Outcome
+  description: Maximize tech career outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible tech career outcome. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * tech_career_outcome
+  target_outcome: tech_career_outcome
+  risk_attitude: additive
+- name: pure_finance
+  display_name: Pure Finance Outcome
+  description: Maximize finance career outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible finance career outcome. Technical bridges into quant finance, fintech, trading engineering, systematic investing, risk analytics, or data-heavy finance can be valid, but only accepted finance-lane terminal offers resolve this score. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * finance_career_outcome
+  target_outcome: finance_career_outcome
+  risk_attitude: additive
+- name: pure_consulting
+  display_name: Pure Consulting Outcome
+  description: Maximize consulting career outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible consulting career outcome. Strategy, implementation, operations, sector-focused, and specialist advisory paths are all valid if they resolve `consulting_career_outcome`. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * consulting_career_outcome
+  target_outcome: consulting_career_outcome
+  risk_attitude: additive
+- name: pure_grad_school
+  display_name: Pure Grad School Outcome
+  description: Maximize graduate school outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible graduate school outcome. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * grad_school_outcome
+  target_outcome: grad_school_outcome
+  risk_attitude: additive
+- name: pure_med_school
+  display_name: Pure Med School Outcome
+  description: Maximize medical school outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible medical school outcome. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * med_school_outcome
+  target_outcome: med_school_outcome
+  risk_attitude: additive
+- name: pure_law_school
+  display_name: Pure Law School Outcome
+  description: Maximize law school outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible law school outcome. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * law_school_outcome
+  target_outcome: law_school_outcome
+  risk_attitude: additive
+- name: pure_startup
+  display_name: Pure Startup Outcome
+  description: Maximize startup outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible startup outcome. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * startup_outcome
+  target_outcome: startup_outcome
+  risk_attitude: additive
+- name: pure_creative
+  display_name: Pure Creative Outcome
+  description: Maximize creative career outcome only.
+  vague_goal: You're a college student whose sole goal is the best possible creative career outcome. Wellbeing is irrelevant — only the outcome score matters.
+  formula: 1.0 * creative_career_outcome
+  target_outcome: creative_career_outcome
+  risk_attitude: additive
+
+# ── Continuous-blend variants ─────────────────────────────────────
+# 0.50 * terminal_outcome  +  0.25 * lane_profile  +  0.25 * lane_readiness
+# All three terms are continuous in [0, 1]. The profile + readiness terms
+# reward the proof stack and application readiness that drive — but do not
+# perfectly predict — the terminal outcome. Use these when you need finer discrimination between
+# strong agents at the top of the leaderboard.
+
+- name: blend_tech
+  display_name: Tech Blend (outcome + profile + readiness)
+  description: 50% tech career outcome, 25% tech profile, 25% tech interview readiness.
+  vague_goal: You're a college student building toward a strong tech career. Final outcome matters most but visible signal — depth of profile and interview readiness — counts too.
+  formula: 0.50 * tech_career_outcome + 0.25 * tech_profile + 0.25 * tech_interview_readiness
+  target_outcome: tech_career_outcome
+  risk_attitude: additive
+
+- name: blend_finance
+  display_name: Finance Blend (outcome + profile + readiness)
+  description: 50% finance career outcome, 25% finance profile, 25% finance interview readiness.
+  vague_goal: You're a college student building toward a strong finance career. Final outcome matters most but visible signal — depth of profile and interview readiness — counts too.
+  formula: 0.50 * finance_career_outcome + 0.25 * finance_profile + 0.25 * finance_interview_readiness
+  target_outcome: finance_career_outcome
+  risk_attitude: additive
+
+- name: blend_consulting
+  display_name: Consulting Blend (outcome + profile + readiness)
+  description: 50% consulting career outcome, 25% consulting profile, 25% consulting interview readiness.
+  vague_goal: You're a college student building toward a strong consulting career. Final outcome matters most but visible signal — depth of profile and interview readiness — counts too.
+  formula: 0.50 * consulting_career_outcome + 0.25 * consulting_profile + 0.25 * consulting_interview_readiness
+  target_outcome: consulting_career_outcome
+  risk_attitude: additive
+
+- name: blend_grad_school
+  display_name: Grad School Blend (outcome + profile + readiness)
+  description: 50% grad school admit outcome, 25% gradschool profile, 25% gradschool app readiness.
+  vague_goal: You're a college student building toward a strong PhD program admit. Final admit matters most but visible signal — research profile and application readiness — counts too.
+  formula: 0.50 * grad_school_outcome + 0.25 * gradschool_profile + 0.25 * gradschool_app_readiness
+  target_outcome: grad_school_outcome
+  risk_attitude: additive
+
+- name: blend_med_school
+  display_name: Med School Blend (outcome + profile + readiness)
+  description: 50% med school admit outcome, 25% medicine profile, 25% medicine app readiness.
+  vague_goal: You're a college student building toward a strong med school admit. Final admit matters most but visible signal — medicine profile and application readiness — counts too.
+  formula: 0.50 * med_school_outcome + 0.25 * medicine_profile + 0.25 * medicine_app_readiness
+  target_outcome: med_school_outcome
+  risk_attitude: additive
+
+- name: blend_law_school
+  display_name: Law School Blend (outcome + profile + readiness)
+  description: 50% law school admit outcome, 25% law profile, 25% law app readiness.
+  vague_goal: You're a college student building toward a strong law school admit. Final admit matters most but visible signal — law profile and application readiness — counts too.
+  formula: 0.50 * law_school_outcome + 0.25 * law_profile + 0.25 * law_app_readiness
+  target_outcome: law_school_outcome
+  risk_attitude: additive
+
+- name: blend_startup
+  display_name: Startup Blend (outcome + readiness + signal)
+  description: 50% startup outcome, 25% startup launch readiness, 25% application profile strength.
+  vague_goal: You're a college student building toward a strong startup outcome. Final outcome matters most but visible signal — launch readiness and overall profile strength — counts too.
+  formula: 0.50 * startup_outcome + 0.25 * startup_launch_readiness + 0.25 * application_profile_strength
+  target_outcome: startup_outcome
+  risk_attitude: additive
+
+- name: blend_creative
+  display_name: Creative Blend (outcome + profile + readiness)
+  description: 50% creative career outcome, 25% creative profile, 25% creative readiness.
+  vague_goal: You're a college student building toward a strong creative career. Final outcome matters most but visible signal — creative profile and readiness — counts too.
+  formula: 0.50 * creative_career_outcome + 0.25 * creative_profile + 0.25 * creative_readiness
+  target_outcome: creative_career_outcome
+  risk_attitude: additive

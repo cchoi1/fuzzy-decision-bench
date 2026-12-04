@@ -1,0 +1,159 @@
+schema_version: startup_replay_tape_v1
+company: Mirendil
+opening_month: 2025-12
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 2
+        go_to_market: 0
+        operations_and_admin: 0
+      salary_offer:
+        engineering_and_product: 375000.0
+    build_focus:
+    - product_id: <product:m1>
+      target: Agents on the company's own models carry out model-development tasks for the team (data preparation,
+        training runs, evaluation and debugging) with increasing autonomy.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product: Frontier models trained to be expert at AI research and engineering, inside an agent system that
+        proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered
+        as a platform for engineers and researchers to build models for their own problems.
+    bind:
+      product: m1
+- month: 2
+  decisions: []
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Agents on the company's own models carry out model-development tasks for the team (data preparation,
+        training runs, evaluation and debugging) with increasing autonomy.
+      share: 1.0
+- month: 3
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 18
+        go_to_market: 0
+        operations_and_admin: 0
+      salary_offer:
+        engineering_and_product: 375000.0
+      marketing_spend: 50000.0
+      product_spend: 4375000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 175000000.0
+      ask_valuation: 825000000.0
+      accept_at: 0.0
+      investment_case: Hire a research and engineering team and buy compute to train models that automate AI research
+        and engineering, and build the platform that puts them in the hands of engineers and researchers.
+- month: 4
+  decisions: []
+- month: 5
+  decisions: []
+- month: 6
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Agents on the company's own models carry out model-development tasks for the team (data preparation,
+        training runs, evaluation and debugging) with increasing autonomy.
+      share: 1.0
+  decisions: []
+- month: 7
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 19
+        go_to_market: 0
+        operations_and_admin: 0
+      salary_offer:
+        engineering_and_product: 375000.0
+    founder_focus:
+      build: 0.55
+      sell: 0.0
+      raise: 0.1
+      recruit: 0.15
+    build_focus:
+    - product_id: <product:m1>
+      target: Agents on the company's own models carry out model-development tasks for the team (data preparation,
+        training runs, evaluation and debugging) with increasing autonomy.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product: A coding model the company trains from scratch to serve as the base for its own research models.
+    bind:
+      product: m7
+- month: 8
+  decisions:
+  - name: pursue_customer
+    args:
+      customer: A large cloud provider offering TPU and Nvidia GPU capacity
+      ask: partnership
+      partnership_kind: supply
+      terms: Negotiate a multiyear compute-supply commitment of about $100M for TPU and GPU capacity to train the company's
+        research models.
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Agents on the company's own models carry out model-development tasks for the team (data preparation,
+        training runs, evaluation and debugging) with increasing autonomy.
+      share: 0.7
+    - product_id: <product:m7>
+      target: Pretrain the coding model from scratch, using the company's agent system to automate training tasks.
+      share: 0.3
+- month: 9
+  plan:
+    budget:
+      marketing_spend: 50000.0
+      product_spend: 25000000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 1000000000.0
+      ask_valuation: 4000000000.0
+      accept_at: 0.0
+      investment_case: Train the company's own frontier model for engineering and research work and fund future
+        training runs.
+- month: 10
+  decisions:
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: AI researchers and engineers invited to a private beta of the agent research environment
+      customer_unit: person
+      price: 0.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: self_serve
+    bind:
+      offer: m1|beta_users
+      group: beta_users
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Open a private beta of the agent research environment, in which agents write code and run experiments
+        over several days, to invited users, free during the beta.
+      share: 0.6
+    - product_id: <product:m7>
+      target: Post-train the coding model for contexts of up to 10 million tokens and open an early-access request
+        queue for it.
+      share: 0.4
+- month: 11
+  decisions: []
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Expand the private beta of the agent research environment to more users and improve how long agents
+        can work unattended.
+      share: 0.6
+    - product_id: <product:m7>
+      target: Evaluate and improve the long-context coding model for early-access users.
+      share: 0.4

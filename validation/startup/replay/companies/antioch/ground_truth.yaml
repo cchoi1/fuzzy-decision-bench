@@ -1,0 +1,217 @@
+schema_version: startup_replay_ground_truth_v1
+company: Antioch
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-06
+  factors: []
+- step: 2
+  evaluation_month: 2025-07
+  factors: []
+- step: 3
+  evaluation_month: 2025-08
+  factors: []
+- step: 4
+  evaluation_month: 2025-09
+  factors: []
+- step: 5
+  evaluation_month: 2025-10
+  factors: []
+- step: 6
+  evaluation_month: 2025-11
+  factors: []
+- step: 7
+  evaluation_month: 2025-12
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 4250000
+    evidence: Pre-seed of $4.25M led by A*, with Abstract Ventures, MaC Venture Capital, Box Group and angels, reported
+      Dec 4 and Dec 8, 2025 (The Robot Report gives $4.24M, citing Grishin Robotics). Instrument and valuation not disclosed;
+      close month not disclosed (announced in December).
+    confidence: reported
+    sources:
+    - url: https://roboticsandautomationnews.com/2025/12/04/us-startup-antioch-raises-4-25-million-to-build-simulation-infrastructure-to-the-robotics-industry/97336
+      published_at: '2025-12-04'
+    - url: https://siliconangle.com/2025/12/08/anticoh-lands-4-25m-pre-seed-funding-accelerate-autonomous-robot-testing-digital-twins/
+      published_at: '2025-12-08'
+    - url: https://www.therobotreport.com/antioch-raises-pre-seed-funding-accelerate-ai-robotics-testing/
+      published_at: '2025-12-08'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 4250000
+    evidence: The pre-seed was the first disclosed financing.
+    confidence: reported
+    sources:
+    - url: https://siliconangle.com/2025/12/08/anticoh-lands-4-25m-pre-seed-funding-accelerate-autonomous-robot-testing-digital-twins/
+      published_at: '2025-12-08'
+- step: 8
+  evaluation_month: 2026-01
+  factors: []
+- step: 9
+  evaluation_month: 2026-02
+  factors: []
+- step: 10
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.form_d_seed
+    relation: reported
+    value: 8400000
+    evidence: 'AlleyWatch (Mar 5, 2026): $8.4M raised according to a recent SEC filing listing eighteen investors; total
+      reported equity funding $12.7M. Evidence that the seed had closed by early March 2026; the filing itself was not located
+      on EDGAR. Unscored (secondary report of a filing; the announced round is scored in April).'
+    confidence: reported
+    sources:
+    - url: https://www.alleywatch.com/2026/03/the-alleywatch-startup-daily-funding-report-3-5-2026/
+      published_at: '2026-03-05'
+    unscored_reason: secondary report of an SEC filing; the announced round is scored at its announcement
+- step: 11
+  evaluation_month: 2026-04
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 8500000
+    evidence: Seed of $8.5M led by A* and Category Ventures, with MaC, Abstract, Box Group, Icehouse Ventures and angels,
+      announced Apr 16, 2026 (TechCrunch, The Robot Report) and on the company blog. An SEC filing reported Mar 5, 2026
+      gives $8.4M. A $6.8M seed figure seen in one search snippet appears in no primary source and is not used.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/04/16/this-simulation-startup-wants-to-be-the-cursor-for-physical-ai/
+      published_at: '2026-04-16'
+    - url: https://www.therobotreport.com/antioch-raises-funding-to-bring-software-speed-to-robot-development/
+      published_at: '2026-04-16'
+    - url: https://antioch.com/blog/seed
+      published_at: '2026-04-19'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 60000000
+    evidence: 'TechCrunch (Apr 16, 2026): the company said the $8.5M seed "values it at $60 million". Pre- or post-money
+      not stated; scored against the simulated post-money (a SAFE cap, or pre-money plus amount for a priced round).'
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/04/16/this-simulation-startup-wants-to-be-the-cursor-for-physical-ai/
+      published_at: '2026-04-16'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 8
+    evidence: 'The Robot Report (Apr 16, 2026): eight staff, the five co-founders among them; the citybiz team photo caption
+      names the five founders and three others.'
+    confidence: reported
+    sources:
+    - url: https://www.therobotreport.com/antioch-raises-funding-to-bring-software-speed-to-robot-development/
+      published_at: '2026-04-16'
+    - url: https://www.citybiz.co/article/832931/antioch-raises-8-5m-to-expand-simulation-platform-for-autonomous-systems/
+      published_at: '2026-04-16'
+- step: 12
+  evaluation_month: 2026-05
+  factors: []
+- step: 13
+  evaluation_month: 2026-06
+  factors: []
+- step: 14
+  evaluation_month: 2026-07
+  factors: []
+- step: 15
+  evaluation_month: 2026-08
+  factors:
+  - metric: unscored
+    source_path: unmapped.form_d_series_a
+    relation: reported
+    value: 31400000
+    evidence: 'AlleyWatch (Aug 4, 2026): $31.4M raised of a $32M offering according to a recent SEC filing, eight investors;
+      total reported equity funding $44M. Evidence that the Series A closed by about the end of July 2026. Unscored (secondary
+      report of a filing; the announced round is scored in September).'
+    confidence: reported
+    sources:
+    - url: https://www.alleywatch.com/2026/08/the-alleywatch-startup-daily-funding-report-8-4-2026/
+      published_at: '2026-08-04'
+    unscored_reason: secondary report of an SEC filing; the announced round is scored at its announcement
+- step: 16
+  evaluation_month: 2026-09
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 32000000
+    evidence: $32M Series A led by Greylock with A*, Category Ventures, Box Group and Icehouse Ventures, announced Sep 8,
+      2026 (company blog and release). Valuation not disclosed, so no post-money checkpoint. An SEC filing reported Aug
+      4, 2026 gives $31.4M sold of $32M, so the round closed by about July.
+    confidence: company_reported
+    sources:
+    - url: https://antioch.com/blog/series-a
+      published_at: '2026-09-08'
+    - url: https://www.newswire.com/news/antioch-raises-32m-to-bring-software-speed-to-physical-ai-development
+      published_at: '2026-09-08'
+    - url: https://siliconangle.com/2026/09/08/antioch-raises-32m-to-move-robot-testing-into-simulation/
+      published_at: '2026-09-08'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 40500000
+    evidence: The company says the Series A brings total funding to $40.5M, including the $8.5M seed; the three announced
+      rounds sum to $44.75M (SiliconANGLE) and AlleyWatch gives $44M from SEC filings. Whether the pre-seed is inside the
+      seed figure is not stated, so only the company total is scored, as a lower bound.
+    confidence: company_reported
+    sources:
+    - url: https://antioch.com/blog/series-a
+      published_at: '2026-09-08'
+    - url: https://siliconangle.com/2026/09/08/antioch-raises-32m-to-move-robot-testing-into-simulation/
+      published_at: '2026-09-08'
+    - url: https://www.alleywatch.com/2026/08/the-alleywatch-startup-daily-funding-report-8-4-2026/
+      published_at: '2026-08-04'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 2
+    evidence: The Series A announcement names Amazon's Ring and Launchpad Build AI as customers using the platform (quotes
+      from Ring's chief product officer and Launchpad's CEO); earlier coverage describes unnamed Fortune 500 and FAANG engineering
+      teams. Scored as at least two paying customers.
+    confidence: company_reported
+    sources:
+    - url: https://antioch.com/blog/series-a
+      published_at: '2026-09-08'
+    - url: https://thenextweb.com/news/antioch-32m-series-a-greylock-physical-ai-simulation
+      published_at: '2026-09-10'
+    - url: https://greylock.com/blog/introducing-antioch-the-simulation-platform-for-physical-ai/
+      published_at: '2026-09-08'
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact
+    value: 5
+    evidence: 'Five co-founders: TechCrunch (Apr 2026) says one founder started the company with four co-founders; SiliconANGLE
+      (Sep 8, 2026) still describes the five at the Series A.'
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/04/16/this-simulation-startup-wants-to-be-the-cursor-for-physical-ai/
+      published_at: '2026-04-16'
+    - url: https://siliconangle.com/2026/09/08/antioch-raises-32m-to-move-robot-testing-into-simulation/
+      published_at: '2026-09-08'
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Operating and announcing a Series A in Sep 2026.
+    confidence: company_reported
+    sources:
+    - url: https://antioch.com/blog/series-a
+      published_at: '2026-09-08'
+  - metric: unscored
+    source_path: unmapped.aggregator_valuation
+    relation: reported
+    value: 126000000
+    evidence: Dealroom lists a $31M round in Aug 2026 at a $126M valuation (sourced to an AlleyWatch funding report) and
+      13 employees, both undated aggregator figures; unscored.
+    confidence: estimate
+    sources:
+    - url: https://dealroom.co/companies/antioch/
+    - url: https://simplify.jobs/c/Antioch
+    unscored_reason: aggregator figures (Dealroom, Simplify), undated; estimates are not scored

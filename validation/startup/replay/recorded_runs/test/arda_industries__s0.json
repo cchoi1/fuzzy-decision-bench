@@ -1,0 +1,4277 @@
+{
+ "company": "arda_industries",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "env": "startup_v11",
+ "opening": {
+  "clock": {
+   "company_age_months": 0
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "customer_deals": [],
+  "financial_history": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "engineering_and_product",
+    "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.3,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.9,
+     "research": 0.9,
+     "product_design": 0.8,
+     "sales": 0.5,
+     "marketing": 0.3,
+     "fundraising": 0.5,
+     "recruiting_leadership": 0.9,
+     "operations": 0.5
+    }
+   },
+   {
+    "person_id": "founder_cto",
+    "kind": "founder",
+    "role": "CTO",
+    "function": "engineering_and_product",
+    "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.3,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.3,
+     "product_design": 0.5,
+     "sales": 0.3,
+     "marketing": 0.1,
+     "fundraising": 0.25,
+     "recruiting_leadership": 0.7,
+     "operations": 0.3
+    }
+   },
+   {
+    "person_id": "founder_cofounder",
+    "kind": "founder",
+    "role": "Co-founder",
+    "function": "engineering_and_product",
+    "background": "Software engineer at the same data-analytics and defense software company.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.3,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.6,
+     "research": 0.25,
+     "product_design": 0.45,
+     "sales": 0.25,
+     "marketing": 0.1,
+     "fundraising": 0.2,
+     "recruiting_leadership": 0.3,
+     "operations": 0.25
+    }
+   }
+  ],
+  "strategy": {
+   "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "products": [],
+  "customer_groups": [],
+  "offers": [],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "average_salary": {
+    "engineering_and_product": 0.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "strength": {
+    "engineering_and_product": 0.9,
+    "go_to_market": 0.4,
+    "operations_and_admin": 0.3
+   },
+   "founder_reputation": 0.85,
+   "morale": 0.8,
+   "build_hours": 342.5,
+   "seller_ftes": 0.42
+  },
+  "plan": {
+   "build_focus": [],
+   "founder_focus": {
+    "build": 0.45,
+    "sell": 0.2,
+    "raise": 0.05,
+    "recruit": 0.2
+   },
+   "headcount_target": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "salary_offer": {
+    "engineering_and_product": 125000.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "marketing_spend": 5000.0,
+   "product_spend": 50000.0
+  },
+  "financials": {
+   "cash": 1000000.0,
+   "monthly_revenue": 0.0,
+   "arr": 0.0,
+   "monthly_net_burn": 92500.0,
+   "runway_months": 10.8,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "cap_table": {
+   "stage": "pre_seed",
+   "founders_fraction": 0.9,
+   "employees_fraction": 0.1,
+   "investors_fraction": -0.0,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 0.0,
+   "last_post_money": null,
+   "rounds": []
+  },
+  "market": {
+   "financing_climate": 0.65,
+   "sector_heat": 0.6,
+   "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+   "events": [
+    "A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed, and BLS and Census economic data releases were suspended.",
+    "On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no change."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 2,
+       "go_to_market": 0,
+       "operations_and_admin": 0
+      },
+      "salary_offer": {
+       "engineering_and_product": 225000.0
+      },
+      "marketing_spend": 5000.0,
+      "product_spend": 50000.0
+     }
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+       "customer": "US defense and aerospace hardware manufacturers scaling new products into production",
+       "customer_unit": "company",
+       "price": 50000.0,
+       "price_basis": "recurring",
+       "pricing_structure": "usage",
+       "motion": "sold"
+      }
+     },
+     {
+      "name": "pursue_customer",
+      "args": {
+       "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+       "ask": "partnership",
+       "partnership_kind": "co_development",
+       "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the founders began building the initial product and stood up the basic commercial framing (customer group and offer) while starting to recruit their first engineers. With no live customers yet, product work is inherently pre-blocker and somewhat exploratory, but it is still well aligned with the stated vision and backed by an exceptional technical team and ample product spend. Recruiting for engineering is attractive (high salaries, strong founder reputation) and with focused founder time it is reasonable to land the first non-founder engineer in the first month. Overall team strength and morale remain high, with no strategic changes yet and a long but clear build path for a complex AI manufacturing product.\ncommercial: The company is at month one with a concept-stage product, no customers, and one prospective co-development design partner, led by a highly reputable technical founder team. I sized the initial defense/aerospace manufacturing group as a focused but solid enterprise market, and set conservative commercial rates reflecting an unproven product, founder-led selling, and complex enterprise integrations. The co-development partnership has a moderate win probability given founder reputation and relevance but no cash value. Offer 2\u2019s rates assume low early lead volume, modest win rate, enterprise-like churn, and meaningful but not extreme future expansion potential once the product matures.\ncapital: There is no active fundraising or sale process this month, and no investor or buyer outreach is recorded, so there are no diligence updates to report. Despite the founders\u2019 very strong reputations and a credible deep-tech thesis, the product is extremely early and there is not yet visible traction to trigger unsolicited term sheets. Given the relatively short runway for a frontier-style build, the company is likely to need to initiate a raise soon, but no offers or negotiations emerged in this first month.",
+   "one_time": 33750.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 1
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 308.2,
+      "readiness": 0.0128,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 3,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 1,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 342.5,
+     "seller_ftes": 0.42
+    },
+    "plan": {
+     "build_focus": [],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 50000.0
+    },
+    "financials": {
+     "cash": 849750.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 150250.0,
+     "runway_months": 5.7,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.6,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS and Census releases began to resume.",
+      "Robotics foundation-model startup Physical Intelligence raised $600M at a $5.6B valuation (including the new money), led by CapitalG with Lux, Thrive, Jeff Bezos, Index and T. Rowe Price."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "hire_key_person",
+      "args": {
+       "role": "Chief AI Officer",
+       "function": "engineering_and_product",
+       "salary": 125000.0,
+       "equity": 0.1,
+       "cofounder": true
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team focused all build time on making the core CAD-to-assembly workflow run on a real product with a design partner, which is tightly aligned with the main technical risk and supported by strong founders and adequate compute, yielding high build efficiency. The Chief AI Officer co-founder search closed successfully, strengthening the engineering and research bench without creating morale or reputation shocks. Product 1 remains very early in readiness with no paying customers yet, so its difficulty estimate is unchanged and quality is still undefined. Morale and reputation stay high, with a modest uplift in engineering strength from the new hire but no external proof points yet to move quality or reputation.\ncommercial: Commercially, very little has changed: the team added a Chief AI Officer and is focusing build time on the core CAD-to-assembly workflow with a single design partner, but there are still no paying customers and the product remains very early and unproven in production. With no new go-to-market hires, unchanged marketing spend, and only 3 accounts reached so far, lead generation and win dynamics are effectively the same as last month. The co-development work will help product readiness and references over time but does not yet justify shifts in win rate, churn, or expansion. Competitive conditions have not changed in a way that would alter deal outcomes this month.\ncapital: No formal fundraising or sale process is open this month, so there are no process updates. However, the team now includes a former CRO of a leading frontier AI lab and a senior industrial-automation researcher, and they have already landed a serious co-development partner in defense manufacturing, making the company highly visible and credible to investors even without an active raise. That combination is strong enough to attract a pre-emptive SAFE term sheet from a top-tier seed fund in the current selective-but-active financing climate and favorable AI/industrial automation sentiment. The offered amount and cap are sized as a substantial but not extreme seed-style round for an exceptional, pre-revenue applied-AI team at this very early stage.",
+   "one_time": 33750.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 2
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "offer_6",
+       "kind": "safe",
+       "counterparty": "TopTier Seed Fund A",
+       "amount": 3000000.0,
+       "valuation": 20000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 4,
+       "status": "live"
+      }
+     ]
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 1092.9,
+      "readiness": 0.0455,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 5,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 653.9,
+     "seller_ftes": 0.42
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 50000.0
+    },
+    "financials": {
+     "cash": 663000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 186750.0,
+     "runway_months": 3.6,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.91,
+     "employees_fraction": 0.09,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.6,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Robotics foundation-model startup Physical Intelligence raised $600M at a $5.6B valuation (including the new money), led by CapitalG with Lux, Thrive, Jeff Bezos, Index and T. Rowe Price.",
+      "On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would begin reserve-management purchases of shorter-term Treasuries."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus all build time on making the system work end-to-end on a real manufacturing line, which directly targets the main reliability and integration blockers for early defense manufacturing customers. With an exceptionally strong AI and manufacturing software team, good compute budget, and a live co-development partner, build efficiency is high on this tightly scoped, high-value target. No hiring or departures occurred, and with strong founder reputation and a promising seed offer in play, morale and function strengths remain stable despite a short runway. Product difficulty and quality remain unchanged at this very early prototype stage with no paying customers yet.\ncommercial: The company remains pre-revenue with one design partner and no new GTM actions or visible product step-change this month, so commercial performance for the existing offer is essentially unchanged. Founders continue to generate a small but steady flow of qualified enterprise leads, and the long defense manufacturing sales cycle means no quick movement in win rate or churn. Build work is focused on reliability and integrations but has not yet resolved the main blockers, so core risks around production readiness, integrations, and security approvals remain. With no open deals or new segments, there are no changes to group sizing, named deals, or the competitive picture this month.\ncapital: There is no active fundraising or sale process open this month, only an existing SAFE offer from a top-tier seed fund that remains live and unacted on. Management did not run a broader process or change strategy, and nothing materially negative occurred that would cause the existing investor to pull their term sheet early. Given the lack of a structured raise and only modest founder time on fundraising, no additional inbound term sheets or acquisition offers are likely to materialize this month. The capital situation is unchanged aside from one month of further runway usage already reflected in the financials.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 3
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "offer_6",
+       "kind": "safe",
+       "counterparty": "TopTier Seed Fund A",
+       "amount": 3000000.0,
+       "valuation": 20000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 4,
+       "status": "live"
+      }
+     ]
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 2436.1,
+      "readiness": 0.1015,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 7,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 1119.3,
+     "seller_ftes": 0.5
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 50000.0
+    },
+    "financials": {
+     "cash": 510000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 153000.0,
+     "runway_months": 3.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.91,
+     "employees_fraction": 0.09,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Robotics foundation-model startup Physical Intelligence raised $600M at a $5.6B valuation (including the new money), led by CapitalG with Lux, Thrive, Jeff Bezos, Index and T. Rowe Price.",
+      "Skild AI raised $1.4B led by SoftBank, with Nvidia's NVentures participating, at a valuation above $14B. That is roughly triple the $4.5B of its $135M Series B about seven months earlier."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "plan": {
+     "founder_focus": {
+      "build": 0.2869,
+      "sell": 0.1275,
+      "recruit": 0.0956,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 70000000.0,
+       "accept_at": 0.0,
+       "investment_case": "Grow the engineering and research team and deploy the manufacturing-engineering agent with defense manufacturers, then build models that train factory robots."
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "budget step-up held until tape raise 1 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team spent this month deepening the first end-to-end deployment on a real defense-manufacturing product, so most build work went toward making the agent usable on an actual line and handling design changes. With a strong technical founding team, a live co-development partner, and adequate product spend, those hours convert efficiently into durable product progress. There was no hiring or attrition, and no discrete research result or strategy change. Morale is slightly pressured by short runway and heavy fundraising focus, but remains generally high given the ambitious raise and credible founders.\ncommercial: Founders shifted substantial time into raising a large priced round, reducing effective seller capacity and likely outbound intensity, so I lowered the sales-led lead inflow for the defense-manufacturing offer. The core product is still an early co-developed system not yet proven on live production lines, with the same major enterprise blockers, so win rate, churn expectations, and expansion potential remain essentially unchanged. No new customer groups, named deals, or competitive moves emerged this month that would justify additional adjustments.\ncapital: Investors see a world-class frontier-AI and defense-manufacturing founding team in a frenzy sector, with an active co-development partnership but a very early, pre-revenue product and only a couple months of runway. That profile easily supports a large first priced round, though many funds will want some product de-risking and tighter round size than the $70M ask. In the first month of active fundraising with 40% founder time on the raise, several top-tier funds move into diligence and at least one moves quickly to pre-empt with a substantial Series A-style term sheet. The earlier $3M SAFE at a $20M cap is now far below where serious leads are underwriting the company, so it sees no immediate follow-on interest and is likely allowed to lapse if not explicitly accepted later.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 4
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 3474.9,
+      "readiness": 0.1448,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 2.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 8,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.75,
+     "build_hours": 944.4,
+     "seller_ftes": 0.32
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.2869,
+      "sell": 0.1275,
+      "raise": 0.4,
+      "recruit": 0.0956
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 50000.0
+    },
+    "financials": {
+     "cash": 60357000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 153000.0,
+     "runway_months": 394.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.71267368,
+     "employees_fraction": 0.12943158,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 60000000.0,
+     "last_post_money": 380000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Skild AI raised $1.4B led by SoftBank, with Nvidia's NVentures participating, at a valuation above $14B. That is roughly triple the $4.5B of its $135M Series B about seven months earlier.",
+      "On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting a war between the US and Israel and Iran.",
+      "Apptronik raised a $520M Series A extension at a 3x multiple of its Series A valuation, bringing the round to more than $935M. New investors were AT&T Ventures and John Deere, with B Capital, Google, Mercedes-Benz and Peak6 returning.",
+      "On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect on February 24."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "decisions": [
+     {
+      "name": "set_strategy",
+      "args": {
+       "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained."
+      }
+     }
+    ],
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 10,
+       "go_to_market": 0,
+       "operations_and_admin": 1
+      },
+      "salary_offer": {
+       "engineering_and_product": 225000.0,
+       "operations_and_admin": 150000.0
+      },
+      "marketing_spend": 20000.0,
+      "product_spend": 500000.0
+     },
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.15
+     }
+    }
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 1 closed a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The founders focused their time on building the core manufacturing-engineering agent and began scaling hiring after closing a large seed round, while the product remains an early prototype with no paying customers yet. Build work is tightly aligned to the main technical goal and well supported by ample compute and a strong co-development partner, so engineering efficiency is high. Hiring ramps but does not yet hit the full planned pace, and there are no material changes yet to product readiness or market perception. Morale and reputation stay strong with ample runway and clear ambition.\ncommercial: Marketing spend and founder time on selling both increased this month, but there is still no dedicated go-to-market hire and only 0.5 seller FTE working a narrow, hard-to-reach enterprise segment, so lead inflow should rise modestly, not dramatically. The core product remains an early prototype without live production references, so win rate, churn assumptions, expansion potential, and blockers remain effectively unchanged. With no open named deals and no new customer groups, there are no deal or sizing updates to make.\ncapital: There is no active fundraising or sale process this month, and the company just closed a very large seed round at a high valuation with over six years of runway, so management is not seeking additional capital. Given the extremely strong team and hot sector, investors are likely paying attention, but without new traction, there is little incentive to preemptively offer another round immediately after a $60M seed. The business is still pre-revenue with an early prototype and one design partnership, so strategic acquirers have no reason to bid at a price that could clear the recent $60M preference stack. As a result, no new offers emerge and no capital-related negotiations occur this month.",
+   "one_time": 67500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 5
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 4930.0,
+      "readiness": 0.2054,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 10,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 4,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.78,
+     "build_hours": 1119.3,
+     "seller_ftes": 0.5
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 20000.0,
+     "product_spend": 500000.0
+    },
+    "financials": {
+     "cash": 59623500.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 733500.0,
+     "runway_months": 81.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.71267368,
+     "employees_fraction": 0.12943158,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 60000000.0,
+     "last_post_money": 380000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Apptronik raised a $520M Series A extension at a 3x multiple of its Series A valuation, bringing the round to more than $935M. New investors were AT&T Ventures and John Deere, with B Capital, Google, Mercedes-Benz and Peak6 returning.",
+      "In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it."
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focusing all build capacity on making the core CAD-to-assembly workflow run on a real product, which directly targets the main reliability blocker and benefits from an exceptional engineering team, ample compute, and an engaged design partner. No strategy changes or visible research milestones occurred, and the product remains in early prototype status with no paying customers yet, so perceived quality is still untested. With strong morale, reputation, and significant open headcount plus some recruiting focus, it is reasonable that they added a couple of engineers this month while other searches continue. Overall team condition remains strong on engineering, thin on GTM and ops, and culturally healthy.\ncommercial: Nothing material changed in go-to-market, pricing, or product readiness this month: the team continued focused co-development with the design partner, but the core reliability and integration blockers for live production use remain. With no paying customers yet and stable outbound volume per founder-seller, the commercial performance parameters for the existing enterprise offer are best kept at last month\u2019s levels. No new customer segments were targeted and there are no open named deals to update, and the competitive landscape did not shift in a way that would alter win or churn rates. The main effect of this month\u2019s work is to keep building toward resolving the top product blocker rather than changing commercial outcomes yet.\ncapital: There is no active fundraising or sale process, and management did not initiate any new capital-raising activity this month. The company is only two months past a very large seed round with over six years of runway and no revenue yet, so investors have little reason to push a preemptive round immediately. While the team and sector are very strong, typical investors will wait for product validation and early revenue before proposing additional capital. As a result, there are no new offers, updates, or negotiations this month.",
+   "one_time": 67500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 6
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 781500.0,
+      "cash": 58842000.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 7212.8,
+      "readiness": 0.3005,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 12,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.79,
+     "build_hours": 1756.0,
+     "seller_ftes": 0.5
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 20000.0,
+     "product_spend": 500000.0
+    },
+    "financials": {
+     "cash": 58842000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 781500.0,
+     "runway_months": 75.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.71267368,
+     "employees_fraction": 0.12943158,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 60000000.0,
+     "last_post_money": 380000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.",
+      "Physical Intelligence published research on its pi0.7 robot foundation model. It reported compositional generalization to tasks absent from training and parity with its own specialist models on coffee-making, laundry folding and box assembly, but not yet multi-step tasks from a single high-level command."
+     ]
+    }
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focused work on turning real CAD and design data into usable assembly plans and instructions, leveraging their strong AI/manufacturing experience and a design partner, so build efficiency remains high. The product is still in design-partner-style use and not yet reliable enough for live production or paying deployments, so readiness improved but remains below 0.5 and quality is still unset. Hiring stayed selective but effective, adding a couple of engineers while operations coverage remains thin but manageable, keeping morale and founder reputation strong and stable.\ncommercial: The company made no go-to-market, pricing, or motion changes this month, and the product is still not proven on live production lines for paying customers, so commercial performance remains driven by the same early-stage outbound motion and design-partner progress. Outbound productivity for offer_2 has been stable at about 6 qualified leads per seller FTE-month with 0.5 founder-seller FTEs, and penetration of the target defense-manufacturing segment is still low at 6% of buyer accounts, so lead_rate is held constant. The core blockers around production reliability, integrations, and enterprise approvals remain unresolved, so win_rate, churn_rate, and top_blockers are unchanged. With no paying customers yet and no usage evidence, referral and expansion behavior are kept at conservative, early-enterprise levels.\n\ncapital: There is no active fundraising or sale process this month, and management did nothing new on capital-related work. After closing a very large seed round three months ago and with over 70 months of runway, the company is under no pressure to raise, and investors are unlikely to push a new round this early. While the team and sector are extremely strong, the product and commercial traction are still early, making preemptive term sheets or acquisition bids unlikely at this point. As a result, there are no new offers, no negotiations, and no process updates this month.",
+   "one_time": 67500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 7
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 781500.0,
+      "cash": 58842000.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 50000.0,
+      "arr": 600000.0,
+      "monthly_net_burn": 804500.0,
+      "cash": 58037500.0,
+      "total_headcount": 12,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 10083.9,
+      "readiness": 0.4202,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 13,
+      "paying_customers": 1,
+      "new_customers": 1,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 50000.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 8,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.29
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 2392.6,
+     "seller_ftes": 0.5
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 20000.0,
+     "product_spend": 500000.0
+    },
+    "financials": {
+     "cash": 58037500.0,
+     "monthly_revenue": 50000.0,
+     "arr": 600000.0,
+     "monthly_net_burn": 804500.0,
+     "runway_months": 72.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.71267368,
+     "employees_fraction": 0.12943158,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 60000000.0,
+     "last_post_money": 380000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Physical Intelligence published research on its pi0.7 robot foundation model. It reported compositional generalization to tasks absent from training and parity with its own specialist models on coffee-making, laundry folding and box assembly, but not yet multi-step tasks from a single high-level command.",
+      "Meta acquired Assured Robot Intelligence (ARI), a seed-stage startup building foundation models for humanoid robots doing household labor, for an undisclosed price. Its team joined Meta Superintelligence Labs. Amazon had acquired co-founder Lerrel Pinto's earlier company Fauna Robotics the previous month.",
+      "Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell."
+     ]
+    }
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 18,
+       "go_to_market": 1,
+       "operations_and_admin": 2
+      },
+      "salary_offer": {
+       "engineering_and_product": 225000.0,
+       "go_to_market": 180000.0,
+       "operations_and_admin": 150000.0
+      }
+     },
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.15
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focusing all build capacity on making the core agent work end-to-end on a real assembly line, directly addressing the main reliability blocker for early buyers. With a very strong engineering team, ample compute budget, and an active design partner, this work converts to progress efficiently. Hiring accelerates modestly toward the larger headcount plan, mainly adding engineers and the first ops support, while go-to-market remains founder-led. Morale and founder reputation stay high, and operations capability ticks up slightly as the team grows.\ncommercial: The company remains in very early commercial motion with one paying defense manufacturing customer and a strong design partner, but the core product is still not proven reliable on live production lines and integrations and approvals remain major blockers. No material go-to-market or pricing changes occurred this month, and product progress has not yet removed any key blockers, so commercial rates mostly stay at prior levels. Lead generation per seller and group penetration are consistent with a modest founder-led enterprise sales effort, and word of mouth is still limited at this stage. Expansion potential and gross margin remain constrained by heavy hands-on delivery and early-stage usage, but are appropriate for a usage-based enterprise AI product still being hardened.\ncapital: No fundraising or sale process is open this month, and there are no prior offers under negotiation, so there is no structured investor or buyer activity to update. Despite a hot sector and very strong founders, the company recently raised a large round, has over $57M in cash and more than five years of runway, so investors are more likely to be having informal conversations than putting forward concrete term sheets. With early but still modest revenue traction and no explicit process underway, no new offers are judged to have materialized this month.",
+   "one_time": 90000.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 8
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 781500.0,
+      "cash": 58842000.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 50000.0,
+      "arr": 600000.0,
+      "monthly_net_burn": 804500.0,
+      "cash": 58037500.0,
+      "total_headcount": 12,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 51000.0,
+      "arr": 612000.0,
+      "monthly_net_burn": 891000.0,
+      "cash": 57146500.0,
+      "total_headcount": 15,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 13654.6,
+      "readiness": 0.5689,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.02,
+      "pipeline": 14,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 51000.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Product not yet proven reliable on live production lines.",
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 150000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.35
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 2975.6,
+     "seller_ftes": 0.5
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 180000.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 20000.0,
+     "product_spend": 500000.0
+    },
+    "financials": {
+     "cash": 57146500.0,
+     "monthly_revenue": 51000.0,
+     "arr": 612000.0,
+     "monthly_net_burn": 891000.0,
+     "runway_months": 64.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.71267368,
+     "employees_fraction": 0.12943158,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 60000000.0,
+     "last_post_money": 380000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Physical Intelligence published research on its pi0.7 robot foundation model. It reported compositional generalization to tasks absent from training and parity with its own specialist models on coffee-making, laundry folding and box assembly, but not yet multi-step tasks from a single high-level command.",
+      "Meta acquired Assured Robot Intelligence (ARI), a seed-stage startup building foundation models for humanoid robots doing household labor, for an undisclosed price. Its team joined Meta Superintelligence Labs. Amazon had acquired co-founder Lerrel Pinto's earlier company Fauna Robotics the previous month.",
+      "On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1 2026 report).",
+      "SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It closed its first day at $161.11, a market cap of $2.1T.",
+      "The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting the dual blockade of the Strait of Hormuz."
+     ]
+    }
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 160000000.0,
+       "accept_at": 0.0,
+       "investment_case": "Expand engineering and research, deploy the agent with more manufacturers across defense, electronics and the data-center supply chain, and develop robotics models for automated assembly."
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.256,
+      "sell": 0.128,
+      "recruit": 0.096,
+      "raise": 0.4
+     }
+    }
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The engineering team stayed focused on getting the agent to produce usable outputs for a real product and line, which directly attacks the core reliability blocker, so build efficiency is slightly above normal. Product quality is now judged at 1.3: clearly useful to early adopters with one paying customer and some expansion, but still held back by reliability, integration, and security blockers that continue to be reported. Fundraising activity absorbs significant founder time, so hiring continues but at a moderate pace with a couple of engineering hires and no departures. Morale and function strengths remain high given ample runway and momentum, with no strategic change or visible research milestones this month.\ncommercial: Reliability on live production lines was explicitly addressed this month through focused build work, and the associated blocker was marked fixed, which should modestly improve win rate and slightly reduce churn as early adopters gain confidence. Integrations with existing PLM/MES stacks and enterprise security/export approvals remain major friction points for large defense manufacturers. Founder time has shifted heavily toward fundraising, reducing effective seller capacity and therefore lowering the sustainable outbound-driven lead rate despite growing references from the first paying customer and design partner. Overall, the offer remains early but is becoming more credible for this niche, with gradual commercial improvement constrained by limited go-to-market capacity and ongoing enterprise integration/security hurdles.\ncapital: The company is a very strong, frontier-AI-caliber team with early but credible traction in a hot AI + defense/manufacturing segment, ample cash, and a clear, capital-intensive roadmap, so large growth-oriented funds are interested. However, this is a very large round on top of an already high last valuation, so most serious investors will run at least several weeks of diligence before issuing term sheets. With founders dedicating substantial time to fundraising and strong existing reputation, a solid group of investors moves into active diligence in this first month, but no offers are likely yet. The raise process therefore continues with healthy but not yet competitive investor engagement.",
+   "one_time": 67500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 9
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 781500.0,
+      "cash": 58842000.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 50000.0,
+      "arr": 600000.0,
+      "monthly_net_burn": 804500.0,
+      "cash": 58037500.0,
+      "total_headcount": 12,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 51000.0,
+      "arr": 612000.0,
+      "monthly_net_burn": 891000.0,
+      "cash": 57146500.0,
+      "total_headcount": 15,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 52020.0,
+      "arr": 624240.0,
+      "monthly_net_burn": 915990.0,
+      "cash": 56230510.0,
+      "total_headcount": 17,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 160000000.0,
+      "ask_valuation": null,
+      "deadline_month": 11,
+      "investors_engaged": 7,
+      "investment_case": "Expand engineering and research, deploy the agent with more manufacturers across defense, electronics and the data-center supply chain, and develop robotics models for automated assembly."
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 17458.2,
+      "readiness": 0.7274,
+      "quality": 1.3
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 2.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.22,
+      "churn_rate": 0.015,
+      "pipeline": 15,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 52020.0,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": -0.4
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 12,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 150000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.35
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 3457.8,
+     "seller_ftes": 0.32
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.256,
+      "sell": 0.128,
+      "raise": 0.4,
+      "recruit": 0.096
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 180000.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 20000.0,
+     "product_spend": 500000.0
+    },
+    "financials": {
+     "cash": 56230510.0,
+     "monthly_revenue": 52020.0,
+     "arr": 624240.0,
+     "monthly_net_burn": 915990.0,
+     "runway_months": 61.4,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.71267368,
+     "employees_fraction": 0.12943158,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 60000000.0,
+     "last_post_money": 380000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the Strait of Hormuz."
+     ]
+    }
+   }
+  },
+  {
+   "month": 10,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Engineering focused entirely on deepening the core manufacturing-engineering agent rather than the current main sales blockers (integrations and security/IT approvals), so build efficiency is good but not maximal. No new customer blockers were resolved or new product evidence appeared, so product difficulty and quality are unchanged. Recruiting continued at a moderate pace with a couple of engineering hires and no departures, and overall morale and founder reputation remain high with only mild strain from limited founder management time during fundraising.\ncommercial: Management made no new product, pricing, or GTM changes this month, and the agent continues to support one defense-manufacturing customer with smooth usage and steady 2% monthly expansion. Outbound productivity (~6 leads per seller FTE) and modest segment penetration (~8% of target accounts reached) support keeping the current lead rate. With no new resolved blockers, churn events, or competitive shifts, win, churn, and expansion rates remain where prior product and customer evidence set them, and integrations plus security/IT approvals continue as the primary blockers to broader adoption.\ncapital: Given the founders\u2019 exceptional frontier-AI pedigree, a large recent seed round at $380M post, and visible though early product traction, several of the seven engaged investors stay in the process and two move to term sheets even before the official deadline. Investors price this as a frontier-AI/manufacturing platform with substantial capital needs but still early commercial proof, leading to a ~2x step-up from the last round and some pressure to keep the round size or valuation below the most aggressive expectations. The company has ample runway, so it can negotiate on terms, but the sheer size of the ask pushes one bidder to a smaller check while another is willing to meet the full $160M. The process remains active with multiple investors still in diligence.",
+   "one_time": 67500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 10
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 781500.0,
+      "cash": 58842000.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 50000.0,
+      "arr": 600000.0,
+      "monthly_net_burn": 804500.0,
+      "cash": 58037500.0,
+      "total_headcount": 12,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 51000.0,
+      "arr": 612000.0,
+      "monthly_net_burn": 891000.0,
+      "cash": 57146500.0,
+      "total_headcount": 15,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 52020.0,
+      "arr": 624240.0,
+      "monthly_net_burn": 915990.0,
+      "cash": 56230510.0,
+      "total_headcount": 17,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 53060.4,
+      "arr": 636724.8,
+      "monthly_net_burn": 963469.8,
+      "cash": 215267040.2,
+      "total_headcount": 19,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 20938.4,
+      "readiness": 0.8724,
+      "quality": 1.3
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 2.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.22,
+      "churn_rate": 0.015,
+      "pipeline": 16,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 53060.4,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": -0.4
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 14,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 150000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.4,
+      "operations_and_admin": 0.34
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 4094.4,
+     "seller_ftes": 0.32
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.256,
+      "sell": 0.128,
+      "raise": 0.4,
+      "recruit": 0.096
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 180000.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 20000.0,
+     "product_spend": 500000.0
+    },
+    "financials": {
+     "cash": 215267040.2,
+     "monthly_revenue": 53060.4,
+     "arr": 636724.8,
+     "monthly_net_burn": 963469.8,
+     "runway_months": 223.4,
+     "revenue_growth_3m": 0.02,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.53593061,
+     "employees_fraction": 0.14533255,
+     "investors_fraction": 0.31873684210526315,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 220000000.0,
+     "last_post_money": 800000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 10,
+       "amount": 160000000.0,
+       "valuation": 640000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Hangzhou humanoid robot maker Unitree Robotics listed on the Shanghai Stock Exchange, raising $905M at a valuation of about $9B. Its shares rose 460% on the first trading day."
+     ]
+    }
+   }
+  },
+  {
+   "month": 11,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 26,
+       "go_to_market": 2,
+       "operations_and_admin": 3
+      },
+      "salary_offer": {
+       "engineering_and_product": 225000.0,
+       "go_to_market": 180000.0,
+       "operations_and_admin": 150000.0
+      },
+      "marketing_spend": 50000.0,
+      "product_spend": 2000000.0
+     },
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.1
+     }
+    },
+    "decisions": [
+     {
+      "name": "pursue_customer",
+      "args": {
+       "offer_id": "offer_2",
+       "customer": "a US maker of transformers and electrical equipment for data centers",
+       "ask": "contract",
+       "terms": "Deployment of the agent on the customer's assembly lines, billed per completed engineering task, about $50,000 a month."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team focused all build capacity on maturing the core manufacturing-engineering agent on real customer CAD and design data, which is important but does not directly attack the current top blockers of integrations and security approvals, so build efficiency is high but not maximal. Hiring accelerates modestly after the large Series A, adding several engineers and the first dedicated go-to-market hire, with morale and functional strengths edging up slightly and no major strategic changes or research results this month. Product quality for the main offering remains unchanged, with stable customer metrics and no newly resolved blockers.\ncommercial: Offer 2\u2019s commercial performance is still constrained mainly by integration and security approvals, so win, churn, and expansion dynamics stay roughly flat, while increased founder selling time, a first GTM hire, and higher marketing spend plausibly nudge lead inflow up a bit. The named mid-market transformer manufacturer is a good fit for the product\u2019s current capabilities but still faces integration/security friction, so it\u2019s modeled as a 3\u2011month paid pilot at the standard $50k/month with a moderate chance of closing and a slight slip in decision timing. No new customer groups or competitive shifts are evident this month, so group sizing and competition stay unchanged.\ncapital: There is no active fundraising or sale process this month: the company just closed a very large Seed and Series A, has over $212M in cash and more than six years of runway, and founders have shifted focus away from raising toward building, selling, and hiring. In the current merely active (not exuberant) financing climate, investors are unlikely to preempt another round immediately after a $160M Series A at an $800M post-money without significantly more commercial traction. The business is visibly working but still early in revenue, so strategic acquirers would not rationally bid above the recent valuation plus substantial cash, and management has no reason to pursue a sale. As a result, no new financing or acquisition offers are judged to arise this month, and there are no process updates or counter-negotiations.",
+   "one_time": 128250.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 11
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     },
+     {
+      "deal_id": "deal_10",
+      "offer_id": "offer_2",
+      "customer": "a US maker of transformers and electrical equipment for data centers",
+      "ask": "contract",
+      "terms": "Deployment of the agent on the customer's assembly lines, billed per completed engineering task, about $50,000 a month.",
+      "status": "open",
+      "decision_month": 12,
+      "monthly_value": 50000.0,
+      "learning": "This buyer is a good functional fit for the assembly-engineering agent and is comfortable with a usage-based structure around $50k/month, but integration with its existing manufacturing systems and security review are pushing the decision about a production-scope deployment back roughly a month. Both sides are converging on a 3\u2011month paid pilot on a subset of lines at the full monthly rate, with a moderate (around one\u2011third) chance of signing given the early-stage product, limited references, and unresolved integration/security friction.",
+      "expands": false
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 781500.0,
+      "cash": 58842000.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 50000.0,
+      "arr": 600000.0,
+      "monthly_net_burn": 804500.0,
+      "cash": 58037500.0,
+      "total_headcount": 12,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 51000.0,
+      "arr": 612000.0,
+      "monthly_net_burn": 891000.0,
+      "cash": 57146500.0,
+      "total_headcount": 15,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 52020.0,
+      "arr": 624240.0,
+      "monthly_net_burn": 915990.0,
+      "cash": 56230510.0,
+      "total_headcount": 17,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 53060.4,
+      "arr": 636724.8,
+      "monthly_net_burn": 963469.8,
+      "cash": 215267040.2,
+      "total_headcount": 19,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 104121.61,
+      "arr": 1249459.32,
+      "monthly_net_burn": 2620189.19,
+      "cash": 212646851.01,
+      "total_headcount": 23,
+      "paying_customers": 2
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 25335.4,
+      "readiness": 1.0,
+      "quality": 1.3
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 2.5,
+      "referral_rate": 0.01,
+      "win_rate": 0.22,
+      "churn_rate": 0.015,
+      "pipeline": 18,
+      "paying_customers": 2,
+      "new_customers": 1,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 104121.61,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": -0.4
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 17,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 180000.0,
+      "operations_and_admin": 150000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.93,
+      "go_to_market": 0.45,
+      "operations_and_admin": 0.35
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.82,
+     "build_hours": 4885.5,
+     "seller_ftes": 0.5
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.1
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 2,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 180000.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 2000000.0
+    },
+    "financials": {
+     "cash": 212646851.01,
+     "monthly_revenue": 104121.61,
+     "arr": 1249459.32,
+     "monthly_net_burn": 2620189.19,
+     "runway_months": 81.2,
+     "revenue_growth_3m": 0.2686,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.53593061,
+     "employees_fraction": 0.14533255,
+     "investors_fraction": 0.31873684210526315,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 220000000.0,
+     "last_post_money": 800000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 10,
+       "amount": 160000000.0,
+       "valuation": 640000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": [
+      "Hangzhou humanoid robot maker Unitree Robotics listed on the Shanghai Stock Exchange, raising $905M at a valuation of about $9B. Its shares rose 460% on the first trading day.",
+      "On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%, its first change since December 2025, saying inflation \"remains elevated.\""
+     ]
+    }
+   }
+  },
+  {
+   "month": 12,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month\u2019s build work stayed focused on core CAD-to-assembly capabilities that customers are already using, rather than on the main reported blockers around integrations and security approvals, so it produced incremental but not transformative product progress and did not change product quality. Hiring remained strong for a Series A company with ample cash and high founder reputation, adding several people across engineering, go-to-market, and operations, while attrition stayed near zero given high morale. However, founders are leaving only about one FTE worth of time to run a nearly 25-person team with no executives, so coordination load is starting to slightly strain engineering effectiveness and morale even as operational support improves. Overall team strengths remain high in engineering, modest but improving in go-to-market and operations, and founder reputation is unchanged.\ncommercial: The commercial situation is largely unchanged this month: no product, pricing, or motion changes, and the main blockers (integrations and security approvals) remain unresolved. Outbound performance and penetration in the defense-manufacturing niche stay consistent with prior months, so offer_2\u2019s core rates mostly hold steady. The new go-to-market hire is still ramping and the group is only 10% penetrated, so lead generation remains constrained more by motion and niche size than by raw headcount. The main named opportunity, a $50k/month pilot, retains roughly one\u2011third win probability with scope and timing unchanged.\ncapital: There is no active fundraising or sale process this month, and management did not start one, so investors are not in diligence and no term sheets or acquisition offers arrive. The company recently closed a very large Series A, has over $200M in cash and more than six years of runway, so there is no financing pressure driving an inbound or pre-emptive round. With modest but early traction and no explicit M&A process or strategic trigger, potential acquirers are not yet circling. As a result, there are no capital-structure changes this month.",
+   "one_time": 150750.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 12
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "a fast-growing US defense hardware manufacturer scaling several new production lines, as the first design partner",
+      "ask": "partnership",
+      "terms": "Design partnership with no fee: the founders and engineers build the agent inside the customer's own manufacturing software on its assembly work, and the customer gives engineering time, design data and feedback.",
+      "status": "won",
+      "decision_month": 1,
+      "monthly_value": 0.0,
+      "learning": "A co-development design partnership with no fee is well aligned with the founders\u2019 reputations in AI and defense manufacturing and the buyer\u2019s need to scale new production lines, but it still requires the buyer to commit engineering time, data access, and security review, so the chance of agreement this month is moderate rather than certain.",
+      "expands": false,
+      "partnership_kind": "co_development",
+      "ends_month": null
+     },
+     {
+      "deal_id": "deal_10",
+      "offer_id": "offer_2",
+      "customer": "a US maker of transformers and electrical equipment for data centers",
+      "ask": "contract",
+      "terms": "Deployment of the agent on the customer's assembly lines, billed per completed engineering task, about $50,000 a month.",
+      "status": "lost",
+      "decision_month": 12,
+      "monthly_value": 50000.0,
+      "learning": "Scope and commercial terms have stabilized around a 3\u2011month, $50k/month paid pilot on selected assembly lines, but integration with existing systems and security reviews are still the primary friction, leaving the likelihood of signing roughly one\u2011third and the decision timing effectively unchanged at this month.",
+      "expands": false
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 150250.0,
+      "cash": 849750.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 186750.0,
+      "cash": 663000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 510000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 153000.0,
+      "cash": 60357000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 733500.0,
+      "cash": 59623500.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 781500.0,
+      "cash": 58842000.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 50000.0,
+      "arr": 600000.0,
+      "monthly_net_burn": 804500.0,
+      "cash": 58037500.0,
+      "total_headcount": 12,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 51000.0,
+      "arr": 612000.0,
+      "monthly_net_burn": 891000.0,
+      "cash": 57146500.0,
+      "total_headcount": 15,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 52020.0,
+      "arr": 624240.0,
+      "monthly_net_burn": 915990.0,
+      "cash": 56230510.0,
+      "total_headcount": 17,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 53060.4,
+      "arr": 636724.8,
+      "monthly_net_burn": 963469.8,
+      "cash": 215267040.2,
+      "total_headcount": 19,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 104121.61,
+      "arr": 1249459.32,
+      "monthly_net_burn": 2620189.19,
+      "cash": 212646851.01,
+      "total_headcount": 23,
+      "paying_customers": 2
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 106204.04,
+      "arr": 1274448.48,
+      "monthly_net_burn": 2749647.98,
+      "cash": 209897203.03,
+      "total_headcount": 28,
+      "paying_customers": 2
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Chief research officer of a leading frontier AI lab until September 2024, where he led the research team from 2018; earlier the second engineer at a large data-analytics and defense software company, where he built its first intelligence-community products and led product and engineering through its first decade; an early intern at a major online-payments company; commissioned in 2025 into a US Army Reserve unit for technology executives; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.9,
+       "research": 0.9,
+       "product_design": 0.8,
+       "sales": 0.5,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.9,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Engineering leader at the same data-analytics and defense software company; later engineer on the US federal government's free online tax-filing service at a federal digital-services agency.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.1,
+       "fundraising": 0.25,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_cofounder",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Software engineer at the same data-analytics and defense software company.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.25,
+       "product_design": 0.45,
+       "sales": 0.25,
+       "marketing": 0.1,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.3,
+       "operations": 0.25
+      }
+     },
+     {
+      "person_id": "person_5",
+      "kind": "founder",
+      "role": "Chief AI Officer",
+      "function": "engineering_and_product",
+      "background": "Former senior research scientist at a leading frontier AI lab, where he led teams working on planning and reasoning models for robotics and industrial automation; earlier a staff engineer at a major data-analytics and defense software company focused on manufacturing and logistics customers.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.1,
+      "joined_month": 2,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.1,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.6,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "AI software for manufacturing engineers: an agent and workspace that turns a product's design into the engineering for a working assembly line (assembly order, work instructions, station layouts) and keeps the line current as the design changes, so new products reach production faster. First buyers are US defense hardware manufacturers scaling new production lines; the aim is to make American manufacturing faster and less dependent on overseas factories.",
+     "product_strategy": "Start with the manufacturing-engineering agent for assembly lines; then build a video model that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated and reconfigured as fast as people are retrained.",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An AI agent and engineering workspace that reads a product's CAD files and design documents and produces the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts), then updates them when the design changes.",
+      "difficulty_hours": 24000.0,
+      "effective_hours": 29759.9,
+      "readiness": 1.0,
+      "quality": 1.3
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "US defense and aerospace hardware manufacturers scaling new products into production",
+      "customer_unit": "company",
+      "tam_annual_usd": 150000000.0,
+      "sales_cycle_months": 9.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "product_1",
+      "group_id": "group_3",
+      "price": 50000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 2.5,
+      "referral_rate": 0.01,
+      "win_rate": 0.22,
+      "churn_rate": 0.015,
+      "pipeline": 17,
+      "paying_customers": 2,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 50000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 106204.04,
+      "gross_margin": 0.5,
+      "top_blockers": [
+       "Difficult integrations with existing PLM/MES and manufacturing software stacks.",
+       "Enterprise security, IT, and export-control approvals for sensitive defense data."
+      ],
+      "advantage": -0.4
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 20,
+      "go_to_market": 2,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 180000.0,
+      "operations_and_admin": 150000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.92,
+      "go_to_market": 0.48,
+      "operations_and_admin": 0.4
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 5899.3,
+     "seller_ftes": 1.4
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions and station layout that a manufacturing engineer can run on the floor, and carry a design change through to the affected stations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.1
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 2,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 225000.0,
+      "go_to_market": 180000.0,
+      "operations_and_admin": 150000.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 2000000.0
+    },
+    "financials": {
+     "cash": 209897203.03,
+     "monthly_revenue": 106204.04,
+     "arr": 1274448.48,
+     "monthly_net_burn": 2749647.98,
+     "runway_months": 76.3,
+     "revenue_growth_3m": 0.2686,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.53593061,
+     "employees_fraction": 0.14533255,
+     "investors_fraction": 0.31873684210526315,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 220000000.0,
+     "last_post_money": 800000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 60000000.0,
+       "valuation": 320000000.0
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 10,
+       "amount": 160000000.0,
+       "valuation": 640000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Siemens, Dassault Systemes and other PLM and manufacturing-software incumbents: Product-lifecycle and manufacturing-process planning suites that link work instructions to CAD and engineering changes, sold to large manufacturers. Startups generating work instructions from CAD: Software that turns 3D CAD assemblies into step-by-step shop-floor instructions. In-house manufacturing engineering teams: Manufacturing engineers who write assembly plans, instructions and robot programs by hand.",
+     "events": []
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 313200,
+  "total_output_tokens": 94233,
+  "total_api_calls": 37,
+  "total_retries": 1
+ }
+}

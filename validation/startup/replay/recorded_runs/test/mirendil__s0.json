@@ -1,0 +1,3074 @@
+{
+ "company": "mirendil",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "env": "startup_v11",
+ "opening": {
+  "clock": {
+   "company_age_months": 0
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "customer_deals": [],
+  "financial_history": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "engineering_and_product",
+    "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.45,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.9,
+     "product_design": 0.45,
+     "sales": 0.1,
+     "marketing": 0.3,
+     "fundraising": 0.3,
+     "recruiting_leadership": 0.7,
+     "operations": 0.1
+    }
+   },
+   {
+    "person_id": "founder_cto",
+    "kind": "founder",
+    "role": "CTO",
+    "function": "engineering_and_product",
+    "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.45,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.8,
+     "research": 0.8,
+     "product_design": 0.5,
+     "sales": 0.1,
+     "marketing": 0.2,
+     "fundraising": 0.2,
+     "recruiting_leadership": 0.6,
+     "operations": 0.1
+    }
+   }
+  ],
+  "strategy": {
+   "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "products": [],
+  "customer_groups": [],
+  "offers": [],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "average_salary": {
+    "engineering_and_product": 0.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "strength": {
+    "engineering_and_product": 0.85,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.15
+   },
+   "founder_reputation": 0.7,
+   "morale": 0.8,
+   "build_hours": 264.7,
+   "seller_ftes": 0.0
+  },
+  "plan": {
+   "build_focus": [],
+   "founder_focus": {
+    "build": 0.45,
+    "sell": 0.0,
+    "raise": 0.1,
+    "recruit": 0.25
+   },
+   "headcount_target": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "salary_offer": {
+    "engineering_and_product": 125000.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "marketing_spend": 5000.0,
+   "product_spend": 160000.0
+  },
+  "financials": {
+   "cash": 1720000,
+   "monthly_revenue": 0.0,
+   "arr": 0.0,
+   "monthly_net_burn": 190000.0,
+   "runway_months": 9.1,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "cap_table": {
+   "stage": "pre_seed",
+   "founders_fraction": 0.9,
+   "employees_fraction": 0.1,
+   "investors_fraction": -0.0,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 0.0,
+   "last_post_money": null,
+   "rounds": []
+  },
+  "market": {
+   "financing_climate": 0.65,
+   "sector_heat": 0.95,
+   "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+   "events": [
+    "OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini 3 Pro, following a reported internal 'code red' memo.",
+    "On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would begin reserve-management purchases of shorter-term Treasuries.",
+    "Naveen Rao's Unconventional AI, building an energy-efficient computer for AI, confirmed a $475M seed at a $4.5B valuation led by Andreessen Horowitz and Lightspeed, a first installment toward up to $1B.",
+    "Yann LeCun confirmed his new world-model startup, AMI Labs; it was reported to be seeking funding at about a $5B valuation before any product (talks, not a close)."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 2,
+       "go_to_market": 0,
+       "operations_and_admin": 0
+      },
+      "salary_offer": {
+       "engineering_and_product": 375000.0
+      }
+     },
+     "build_focus": []
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems."
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "build_focus row for an unbound product dropped"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The founders spent their first month beginning core R&D on the platform without a specific, validated blocker, but with very strong skills and ample compute, so their work translated into reasonably efficient early progress on a very hard product. No hires started yet despite aggressive engineering compensation and recruiting focus, which is normal for the first month of a new company. The product is judged as a deep-tech, frontier-model-plus-agent platform with very high total difficulty, still at minimal readiness, so quality is not yet rated. Team morale and perceived reputation remain high, with function strengths unchanged given no organizational stresses or additions.\ncapital: The company is not currently running a fundraising or sale process, and there are no existing offers in play, so there is no investor activity to update this month. Despite very strong founders in a hot AI sector, investors typically need an active process or clear inbound trigger to issue term sheets, which is absent here. With ~8 months of runway and no explicit raise effort, this month passes without new offers or negotiations. Fundraising dynamics will change once the founders intentionally start a process or gain visible external traction.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 1
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 238.2,
+      "readiness": 0.003,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.85,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 264.7,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 160000.0
+    },
+    "financials": {
+     "cash": 1530000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 190000.0,
+     "runway_months": 8.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini 3 Pro, following a reported internal 'code red' memo.",
+      "Naveen Rao's Unconventional AI, building an energy-efficient computer for AI, confirmed a $475M seed at a $4.5B valuation led by Andreessen Horowitz and Lightspeed, a first installment toward up to $1B.",
+      "xAI closed an upsized $20B Series E (target $15B) from Valor, StepStone, Fidelity, QIA, MGX, Baron, with Nvidia and Cisco as strategic investors.",
+      "Thinking Machines Lab founding members Barret Zoph and Luke Metz left to return to OpenAI; Andrew Tulloch left for Meta Superintelligence Labs.",
+      "OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.",
+      "Fei-Fei Li's world-model startup World Labs was reported to be in talks to raise about $500M at about a $5B valuation (talks, not a close)."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the founders focused all build time on getting their own agents to autonomously run parts of the model-development loop, which is core to their thesis and well within their expertise. Given their frontier-lab backgrounds and ample compute budget, that work converts efficiently into durable product progress, but is still far from anything customers can use. No hires closed yet despite open senior engineering roles, and there were no strategy or key team changes. Team morale and founder reputation remain high as they continue early R&D with a short but still-manageable runway.\ncapital: There is no active fundraising or sale process this month, and management focused entirely on product rather than initiating a raise. Despite the founders\u2019 strong reputations and a very hot sector, at two months old with no formal process and only light fundraising attention, no investor moved straight to a term sheet. As a result, there were no capital events this month and the company continues operating on existing cash.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 2
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 502.9,
+      "readiness": 0.0063,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.85,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 264.7,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 160000.0
+    },
+    "financials": {
+     "cash": 1340000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 190000.0,
+     "runway_months": 7.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini 3 Pro, following a reported internal 'code red' memo.",
+      "xAI closed an upsized $20B Series E (target $15B) from Valor, StepStone, Fidelity, QIA, MGX, Baron, with Nvidia and Cisco as strategic investors.",
+      "Thinking Machines Lab founding members Barret Zoph and Luke Metz left to return to OpenAI; Andrew Tulloch left for Meta Superintelligence Labs.",
+      "OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.",
+      "Fei-Fei Li's world-model startup World Labs was reported to be in talks to raise about $500M at about a $5B valuation (talks, not a close).",
+      "On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting a war between the US and Israel and Iran.",
+      "SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B ($1.25T combined).",
+      "On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect on February 24.",
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 175000000.0,
+       "ask_valuation": 825000000.0,
+       "accept_at": 0.0,
+       "investment_case": "Hire a research and engineering team and buy compute to train models that automate AI research and engineering, and build the platform that puts them in the hands of engineers and researchers."
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "recruit": 0.1714,
+      "raise": 0.4
+     }
+    }
+   },
+   "divergences": [
+    "budget step-up held until tape raise 1 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: This month the founders shifted substantial time into fundraising while continuing focused work on the core internal agent system for model development. With no employees yet and strong technical founders plus ample compute spend, product work remains well-aligned and reasonably efficient, but still very early relative to an 80,000-hour difficulty frontier product. No hires closed and no discrete, externally visible research results landed this month. Team morale and functional strengths remain high for a tiny founding team, and there was no strategic change beyond beginning the raise.\ncapital: The founders are exceptionally strong frontier-AI researchers with direct experience leading efforts highly similar to the company\u2019s thesis, in a sector that is currently in a frenzy and with clear large recent comps for $200\u2013300M seed rounds. Their $175M raise at an $825M pre-money (about a $1B post) is aggressive but within the range top-tier investors are underwriting for comparable teams, and they are devoting substantial time to fundraising with about six months of runway left. In the first month of the process, this is enough to attract several serious investors into active diligence but is still early for term sheets to be issued. As a result, the round continues with multiple engaged investors and no signed offers yet this month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 3
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 175000000.0,
+      "ask_valuation": 825000000.0,
+      "deadline_month": 5,
+      "investors_engaged": 6,
+      "investment_case": "Hire a research and engineering team and buy compute to train models that automate AI research and engineering, and build the platform that puts them in the hands of engineers and researchers."
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 702.5,
+      "readiness": 0.0088,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.85,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 181.5,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1714
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 160000.0
+    },
+    "financials": {
+     "cash": 1150000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 190000.0,
+     "runway_months": 6.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.",
+      "SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B ($1.25T combined).",
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs.",
+      "OpenAI closed a $122B funding round, the largest venture round on record.",
+      "In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The founders continued focused R&D on their internal agentic training platform, with work closely aligned to the core product and well supported by compute, so most build hours translated into durable progress. There were no customer-facing changes or explicit research milestones, so product difficulty and quality judgments remain unchanged and quality is still unset at this prototype stage. Hiring remains on hold pending progress on the large fundraising round and ongoing senior candidate conversations, leaving the founding team as the only staff. Team strength and morale stay high, supported by strong reputations and a compelling vision, with minimal management load given the lack of employees.\ncapital: World-class frontier-ML founders in a frenzied sector and an active financing climate are drawing strong interest for a large first round comparable to recent mega-seed AI-for-science deals. The ask (175M on ~1B post) is aggressive but broadly in line with those comps, so investors lean in rather than walk away, though some push for a slightly smaller round. By month 4, one top-tier investor is ready to lead with a term sheet close to the ask, and a few more investors have entered active diligence, keeping the process competitive ahead of the month-5 deadline. The company has not yet responded to the new offer, so the process continues with no counters this month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 4
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 884.0,
+      "readiness": 0.0111,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.85,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 181.5,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1714
+     },
+     "headcount_target": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 160000.0
+    },
+    "financials": {
+     "cash": 150960000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 190000.0,
+     "runway_months": 794.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.70484211,
+     "employees_fraction": 0.13726316,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 150000000.0,
+     "last_post_money": 950000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs.",
+      "OpenAI closed a $122B funding round, the largest venture round on record.",
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "decisions": [],
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 18,
+       "go_to_market": 0,
+       "operations_and_admin": 0
+      },
+      "salary_offer": {
+       "engineering_and_product": 375000.0
+      },
+      "marketing_spend": 50000.0,
+      "product_spend": 4375000.0
+     },
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     }
+    }
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 1 closed a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: This month the founders focused on deepening the core agentic system on top of their own models and began scaling the engineering team after the large seed round. With ample compute budget and an exceptionally strong founding team working squarely on the core product, build efficiency is better than normal but still bounded by a tiny team and early-stage uncertainty. Recruiting accelerates and yields a few strong early engineers, slightly strengthening the engineering function, while morale and founder reputation remain high. The product remains an internal prototype with no customer exposure yet, and no discrete research results are public this month.\ncapital: The company just closed a very large seed round last month at a high valuation and now has substantial runway, so it is not actively running a new fundraising or sale process. With no open process, no meaningful product or traction milestones yet, and investors having just committed significant capital, additional inbound term sheets or acquisition interest this month are unlikely. As a result, there are no new offers and nothing for management to counter or update in a live process.",
+   "one_time": 168750.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 5
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4735750.0,
+      "cash": 146224250.0,
+      "total_headcount": 5,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 1214.9,
+      "readiness": 0.0152,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 3,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.86,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 264.7,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 4375000.0
+    },
+    "financials": {
+     "cash": 146224250.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 4735750.0,
+     "runway_months": 30.9,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.70484211,
+     "employees_fraction": 0.13726316,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 150000000.0,
+     "last_post_money": 950000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B. It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.",
+      "DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.",
+      "Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell."
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the founders and small team continued focusing all build capacity on making internal agents reliably handle more of their own model-development workflow. With no customers yet and no explicit research milestones, progress is purely internal, but well aligned with the core product vision and amply resourced, so build efficiency is above average. Hiring of several more engineers modestly deepens the already strong technical function, while morale and founder reputation remain high and unchanged.\ncapital: There is no active fundraising or sale process this month, and management did not initiate any new capital-raising activity. Given the very recent large seed round at a high valuation with ample runway and no external traction yet, it is reasonable that no new inbound term sheets or acquisition offers materialize immediately. As a result, the company\u2019s capital position and investor relationships remain unchanged this month.",
+   "one_time": 225000.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 6
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4735750.0,
+      "cash": 146224250.0,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4948000.0,
+      "cash": 141276250.0,
+      "total_headcount": 9,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 2488.0,
+      "readiness": 0.0311,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 7,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.87,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 1157.4,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 4375000.0
+    },
+    "financials": {
+     "cash": 141276250.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 4948000.0,
+     "runway_months": 28.6,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.70484211,
+     "employees_fraction": 0.13726316,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 150000000.0,
+     "last_post_money": 950000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B. It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.",
+      "DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.",
+      "On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1 2026 report).",
+      "SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It closed its first day at $161.11, a market cap of $2.1T.",
+      "The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting the dual blockade of the Strait of Hormuz."
+     ]
+    }
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 19,
+       "go_to_market": 0,
+       "operations_and_admin": 0
+      },
+      "salary_offer": {
+       "engineering_and_product": 375000.0
+      }
+     },
+     "founder_focus": {
+      "build": 0.55,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.15
+     },
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "A coding model the company trains from scratch to serve as the base for its own research models."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team stayed tightly focused on building autonomous research agents on their own models, a problem well-matched to the founders\u2019 deep experience and backed by ample compute, so build efficiency is high despite the ambitious scope. The new coding-base model is a substantial but tractable deep-tech effort, so its difficulty is set in the multi-engineer-year range. Recruiting remains strong for engineering given the company\u2019s reputation, funding, and generous offers, with no signs of churn or morale issues. Overall team strength in engineering nudges up with new hires, while go-to-market and operations remain lightly covered by the founders.\ncapital: The company raised a very large seed round three months ago and still has over $136M in cash with more than two years of runway, so it has no immediate financing need. There is no active fundraising or sale process in the state and no indication that management initiated one this month; founder time on raising is modest but not tied to a concrete process. Given this, no investors are in diligence and no new offers or negotiations should be inferred. The fundraising state therefore remains inactive this month.",
+   "one_time": 168750.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 7
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4735750.0,
+      "cash": 146224250.0,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4948000.0,
+      "cash": 141276250.0,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5008750.0,
+      "cash": 136267500.0,
+      "total_headcount": 12,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 5161.8,
+      "readiness": 0.0645,
+      "quality": null
+     },
+     {
+      "product_id": "product_3",
+      "description": "A coding model the company trains from scratch to serve as the base for its own research models.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 0.0,
+      "readiness": 0.0,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 2430.7,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.55,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 4375000.0
+    },
+    "financials": {
+     "cash": 136267500.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 5008750.0,
+     "runway_months": 27.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.70484211,
+     "employees_fraction": 0.13726316,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 150000000.0,
+     "last_post_money": 950000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.",
+      "The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the Strait of Hormuz.",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30)."
+     ]
+    }
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 0.7
+      },
+      {
+       "product_id": "product_3",
+       "target": "Pretrain the coding model from scratch, using the company's agent system to automate training tasks.",
+       "share": 0.3
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "pursue_customer",
+      "args": {
+       "customer": "A large cloud provider offering TPU and Nvidia GPU capacity",
+       "ask": "partnership",
+       "partnership_kind": "supply",
+       "terms": "Negotiate a multiyear compute-supply commitment of about $100M for TPU and GPU capacity to train the company's research models."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus on building its core research agent system and began pretraining a dedicated coding model, both of which align well with the founders\u2019 experience and the company\u2019s strategy, so build efficiency is high. There are still no customers or external users, so no specific blockers or product quality signals are available yet. With ample runway, strong morale, and active recruiting, engineering headcount keeps growing while go-to-market and operations remain largely uncovered. Overall team condition remains strong on the technical side, but the company is still in a pure R&D phase without market validation.\ncommercial: The company remains fully R&D-focused with no offers, customer groups, or revenue, so there are no commercial metrics to judge yet. The only commercial activity is a very large compute-supply partnership ask with a major cloud provider. Given the founders\u2019 strong reputations and substantial capital, the cloud takes the discussion seriously but a $100M multi\u2011year commitment at this stage is ambitious and will require more diligence and likely staged terms. As a result, the decision is pushed out and the chance of landing the full requested deal is meaningful but still well below 50%.\ncapital: There is no active fundraising or sale process this month, and the company is only four months past a very large seed round with over two years of runway, so investors have little leverage or urgency to push a new equity round. While the founders are high-profile and the sector is extremely hot, the lab has not yet released public models or major external milestones that would typically trigger aggressive preemptive term sheets at this stage. Any interested investors are more likely to be in early relationship-building conversations than issuing formal offers. The ongoing cloud compute-supply negotiation is commercial rather than financing, so it does not generate equity or acquisition offers this month.",
+   "one_time": 225000.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 8
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "A large cloud provider offering TPU and Nvidia GPU capacity",
+      "ask": "partnership",
+      "terms": "Negotiate a multiyear compute-supply commitment of about $100M for TPU and GPU capacity to train the company's research models.",
+      "status": "open",
+      "decision_month": 11,
+      "monthly_value": 2800000.0,
+      "learning": "Conversations with the cloud provider progressed beyond an initial pitch: they view the team and funding scale as credible for a large long-term research program, but are cautious about a $100M commitment before the lab has public models or a clear multi-year training roadmap. The provider signaled interest in a multi-year, staged compute agreement with minimum spend ramps and strong clawback or renegotiation provisions if usage lags, which will take several more months of commercial, technical, and risk review. Negotiations therefore continue with a realistic path to a sizable deal, but the size and early stage of the lab mean the probability of securing the full requested commitment remains well below even odds.",
+      "expands": false,
+      "partnership_kind": "supply",
+      "ends_month": 43
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4735750.0,
+      "cash": 146224250.0,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4948000.0,
+      "cash": 141276250.0,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5008750.0,
+      "cash": 136267500.0,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5221000.0,
+      "cash": 131046500.0,
+      "total_headcount": 16,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 7637.5,
+      "readiness": 0.0955,
+      "quality": null
+     },
+     {
+      "product_id": "product_3",
+      "description": "A coding model the company trains from scratch to serve as the base for its own research models.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 960.0,
+      "readiness": 0.032,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 14,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 3368.3,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 0.7
+      },
+      {
+       "product_id": "product_3",
+       "target": "Pretrain the coding model from scratch, using the company's agent system to automate training tasks.",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.55,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 4375000.0
+    },
+    "financials": {
+     "cash": 131046500.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 5221000.0,
+     "runway_months": 25.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.70484211,
+     "employees_fraction": 0.13726316,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 150000000.0,
+     "last_post_money": 950000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30).",
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027."
+     ]
+    }
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 1000000000.0,
+       "ask_valuation": 4000000000.0,
+       "accept_at": 0.0,
+       "investment_case": "Train the company's own frontier model for engineering and research work and fund future training runs."
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.3771,
+      "sell": 0.0,
+      "recruit": 0.1029,
+      "raise": 0.4
+     }
+    }
+   },
+   "divergences": [
+    "budget step-up held until tape raise 2 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus engineering time on internal agents and the base coding model, both of which are core to their strategy and well supported by ample compute and strong research talent, so build efficiency remains high. Heavy founder fundraising time slightly slows coordination and experimentation on the more open-ended agent work, while the coding pretrain is more straightforward and efficient. Hiring of a couple of additional engineers is plausible given the company\u2019s strong reputation, generous offers, and moderate recruiting focus, with morale and function strengths staying high. No customer-facing evidence or discrete external research results appeared this month, so product difficulty and quality assessments are unchanged.\ncommercial: The company still has no commercial offers or defined customer groups, so there are no leads, sales motions, or revenue dynamics to judge this month. The only commercial-like activity is the ongoing negotiation of a very large compute-supply partnership with a cloud provider, which continues with cautious interest from the provider but substantial uncertainty given the lab\u2019s early stage and lack of public models. Given this, I leave market competition unchanged and focus on updating the win probability and narrative for the existing supply partnership.\ncapital: The founders\u2019 frontier-lab pedigrees, prior $150M seed, and extreme sector heat draw substantial interest even for an unusually large $1B raise. However, with no public models or revenue yet and only early internal progress, most potential leads see the $4B pre-money ask and round size as ahead of the current evidence and want more technical and governance diligence. As a result, several top-tier and crossover investors move into active evaluation this month, but they are not yet ready to issue term sheets, and some are already signaling they would favor a smaller round or lower price than the ask. The process continues into next month with healthy but not yet competitive investor engagement.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 9
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "A large cloud provider offering TPU and Nvidia GPU capacity",
+      "ask": "partnership",
+      "terms": "Negotiate a multiyear compute-supply commitment of about $100M for TPU and GPU capacity to train the company's research models.",
+      "status": "open",
+      "decision_month": 11,
+      "monthly_value": 2800000.0,
+      "learning": "Negotiations for the multi-year TPU/GPU supply agreement remain active, with the cloud provider engaging in deeper commercial and technical review but emphasizing staged commitments with usage-based ramps, clawbacks, and renegotiation rights rather than a fully firm $100M take-or-pay deal. The founders\u2019 strong research reputations and substantial seed funding keep the provider interested, but the absence of public models or a fully proven multi-year training roadmap continues to be a major source of risk on their side. Overall, there is a realistic path to a sizable supply agreement, but the probability of landing the full requested commitment on favorable terms remains well below even odds.",
+      "expands": false,
+      "partnership_kind": "supply",
+      "ends_month": 43
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4735750.0,
+      "cash": 146224250.0,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4948000.0,
+      "cash": 141276250.0,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5008750.0,
+      "cash": 136267500.0,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5221000.0,
+      "cash": 131046500.0,
+      "total_headcount": 16,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5186500.0,
+      "cash": 125860000.0,
+      "total_headcount": 18,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 1000000000.0,
+      "ask_valuation": 4000000000.0,
+      "deadline_month": 11,
+      "investors_engaged": 7,
+      "investment_case": "Train the company's own frontier model for engineering and research work and fund future training runs."
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 10305.8,
+      "readiness": 0.1288,
+      "quality": null
+     },
+     {
+      "product_id": "product_3",
+      "description": "A coding model the company trains from scratch to serve as the base for its own research models.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 2238.1,
+      "readiness": 0.0746,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 16,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 4484.5,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Agents on the company's own models carry out model-development tasks for the team (data preparation, training runs, evaluation and debugging) with increasing autonomy.",
+       "share": 0.7
+      },
+      {
+       "product_id": "product_3",
+       "target": "Pretrain the coding model from scratch, using the company's agent system to automate training tasks.",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3771,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1029
+     },
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 4375000.0
+    },
+    "financials": {
+     "cash": 125860000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 5186500.0,
+     "runway_months": 24.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.70484211,
+     "employees_fraction": 0.13726316,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 150000000.0,
+     "last_post_money": 950000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30).",
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027.",
+      "On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%, its first change since December 2025, saying inflation \"remains elevated.\"",
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Nvidia announced on Sep 3, 2026 an agreement to acquire Hugging Face for $12.93B (about $11.9B in cash to stockholders plus up to $1B in retention equity), expected to close in H1 2027 subject to regulatory approval; Nvidia said the hub would stay open and hardware-neutral.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  },
+  {
+   "month": 10,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Open a private beta of the agent research environment, in which agents write code and run experiments over several days, to invited users, free during the beta.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_3",
+       "target": "Post-train the coding model for contexts of up to 10 million tokens and open an early-access request queue for it.",
+       "share": 0.4
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product_id": "product_1",
+       "customer": "AI researchers and engineers invited to a private beta of the agent research environment",
+       "customer_unit": "person",
+       "price": 0.0,
+       "price_basis": "recurring",
+       "pricing_structure": "flat",
+       "motion": "self_serve"
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the team shifted build focus toward opening an external private beta and extending their coding model\u2019s context, both of which are well-aligned with their core strategy and well-supported by compute spend and a strong research/engineering team. Execution efficiency remains high, but there are still no external users or customer blockers to directly validate product direction. Hiring continues but at a slower pace than earlier months given founder time diverted to fundraising, adding a couple of engineers. Morale and functional strengths stay high, with reputation unchanged in the absence of public releases or visible research milestones.\ncommercial: This month the company opened its first self-serve private beta offer to AI researchers and engineers, backed by significant marketing spend but no GTM team, so I set modest but nonzero lead and conversion rates consistent with an early, invite-only beta on a rough product. Churn is high given the experimental state and free pricing, and expansion is zero for a flat, free beta. The new customer group is sized as a global population of high-intent AI researchers/engineers rather than just the initial invites. The large compute-supply partnership with the cloud provider remains possible but well below even odds on the current aggressive terms, so I assign a low win probability and note the pressure toward staged, usage-based commitments.\ncapital: The founders\u2019 frontier-lab pedigree and the sector\u2019s frenzy-level heat keep substantial investor interest in the round, with roughly the same number of firms remaining in active diligence this month. However, the ask\u2014$1B at a $4B pre only months after a $150M seed at sub-$1B post and without public model results or revenue\u2014still looks ahead of the tangible evidence, so investors are pressing on milestones, compute access, and roadmap before committing terms. No lead has yet moved to a term sheet, but several are modeling alternative structures (smaller check, somewhat lower valuation, or tranching), so the process continues into the deadline month with healthy but cautious interest.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 10
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "A large cloud provider offering TPU and Nvidia GPU capacity",
+      "ask": "partnership",
+      "terms": "Negotiate a multiyear compute-supply commitment of about $100M for TPU and GPU capacity to train the company's research models.",
+      "status": "open",
+      "decision_month": 11,
+      "monthly_value": 2800000.0,
+      "learning": "The cloud provider has moved into detailed commercial and technical diligence but continues to push for staged, usage-based ramp commitments with clawbacks and flexibility instead of a firm $100M take-or-pay structure. The founders\u2019 research reputation and large seed round keep the deal live, yet the absence of public models, a fully proven multi-year training roadmap, and clear near-term demand for that much capacity remain significant concerns for the provider\u2019s risk and finance teams. As a result, the probability of securing the full multi-year supply agreement on the currently proposed generous terms is well below even odds, and a smaller or more conditional commitment is more likely if anything is agreed.",
+      "expands": false,
+      "partnership_kind": "supply",
+      "ends_month": 43
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4735750.0,
+      "cash": 146224250.0,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4948000.0,
+      "cash": 141276250.0,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5008750.0,
+      "cash": 136267500.0,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5221000.0,
+      "cash": 131046500.0,
+      "total_headcount": 16,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5186500.0,
+      "cash": 125860000.0,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5264500.0,
+      "cash": 120595500.0,
+      "total_headcount": 20,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 1000000000.0,
+      "ask_valuation": 4000000000.0,
+      "deadline_month": 11,
+      "investors_engaged": 7,
+      "investment_case": "Train the company's own frontier model for engineering and research work and fund future training runs."
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 13514.7,
+      "readiness": 0.1689,
+      "quality": null
+     },
+     {
+      "product_id": "product_3",
+      "description": "A coding model the company trains from scratch to serve as the base for its own research models.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 4071.8,
+      "readiness": 0.1357,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_6",
+      "description": "AI researchers and engineers invited to a private beta of the agent research environment",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.5,
+      "decisions_per_seller": 30.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_5",
+      "product_id": "product_1",
+      "group_id": "group_6",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 250.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.5,
+      "churn_rate": 0.1,
+      "pipeline": 0,
+      "paying_customers": 125,
+      "new_customers": 125,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Agent environment stability and reliability for multi-day, autonomous experiment runs are not yet proven.",
+       "Onboarding, documentation, examples, and debugging tooling are thin for external researchers.",
+       "Long-term pricing and roadmap after the free beta are unclear for serious research teams planning workflows."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 18,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 5093.5,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Open a private beta of the agent research environment, in which agents write code and run experiments over several days, to invited users, free during the beta.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_3",
+       "target": "Post-train the coding model for contexts of up to 10 million tokens and open an early-access request queue for it.",
+       "share": 0.4
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3771,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1029
+     },
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 4375000.0
+    },
+    "financials": {
+     "cash": 120595500.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 5264500.0,
+     "runway_months": 22.9,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.70484211,
+     "employees_fraction": 0.13726316,
+     "investors_fraction": 0.15789473684210525,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 150000000.0,
+     "last_post_money": 950000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027.",
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Nvidia announced on Sep 3, 2026 an agreement to acquire Hugging Face for $12.93B (about $11.9B in cash to stockholders plus up to $1B in retention equity), expected to close in H1 2027 subject to regulatory approval; Nvidia said the hub would stay open and hardware-neutral.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  },
+  {
+   "month": 11,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Expand the private beta of the agent research environment to more users and improve how long agents can work unattended.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_3",
+       "target": "Evaluate and improve the long-context coding model for early-access users.",
+       "share": 0.4
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Most build work this month stayed tightly aligned with core product needs: stabilizing long-running agent workflows in the private beta and iterating on the long-context coding model with early users, so build efficiency is around 1.0. Hiring likely filled the single open engineering role given strong founder reputation, above-market salaries, and high sector heat. No discrete research results or strategy changes emerged, and both products remain too early for a quality rating. Team strength and morale stay high but are starting to lean on limited founder management time as headcount grows and fundraising consumes attention.\ncommercial: The private beta of the agent research environment remains early but active, with marketing-driven signups and strong initial conversion consistent with last month\u2019s assumptions, and only incremental reliability and onboarding gains so far, so commercial rates for the free beta stay essentially unchanged. There is still no paid pricing or revenue, so starting revenue and expansion remain zero while compute-heavy infrastructure keeps gross margin modest. The large TPU/GPU supply partnership has progressed into detailed diligence, but the provider\u2019s risk concerns around committing ~$100M to an 11\u2011month\u2011old lab without public models or a proven multi\u2011year training roadmap keep the odds of the current generous ask well below 50%, so its win probability is set low. No new customer groups or competitive shifts require additional sizing or competition rows this month.\ncapital: Investors see a top-tier frontier AI team in a frenzied sector, with $150M already raised, strong technical progress, and 22 months of runway, but still no public models, revenue, or locked-in large compute supply. The $1B raise at a $4B pre-money asks far ahead of the current evidence, so most of the seven engaged investors either drop or push for a smaller, still-large round at a lower valuation. In the current active but selective financing climate, two tier-1 investors deliver competitive term sheets in the $250\u2013400M range at roughly 2\u20132.5x the last valuation, while others step back. With those offers on the table and no one left in active diligence, the process continues into negotiation and selection rather than ending for lack of interest.",
+   "one_time": 56250.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 11
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_4",
+      "offer_id": null,
+      "customer": "A large cloud provider offering TPU and Nvidia GPU capacity",
+      "ask": "partnership",
+      "terms": "Negotiate a multiyear compute-supply commitment of about $100M for TPU and GPU capacity to train the company's research models.",
+      "status": "lost",
+      "decision_month": 11,
+      "monthly_value": 2800000.0,
+      "learning": "The cloud provider continues deep technical and commercial diligence and is open to some form of relationship, but finance and risk teams remain uncomfortable underwriting a firm ~$100M, multi-year, take-or-pay compute commitment to a young lab without public models or a clearly de-risked training roadmap. Their strong preference is for staged, usage-based ramps with clawbacks and flexibility, which would materially soften both the commitment and the effective discount; winning the current rich structure is therefore well below even odds, while a smaller or more conditional supply deal is more plausible. The founders\u2019 reputations and large seed round keep the discussion credible, but also raise the expectation that the company should show clearer demand and roadmap specifics before the provider locks in such a large, fixed commitment.",
+      "expands": false,
+      "partnership_kind": "supply",
+      "ends_month": 43
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1530000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1340000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 1150000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 190000.0,
+      "cash": 150960000.0,
+      "total_headcount": 2,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4735750.0,
+      "cash": 146224250.0,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4948000.0,
+      "cash": 141276250.0,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5008750.0,
+      "cash": 136267500.0,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5221000.0,
+      "cash": 131046500.0,
+      "total_headcount": 16,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5186500.0,
+      "cash": 125860000.0,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5264500.0,
+      "cash": 120595500.0,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 5247250.0,
+      "cash": 515348250.0,
+      "total_headcount": 21,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Computer science PhD (2017) and postdoc at NYU and the Institute for Advanced Study, with early work on why deep networks generalize; more than five years at Google and Google DeepMind (senior staff research scientist), where he co-led the team behind an early strong math-reasoning language model (2022) and the reasoning of the first Gemini models, and co-invented Sharpness-Aware Minimization (SAM, 2020), a widely used training method; from late 2024 at Anthropic, first on Claude's computer use, then leading a scientific-reasoning research team; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.45,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.1
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Senior research scientist at Anthropic from late 2024, where he initiated and led its effort on automating AI research and built the first version of its internal platform for it, at first as a team of one; earlier a researcher at Google, where he began working with the CEO in 2019 and worked with him on the math-reasoning model and Gemini; first author of a 2022 long-context language-model architecture paper (gated state spaces, ICLR 2023); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.45,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.8,
+       "research": 0.8,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.2,
+       "fundraising": 0.2,
+       "recruiting_leadership": 0.6,
+       "operations": 0.1
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI lab that trains frontier models expert at AI research and engineering and builds a system around them that proposes experiments, writes and runs training code, evaluates models and decides what to try next, with increasing autonomy. Sold as a platform: first to engineers and AI researchers, later to scientists and domain experts without machine-learning teams who want models for their own problems in fields such as chemistry, medicine and materials.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Frontier models trained to be expert at AI research and engineering, inside an agent system that proposes experiments, writes and runs training code, evaluates models and decides what to try next, offered as a platform for engineers and researchers to build models for their own problems.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 17107.3,
+      "readiness": 0.2138,
+      "quality": null
+     },
+     {
+      "product_id": "product_3",
+      "description": "A coding model the company trains from scratch to serve as the base for its own research models.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 6238.8,
+      "readiness": 0.208,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_6",
+      "description": "AI researchers and engineers invited to a private beta of the agent research environment",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.5,
+      "decisions_per_seller": 30.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_5",
+      "product_id": "product_1",
+      "group_id": "group_6",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 250.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.5,
+      "churn_rate": 0.1,
+      "pipeline": 0,
+      "paying_customers": 238,
+      "new_customers": 125,
+      "churned_customers": 12,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Agent environment stability and reliability for multi-day, autonomous experiment runs are not yet proven.",
+       "Onboarding, documentation, examples, and debugging tooling are thin for external researchers.",
+       "Long-term pricing and roadmap after the free beta are unclear for serious research teams planning workflows."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.15
+     },
+     "founder_reputation": 0.7,
+     "morale": 0.8,
+     "build_hours": 5702.5,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Expand the private beta of the agent research environment to more users and improve how long agents can work unattended.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_3",
+       "target": "Evaluate and improve the long-context coding model for early-access users.",
+       "share": 0.4
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3771,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1029
+     },
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 4375000.0
+    },
+    "financials": {
+     "cash": 515348250.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 5247250.0,
+     "runway_months": 98.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "series_a",
+     "founders_fraction": 0.56185985,
+     "employees_fraction": 0.16941835,
+     "investors_fraction": 0.2687218045112782,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 550000000.0,
+     "last_post_money": 2800000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 150000000.0,
+       "valuation": 800000000.0
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 11,
+       "amount": 400000000.0,
+       "valuation": 2400000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs building internal AI systems to automate parts of their own research and engineering. Periodic Labs and Lila Sciences: Venture-backed AI-for-science labs pairing models with automated laboratories; Periodic Labs launched with a $300M seed in Sep 2025 and Lila Sciences raised a $200M seed in Mar 2025. Sakana AI and FutureHouse: Research groups building AI systems that run parts of the scientific process, such as Sakana's AI Scientist (Aug 2024) and FutureHouse's research agents.",
+     "events": [
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 199938,
+  "total_output_tokens": 62161,
+  "total_api_calls": 26,
+  "total_retries": 0
+ }
+}

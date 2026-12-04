@@ -1,0 +1,12 @@
+phases:
+  - name: unified_dynamics
+    type: llm
+    owner: llm
+    prompt: dynamics/prompts/main.md
+    output: transition
+
+# NOTE: there is no separate derived_metrics phase. Formerly-"derived"
+# factors are recomputed directly by plugin.py at end-of-step:
+# consecutive_losing_seasons (from last_season_wins) and schedule_difficulty
+# (sampled from league_strength_tier). The old roster_depth_mod factor was
+# removed (never computed, never read).

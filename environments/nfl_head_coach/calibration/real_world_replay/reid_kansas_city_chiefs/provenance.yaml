@@ -1,0 +1,355 @@
+replay_id: reid_kansas_city_chiefs
+fixture_id: tenure_57d7ade1
+team: Kansas City Chiefs
+coach: Andy Reid
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2016
+  head_coach: Andy Reid
+  offensive_coordinator: Brad Childress and Matt Nagy (co-offensive coordinators)
+  defensive_coordinator: Bob Sutton
+  notable_moves:
+  - Signed OT Mitchell Schwartz away from Cleveland (contract terms not verifiable from a citable source,
+    so no figure is quoted)
+  - Franchise-tagged S Eric Berry, who played 2016 on the tag after extension talks failed
+  - Traded down out of round one, sending the 28th pick to San Francisco; first selection became DT Chris
+    Jones at 37th overall
+  - Drafted WR Tyreek Hill in round five, 165th overall
+  - Lost CB Sean Smith to Oakland, G Jeff Allen to Houston and QB Chase Daniel to Philadelphia
+  notes: AFC West champions; first-round bye, then lost the divisional round 16-18 to Pittsburgh. Doug
+    Pederson left to become the Eagles head coach and was replaced by CO-offensive coordinators Brad Childress
+    and Matt Nagy (named 2016-01-21); Andy Reid continued to call plays himself. Kansas City made no first-round
+    selection in the 2016 draft, having traded the 28th pick to San Francisco -- that is a 2016-offseason
+    move and is listed above; it is unrelated to `next_draft_first_round_pick`, which refers to the 2017
+    draft.
+  sources:
+  - name: Wikipedia 2016 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2016_Kansas_City_Chiefs_season
+    covers: record, playoff result, coaching staff, offseason signings and departures, draft picks
+  - name: Wikipedia List of Kansas City Chiefs seasons
+    url: https://en.wikipedia.org/wiki/List_of_Kansas_City_Chiefs_seasons
+    covers: record and playoff result (independent cross-check)
+  - name: Wikipedia 2016 NFL draft
+    url: https://en.wikipedia.org/wiki/2016_NFL_draft
+    covers: trade-down of the 28th pick to San Francisco; Chris Jones at 37, Tyreek Hill at 165
+  - name: Wikipedia 2017 NFL draft
+    url: https://en.wikipedia.org/wiki/2017_NFL_draft
+    covers: next_draft_first_round_pick (Buffalo drafted 27th "from Kansas City")
+  - name: Over The Cap salary-cap-space, 2016 league-year open (Wayback, 2016-03-16)
+    url: https://web.archive.org/web/20160316144413/http://overthecap.com/salary-cap-space
+    covers: cap space and start-of-year dead money ($6,293,708 / $9,433,648 under the $155.27M table)
+  - name: NFL.com -- Chiefs name Brad Childress, Matt Nagy co-coordinators
+    url: https://www.nfl.com/news/chiefs-name-brad-childress-matt-nagy-co-coordinators-0ap3000000626725
+    covers: co-offensive-coordinator arrangement and the Pederson succession
+- season: 2017
+  head_coach: Andy Reid
+  offensive_coordinator: Matt Nagy
+  defensive_coordinator: Bob Sutton
+  notable_moves:
+  - Traded up from 27 to 10 with Buffalo and drafted QB Patrick Mahomes, sending the 27th pick, the 91st
+    pick and the 2018 first-round pick
+  - Re-signed S Eric Berry, 6 years / $78M ($40M guaranteed, $20M signing bonus)
+  - Released RB Jamaal Charles, the franchise's all-time leading rusher
+  - Released WR Jeremy Maclin on 2017-06-02 with a post-June-1 designation
+  - Drafted RB Kareem Hunt in round three, 86th overall
+  notes: 'AFC West champions but lost the wild-card round 21-22 at home to Tennessee after leading 21-3
+    at halftime. Matt Nagy became sole offensive coordinator and Brad Childress moved to assistant head
+    coach -- recorded as oc_changed false because Nagy held the title in both years; see the header note.
+    GM John Dorsey was fired 2017-06-22 and Brett Veach promoted 2017-07-10, an in- offseason front-office
+    change with no player-move entry. DEAD CAP IS GENUINELY LOW ($1,893,544) -- this is the true league-year-open
+    reading, and the same league year reads $15,393,352 from a March 2018 snapshot. The start-of-year
+    convention is what the schema wants. THE ONLY SEASON WHERE THE TWO DRAFT FIELDS DIVERGE: `next_draft_first_round_pick`
+    is NONE_TRADED_AWAY because the 2018 first went to Buffalo in the April 2017 Mahomes trade, but `own_first_round_slot`
+    is 22 -- observed, not reconstructed, from Tennessee drafting 22nd "from Kansas City via Buffalo and
+    Baltimore". 22 is the record-earned slot the environment should be scored against; NONE_TRADED_AWAY
+    describes what the team actually held.'
+  sources:
+  - name: Wikipedia 2017 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2017_Kansas_City_Chiefs_season
+    covers: record, playoff result, coaching staff, Mahomes trade terms, front-office changes
+  - name: Wikipedia 2017 NFL draft
+    url: https://en.wikipedia.org/wiki/2017_NFL_draft
+    covers: Mahomes at 10 "from Buffalo", Buffalo at 27 "from Kansas City", Hunt at 86
+  - name: Wikipedia 2018 NFL draft
+    url: https://en.wikipedia.org/wiki/2018_NFL_draft
+    covers: own_first_round_slot 22, observed as Tennessee drafting 22nd "from Kansas City via Buffalo
+      and Baltimore" -- the slot Kansas City earned but never held
+  - name: NFL.com -- Eric Berry, Chiefs agree to six-year, $78 million deal
+    url: https://www.nfl.com/news/eric-berry-chiefs-agree-to-six-year-78-million-deal-0ap3000000788318
+    covers: Berry contract terms and date
+  - name: ESPN -- Jeremy Maclin released by Kansas City Chiefs after two seasons
+    url: https://www.espn.com/nfl/story/_/id/19523880/jeremy-maclin-released-kansas-city-chiefs-two-seasons
+    covers: Maclin release date and post-June-1 cap treatment
+  - name: Over The Cap salary-cap-space, 2017 league-year open (Wayback, 2017-03-10)
+    url: https://web.archive.org/web/20170310180119/http://overthecap.com/salary-cap-space/
+    covers: cap space and start-of-year dead money ($7,308,595 / $1,893,544 under the $167.0M table)
+- season: 2018
+  head_coach: Andy Reid
+  offensive_coordinator: Eric Bieniemy
+  defensive_coordinator: Bob Sutton
+  notable_moves:
+  - Traded QB Alex Smith to Washington for CB Kendall Fuller and the 78th pick, clearing the job for Patrick
+    Mahomes
+  - Traded CB Marcus Peters to the LA Rams for a 2018 fourth-rounder and a 2019 second-rounder
+  - Signed WR Sammy Watkins, 3 years / $48M ($30M guaranteed)
+  - Signed LB Anthony Hitchens, 5 years / $45M ($21.29M fully guaranteed)
+  - Released LB Tamba Hali and LB Derrick Johnson
+  - Held no first-round pick; first selection was DE Breeland Speaks at 46th overall
+  notes: AFC West champions and the AFC No. 1 seed. First-round bye, beat Indianapolis 31-13, then lost
+    the AFC Championship 31-37 in overtime to New England -- conf_loss, not div_loss, despite the bye.
+    Matt Nagy left to become the Bears head coach and Eric Bieniemy was promoted. Bob Sutton was fired
+    two days after the AFC Championship, which is why dc_changed is false here and true in 2019. `next_draft_first_round_pick`
+    29 is the slot Kansas City earned; it was traded to Seattle in April 2019 for DE Frank Clark, so no
+    first-round selection was actually made in 2019. `traded_up_or_down` is `none` because a pick spent
+    on a veteran is neither a move up nor down the board.
+  sources:
+  - name: Wikipedia 2018 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2018_Kansas_City_Chiefs_season
+    covers: record, playoff result, coaching staff, Smith and Peters trades, releases, draft
+  - name: Wikipedia 2019 NFL draft
+    url: https://en.wikipedia.org/wiki/2019_NFL_draft
+    covers: next_draft_first_round_pick (Seattle drafted 29th "from Kansas City")
+  - name: ESPN -- Sammy Watkins, Anthony Hitchens intend to sign with Chiefs
+    url: https://www.espn.com/nfl/story/_/id/22744275/former-los-angeles-rams-wr-sammy-watkins-intends-sign-3-year-deal-kansas-city-chiefs
+    covers: Watkins and Hitchens contract terms
+  - name: Over The Cap salary-cap-space, 2018 league-year open (Wayback, 2018-03-15)
+    url: https://web.archive.org/web/20180315181911/https://overthecap.com/salary-cap-space/
+    covers: cap space and start-of-year dead money ($14,047,521 / $14,422,831 under the $177.2M table)
+- season: 2019
+  head_coach: Andy Reid
+  offensive_coordinator: Eric Bieniemy
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Traded the 29th pick, a 2019 third and a conditional 2020 second to Seattle for DE Frank Clark and
+    a 2019 third, then extended Clark 5 years / $105.5M ($63.5M guaranteed)
+  - Traded LB Dee Ford to San Francisco for a 2020 second-round pick
+  - Signed S Tyrann Mathieu, 3 years / $42M ($26.8M guaranteed)
+  - Released LB Justin Houston and S Eric Berry
+  - Signed CB Bashaud Breeland and RB Carlos Hyde
+  - Made no first-round selection; first pick was WR Mecole Hardman at 56th overall
+  notes: 'Won Super Bowl LIV over San Francisco 31-20 (played 2020-02-02), the franchise''s first title
+    since the 1969 season. First-round bye, beat Houston 51-31 and Tennessee 35-24. Steve Spagnuolo replaced
+    the fired Bob Sutton as defensive coordinator -- the only dc_changed in the tenure. CAP SNAPSHOT CAVEAT:
+    the closest post-open archived snapshot is 2019-03-22, nine days after the 2019 league year opened
+    on 2019-03-13 (the preceding snapshot, 2019-03-11, predates the open and is a different quantity).
+    It therefore captures the Mathieu signing and the Houston and Berry releases but predates the 2019-04-23
+    Frank Clark trade.'
+  sources:
+  - name: Wikipedia 2019 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2019_Kansas_City_Chiefs_season
+    covers: record, playoff result, Super Bowl LIV, coaching staff, signings, releases, draft
+  - name: Wikipedia Frank Clark (American football)
+    url: https://en.wikipedia.org/wiki/Frank_Clark_(American_football)
+    covers: exact Seattle trade compensation, extension terms, later release date
+  - name: NFL.com -- Chiefs sign Tyrann Mathieu to 3-year deal
+    url: https://www.nfl.com/news/chiefs-sign-tyrann-mathieu-to-3-year-deal-0ap3000001022066
+    covers: Mathieu contract terms and date
+  - name: Over The Cap salary-cap-space, 2019 league year (Wayback, 2019-03-22)
+    url: https://web.archive.org/web/20190322154655/https://overthecap.com/salary-cap-space/
+    covers: cap space and dead money ($22,988,570 / $7,997,504 under the $188.2M table)
+- season: 2020
+  head_coach: Andy Reid
+  offensive_coordinator: Eric Bieniemy
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Signed QB Patrick Mahomes to a 10-year, $503M extension in July 2020
+  - Franchise-tagged DT Chris Jones in March, then signed him to a four-year extension in July before
+    the deadline (see notes on the reported value)
+  - Drafted RB Clyde Edwards-Helaire in round one, 32nd overall
+  - Signed G Kelechi Osemele, OT Mike Remmers and C Daniel Kilgore
+  - Lost CB Kendall Fuller to Washington and released P Dustin Colquitt, the longest-tenured player in
+    franchise history
+  notes: 'Lost Super Bowl LV to Tampa Bay 9-31, played 2021-02-07 -- this is the 2020 SEASON, not 2021.
+    Sole AFC No. 1 seed under the newly expanded 14-team field, so a first-round bye; beat Cleveland 22-17
+    and Buffalo 38-24. CAP SPACE IS NEGATIVE AND OUT OF SCHEMA RANGE: exactly -$15,034 at the 2020 league-year
+    open, recorded as -0.02 rather than UNVERIFIED because the source is citable. CONTRADICTORY SOURCES
+    ON THE CHRIS JONES EXTENSION: CBS Sports reports four years / $80M with $5M in incentives (up to $85M);
+    Sports Illustrated and wire reports say four years / $85M with $60M guaranteed. No dollar figure is
+    quoted in notable_moves because the sources disagree. `next_draft_first_round_pick` 31 is the earned
+    slot; it went to Baltimore in the Orlando Brown Jr. trade, so no 2021 first-round selection was made.'
+  sources:
+  - name: Wikipedia 2020 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2020_Kansas_City_Chiefs_season
+    covers: record, playoff result, Super Bowl LV, coaching staff, Mahomes extension, draft
+  - name: Wikipedia 2021 NFL draft
+    url: https://en.wikipedia.org/wiki/2021_NFL_draft
+    covers: next_draft_first_round_pick (Baltimore drafted 31st "from Kansas City")
+  - name: CBS Sports -- Chris Jones agrees to four-year extension with Chiefs
+    url: https://www.cbssports.com/nfl/news/chris-jones-agrees-to-four-year-extension-with-chiefs-just-ahead-of-deadline-per-report
+    covers: Chris Jones tag-then-extend sequence (value disputed, see notes)
+  - name: Over The Cap salary-cap-space, 2020 league-year open (Wayback, 2020-03-20)
+    url: https://web.archive.org/web/20200320044212/https://overthecap.com/salary-cap-space/
+    covers: cap space and start-of-year dead money (-$15,034 / $9,635,045 under the $198.2M table)
+- season: 2021
+  head_coach: Andy Reid
+  offensive_coordinator: Eric Bieniemy
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Signed G Joe Thuney, 5 years / $80M ($48M guaranteed)
+  - Traded the 31st, 94th and 136th picks plus a 2022 fifth to Baltimore for OT Orlando Brown Jr., the
+    58th pick and a 2022 sixth
+  - Released both starting tackles, OT Eric Fisher and OT Mitchell Schwartz
+  - Signed G Kyle Long and TE Blake Bell
+  - Drafted LB Nick Bolton at 58th overall and C Creed Humphrey at 63rd overall
+  notes: 'First 17-game season. Lost the AFC Championship 24-27 in overtime to Cincinnati after beating
+    Pittsburgh 42-21 and Buffalo 42-36 in overtime. The offensive line was rebuilt wholesale in one offseason.
+    `traded_up_or_down` is `up` for the 2022 draft: Kansas City moved from 29 to 21 with New England for
+    CB Trent McDuffie, using the pick acquired from Miami, and used its own 30th slot on DE George Karlaftis.'
+  sources:
+  - name: Wikipedia 2021 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2021_Kansas_City_Chiefs_season
+    covers: record, playoff result, coaching staff, Thuney signing, Brown trade terms, releases
+  - name: NFL.com -- Chiefs signing former Patriots OL Joe Thuney to 5-year, $80M deal
+    url: https://www.nfl.com/news/chiefs-signing-former-patriots-ol-joe-thuney-to-5-year-80m-deal
+    covers: Thuney contract terms
+  - name: Wikipedia 2022 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2022_Kansas_City_Chiefs_season
+    covers: next_draft_first_round_pick and the 2022 trade up (own slot 30, moved 29 to 21)
+  - name: Over The Cap salary-cap-space, 2021 league-year open (Wayback, 2021-03-17)
+    url: https://web.archive.org/web/20210317173946/https://overthecap.com/salary-cap-space
+    covers: cap space and start-of-year dead money ($9,830,005 / $10,158,528 under the $182.5M table)
+- season: 2022
+  head_coach: Andy Reid
+  offensive_coordinator: Eric Bieniemy
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Traded WR Tyreek Hill to Miami for the 29th, 50th and 121st picks in 2022 plus 2023 fourth- and sixth-round
+    picks
+  - Franchise-tagged OT Orlando Brown Jr., who played the season on the tag
+  - Signed WR JuJu Smith-Schuster, WR Marquez Valdes-Scantling and S Justin Reid
+  - Lost S Tyrann Mathieu, CB Charvarius Ward and LB Anthony Hitchens in free agency
+  - Traded up from 29 to 21 with New England to draft CB Trent McDuffie; drafted DE George Karlaftis at
+    30th overall
+  notes: 'Won Super Bowl LVII over Philadelphia 38-35 (played 2023-02-12). AFC No. 1 seed; first-round
+    bye, beat Jacksonville 27-20 and Cincinnati 23-20. CAP SPACE IS NEGATIVE AND OUT OF SCHEMA RANGE:
+    exactly -$10,677,965 at the 2022 league-year open. Recorded as the true figure rather than UNVERIFIED
+    because the source is citable; note that scraped_seasons.yaml records this same field as UNVERIFIED,
+    so the two files deliberately disagree. Round one of the 2023 draft had only 31 picks because Miami
+    forfeited its first for tampering, which is why the Super Bowl winner picked 31st.'
+  sources:
+  - name: Wikipedia 2022 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2022_Kansas_City_Chiefs_season
+    covers: record, playoff result, Super Bowl LVII, coaching staff, Hill trade terms, signings, draft
+  - name: Wikipedia 2023 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2023_Kansas_City_Chiefs_season
+    covers: next_draft_first_round_pick (Felix Anudike-Uzomah selected 31st overall, no trade)
+  - name: Over The Cap salary-cap-space, 2022 league-year open (Wayback, 2022-03-17)
+    url: https://web.archive.org/web/20220317035421/https://overthecap.com/salary-cap-space
+    covers: cap space and start-of-year dead money (-$10,677,965 / $6,532,236 under the $208.2M table)
+- season: 2023
+  head_coach: Andy Reid
+  offensive_coordinator: Matt Nagy
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Signed OT Jawaan Taylor, 4 years / $80M ($60M guaranteed)
+  - Released DE Frank Clark on 2023-03-07
+  - Lost OT Orlando Brown Jr. to Cincinnati and WR JuJu Smith-Schuster to New England in free agency
+  - Signed DE Charles Omenihu, OT Donovan Smith and QB Blaine Gabbert
+  - Drafted DE Felix Anudike-Uzomah at 31st overall and WR Rashee Rice at 55th overall
+  notes: 'Won Super Bowl LVIII over San Francisco 25-22 in overtime (played 2024-02-11), back-to-back
+    titles. Won all four playoff games including two on the road, at Buffalo and at Baltimore. Eric Bieniemy
+    left to be Washington''s offensive coordinator and Matt Nagy was promoted from quarterbacks coach
+    -- his second stint as Chiefs OC. `traded_up_or_down` is `up` for the 2024 draft: the earned slot
+    as Super Bowl winner was 32, and Kansas City moved to 28 with Buffalo to draft WR Xavier Worthy.'
+  sources:
+  - name: Wikipedia 2023 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2023_Kansas_City_Chiefs_season
+    covers: record, playoff result, Super Bowl LVIII, Bieniemy departure and Nagy promotion, signings,
+      draft
+  - name: NFL.com -- Chiefs signing OT Jawaan Taylor to four-year, $80 million contract
+    url: https://www.nfl.com/news/chiefs-signing-ot-jawaan-taylor-to-four-year-80-million-contract
+    covers: Taylor contract terms
+  - name: Wikipedia 2024 NFL draft
+    url: https://en.wikipedia.org/wiki/2024_NFL_draft
+    covers: next_draft_first_round_pick and trade up (KC 28th "from Buffalo"; own 32nd slot passed to
+      Carolina via Buffalo)
+  - name: Over The Cap salary-cap-space, 2023 league-year open (Wayback, 2023-03-15)
+    url: https://web.archive.org/web/20230315173726/https://overthecap.com/salary-cap-space
+    covers: cap space and start-of-year dead money ($6,778,715 / $7,773,428 under the $224.8M table)
+- season: 2024
+  head_coach: Andy Reid
+  offensive_coordinator: Matt Nagy
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Extended DT Chris Jones, 5 years / $158.75M ($101M guaranteed), making him the league's highest-paid
+    defensive tackle
+  - Franchise-tagged CB L'Jarius Sneed, then traded him to Tennessee for a 2025 third-round pick and a
+    swap of 2024 seventh-round picks
+  - Extended TE Travis Kelce, 2 years / $34.25M
+  - Signed WR Marquise Brown and QB Carson Wentz
+  - Traded up from 32 to 28 with Buffalo to draft WR Xavier Worthy
+  - 'IN-SEASON MOVE: traded for WR DeAndre Hopkins from Tennessee in October 2024'
+  notes: 'Lost Super Bowl LIX to Philadelphia 22-40, played 2025-02-09 -- this is the 2024 SEASON, not
+    2025. AFC No. 1 seed; first-round bye, beat Houston 23-14 and Buffalo 32-29. 15-2 is the franchise''s
+    best 17-game regular season. The DeAndre Hopkins trade is flagged as in-season rather than offseason.
+    `traded_up_or_down` is `down` for the 2025 draft: the earned slot as Super Bowl loser was 31, and
+    Kansas City moved back one spot to 32 with Philadelphia.'
+  sources:
+  - name: Wikipedia 2024 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2024_Kansas_City_Chiefs_season
+    covers: record, playoff result, Super Bowl LIX, coaching staff, signings, draft
+  - name: NFL.com -- Chiefs, Chris Jones agree to five-year, $158.75 million deal
+    url: https://www.nfl.com/news/chiefs-chris-jones-agree-to-terms-on-five-year-95-million-deal-highest-paid-dt
+    covers: Chris Jones extension terms
+  - name: NFL.com -- Chiefs trading CB L'Jarius Sneed to Titans
+    url: https://www.nfl.com/news/chiefs-trading-cb-l-jarius-sneed-to-titans
+    covers: Sneed franchise tag and trade compensation (direction of trade -- KC to Tennessee)
+  - name: NFL.com -- Chiefs TE Travis Kelce agrees to terms on new two-year, $34.25M deal
+    url: https://www.nfl.com/news/chiefs-te-travis-kelce-agrees-to-terms-on-two-year-extension
+    covers: Kelce extension terms
+  - name: Wikipedia 2025 NFL draft
+    url: https://en.wikipedia.org/wiki/2025_NFL_draft
+    covers: next_draft_first_round_pick (Philadelphia 31st "from Kansas City"; KC 32nd "from Philadelphia")
+  - name: Over The Cap salary-cap-space, 2024 league-year open (Wayback, 2024-03-13)
+    url: https://web.archive.org/web/20240313132043/https://overthecap.com/salary-cap-space
+    covers: cap space and start-of-year dead money ($15,322,361 / $5,901,251 under the $255.4M table)
+- season: 2025
+  head_coach: Andy Reid
+  offensive_coordinator: Matt Nagy
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Franchise-tagged G Trey Smith in March, then signed him to a 4-year / $94M extension ($70M guaranteed)
+    on 2025-07-15, making him the league's highest-paid guard
+  - Traded G Joe Thuney to Chicago for a 2026 fourth-round pick
+  - Signed OT Jaylon Moore, QB Gardner Minshew, CB Kristian Fulton and DT Jerry Tillery
+  - Lost WR DeAndre Hopkins, S Justin Reid, WR Mecole Hardman and QB Carson Wentz
+  - Drafted OT Josh Simmons at 32nd overall after trading back one spot with Philadelphia
+  notes: 'First missed playoffs since 2014 and first losing season since 2012, ending a nine-season streak
+    of AFC West titles. Patrick Mahomes tore an ACL in Week 15 against the Chargers. Andy Reid publicly
+    confirmed he would return for 2026, so head_coach_departed_after is false. OC Matt Nagy left for the
+    New York Giants AFTER this season, which affects the 2026 season''s oc_changed, not this row. RE-VERIFIED
+    AGAINST INDEPENDENT SOURCES because this season closed in early 2026 and sits at the edge of available
+    reporting. Four sources agree on 6-11-0 and on no playoff berth: the Wikipedia season page; the franchise
+    season list; the 2025 NFL season standings, which place Kansas City 12th in the AFC under "Did not
+    qualify for the postseason"; and StatMuse, a non-Wikipedia source, which reads "The Kansas City Chiefs
+    were 6-11 in 2025". No source contradicts the record or the playoff result. MINOR NON-SCHEMA DISCREPANCY:
+    one secondary report described the record as 6-10 before the final game, and one fetch of the 2025
+    NFL season page described the AFC West finish as last rather than third. Third is correct -- Las Vegas
+    finished 3-14 -- and division finish is not a schema field either way.'
+  sources:
+  - name: Wikipedia 2025 Kansas City Chiefs season
+    url: https://en.wikipedia.org/wiki/2025_Kansas_City_Chiefs_season
+    covers: record, playoff result, coaching staff, signings and departures, draft, Mahomes injury
+  - name: Wikipedia List of Kansas City Chiefs seasons
+    url: https://en.wikipedia.org/wiki/List_of_Kansas_City_Chiefs_seasons
+    covers: record and playoff result (cross-check, 6-11-0, no playoff appearance)
+  - name: StatMuse Kansas City Chiefs 2025 (non-Wikipedia cross-check)
+    url: https://www.statmuse.com/nfl/team/kansas-city-chiefs-69/2025
+    covers: record and playoff result -- "The Kansas City Chiefs were 6-11 in 2025", third in the AFC
+      West, no postseason games
+  - name: Wikipedia 2025 NFL season
+    url: https://en.wikipedia.org/wiki/2025_NFL_season
+    covers: final AFC standings -- Kansas City 6-11, 12th in the AFC, did not qualify for the postseason
+  - name: 'ESPN -- Sources: Chiefs, guard Trey Smith agree to 4-year, $94M deal'
+    url: https://www.espn.com/nfl/story/_/id/45747043/sources-chiefs-trey-smith-agree-4-year-94m-deal
+    covers: Trey Smith tag-then-extend sequence and contract terms
+  - name: Sky Sports -- Andy Reid dismisses retirement and confirms plans to return in 2026
+    url: https://www.skysports.com/nfl/news/12118/13488614/andy-reid-dismisses-retirement-and-confirms-plans-to-return-as-kansas-city-chiefs-head-coach-in-2026-after-missing-playoffs
+    covers: head_coach_departed_after false
+  - name: Wikipedia 2026 NFL draft
+    url: https://en.wikipedia.org/wiki/2026_NFL_draft
+    covers: next_draft_first_round_pick (Cleveland 9th "from Kansas City"; KC 6th "from Cleveland")
+  - name: Over The Cap salary-cap-space, 2025 league-year open (Wayback, 2025-03-13)
+    url: https://web.archive.org/web/20250313004506/https://overthecap.com/salary-cap-space
+    covers: cap space and start-of-year dead money ($28,412,974 / $13,055,568 under the $279.2M table)

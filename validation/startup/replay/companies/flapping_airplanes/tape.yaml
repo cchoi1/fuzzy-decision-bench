@@ -1,0 +1,115 @@
+schema_version: startup_replay_tape_v1
+company: Flapping Airplanes
+opening_month: 2025-10
+last_evaluation_month: 2026-10
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 7
+        go_to_market: 0
+        operations_and_admin: 1
+      salary_offer:
+        engineering_and_product: 375000.0
+        operations_and_admin: 208333.33
+      marketing_spend: 20000.0
+      product_spend: 4500000.0
+    build_focus:
+    - product_id: <product:m1>
+      target: Show at small scale that a new training method reaches a target model quality with far less training
+        data than standard pretraining, running on the lab's own GPU software.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product: Research into training methods that let large models learn from far less data than standard pretraining,
+        run on the lab's own single-kernel GPU software for training and inference; no product access planned yet.
+    bind:
+      product: m1
+  - name: start_process
+    args:
+      kind: priced
+      amount: 180000000.0
+      investment_case: Fund a small research team and compute to find training methods that need far less data,
+        testing ideas at small scale first and building in-house GPU software.
+- month: 2
+  decisions: []
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Show at small scale that a new training method reaches a target model quality with far less training
+        data than standard pretraining, running on the lab's own GPU software.
+      share: 1.0
+- month: 3
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 4
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 13
+        go_to_market: 0
+        operations_and_admin: 1
+      salary_offer:
+        engineering_and_product: 375000.0
+        operations_and_admin: 208333.33
+    founder_focus:
+      build: 0.6
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.2
+    build_focus:
+    - product_id: <product:m1>
+      target: Run several parallel research bets on data-efficient learning at small scale and build out the in-house
+        single-kernel GPU framework so one program can run training and inference together.
+      share: 1.0
+  decisions: []
+- month: 5
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 19
+        go_to_market: 0
+        operations_and_admin: 2
+      salary_offer:
+        engineering_and_product: 375000.0
+        operations_and_admin: 208333.33
+    build_focus:
+    - product_id: <product:m1>
+      target: Scale the most promising data-efficient methods into a first in-house pretraining run on the lab's
+        own GPU software.
+      share: 1.0
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  plan:
+    budget:
+      marketing_spend: 50000.0
+      product_spend: 25000000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 1000000000.0
+      ask_valuation: 4000000000.0
+      investment_case: Grow the research team and scale compute for the data-efficient training program and the
+        in-house GPU software.
+- month: 10
+  decisions: []
+- month: 11
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 12
+  decisions: []

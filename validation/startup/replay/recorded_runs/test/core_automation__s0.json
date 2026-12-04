@@ -1,0 +1,2166 @@
+{
+ "company": "core_automation",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "env": "startup_v11",
+ "opening": {
+  "clock": {
+   "company_age_months": 0
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "customer_deals": [],
+  "financial_history": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "engineering_and_product",
+    "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+    "status": "active",
+    "annual_salary": 133000.0,
+    "equity_fraction": 0.9,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.9,
+     "product_design": 0.5,
+     "sales": 0.1,
+     "marketing": 0.3,
+     "fundraising": 0.3,
+     "recruiting_leadership": 0.7,
+     "operations": 0.3
+    }
+   }
+  ],
+  "strategy": {
+   "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "products": [],
+  "customer_groups": [],
+  "offers": [],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "average_salary": {
+    "engineering_and_product": 0.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "strength": {
+    "engineering_and_product": 0.9,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "founder_reputation": 0.85,
+   "morale": 0.8,
+   "build_hours": 140.1,
+   "seller_ftes": 0.0
+  },
+  "plan": {
+   "build_focus": [],
+   "founder_focus": {
+    "build": 0.45,
+    "sell": 0.0,
+    "raise": 0.1,
+    "recruit": 0.25
+   },
+   "headcount_target": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "salary_offer": {
+    "engineering_and_product": 125000.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "marketing_spend": 5000.0,
+   "product_spend": 30000.0
+  },
+  "financials": {
+   "cash": 1000000.0,
+   "monthly_revenue": 0.0,
+   "arr": 0.0,
+   "monthly_net_burn": 48300.0,
+   "runway_months": 20.7,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "cap_table": {
+   "stage": "pre_seed",
+   "founders_fraction": 0.9,
+   "employees_fraction": 0.1,
+   "investors_fraction": -0.0,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 0.0,
+   "last_post_money": null,
+   "rounds": []
+  },
+  "market": {
+   "financing_climate": 0.65,
+   "sector_heat": 0.95,
+   "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+   "events": [
+    "On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting a war between the US and Israel and Iran.",
+    "SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B ($1.25T combined).",
+    "On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect on February 24.",
+    "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "build_focus": [],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "recruit": 0.1714,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research."
+      }
+     },
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "safe",
+       "amount": 100000000.0,
+       "accept_at": 0.0,
+       "investment_case": "Hire a small senior research and systems team and buy compute to develop continual-learning models, new architectures and agents that automate the lab's own research."
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "build_focus row for an unbound product dropped",
+    "budget step-up held until tape raise 1 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: This month the solo founder-investigator made initial exploratory progress on the core continual-learning direction, but without specific customer-facing blockers or research milestones defined yet. No hiring occurred because there were no open roles, and the product remains at concept stage, so we set an appropriately high difficulty for a frontier research lab. Team morale and founder reputation stay strong and unchanged in this very early phase.\ncapital: The solo founder is an exceptionally strong ex-OpenAI VP of research with direct leadership over frontier reasoning models, in a frenzy AI subsector where comparable labs have raised very large pre-product rounds. A $100M seed SAFE is aggressive but realistic given this pedigree and market comps (other frontier labs raising hundreds of millions to billions), especially with the founder spending 40% of their time on fundraising. By the end of the first month it is plausible that several top-tier funds are in diligence and at least one moves quickly with a pre-emptive term sheet at a high but within-range cap. The process remains active and competitive, with room for additional or improved offers next month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 1
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 86.5,
+      "readiness": 0.0011,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 96.1,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1714
+     },
+     "headcount_target": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 125000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 30000.0
+    },
+    "financials": {
+     "cash": 100951700.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 48300.0,
+     "runway_months": 2090.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 100000000.0,
+     "safe_promised_fraction": 0.1,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B ($1.25T combined).",
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs.",
+      "OpenAI closed a $122B funding round, the largest venture round on record.",
+      "In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments; also announce the lab publicly with its research agenda and open hiring for research, systems and lab-automation roles, with no product access.",
+       "share": 1.0
+      }
+     ],
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 10,
+       "go_to_market": 0,
+       "operations_and_admin": 1
+      },
+      "salary_offer": {
+       "engineering_and_product": 375000.0,
+       "operations_and_admin": 208333.33
+      },
+      "marketing_spend": 50000.0,
+      "product_spend": 2500000.0
+     },
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 1 closed a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The founder spent this month on early research toward the continual-learning model and on publicly announcing the lab and opening hiring, backed by very high compute spend. This yielded solid though still small incremental technical progress and kicked off an attractive hiring funnel, bringing in a few early researchers but no ops hire yet. The product remains at an extremely early prototype stage with no external users or discrete research results to point to. Morale and reputation stay high, and engineering capacity increases meaningfully while go-to-market and operations remain thin.\ncapital: There is no active fundraising or sale process this month, and the company just closed an exceptionally large $100M pre-seed SAFE at a $1B cap with over 34 months of runway, so management has no need or incentive to raise again immediately. The public launch and founder\u2019s stature will attract ongoing investor interest, but at this stage it mostly manifests as relationship-building rather than concrete term sheets. Given the fresh round, investors expect major research milestones before a next financing and are unlikely to preempt with another large offer right away. As a result, no new processes, offers, or negotiations occur this month.",
+   "one_time": 168750.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 2
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 205.6,
+      "readiness": 0.0026,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 3,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.25
+     },
+     "founder_reputation": 0.87,
+     "morale": 0.83,
+     "build_hours": 140.1,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments; also announce the lab publicly with its research agenda and open hiring for research, systems and lab-automation roles, with no product access.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 2500000.0
+    },
+    "financials": {
+     "cash": 98102650.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 2849050.0,
+     "runway_months": 34.4,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 100000000.0,
+     "safe_promised_fraction": 0.1,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs.",
+      "OpenAI closed a $122B funding round, the largest venture round on record.",
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments. Build agents that write and optimize the lab's own systems and GPU code, and publish the approach.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "recruit": 0.1714,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 500000000.0,
+       "ask_valuation": 3500000000.0,
+       "accept_at": 0.0,
+       "investment_case": "Scale compute for training runs and grow the research, systems and lab-automation team behind continual-learning models."
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "budget step-up held until tape raise 2 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: This month the lab stayed fully focused on core continual-learning research and internal agents, with strong compute support and a very senior founder, so build efficiency remains high despite the exploratory nature of the work. No discrete research results or product changes reached external users yet, but recruiting benefited from the founder\u2019s reputation and ample funding, adding several engineers and the first operations hire. Team morale and reputation remain very strong, and overall functional strength improved slightly with the new operations capacity.\ncapital: This is an exceptional founder with near top-decile reputation coming out of OpenAI\u2019s core reasoning efforts, in a frontier-AI sector that is in a frenzy and has directly comparable mega-seed rounds. The ask of $500M at a $3.5B pre is aggressive relative to generic seed anchors but in line with recent frontier lab financings, and the company already has $100M raised and ample runway, so investors focus more on long-term compute and talent needs than on survival. With ~40% founder time on fundraising and strong inbound interest, several top-tier funds move into active diligence immediately, and at least two are willing to put term sheets down quickly: one essentially pre-empting at the ask, another pushing for a smaller, slightly cheaper round. The process is clearly live and competitive, so it continues with multiple parties in play.",
+   "one_time": 199999.9995,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 3
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 3019633.33,
+      "cash": 595083016.67,
+      "total_headcount": 8,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 1132.9,
+      "readiness": 0.0142,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.5
+     },
+     "founder_reputation": 0.88,
+     "morale": 0.83,
+     "build_hours": 1030.3,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments. Build agents that write and optimize the lab's own systems and GPU code, and publish the approach.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1714
+     },
+     "headcount_target": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 2500000.0
+    },
+    "financials": {
+     "cash": 595083016.67,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 3019633.33,
+     "runway_months": 197.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6591375,
+     "employees_fraction": 0.1344875,
+     "investors_fraction": 0.206375,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 600000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      },
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 500000000.0,
+       "valuation": 3500000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B. It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.",
+      "DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.",
+      "Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+       "share": 1.0
+      }
+     ],
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 20,
+       "go_to_market": 0,
+       "operations_and_admin": 2
+      },
+      "salary_offer": {
+       "engineering_and_product": 375000.0,
+       "operations_and_admin": 208333.33
+      },
+      "marketing_spend": 50000.0,
+      "product_spend": 12500000.0
+     },
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 2 closed a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The lab continued to focus all engineering time on its core adaptive-model research, with ample compute budget and a very strong research team, so build work was highly efficient but still far from any user-facing product. Hiring accelerated off the back of the large seed round and strong founder reputation, adding several top-tier researchers while keeping morale high. There were no strategy changes, no customer-facing signals yet, and no discrete research results triggered under the tracked target this month. Overall team and product posture remain research-heavy, pre-product, and well-resourced.\ncapital: The company just closed an enormous seed/priced round last month and now has over $580M in cash with nearly four years of runway, so there is no need or pressure to raise additional capital. With no active fundraising or sale process and no new public product or traction milestones this month, investors and acquirers have little reason to make fresh, preemptive offers immediately after the round. Founder time on fundraising is modest and best explained as relationship maintenance, not running a new process. As a result, there are no active processes, offers, or negotiations to update this month.",
+   "one_time": 256249.9995,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 4
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 3019633.33,
+      "cash": 595083016.67,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13254216.67,
+      "cash": 581828800.0,
+      "total_headcount": 13,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 3543.1,
+      "readiness": 0.0443,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.55
+     },
+     "founder_reputation": 0.89,
+     "morale": 0.85,
+     "build_hours": 2008.5,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 20,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 12500000.0
+    },
+    "financials": {
+     "cash": 581828800.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 13254216.67,
+     "runway_months": 43.9,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6591375,
+     "employees_fraction": 0.1344875,
+     "investors_fraction": 0.206375,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 600000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      },
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 500000000.0,
+       "valuation": 3500000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B. It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.",
+      "DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.",
+      "On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1 2026 report).",
+      "SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It closed its first day at $161.11, a market cap of $2.1T.",
+      "The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting the dual blockade of the Strait of Hormuz."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus fully on core research, with strong skills and ample compute, so build efficiency remains high and the first research milestone for the prototype continual-learning models is reached this month. The public launch and early technical results, plus very strong founder reputation and above-market compensation, support several new engineering hires and slightly higher morale and reputation. Product_1 remains an internal prototype far from usable readiness, so its difficulty stays as previously judged and quality is still not applicable. No strategic or key-person changes occurred this month.\ncapital: There is no active fundraising or sale process, and management did not initiate anything new this month, so there are no process updates. While the lab is well-funded, highly reputable, and in a hot sector, it just closed a very large seed round two months ago and has ample runway, making additional inbound or preemptive offers this soon unlikely. As a result, no new offers or negotiations are judged to have occurred this month.",
+   "one_time": 281250.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 5
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 3019633.33,
+      "cash": 595083016.67,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13254216.67,
+      "cash": 581828800.0,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13474216.67,
+      "cash": 568354583.33,
+      "total_headcount": 18,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 6634.5,
+      "readiness": 0.0829,
+      "quality": null,
+      "results": [
+       {
+        "month": 5,
+        "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+        "result": "The lab trained and evaluated its first prototype continual-learning models, showing internally that they can adapt online to new tasks with materially better data efficiency than comparable small transformer baselines on a set of controlled benchmarks, and published a technical overview of the approach as part of the lab\u2019s public launch.",
+        "public": true,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 15,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.55
+     },
+     "founder_reputation": 0.9,
+     "morale": 0.88,
+     "build_hours": 3254.1,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 20,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 12500000.0
+    },
+    "financials": {
+     "cash": 568354583.33,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 13474216.67,
+     "runway_months": 42.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6591375,
+     "employees_fraction": 0.1344875,
+     "investors_fraction": 0.206375,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 600000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      },
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 500000000.0,
+       "valuation": 3500000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.",
+      "The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the Strait of Hormuz.",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30)."
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 36,
+       "go_to_market": 0,
+       "operations_and_admin": 3
+      },
+      "salary_offer": {
+       "engineering_and_product": 375000.0,
+       "operations_and_admin": 208333.33
+      }
+     },
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments; also run a public neural-architecture research competition with an outside research group and study how automated architecture search can use its submissions.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The lab stayed focused on core continual-learning model research, now adding a neural-architecture competition that still tightly serves its R&D agenda, so build efficiency remains high. With strong funding, top-of-market salaries, and the founder spending substantial time on recruiting, engineering headcount continues to grow steadily without noticeable attrition. There are still no customers, so the product remains an internal prototype with no market-based quality evidence. Overall team morale and reputation stay very high, and function strengths are stable given no major organizational changes yet.\ncapital: There is no active fundraising or sale process this month, and the company still has more than three years of runway after a very large recent seed round. While the founder and domain are highly attractive to investors, nothing in this month\u2019s events suggests a discrete trigger for fresh inbound term sheets or acquisition bids so soon after closing the last round. As a result, no new offers or process changes are recorded.",
+   "one_time": 225000.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 6
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 3019633.33,
+      "cash": 595083016.67,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13254216.67,
+      "cash": 581828800.0,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13474216.67,
+      "cash": 568354583.33,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13573966.67,
+      "cash": 554780616.66,
+      "total_headcount": 22,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 11926.7,
+      "readiness": 0.1491,
+      "quality": null,
+      "results": [
+       {
+        "month": 5,
+        "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+        "result": "The lab trained and evaluated its first prototype continual-learning models, showing internally that they can adapt online to new tasks with materially better data efficiency than comparable small transformer baselines on a set of controlled benchmarks, and published a technical overview of the approach as part of the lab\u2019s public launch.",
+        "public": true,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.55
+     },
+     "founder_reputation": 0.9,
+     "morale": 0.87,
+     "build_hours": 4811.1,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments; also run a public neural-architecture research competition with an outside research group and study how automated architecture search can use its submissions.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 36,
+      "go_to_market": 0,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 12500000.0
+    },
+    "financials": {
+     "cash": 554780616.66,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 13573966.67,
+     "runway_months": 40.9,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6591375,
+     "employees_fraction": 0.1344875,
+     "investors_fraction": 0.206375,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 600000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      },
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 500000000.0,
+       "valuation": 3500000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30).",
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027."
+     ]
+    }
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments; also publish an analysis of the architecture competition's submissions for automated architecture discovery, and start an internship in which people run small online businesses through agents.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team stayed highly effective on core continual-learning and agent research, with only modest dilution from side projects like the architecture-competition analysis and agent-run-business internship. No new research result cleared its pre-judged threshold this month, so progress remains internal. Recruiting continued aggressively with several new hires, slightly strengthening operations, while limited founder time for management at ~25+ people is starting to introduce mild organizational strain but morale and reputation remain very high.\ncapital: There is no active fundraising or sale process this month, and management did not initiate one. The company already has a very large cash balance and long runway, and this month brought only internal progress without a new public breakthrough or commercial traction to catalyze preemptive offers. As a result, no new investor or buyer activity is expected in this period.",
+   "one_time": 256249.9995,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 7
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 3019633.33,
+      "cash": 595083016.67,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13254216.67,
+      "cash": 581828800.0,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13474216.67,
+      "cash": 568354583.33,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13573966.67,
+      "cash": 554780616.66,
+      "total_headcount": 22,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13783550.0,
+      "cash": 540997066.66,
+      "total_headcount": 27,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 18286.2,
+      "readiness": 0.2286,
+      "quality": null,
+      "results": [
+       {
+        "month": 5,
+        "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+        "result": "The lab trained and evaluated its first prototype continual-learning models, showing internally that they can adapt online to new tasks with materially better data efficiency than comparable small transformer baselines on a set of controlled benchmarks, and published a technical overview of the approach as part of the lab\u2019s public launch.",
+        "public": true,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 23,
+      "go_to_market": 0,
+      "operations_and_admin": 3
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.6
+     },
+     "founder_reputation": 0.9,
+     "morale": 0.84,
+     "build_hours": 6056.7,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments; also publish an analysis of the architecture competition's submissions for automated architecture discovery, and start an internship in which people run small online businesses through agents.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 36,
+      "go_to_market": 0,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 12500000.0
+    },
+    "financials": {
+     "cash": 540997066.66,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 13783550.0,
+     "runway_months": 39.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6591375,
+     "employees_fraction": 0.1344875,
+     "investors_fraction": 0.206375,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 600000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      },
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 500000000.0,
+       "valuation": 3500000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30).",
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027.",
+      "On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%, its first change since December 2025, saying inflation \"remains elevated.\"",
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Nvidia announced on Sep 3, 2026 an agreement to acquire Hugging Face for $12.93B (about $11.9B in cash to stockholders plus up to $1B in retention equity), expected to close in H1 2027 subject to regulatory approval; Nvidia said the hub would stay open and hardware-neutral.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team stayed tightly focused on its core research agenda, dropping side projects and continuing to pour substantial, well-resourced effort into training continual-learning prototypes, which converts into product progress efficiently. Hiring remains strong given the lab\u2019s reputation, funding, and above-market compensation, and morale and functional strengths stay high despite minimal formal management bandwidth. No new public research milestones landed this month, and the underlying product is still an internal prototype with no customers, so product quality and perceived reputation remain effectively unchanged. Strategy did not materially change, just a refinement of build focus away from secondary initiatives.\ncapital: There is no active fundraising or sale process this month, and the company has over three years of runway with more than $500M in cash, so management has no immediate need to raise additional capital. Despite a very strong founder profile and a hot sector, there were no new major public results or product milestones this month that would trigger fresh preemptive term sheets beyond the already large recent rounds. Inbound acquisition interest is unlikely at this stage, as the lab is still pre-product and strategically positioned to remain independent. As a result, no new offers or process updates occur this month.",
+   "one_time": 225000.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 8
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 3019633.33,
+      "cash": 595083016.67,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13254216.67,
+      "cash": 581828800.0,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13474216.67,
+      "cash": 568354583.33,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13573966.67,
+      "cash": 554780616.66,
+      "total_headcount": 22,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13783550.0,
+      "cash": 540997066.66,
+      "total_headcount": 27,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13908300.0,
+      "cash": 527088766.66,
+      "total_headcount": 31,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 26318.7,
+      "readiness": 0.329,
+      "quality": null,
+      "results": [
+       {
+        "month": 5,
+        "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+        "result": "The lab trained and evaluated its first prototype continual-learning models, showing internally that they can adapt online to new tasks with materially better data efficiency than comparable small transformer baselines on a set of controlled benchmarks, and published a technical overview of the approach as part of the lab\u2019s public launch.",
+        "public": true,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 27,
+      "go_to_market": 0,
+      "operations_and_admin": 3
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.6
+     },
+     "founder_reputation": 0.9,
+     "morale": 0.84,
+     "build_hours": 7302.3,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 36,
+      "go_to_market": 0,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 12500000.0
+    },
+    "financials": {
+     "cash": 527088766.66,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 13908300.0,
+     "runway_months": 37.9,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6591375,
+     "employees_fraction": 0.1344875,
+     "investors_fraction": 0.206375,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 600000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      },
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 500000000.0,
+       "valuation": 3500000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027.",
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Nvidia announced on Sep 3, 2026 an agreement to acquire Hugging Face for $12.93B (about $11.9B in cash to stockholders plus up to $1B in retention equity), expected to close in H1 2027 subject to regulatory approval; Nvidia said the hub would stay open and hardware-neutral.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The lab continued focusing all engineering effort on core continual-learning model research, which remains well aligned with its long-term strategy and well supported by ample compute, so build efficiency stays high. There were no new customer signals or product revisions, so product difficulty and quality are unchanged and no new research milestone has yet been reached for the current tracked result. Hiring for research and engineering remains strong given the company\u2019s reputation and funding, with no notable attrition. Overall team condition stays strong with high morale, though founder time for management at this headcount is starting to be a mild constraint rather than a serious problem.\ncapital: There is no active fundraising or sale process this month, and management did not initiate any new capital-related activity. The company remains extremely well funded with over $500M in cash and long runway, reducing the likelihood of near-term capital raising. Sector interest in frontier AI is very high, but without a new visible milestone or active outreach, no preemptive offers or acquisition approaches arrive this month.",
+   "one_time": 225000.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 9
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 48300.0,
+      "cash": 100951700.0,
+      "total_headcount": 1,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 2849050.0,
+      "cash": 98102650.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 3019633.33,
+      "cash": 595083016.67,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13254216.67,
+      "cash": 581828800.0,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13474216.67,
+      "cash": 568354583.33,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13573966.67,
+      "cash": 554780616.66,
+      "total_headcount": 22,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13783550.0,
+      "cash": 540997066.66,
+      "total_headcount": 27,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 13908300.0,
+      "cash": 527088766.66,
+      "total_headcount": 31,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 14064300.0,
+      "cash": 513024466.66,
+      "total_headcount": 35,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Seven years at OpenAI (2019 to January 2026): worked on reinforcement learning for robotics, early coding models (Codex) and GPT-4 post-training, became a vice president of research in 2022 and led the team that built OpenAI's reasoning models, part of the core group behind o1 and o3; earlier a University of Warsaw mathematics graduate (financial mathematics) who spent about five years building algorithmic futures-trading strategies at a hedge fund, rising to head of research and development; first-time founder.",
+      "status": "active",
+      "annual_salary": 133000.0,
+      "equity_fraction": 0.9,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI research lab building models that keep learning from new experience after deployment instead of being retrained, using learning algorithms meant to go beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, aiming for far greater data efficiency. The lab uses AI agents to automate as much of its own research as it can.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models that keep learning from new experience after deployment instead of being retrained, built on new learning algorithms and architectures, developed by a lab that uses AI agents to automate its own research.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 34439.2,
+      "readiness": 0.4305,
+      "quality": null,
+      "results": [
+       {
+        "month": 5,
+        "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+        "result": "The lab trained and evaluated its first prototype continual-learning models, showing internally that they can adapt online to new tasks with materially better data efficiency than comparable small transformer baselines on a set of controlled benchmarks, and published a technical overview of the approach as part of the lab\u2019s public launch.",
+        "public": true,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 31,
+      "go_to_market": 0,
+      "operations_and_admin": 3
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.6
+     },
+     "founder_reputation": 0.9,
+     "morale": 0.83,
+     "build_hours": 8547.9,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train prototype models that keep learning from new experience after deployment, using learning algorithms beyond large-scale pretraining and reinforcement learning and architectures meant to scale better than transformers, with agents running more of the lab's experiments.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 36,
+      "go_to_market": 0,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 12500000.0
+    },
+    "financials": {
+     "cash": 513024466.66,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 14064300.0,
+     "runway_months": 36.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6591375,
+     "employees_fraction": 0.1344875,
+     "investors_fraction": 0.206375,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 600000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "pre_seed",
+       "instrument": "safe",
+       "closed_month": 1,
+       "amount": 100000000.0,
+       "valuation": 1000000000.0
+      },
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 500000000.0,
+       "valuation": 3500000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI, Anthropic and Google DeepMind: Frontier labs scaling pretraining and reinforcement learning on transformer models, selling API access and assistants. Thinking Machines Lab and Safe Superintelligence: Research-first labs founded by former OpenAI leaders; Safe Superintelligence raised $2B at a $32B valuation in Apr 2025 with no product, and Thinking Machines Lab raised a $2B seed at a $12B valuation in Jul 2025 before releasing a product. Adaption Labs: Lab announced in Oct 2025 by former Cohere research leaders to build models that adapt while they are used rather than staying fixed after training. Humans&: Lab founded in 2025 by former Anthropic, xAI and Google researchers to train models that collaborate with people; raised a $480M seed at a $4.48B valuation in Jan 2026, before any product. Flapping Airplanes: Research lab founded in 2025 to train models that learn from far less data; launched in Jan 2026 with a $180M seed from GV, Sequoia and Index, before any product.",
+     "events": [
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 134166,
+  "total_output_tokens": 50671,
+  "total_api_calls": 19,
+  "total_retries": 1
+ }
+}

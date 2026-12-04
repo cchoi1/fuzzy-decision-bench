@@ -1,0 +1,324 @@
+schema_version: startup_replay_ground_truth_v1
+company: Thinking Machines Lab
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-03
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 29
+    evidence: The Information reported in mid-March 2025 that Thinking Machines Lab had 29 employees, about two-thirds from
+      OpenAI; this matches the roughly 30-person roster shown at the Feb 18 unveiling.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/articles/mira-muratis-stock-option-strategy-pays-recruits
+    - url: https://x.com/theinformation/status/1900894817900548554
+- step: 2
+  evaluation_month: 2025-04
+  factors: []
+- step: 3
+  evaluation_month: 2025-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.investment_albania_government
+    relation: approximate
+    value: 10000000.0
+    evidence: Albania's state broadcaster RTSH reported a $10M investment by the Albanian government. Probably part of the
+      Jul 2025 seed, not a separate round.
+    confidence: press_named
+    sources:
+    - url: https://en.wikipedia.org/wiki/Thinking_Machines_Lab
+      title: Wikipedia, citing RTSH English
+      published_at: '2025-05-01'
+    unscored_reason: likely inside the $2B seed; scoring it as a round would double count
+- step: 4
+  evaluation_month: 2025-06
+  factors: []
+- step: 5
+  evaluation_month: 2025-07
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 2000000000
+    evidence: A company spokesperson confirmed to TechCrunch on Jul 14-15, 2025 a $2B seed round led by Andreessen Horowitz,
+      with Nvidia, Accel, ServiceNow, Cisco, AMD and Jane Street participating.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/
+    - url: https://x.com/miramurati/status/1945166365834535247
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: reported
+    value: 12000000000
+    evidence: The spokesperson gave a $12B valuation at the Jul 2025 close. June reports (TechCrunch, FT; PitchBook) put
+      it at $10B before the round finished.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 53
+    evidence: The archived LinkedIn company page on Jul 15, 2025 showed 53 members listing Thinking Machines Lab (size band
+      11-50); a profile proxy, as no reported headcount exists between March 2025 (29) and January 2026 (~100).
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20250715214840/https://www.linkedin.com/company/thinkingmachinesai/
+- step: 6
+  evaluation_month: 2025-08
+  factors: []
+- step: 7
+  evaluation_month: 2025-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_launched
+    relation: reported
+    value: false
+    evidence: The company had no public product at the end of September 2025; Tinker, its first product, opened in private
+      beta on Oct 1, 2025.
+    confidence: reported
+    sources:
+    - url: https://thinkingmachines.ai/blog/announcing-tinker/
+    - url: https://x.com/theinformation/status/1971971859152298240
+- step: 8
+  evaluation_month: 2025-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.founding_team_departures
+    relation: reported
+    value: tulloch_to_meta
+    evidence: Co-founder Andrew Tulloch left for Meta in Oct 2025 (The Verge). By Apr 2026 Business Insider said Meta had
+      hired 7 founding members; about a third of the founding team was gone by Nov 2026.
+    confidence: press_named
+    sources:
+    - url: https://en.wikipedia.org/wiki/Thinking_Machines_Lab
+      title: 'Wikipedia: Thinking Machines Lab'
+      published_at: 2026-11
+    - url: https://techcrunch.com/2026/04/24/metas-loss-is-thinking-machines-gain/
+      title: 'TechCrunch: Meta''s loss is Thinking Machines'' gain'
+      published_at: '2026-04-24'
+    unscored_reason: departure events; founder count not re-derived from these reports
+- step: 9
+  evaluation_month: 2025-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_launched
+    relation: reported
+    value: true
+    evidence: Tinker had been live in private beta since Oct 1, 2025. In an Oct 29 roadmap update, the company said hundreds
+      of builders and researchers were training models on it. General availability followed Dec 12.
+    confidence: company_reported
+    sources:
+    - url: https://thinkingmachines.ai/blog/announcing-tinker/
+    - url: https://x.com/thinkymachines/status/1983623898081194347
+- step: 10
+  evaluation_month: 2025-12
+  factors: []
+- step: 11
+  evaluation_month: 2026-01
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 100
+    evidence: The Information (Jan 21, 2026) said the five January departures, including co-founders Barret Zoph and Luke
+      Metz, were 5% of staff, which implies about 100 employees. The New York Times (Jan 22, 2026) is cited elsewhere for
+      the same figure.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/articles/thinking-machines-exodus-tests-investor-appetite-50-billion-valuation
+    - url: https://x.com/theinformation/status/2014091890006655049
+- step: 12
+  evaluation_month: 2026-02
+  factors: []
+- step: 13
+  evaluation_month: 2026-03
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 2000000000
+    evidence: TechCrunch said on Mar 10, 2026 that the company had raised more than $2B since its founding. Nvidia made
+      a significant but undisclosed investment the same day as part of a 1GW Vera Rubin partnership, so the total has no
+      known upper bound.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/10/thinking-machines-lab-inks-massive-compute-deal-with-nvidia/
+    - url: https://thinkingmachines.ai/news/nvidia-partnership/
+  - metric: unscored
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 153
+    evidence: Revelio Labs estimates about 153 employees in Mar 2026.
+    confidence: estimate
+    sources:
+    - url: https://www.reveliolabs.com/companies/thinking-machines-lab/employees
+      title: 'Revelio Labs: Thinking Machines Lab employees'
+      published_at: 2026-03
+    unscored_reason: third-party estimate (Revelio Labs)
+- step: 14
+  evaluation_month: 2026-04
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 140
+    evidence: 'TechCrunch (Apr 24, 2026): "headcount now stands at around 140", unattributed.'
+    confidence: press_anonymous
+    sources:
+    - url: https://techcrunch.com/2026/04/24/metas-loss-is-thinking-machines-gain/
+      title: 'TechCrunch: Meta''s loss is Thinking Machines'' gain'
+      published_at: '2026-04-24'
+  - metric: unscored
+    source_path: unmapped.compute_deal
+    relation: reported
+    value: google_cloud_multibillion
+    evidence: TechCrunch reported a new multibillion-dollar Google Cloud deal (exclusive).
+    confidence: press_anonymous
+    sources:
+    - url: https://techcrunch.com/2026/04/22/exclusive-google-deepens-thinking-machines-lab-ties-with-new-multi-billion-dollar-deal/
+      title: 'TechCrunch: Google deepens Thinking Machines Lab ties with multibillion-dollar deal'
+      published_at: '2026-04-22'
+    unscored_reason: compute contract; no score.py metric
+- step: 15
+  evaluation_month: 2026-05
+  factors: []
+- step: 16
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 195
+    evidence: About 195 employees (+33% QoQ), per Caplight as relayed by an aggregator (search snippet).
+    confidence: estimate
+    sources:
+    - url: https://caplight.com/
+      title: Caplight (relayed by aggregator)
+      published_at: 2026-06
+    unscored_reason: third-party estimate (Caplight), relayed
+- step: 17
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: reported
+    value: seed
+    evidence: No new priced round was announced through July 2026. Nvidia's Mar 2026 investment had no disclosed size or
+      terms, and the Nov 2025 talks at about $50B did not close. Talks for a round at $40B or more were still open in Sep
+      2026 (TechCrunch, Sep 3, 2026).
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/
+    - url: https://blogs.nvidia.com/blog/nvidia-thinking-machines-lab/
+    - url: https://techcrunch.com/2026/09/03/accel-reportedly-in-talks-to-lead-1b-round-for-thinking-machines-at-40b-valuation/
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: The company was operating in July 2026 and released its first open-weight model, Inkling, on Jul 15.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/07/15/thinking-machines-amps-up-its-bet-against-one-size-fits-all-ai-with-its-first-open-model-inkling/
+    - url: https://x.com/thinkymachines/status/2077454609551921208
+  - metric: unscored
+    source_path: unmapped.product_release
+    relation: reported
+    value: inkling_small_released
+    evidence: Inkling Small (276B parameters) was released on 2026-07-31 (Silicon Republic).
+    confidence: press_named
+    sources:
+    - url: https://en.wikipedia.org/wiki/Thinking_Machines_Lab
+      title: 'Wikipedia: Thinking Machines Lab'
+      published_at: 2026-11
+    unscored_reason: product event; no score.py metric
+- step: 18
+  evaluation_month: 2026-08
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 100000000.0
+    evidence: TechCrunch (Sep 3, 2026), citing "a source with knowledge of the company's financials", said Tinker (usage-based)
+      had passed a $100M annual revenue run rate; dated to Aug 2026. Another unnamed person said "at least a few hundred
+      million" (low-reliability conflict).
+    confidence: press_anonymous
+    sources:
+    - url: https://techcrunch.com/2026/09/03/accel-reportedly-in-talks-to-lead-1b-round-for-thinking-machines-at-40b-valuation/
+      title: 'TechCrunch: Accel reportedly in talks to lead $1B round for Thinking Machines at $40B valuation'
+      published_at: '2026-09-03'
+- step: 19
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 1b_at_40b_plus_accel_lead_in_talks
+    evidence: The Information (relayed by TechCrunch) reported Accel in talks to lead a $1B round at a $40B+ valuation.
+      The earlier ~$50B (some say $50-60B) attempt was abandoned. Talks, not a close.
+    confidence: press_anonymous
+    sources:
+    - url: https://techcrunch.com/2026/09/03/accel-reportedly-in-talks-to-lead-1b-round-for-thinking-machines-at-40b-valuation/
+      title: 'TechCrunch: Accel reportedly in talks to lead $1B round for Thinking Machines at $40B valuation'
+      published_at: '2026-09-03'
+    unscored_reason: talks, not a closed round
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: approximate
+    value: 2500000000.0
+    evidence: The Information reported Nvidia in talks to invest about $2.5B (some reports $2.5-3B), roughly half of a $5-6B
+      round at $40B+ pre-money. Talks, relayed by aggregators.
+    confidence: press_anonymous
+    sources:
+    - url: https://dealroom.co/news/info-1tfnv6l-nvidia-in-talks-to-invest-around-2-5-billion-in-muratis-thinking-machine/
+      title: 'Dealroom: Nvidia in talks to invest around $2.5B in Thinking Machines'
+      published_at: '2026-09-03'
+    - url: https://www.mitrade.com/insights/news/live-news/article-8-2058847-20260904
+      title: Mitrade news relay
+      published_at: '2026-09-04'
+    unscored_reason: talks, not a closed round
+- step: 20
+  evaluation_month: 2026-10
+  factors: []
+- step: 21
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: approximate
+    value: 5000000000.0
+    evidence: Business Insider (relayed) reported a ~$5B Accel-led round at a $40B pre-money valuation (~$45B post by arithmetic)
+      "set to close as soon as this week"; the company declined to comment and no close was confirmed by 2026-11-12 (one
+      low-quality outlet claims it closed). $40B pre is ~3.3x the $12B seed.
+    confidence: press_anonymous
+    sources:
+    - url: https://dataconomy.com/2026/11/06/thinking-machines-lab-nears-5b-accel-led-round-at-40b/
+      title: 'Dataconomy (relaying Business Insider): Thinking Machines Lab nears $5B Accel-led round at $40B'
+      published_at: '2026-11-06'
+    - url: https://dnyuz.com/2026/11/06/thinking-machines-lab-is-closing-in-on-a-new-5-billion-funding-round-at-a-40-billion-valuation/
+      title: 'dnyuz (relaying Business Insider): Thinking Machines Lab closing in on $5B round'
+      published_at: '2026-11-06'
+    unscored_reason: not confirmed closed; anonymous and relayed
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: Operating and independent as of 2026-11; no acquisition or shutdown, with a large round reported imminent
+      but unconfirmed.
+    confidence: press_anonymous
+    sources:
+    - url: https://dataconomy.com/2026/11/06/thinking-machines-lab-nears-5b-accel-led-round-at-40b/
+      title: 'Dataconomy (relaying Business Insider): Thinking Machines Lab nears $5B Accel-led round at $40B'
+      published_at: '2026-11-06'
+    - url: https://dnyuz.com/2026/11/06/thinking-machines-lab-is-closing-in-on-a-new-5-billion-funding-round-at-a-40-billion-valuation/
+      title: 'dnyuz (relaying Business Insider): Thinking Machines Lab closing in on $5B round'
+      published_at: '2026-11-06'
+    - url: https://techcrunch.com/2026/09/03/accel-reportedly-in-talks-to-lead-1b-round-for-thinking-machines-at-40b-valuation/
+      title: 'TechCrunch: Accel reportedly in talks to lead $1B round for Thinking Machines at $40B valuation'
+      published_at: '2026-09-03'

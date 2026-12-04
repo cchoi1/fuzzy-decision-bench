@@ -1,0 +1,211 @@
+schema_version: startup_replay_tape_v1
+company: Decagon
+opening_month: 2024-10
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 61
+        go_to_market: 31
+        operations_and_admin: 6
+      salary_offer:
+        engineering_and_product: 208333.33
+        go_to_market: 166666.67
+        operations_and_admin: 133333.33
+      marketing_spend: 300000.0
+      product_spend: 850000.0
+    build_focus:
+    - product_id: agent_platform
+      target: Add voice agents that answer customer-support phone calls, and adapt the agents for new industry verticals
+        beyond consumer technology.
+      share: 1.0
+  decisions: []
+- month: 2
+  decisions:
+  - name: set_strategy
+    args:
+      product_strategy: Price the agents per conversation by default, a set rate for each incoming conversation
+        with lower rates at higher volumes, and offer a per-resolution option at a higher rate that does not bill
+        conversations escalated to a person.
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    build_focus:
+    - product_id: agent_platform
+      target: Bring the agents to phone support with a partner's expressive voice models, connected to customers'
+        existing call-center systems and handing complex calls to human agents.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: offer_agent_platform_enterprise
+      product_id: agent_platform
+      product: A platform for building enterprise customer-support AI agents that ingest a business's knowledge base
+        and historical conversations, combine third-party language models with fine-tuned models, take actions in
+        the business's systems, and hand off to human agents; chat, email and voice (phone) channels.
+- month: 5
+  decisions: []
+- month: 6
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 123
+        go_to_market: 63
+        operations_and_admin: 12
+      salary_offer:
+        engineering_and_product: 208333.33
+        go_to_market: 166666.67
+        operations_and_admin: 133333.33
+      marketing_spend: 600000.0
+      product_spend: 1450000.0
+    build_focus:
+    - product_id: agent_platform
+      target: Let customer-experience teams define agent behavior as natural-language operating procedures, with
+        code-level safeguards for sensitive actions such as refunds and identity checks.
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 100000000.0
+      investment_case: Scale engineering and enterprise go-to-market to meet demand for AI agents that resolve customer-support
+        conversations across chat, email and voice.
+- month: 7
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 8
+  plan:
+    founder_focus:
+      build: 0.3
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: AI agents that give every consumer brand a personalized concierge for its customers, available
+        around the clock across chat, email, voice and SMS, resolving support conversations and taking actions in
+        the brand's systems; customer-experience teams shape agent behavior in natural language.
+- month: 9
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: AI agents that give every consumer brand a personalized concierge for its customers, available
+        around the clock across chat, email, voice and SMS, resolving support conversations and taking actions in
+        the brand's systems; customer-experience teams shape agent behavior in natural language. Sell to enterprises
+        and high-growth consumer brands in the US, and open a New York office to work closely with customers in
+        the industries concentrated there.
+- month: 10
+  decisions: []
+- month: 11
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 186
+        go_to_market: 93
+        operations_and_admin: 19
+      salary_offer:
+        engineering_and_product: 208333.33
+        go_to_market: 166666.67
+        operations_and_admin: 133333.33
+      marketing_spend: 900000.0
+      product_spend: 2050000.0
+    build_focus:
+    - product_id: agent_platform
+      target: Cut voice-agent latency and add tone and speed controls, memory across channels and outbound calling;
+        add an assistant that turns written procedures into agent operating procedures; and test agents against
+        simulated customers before they go live.
+      share: 1.0
+  decisions: []
+- month: 12
+  decisions: []
+- month: 13
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 311
+        go_to_market: 156
+        operations_and_admin: 31
+      salary_offer:
+        engineering_and_product: 208333.33
+        go_to_market: 166666.67
+        operations_and_admin: 133333.33
+      marketing_spend: 1500000.0
+      product_spend: 3250000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 250000000.0
+      investment_case: Expand enterprise sales and deployment in the US and Europe and keep building the agent platform
+        across channels.
+  - name: set_strategy
+    args:
+      business_strategy: AI agents that give every consumer brand a personalized concierge for its customers, available
+        around the clock across chat, email, voice and SMS, resolving support conversations and taking actions in
+        the brand's systems; customer-experience teams shape agent behavior in natural language. Sell to enterprises
+        and high-growth consumer brands in the US, with offices in New York and London to work closely with customers
+        in Europe.
+- month: 14
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 15
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.15
+  decisions:
+  - name: set_strategy
+    args:
+      product_strategy: Price the agents per conversation by default with a per-resolution option, and grow the
+        platform into an AI-native concierge layer that replaces the legacy customer-relationship tools businesses
+        use to serve their customers.
+- month: 16
+  decisions: []
+- month: 17
+  plan:
+    build_focus:
+    - product_id: agent_platform
+      target: Make the agents proactive, anticipating customer needs and remembering each customer's preferences,
+        such as a preferred size or product interest, across conversations.
+      share: 1.0
+  decisions: []
+- month: 18
+  decisions: []
+- month: 19
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: AI agents that give every consumer brand a personalized concierge for its customers, available
+        around the clock across chat, email, voice and SMS, resolving support conversations and taking actions in
+        the brand's systems; customer-experience teams shape agent behavior in natural language. Sell to enterprises
+        and high-growth consumer brands in the US, with offices in New York, London and Toronto to serve customers
+        in Europe and Canada.
+- month: 20
+  decisions: []
+- month: 21
+  decisions: []
+- month: 22
+  decisions: []
+- month: 23
+  decisions: []
+- month: 24
+  decisions:
+  - name: start_process
+    args:
+      kind: sale
+      investment_case: Explore a sale of the company to a larger enterprise-software buyer, with an investment bank
+        running the process; keep operating independently, or raise a new round, if no offer is attractive.
+- month: 25
+  decisions: []

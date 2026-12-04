@@ -1,0 +1,4980 @@
+{
+ "company": "humans_and",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "env": "startup_v11",
+ "opening": {
+  "clock": {
+   "company_age_months": 0
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "customer_deals": [],
+  "financial_history": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "engineering_and_product",
+    "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.18,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.9,
+     "product_design": 0.4,
+     "sales": 0.1,
+     "marketing": 0.3,
+     "fundraising": 0.3,
+     "recruiting_leadership": 0.4,
+     "operations": 0.2
+    }
+   },
+   {
+    "person_id": "founder_google",
+    "kind": "founder",
+    "role": "Co-founder (early Google engineer)",
+    "function": "engineering_and_product",
+    "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.18,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.5,
+     "product_design": 0.6,
+     "sales": 0.3,
+     "marketing": 0.3,
+     "fundraising": 0.7,
+     "recruiting_leadership": 0.5,
+     "operations": 0.5
+    }
+   },
+   {
+    "person_id": "founder_post_training",
+    "kind": "founder",
+    "role": "Co-founder (post-training research)",
+    "function": "engineering_and_product",
+    "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.18,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.7,
+     "product_design": 0.35,
+     "sales": 0.1,
+     "marketing": 0.1,
+     "fundraising": 0.1,
+     "recruiting_leadership": 0.3,
+     "operations": 0.15
+    }
+   },
+   {
+    "person_id": "founder_research",
+    "kind": "founder",
+    "role": "Co-founder (research)",
+    "function": "engineering_and_product",
+    "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.18,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.7,
+     "product_design": 0.5,
+     "sales": 0.1,
+     "marketing": 0.1,
+     "fundraising": 0.1,
+     "recruiting_leadership": 0.3,
+     "operations": 0.15
+    }
+   },
+   {
+    "person_id": "founder_professor",
+    "kind": "founder",
+    "role": "Co-founder (Stanford professor)",
+    "function": "engineering_and_product",
+    "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.18,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.5,
+     "research": 0.9,
+     "product_design": 0.5,
+     "sales": 0.1,
+     "marketing": 0.3,
+     "fundraising": 0.3,
+     "recruiting_leadership": 0.7,
+     "operations": 0.3
+    }
+   }
+  ],
+  "strategy": {
+   "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "products": [],
+  "customer_groups": [],
+  "offers": [],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "average_salary": {
+    "engineering_and_product": 0.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "strength": {
+    "engineering_and_product": 0.9,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.2
+   },
+   "founder_reputation": 0.75,
+   "morale": 0.8,
+   "build_hours": 607.2,
+   "seller_ftes": 0.0
+  },
+  "plan": {
+   "build_focus": [],
+   "founder_focus": {
+    "build": 0.45,
+    "sell": 0.0,
+    "raise": 0.1,
+    "recruit": 0.25
+   },
+   "headcount_target": {
+    "engineering_and_product": 13,
+    "go_to_market": 0,
+    "operations_and_admin": 2
+   },
+   "salary_offer": {
+    "engineering_and_product": 375000.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 208333.33
+   },
+   "marketing_spend": 5000.0,
+   "product_spend": 270000.0
+  },
+  "financials": {
+   "cash": 4350000.0,
+   "monthly_revenue": 0.0,
+   "arr": 0.0,
+   "monthly_net_burn": 337500.0,
+   "runway_months": 12.9,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "cap_table": {
+   "stage": "pre_seed",
+   "founders_fraction": 0.9,
+   "employees_fraction": 0.1,
+   "investors_fraction": -0.0,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 0.0,
+   "last_post_money": null,
+   "rounds": []
+  },
+  "market": {
+   "financing_climate": 0.5,
+   "sector_heat": 0.95,
+   "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+   "events": [
+    "On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first cut of 2025.",
+    "Mistral AI raised a EUR1.7B Series C at EUR11.7B post-money, led by ASML, with DST, a16z, Bpifrance, General Catalyst, Index, Lightspeed and Nvidia.",
+    "Nvidia and OpenAI signed an LOI to deploy at least 10GW of Nvidia systems; Nvidia intends to invest up to $100B as capacity comes online, the first GW on Vera Rubin in 2H 2026.",
+    "Anthropic released Claude Sonnet 4.5 on Sep 29 2025.",
+    "AI-for-science lab Periodic Labs, founded by a former OpenAI VP of Research and a former Google DeepMind materials lead to build AI scientists for the physical sciences, launched with a $300M seed led by Andreessen Horowitz, with Felicis, DST, NVIDIA and Accel; no valuation was disclosed."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "build_focus": [],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "recruit": 0.1714,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software."
+      }
+     },
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 1000000000.0,
+       "ask_valuation": 4000000000.0
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "build_focus row for an unbound product dropped",
+    "budget step-up held until tape raise 1 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The founders split their time heavily toward fundraising and some recruiting, so product work was foundational rather than focused on concrete customer blockers, but still high leverage given their research pedigree and ample compute budget. The product was formally defined as a very ambitious frontier-model-plus-collaboration stack, so I set a correspondingly high difficulty. Early hiring likely brought on a couple of strong engineers attracted by the founders\u2019 reputation and generous offers, with no meaningful change yet to morale or reputation. No research milestones or strategy shifts occurred this month.\ncapital: The company is an exceptional but very early frontier AI lab asking for a highly ambitious $1B round at a $4B pre-money valuation with no product or revenue yet. Given the founders\u2019 strong reputations, elite research track records, and the current frenzy for frontier AI labs, several top investors engage in serious diligence despite the oversized ask. However, at just one month into the process, investors are still assessing the plan and capital needs, so no one is ready to issue a term sheet yet. The fundraising process continues with moderate but real momentum.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 1
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 1000000000.0,
+      "ask_valuation": 4000000000.0,
+      "deadline_month": 3,
+      "investors_engaged": 4,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 416.4,
+      "readiness": 0.0042,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 2,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.2
+     },
+     "founder_reputation": 0.75,
+     "morale": 0.8,
+     "build_hours": 416.4,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1714
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 270000.0
+    },
+    "financials": {
+     "cash": 3822000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 528000.0,
+     "runway_months": 7.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Nvidia and OpenAI signed an LOI to deploy at least 10GW of Nvidia systems; Nvidia intends to invest up to $100B as capacity comes online, the first GW on Vera Rubin in 2H 2026.",
+      "Anthropic released Claude Sonnet 4.5 on Sep 29 2025.",
+      "AI-for-science lab Periodic Labs, founded by a former OpenAI VP of Research and a former Google DeepMind materials lead to build AI scientists for the physical sciences, launched with a $300M seed led by Andreessen Horowitz, with Felicis, DST, NVIDIA and Accel; no valuation was disclosed.",
+      "AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake if milestones are met.",
+      "Open-weight frontier lab Reflection AI raised $2B at an $8B valuation (15x its $545M valuation 7 months earlier), with Nvidia, Sequoia, Lightspeed, GIC, DST.",
+      "A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed, and BLS and Census economic data releases were suspended.",
+      "On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no change."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "An internal model trained with multi-agent and long-horizon reinforcement learning holds user memory across sessions and asks clarifying questions in multi-person conversations.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "respond: no term sheet yet; the raise signs the best one the month it arrives (accept_at 0)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The founders focused all build capacity on a single ambitious internal model target, which fits their strengths and is well supported by compute spend, so build efficiency is high despite the research-heavy nature of the work. The target is more of a first internal research/model milestone than a specific customer blocker, so no blockers are resolved yet, and the product remains very early with quality not yet rateable. Early but strong recruiting efforts, combined with high salaries and exceptional founder reputation, likely yield one engineering hire this month and no departures. Team morale and functional strengths remain high and stable at this very early stage, with no visible change in strategy.\ncapital: Given the extremely strong founding team and the current frontier-AI funding environment, the ongoing $1B raise at a $4B pre-money remains credible, but the sheer size of the round limits the pool of potential lead investors. The four major investors already in diligence stay engaged this month, continuing deep technical and capital-commitment work, but none yet moves to a firm term sheet as they coordinate potential syndicates and compute partnerships. No new serious investors join this late in the process at this scale, so the level of engagement is stable rather than expanding. The raise therefore remains active, with a competitive but focused set of investors heading into the decision period next month.",
+   "one_time": 56250.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 2
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 1000000000.0,
+      "ask_valuation": 4000000000.0,
+      "deadline_month": 3,
+      "investors_engaged": 4,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 1559.5,
+      "readiness": 0.0156,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 3,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.2
+     },
+     "founder_reputation": 0.75,
+     "morale": 0.8,
+     "build_hours": 1039.2,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "An internal model trained with multi-agent and long-horizon reinforcement learning holds user memory across sessions and asks clarifying questions in multi-person conversations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1714
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 270000.0
+    },
+    "financials": {
+     "cash": 3311250.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 510750.0,
+     "runway_months": 6.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Nvidia and OpenAI signed an LOI to deploy at least 10GW of Nvidia systems; Nvidia intends to invest up to $100B as capacity comes online, the first GW on Vera Rubin in 2H 2026.",
+      "Anthropic released Claude Sonnet 4.5 on Sep 29 2025.",
+      "AI-for-science lab Periodic Labs, founded by a former OpenAI VP of Research and a former Google DeepMind materials lead to build AI scientists for the physical sciences, launched with a $300M seed led by Andreessen Horowitz, with Felicis, DST, NVIDIA and Accel; no valuation was disclosed.",
+      "AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake if milestones are met.",
+      "Open-weight frontier lab Reflection AI raised $2B at an $8B valuation (15x its $545M valuation 7 months earlier), with Nvidia, Sequoia, Lightspeed, GIC, DST.",
+      "Google released Gemini 3 Pro (1501 Elo, top of LMArena) in the Gemini app, AI Studio, Vertex AI and the new Antigravity agentic IDE; the Gemini app had 650M+ monthly users.",
+      "Anthropic committed to $30B of Azure compute (up to 1GW on Nvidia Grace Blackwell/Vera Rubin). Nvidia committed up to $10B and Microsoft up to $5B in Anthropic.",
+      "Anthropic released Claude Opus 4.5, leading SWE-bench Verified, priced at $5/$25 per M tokens versus $15/$75 for Opus 4.",
+      "Formal-math AI startup Harmonic (Aristotle) raised a $120M Series C at a $1.45B valuation led by Ribbit Capital.",
+      "The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS and Census releases began to resume."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focused research work on its core internal model target with strong fit to the stated strategy and ample compute, so build efficiency remains high. No customer or product strategy changes occurred, and the flagship product is still far from readiness with no market feedback, so product difficulty and quality are unchanged. Recruiting benefits from very strong founder reputation, hot sector, and high salary offers, leading to a couple of new engineering hires and no departures at this early, high\u2011morale stage. Overall function strengths and morale remain stable, with no external results or strategy shifts this month.\ncapital: With a world-class frontier-AI founding team, extremely hot sector, and active climate, a billion\u2011dollar seed ask is aggressive but within the band set by recent SSI/Thinking Machines/Unconventional/AMI deals, so several of the four engaged investors move to term sheets rather than walking. Short runway and being pre\u2011product give investors leverage to push slightly smaller rounds and modestly lower pre\u2011money than the $4B ask, but not to deep discounts. Two investors submit competitive priced-round offers in the $500\u2013800M range at multibillion pre\u2011money valuations, and the other two drop. The fundraising process continues into a negotiation phase with the two offering investors still actively engaged.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 3
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 2842.6,
+      "readiness": 0.0284,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 5,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.2
+     },
+     "founder_reputation": 0.75,
+     "morale": 0.8,
+     "build_hours": 1350.6,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "An internal model trained with multi-agent and long-horizon reinforcement learning holds user memory across sessions and asks clarifying questions in multi-person conversations.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3086,
+      "sell": 0.0,
+      "raise": 0.4,
+      "recruit": 0.1714
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 270000.0
+    },
+    "financials": {
+     "cash": 802666250.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 645000.0,
+     "runway_months": 1244.4,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6696,
+     "employees_fraction": 0.1304,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake if milestones are met.",
+      "Google released Gemini 3 Pro (1501 Elo, top of LMArena) in the Gemini app, AI Studio, Vertex AI and the new Antigravity agentic IDE; the Gemini app had 650M+ monthly users.",
+      "Anthropic committed to $30B of Azure compute (up to 1GW on Nvidia Grace Blackwell/Vera Rubin). Nvidia committed up to $10B and Microsoft up to $5B in Anthropic.",
+      "Anthropic released Claude Opus 4.5, leading SWE-bench Verified, priced at $5/$25 per M tokens versus $15/$75 for Opus 4.",
+      "Formal-math AI startup Harmonic (Aristotle) raised a $120M Series C at a $1.45B valuation led by Ribbit Capital.",
+      "OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini 3 Pro, following a reported internal 'code red' memo.",
+      "On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would begin reserve-management purchases of shorter-term Treasuries.",
+      "Naveen Rao's Unconventional AI, building an energy-efficient computer for AI, confirmed a $475M seed at a $4.5B valuation led by Andreessen Horowitz and Lightspeed, a first installment toward up to $1B.",
+      "Yann LeCun confirmed his new world-model startup, AMI Labs; it was reported to be seeking funding at about a $5B valuation before any product (talks, not a close)."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Publish a launch post describing a human-centric frontier lab and its research agenda in long-horizon and multi-agent reinforcement learning, memory and user understanding; no product access yet.",
+       "share": 1.0
+      }
+     ],
+     "budget": {
+      "product_spend": 25000000.0,
+      "marketing_spend": 50000.0
+     },
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 1 closed a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: This month the team prioritized a public launch post and positioning over core model or product work, so very little of the build capacity translated into direct product readiness or research progress. Hiring ramped up meaningfully in engineering and operations, supported by strong reputation, funding, and active founder recruiting. Morale and founder reputation both ticked up with the public launch, while function strengths remain largely unchanged aside from a small improvement in operations coverage. No customer-facing product exists yet, so there are still no product quality signals or discrete research milestones this month.\ncapital: There is no active fundraising or sale process this month, and the state shows no ongoing investor diligence. The company has just closed an $800M seed at a $4B post-money and retains more than 30 months of runway, so it is neither seeking more capital nor an exit. The public launch post and high-profile team strengthen reputation and hiring but do not on their own trigger immediate preemptive term sheets so soon after a mega-round, nor do they make an acquisition likely given the fresh $800M preference stack. As a result, no new offers or process updates occur this month.",
+   "one_time": 256249.9995,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 4
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 3383.6,
+      "readiness": 0.0338,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 9,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.25
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.82,
+     "build_hours": 2164.2,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Publish a launch post describing a human-centric frontier lab and its research agenda in long-horizon and multi-agent reinforcement learning, memory and user understanding; no product access yet.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.0,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 776924166.67,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25742083.33,
+     "runway_months": 30.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6696,
+     "employees_fraction": 0.1304,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Google released Gemini 3 Pro (1501 Elo, top of LMArena) in the Gemini app, AI Studio, Vertex AI and the new Antigravity agentic IDE; the Gemini app had 650M+ monthly users.",
+      "Anthropic committed to $30B of Azure compute (up to 1GW on Nvidia Grace Blackwell/Vera Rubin). Nvidia committed up to $10B and Microsoft up to $5B in Anthropic.",
+      "Anthropic released Claude Opus 4.5, leading SWE-bench Verified, priced at $5/$25 per M tokens versus $15/$75 for Opus 4.",
+      "OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini 3 Pro, following a reported internal 'code red' memo.",
+      "Naveen Rao's Unconventional AI, building an energy-efficient computer for AI, confirmed a $475M seed at a $4.5B valuation led by Andreessen Horowitz and Lightspeed, a first installment toward up to $1B.",
+      "xAI closed an upsized $20B Series E (target $15B) from Valor, StepStone, Fidelity, QIA, MGX, Baron, with Nvidia and Cisco as strategic investors.",
+      "Thinking Machines Lab founding members Barret Zoph and Luke Metz left to return to OpenAI; Andrew Tulloch left for Meta Superintelligence Labs.",
+      "OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.",
+      "Fei-Fei Li's world-model startup World Labs was reported to be in talks to raise about $500M at about a $5B valuation (talks, not a close)."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team focused fully on core model research and training, which is tightly aligned with their lab strategy and well supported by exceptional research talent and ample compute, so build efficiency is high. The flagship product remains at an early research stage with no external users, so its difficulty and quality assessments do not change. Strong funding, reputation, and high salaries support continued rapid hiring with no attrition, while morale and functional strengths remain high, with a modest improvement in operations coverage and stable but strong engineering capacity.\ncapital: There is no active fundraising or sale process this month, and founder time on raising has dropped to zero, signaling a deliberate focus on research over capital markets. After closing an $800M seed round at a $4B post-money just two months ago, with nearly $751M in cash and ~29 months of runway, outside investors have little urgency to preempt another round absent new public milestones. The product is still at very early readiness with no external users or major new public results this month, so there is no strong trigger for strategic acquirers or late-stage investors to approach with unsolicited offers at a premium to the recent round. As a result, no new investment or acquisition offers emerge this month, and there are no negotiations to respond to.",
+   "one_time": 199999.9995,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 5
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 7357.0,
+      "readiness": 0.0736,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 12,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.83,
+     "build_hours": 3612.2,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 751099000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25825166.67,
+     "runway_months": 29.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6696,
+     "employees_fraction": 0.1304,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini 3 Pro, following a reported internal 'code red' memo.",
+      "xAI closed an upsized $20B Series E (target $15B) from Valor, StepStone, Fidelity, QIA, MGX, Baron, with Nvidia and Cisco as strategic investors.",
+      "Thinking Machines Lab founding members Barret Zoph and Luke Metz left to return to OpenAI; Andrew Tulloch left for Meta Superintelligence Labs.",
+      "OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.",
+      "Fei-Fei Li's world-model startup World Labs was reported to be in talks to raise about $500M at about a $5B valuation (talks, not a close).",
+      "On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting a war between the US and Israel and Iran.",
+      "SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B ($1.25T combined).",
+      "On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect on February 24.",
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs."
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus entirely on core research and model training, converting engineering time into frontier-model progress efficiently given ample compute and a very strong research bench. Cumulative effective hours toward the defined research milestone likely passed the threshold for a first internal model result, while the product remains far from customer-ready with no usable evidence to rate quality. One engineering hire plausibly closed the open role, and morale and founder reputation stayed high despite minimal management bandwidth and no go-to-market build-out yet.\ncapital: There is no active fundraising or sale process, and management did not initiate any new capital activity this month. Despite the company\u2019s exceptional team, large recent round, and ample runway, there have been no new public research results or products that would trigger preemptive investor or acquirer offers so soon after closing an $800M seed. With founders spending essentially no time on fundraising and no external milestones, it is reasonable that no new offers emerged this month. The company remains well-capitalized and under no pressure to transact, further reducing near-term deal activity.",
+   "one_time": 56250.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 6
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 12358.0,
+      "readiness": 0.1236,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.82,
+     "build_hours": 4546.4,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 725378583.33,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25720416.67,
+     "runway_months": 28.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6696,
+     "employees_fraction": 0.1304,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.",
+      "SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B ($1.25T combined).",
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs.",
+      "OpenAI closed a $122B funding round, the largest venture round on record.",
+      "In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it."
+     ]
+    }
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus all build capacity on core collaboration-model research, with ample compute and a highly skilled research group, so research efficiency remains very high. Cumulative effective hours on the specified research target crossed the preset threshold this month, yielding another internal but still incremental result. With no hiring plan and strong morale, headcount and functional strengths are effectively unchanged, though morale ticks up slightly on continued progress. Product difficulty and quality remain as before since there are still no users or customers and the work is pre-productization.\ncapital: There is no active fundraising or sale process, and management did not spend time on raising this month. Given the very recent $800M seed at a $4B post-money valuation, large cash balance, and lack of new public results or commercial traction, investors have no clear catalyst to initiate a new round or acquisition process right now. While the team and market are extremely strong, the company is already well-capitalized and focused on research, so no new offers or processes emerge this month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 7
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 18673.1,
+      "readiness": 0.1867,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.84,
+     "build_hours": 4857.8,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 699714416.66,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25664166.67,
+     "runway_months": 27.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6696,
+     "employees_fraction": 0.1304,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large datasets and mixed text, audio, image, video and code inputs.",
+      "OpenAI closed a $122B funding round, the largest venture round on record.",
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026."
+     ]
+    }
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focused research on their core collaboration model with ample compute and an exceptional research roster, so build efficiency remains slightly above 1.0. No hiring or departures occurred, as there are no open roles and morale is high, leaving headcount and team structure unchanged. Product 1 remains an internal research prototype below readiness 0.5, so its difficulty is unchanged and quality is still not rated. Overall team strength, morale, and founder reputation stay high and stable with no strategic or organizational changes this month.\ncapital: There is no active fundraising or sale process, and management did not initiate any new capital activity this month. With over two years of runway, strong prior investors, and no new public milestones or commercial traction, no inbound term sheets or acquisition offers are likely this month, so the capital situation remains unchanged.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 8
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 674050249.99,
+      "total_headcount": 20,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 24016.7,
+      "readiness": 0.2402,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.84,
+     "build_hours": 4857.8,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 674050249.99,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25664166.67,
+     "runway_months": 26.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6696,
+     "employees_fraction": 0.1304,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B. It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.",
+      "DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.",
+      "Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell."
+     ]
+    }
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team spent the month continuing its core multi-agent, long-horizon collaboration-model research with ample compute and no distractions, leading to efficient technical progress but still no customers or go-to-market motion. Their ongoing work crosses the hours threshold for a new internal RL result, which is more substantial than prior minor prototypes but remains private. With no hiring, departures, or strategy changes, functional strengths and founder reputation are essentially unchanged, and morale stays high, supported by strong funding and visible internal progress. Product difficulty and quality stay as previously judged since there are still no external users or paying customers to provide comparative evidence.\ncapital: There is no active fundraising or sale process, and management did not initiate any new capital activity this month. The company recently raised an unusually large round at a very high valuation, has over $600M in cash and more than two years of runway, and has not released public product or research milestones that would trigger fresh inbound term sheets or acquisition interest. Existing progress is entirely internal, so outside investors and buyers see little new information since the last round. As a result, no new offers or processes emerge this month and there are no negotiations to respond to.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 9
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 674050249.99,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 648386083.32,
+      "total_headcount": 20,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 29846.1,
+      "readiness": 0.2985,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 9,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced a new internal multi-agent, long-horizon RL model that maintains user-specific memory over extended, multi-session, multi-participant workflows and reliably asks clarifying questions, achieving a clear improvement over their prior prototypes on internal collaboration and reasoning benchmarks.",
+        "public": false,
+        "significance": "notable"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.82,
+     "build_hours": 4857.8,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 648386083.32,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25664166.67,
+     "runway_months": 25.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6696,
+     "employees_fraction": 0.1304,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft, Apple, Google and AWS access via Project Glasswing.",
+      "OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7% on Terminal-Bench 2.0.",
+      "Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B. It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.",
+      "DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.",
+      "On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1 2026 report).",
+      "SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It closed its first day at $161.11, a market cap of $2.1T.",
+      "The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting the dual blockade of the Strait of Hormuz."
+     ]
+    }
+   }
+  },
+  {
+   "month": 10,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Publish research on the stability and performance of reinforcement learning in the 4-bit NVFP4 number format.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "part_ways",
+      "args": {
+       "person_id": "founder_post_training"
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the team shifted all build effort from core collaborative behavior research to a focused NVFP4/4\u2011bit RL stability paper, which is technically valuable but only indirectly advances the user-facing product. Given their world-class research talent and ample compute, this work converts hours efficiently into research progress, but not at the maximum level it would if aimed directly at collaboration capabilities. One post\u2011training co\u2011founder departed, slightly reducing engineering/research bench strength and nudging morale down while still remaining high. No hiring occurred, no products changed materially, and no new research results crossed their completion threshold this month.\ncapital: There is no active fundraising or sale process and founders spent no time on raising, so investor interactions are limited to passive interest. The company recently closed an $800M seed at a $4B post-money and still has over $620M in cash with more than 24 months of runway, so it has no clear financing need and is unlikely to invite or accept new capital now. The product remains internal with no public milestones this month, reducing the likelihood of strategic acquisition approaches. As a result, no new offers or process changes occur this month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 10
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 674050249.99,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 648386083.32,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25612666.67,
+      "cash": 622773416.65,
+      "total_headcount": 18,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "departed",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 32673.6,
+      "readiness": 0.3267,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 9,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced a new internal multi-agent, long-horizon RL model that maintains user-specific memory over extended, multi-session, multi-participant workflows and reliably asks clarifying questions, achieving a clear improvement over their prior prototypes on internal collaboration and reasoning benchmarks.",
+        "public": false,
+        "significance": "notable"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 12,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.32
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.8,
+     "build_hours": 4712.5,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Publish research on the stability and performance of reinforcement learning in the 4-bit NVFP4 number format.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 622773416.65,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25612666.67,
+     "runway_months": 24.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.53568,
+     "employees_fraction": 0.26432,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.",
+      "The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the Strait of Hormuz.",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30)."
+     ]
+    }
+   }
+  },
+  {
+   "month": 11,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train the collaboration model so it can track several people's goals in one conversation and work as an agent through a developer API.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "A user-simulation model that plays realistic people in multi-turn and multi-user conversations, with new evaluations of how faithfully models capture human behavior."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team redirected all build capacity back to the core collaboration model and agentic API, which is tightly aligned with their stated product vision and uses ample compute and a very strong research/engineering team, so build efficiency remains high. No research milestones crossed the pre-judged thresholds this month, and there are still no customers, so there is no evidence to change product quality. The new user-simulation product is defined but has no work yet, so I only set its overall difficulty. Hiring remains easy for this well-funded, high-reputation lab, so they likely fill their single open engineering role; morale and team strength stay high and stable.\ncapital: There is no active fundraising or sale process this month, and founders allocated no time to raising, focusing fully on product. Despite strong founder reputation, ample cash from the recent $800M seed, and a very hot AI financing climate, the company has not produced new public milestones or a product launch that would typically trigger pre-emptive term sheets. Large acquirers would find it uneconomical to buy a pre-product lab already valued at $4B with an $800M preference stack, so no credible acquisition approaches materialize either this month.",
+   "one_time": 56250.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 11
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 674050249.99,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 648386083.32,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25612666.67,
+      "cash": 622773416.65,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25707916.67,
+      "cash": 597065499.98,
+      "total_headcount": 19,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "departed",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 36991.7,
+      "readiness": 0.3699,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 9,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced a new internal multi-agent, long-horizon RL model that maintains user-specific memory over extended, multi-session, multi-participant workflows and reliably asks clarifying questions, achieving a clear improvement over their prior prototypes on internal collaboration and reasoning benchmarks.",
+        "public": false,
+        "significance": "notable"
+       }
+      ]
+     },
+     {
+      "product_id": "product_4",
+      "description": "A user-simulation model that plays realistic people in multi-turn and multi-user conversations, with new evaluations of how faithfully models capture human behavior.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 0.0,
+      "readiness": 0.0,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.32
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.8,
+     "build_hours": 4318.1,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Train the collaboration model so it can track several people's goals in one conversation and work as an agent through a developer API.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 597065499.98,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25707916.67,
+     "runway_months": 23.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.53568,
+     "employees_fraction": 0.26432,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30).",
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027."
+     ]
+    }
+   }
+  },
+  {
+   "month": 12,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_4",
+       "target": "Open an application-gated research preview of the user-simulation model with playground and API access, and offer API credit grants to academic researchers.",
+       "share": 0.5
+      },
+      {
+       "product_id": "product_1",
+       "target": "Train the collaboration model so it can track several people's goals in one conversation and work as an agent through a developer API.",
+       "share": 0.5
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "A social assistant that people text one-on-one or add to group chats over iMessage, SMS and the web, built on the collaboration model and meant to understand each person's goals and their group."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the team split its strong engineering capacity between advancing the core collaboration model and packaging the user-simulation model into a preview, with no customer traction yet and no discrete new research result. The new social assistant is defined as a modest-scope application leveraging the existing collaboration model, so it is judged significantly easier than the underlying model work. Team structure, morale, and founder reputation remain stable with no hiring or departures and ample runway. Overall, execution is focused and technically strong but still entirely pre-revenue and pre-customer.\ncapital: There is no active fundraising or sale process, and the company has over $570M in cash with more than 22 months of runway, so management has no immediate capital need. Despite strong founders and a hot sector, there are no public product milestones or traction yet that would typically trigger a concrete preemptive term sheet at this scale, and the huge recent seed round already set a very high price. Large strategic acquirers are unlikely to pursue an acquisition of a well-funded frontier lab this early. As a result, no new investment or acquisition offers are judged to have appeared this month, and no processes are updated.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 12
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 528000.0,
+      "cash": 3822000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 674050249.99,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 648386083.32,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25612666.67,
+      "cash": 622773416.65,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25707916.67,
+      "cash": 597065499.98,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25651666.67,
+      "cash": 571413833.31,
+      "total_headcount": 19,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "departed",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 39071.9,
+      "readiness": 0.3907,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 9,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced a new internal multi-agent, long-horizon RL model that maintains user-specific memory over extended, multi-session, multi-participant workflows and reliably asks clarifying questions, achieving a clear improvement over their prior prototypes on internal collaboration and reasoning benchmarks.",
+        "public": false,
+        "significance": "notable"
+       }
+      ]
+     },
+     {
+      "product_id": "product_4",
+      "description": "A user-simulation model that plays realistic people in multi-turn and multi-user conversations, with new evaluations of how faithfully models capture human behavior.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 2080.2,
+      "readiness": 0.0693,
+      "quality": null
+     },
+     {
+      "product_id": "product_5",
+      "description": "A social assistant that people text one-on-one or add to group chats over iMessage, SMS and the web, built on the collaboration model and meant to understand each person's goals and their group.",
+      "difficulty_hours": 8000.0,
+      "effective_hours": 0.0,
+      "readiness": 0.0,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.32
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.8,
+     "build_hours": 4622.6,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_4",
+       "target": "Open an application-gated research preview of the user-simulation model with playground and API access, and offer API credit grants to academic researchers.",
+       "share": 0.5
+      },
+      {
+       "product_id": "product_1",
+       "target": "Train the collaboration model so it can track several people's goals in one conversation and work as an agent through a developer API.",
+       "share": 0.5
+      }
+     ],
+     "founder_focus": {
+      "build": 0.6,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 571413833.31,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25651666.67,
+     "runway_months": 22.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.53568,
+     "employees_fraction": 0.26432,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15), followed by 276B-parameter Inkling Small (Jul 31).",
+      "Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet 5 (Jun 30).",
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027.",
+      "On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%, its first change since December 2025, saying inflation \"remains elevated.\"",
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Nvidia announced on Sep 3, 2026 an agreement to acquire Hugging Face for $12.93B (about $11.9B in cash to stockholders plus up to $1B in retention equity), expected to close in H1 2027 subject to regulatory approval; Nvidia said the hub would stay open and hardware-neutral.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  },
+  {
+   "month": 13,
+   "action": {
+    "plan": {
+     "founder_focus": {
+      "build": 0.65,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.15
+     },
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Build and harden paid, waitlist-free developer access to the collaboration model through an OpenAI Agents API-compatible interface.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_5",
+       "target": "Develop one-on-one and group-chat use over iMessage, SMS and the web for users in the US, Canada and Australia.",
+       "share": 0.4
+      }
+     ]
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product_id": "product_1",
+       "customer": "Developers and companies building agents and assistants that work with several people at once, through a usage-priced API.",
+       "customer_unit": "team",
+       "price": 250.0,
+       "price_basis": "recurring",
+       "pricing_structure": "usage",
+       "motion": "self_serve"
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team reallocated engineering effort from pure research toward productizing their collaboration model as a developer API and starting work on a social assistant, without changing overall headcount or morale. Product work is aligned with getting to first users, but there is still no customer feedback or blockers, so product quality remains unjudged and team condition is largely unchanged. Research milestones in progress did not yet hit their estimated hour thresholds, so no new visible research results land this month.\ncommercial: The new developer API offer targets a broad but still emerging market of teams building multi-user agents; we size this as a multi\u2011billion\u2011dollar category with mid\u2011length, evaluation-heavy sales cycles. Because the collaboration model and API remain strictly internal and pre\u2011launch, there is effectively no real lead flow or customer adoption yet despite marketing spend. We therefore set offer rates to reflect a plausible future baseline once live (typical B2B dev\u2011tool win rate, usage-based expansion, inference-heavy margins) but keep current lead and referral inflow at zero so no customers appear before launch. The main commercial blockers are the absence of a GA API, public benchmarks, and developer\u2011focused support compared to established incumbents like OpenAI and Anthropic.\ncapital: There is no active fundraising or sale process this month: `fundraising.process` is null and there are no existing offers to respond to. The company remains extremely well-capitalized with over $545M in cash and more than 21 months of runway, so it is plausibly focused on building and productizing rather than raising. With no formal outreach or banker-led process indicated, investors may be informally observing progress but no concrete term sheets or acquisition bids emerge this month. As a result, there are no new offers, no counters, and no process updates to record.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 13
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 510750.0,
+      "cash": 3311250.0,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 674050249.99,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 648386083.32,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25612666.67,
+      "cash": 622773416.65,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25707916.67,
+      "cash": 597065499.98,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25651666.67,
+      "cash": 571413833.31,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25651666.67,
+      "cash": 545762166.64,
+      "total_headcount": 19,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "departed",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 41878.6,
+      "readiness": 0.4188,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 9,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced a new internal multi-agent, long-horizon RL model that maintains user-specific memory over extended, multi-session, multi-participant workflows and reliably asks clarifying questions, achieving a clear improvement over their prior prototypes on internal collaboration and reasoning benchmarks.",
+        "public": false,
+        "significance": "notable"
+       }
+      ]
+     },
+     {
+      "product_id": "product_4",
+      "description": "A user-simulation model that plays realistic people in multi-turn and multi-user conversations, with new evaluations of how faithfully models capture human behavior.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 2080.2,
+      "readiness": 0.0693,
+      "quality": null
+     },
+     {
+      "product_id": "product_5",
+      "description": "A social assistant that people text one-on-one or add to group chats over iMessage, SMS and the web, built on the collaboration model and meant to understand each person's goals and their group.",
+      "difficulty_hours": 8000.0,
+      "effective_hours": 1496.9,
+      "readiness": 0.1871,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_7",
+      "description": "Developers and companies building agents and assistants that work with several people at once, through a usage-priced API.",
+      "customer_unit": "team",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 2.0,
+      "decisions_per_seller": 15.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_6",
+      "product_id": "product_1",
+      "group_id": "group_7",
+      "price": 250.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.2,
+      "churn_rate": 0.03,
+      "pipeline": 0,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 250.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Developer API is not yet publicly launched or fully documented, so most interested teams cannot start real pilots or production use.",
+       "No third-party benchmarks, customer references, or case studies demonstrating advantages over OpenAI, Anthropic or other established model APIs.",
+       "Lack of dedicated developer relations and support compared with incumbent platforms makes production teams wary of adopting a new lab\u2019s API."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.32
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.8,
+     "build_hours": 4677.9,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Build and harden paid, waitlist-free developer access to the collaboration model through an OpenAI Agents API-compatible interface.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_5",
+       "target": "Develop one-on-one and group-chat use over iMessage, SMS and the web for users in the US, Canada and Australia.",
+       "share": 0.4
+      }
+     ],
+     "founder_focus": {
+      "build": 0.65,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 545762166.64,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25651666.67,
+     "runway_months": 21.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.53568,
+     "employees_fraction": 0.26432,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests, model access and recalls. Pre-Aug-2025 models have until Aug 2 2027.",
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Nvidia announced on Sep 3, 2026 an agreement to acquire Hugging Face for $12.93B (about $11.9B in cash to stockholders plus up to $1B in retention equity), expected to close in H1 2027 subject to regulatory approval; Nvidia said the hub would stay open and hardware-neutral.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  },
+  {
+   "month": 14,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Improve the collaboration model's tracking of several people's goals and its reliability as an agent for API developers.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_5",
+       "target": "Improve how the social assistant remembers each person and their group across one-on-one and group chats.",
+       "share": 0.4
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the team focused engineering effort on deeper model and assistant behavior rather than on the packaging and trust blockers that prevent API adoption, so build efficiency is solid but somewhat below the maximum possible against current commercial needs. No hires or departures occurred, and there were no strategy shifts, product revisions, or new public research results. Product readiness remains below the threshold for quality assessment, and team strengths, morale, and founder reputation are essentially unchanged.\ncommercial: The developer API is still not publicly launched or documented, the team has no go-to-market staff, and last month\u2019s $50k of marketing generated zero self-serve leads, so there is still effectively no commercial motion. With no change to pricing or GTM and continued intense competition from frontier incumbents, offer 6\u2019s lead and referral rates remain at zero and its win rate edges down slightly to reflect the accumulating disadvantage. Churn, expansion, and margin assumptions stay at prior levels, as they are not yet constrained by real customers. No new customer groups, deals, or competitive events appear this month, so those sections are unchanged or empty.\ncapital: There is no active fundraising or sale process, and the founders spent effectively no time on raising this month, focusing fully on product work instead. With over $520M in cash, more than 20 months of runway, and no major public product or research milestones yet, existing and new investors are not under pressure to preempt another very large round. The company is clearly progressing internally but remains pre-launch and largely non-public, so while it is attractive on paper, that is not enough by itself to generate concrete unsolicited term sheets at this time. No acquisition dynamics are present given the ample cash, strong investor backing, and lack of distress, so no buyers move forward this month either.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 14
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 645000.0,
+      "cash": 802666250.0,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25742083.33,
+      "cash": 776924166.67,
+      "total_headcount": 15,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25825166.67,
+      "cash": 751099000.0,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25720416.67,
+      "cash": 725378583.33,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 699714416.66,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 674050249.99,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25664166.67,
+      "cash": 648386083.32,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25612666.67,
+      "cash": 622773416.65,
+      "total_headcount": 18,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25707916.67,
+      "cash": 597065499.98,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25651666.67,
+      "cash": 571413833.31,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25651666.67,
+      "cash": 545762166.64,
+      "total_headcount": 19,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 25651666.67,
+      "cash": 520110499.97,
+      "total_headcount": 19,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "Stanford CS PhD candidate, advised in part by the professor co-founder; first author of the STaR self-taught-reasoning paper (2022) and its follow-up Quiet-STaR (2024, with the early-Google co-founder); worked on Grok pretraining and reinforcement learning at xAI (2024-2025); first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.9,
+       "product_design": 0.4,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.4,
+       "operations": 0.2
+      }
+     },
+     {
+      "person_id": "founder_google",
+      "kind": "founder",
+      "role": "Co-founder (early Google engineer)",
+      "function": "engineering_and_product",
+      "background": "Google's seventh employee; helped build Google's first advertising systems; long-time technology investor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.6,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_post_training",
+      "kind": "founder",
+      "role": "Co-founder (post-training research)",
+      "function": "engineering_and_product",
+      "background": "Worked on reinforcement learning and post-training of Claude models at Anthropic; first-time founder.",
+      "status": "departed",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.35,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder (research)",
+      "function": "engineering_and_product",
+      "background": "Former xAI researcher who helped develop the Grok chatbot; first-time founder.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.1,
+       "fundraising": 0.1,
+       "recruiting_leadership": 0.3,
+       "operations": 0.15
+      }
+     },
+     {
+      "person_id": "founder_professor",
+      "kind": "founder",
+      "role": "Co-founder (Stanford professor)",
+      "function": "engineering_and_product",
+      "background": "Stanford professor of psychology and computer science; since 2024 also a research scientist at Google DeepMind working on post-training of its Gemini models and AI safety; the CEO's doctoral co-advisor.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.18,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.5,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.1,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A human-centric frontier AI lab: train models that collaborate with people and with other AI systems, remember and act on what they learn about each user, and ask people for the information a task needs. Research priorities are long-horizon and multi-agent reinforcement learning, memory and user understanding, with science and product built together.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "Models trained to collaborate with people and other AI systems on multistep work, to remember individual preferences, and to proactively ask people for the information a task needs; delivered through collaboration software.",
+      "difficulty_hours": 100000.0,
+      "effective_hours": 44124.0,
+      "readiness": 0.4412,
+      "quality": null,
+      "results": [
+       {
+        "month": 6,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced an internal conversational model that maintains per-user memory across sessions and reliably asks clarifying questions in multi-participant conversations, validated on internal benchmarks and dogfooding scenarios, demonstrating the core collaborative behaviors they are aiming for.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 7,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team trained and evaluated an internal multi-agent, long-horizon RL model that reliably maintains per-user memory across extended, multi-session, multi-participant interactions and proactively asks clarifying questions, with performance confirmed on internal benchmarks and dogfooding scenarios beyond prior supervised-only models.",
+        "public": false,
+        "significance": "minor"
+       },
+       {
+        "month": 9,
+        "target": "Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning, memory and user understanding.",
+        "result": "The team produced a new internal multi-agent, long-horizon RL model that maintains user-specific memory over extended, multi-session, multi-participant workflows and reliably asks clarifying questions, achieving a clear improvement over their prior prototypes on internal collaboration and reasoning benchmarks.",
+        "public": false,
+        "significance": "notable"
+       }
+      ]
+     },
+     {
+      "product_id": "product_4",
+      "description": "A user-simulation model that plays realistic people in multi-turn and multi-user conversations, with new evaluations of how faithfully models capture human behavior.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 2080.2,
+      "readiness": 0.0693,
+      "quality": null
+     },
+     {
+      "product_id": "product_5",
+      "description": "A social assistant that people text one-on-one or add to group chats over iMessage, SMS and the web, built on the collaboration model and meant to understand each person's goals and their group.",
+      "difficulty_hours": 8000.0,
+      "effective_hours": 3180.9,
+      "readiness": 0.3976,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_7",
+      "description": "Developers and companies building agents and assistants that work with several people at once, through a usage-priced API.",
+      "customer_unit": "team",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 2.0,
+      "decisions_per_seller": 15.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_6",
+      "product_id": "product_1",
+      "group_id": "group_7",
+      "price": 250.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.15,
+      "churn_rate": 0.03,
+      "pipeline": 0,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 250.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Developer API is not yet publicly launched or fully documented, so most interested teams cannot start real pilots or production use.",
+       "No third-party benchmarks, customer references, or case studies demonstrating advantages over OpenAI, Anthropic or other established model APIs.",
+       "Lack of dedicated developer relations and support compared with incumbent platforms makes production teams wary of adopting a new lab\u2019s API."
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "average_salary": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "strength": {
+      "engineering_and_product": 0.88,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.32
+     },
+     "founder_reputation": 0.78,
+     "morale": 0.8,
+     "build_hours": 4677.9,
+     "seller_ftes": 0.0
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "Improve the collaboration model's tracking of several people's goals and its reliability as an agent for API developers.",
+       "share": 0.6
+      },
+      {
+       "product_id": "product_5",
+       "target": "Improve how the social assistant remembers each person and their group across one-on-one and group chats.",
+       "share": 0.4
+      }
+     ],
+     "founder_focus": {
+      "build": 0.65,
+      "sell": 0.0,
+      "raise": 0.0,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 13,
+      "go_to_market": 0,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 375000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 208333.33
+     },
+     "marketing_spend": 50000.0,
+     "product_spend": 25000000.0
+    },
+    "financials": {
+     "cash": 520110499.97,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 25651666.67,
+     "runway_months": 20.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.53568,
+     "employees_fraction": 0.26432,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 800000000.0,
+     "last_post_money": 4000000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 3,
+       "amount": 800000000.0,
+       "valuation": 3200000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models. Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders; raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product.",
+     "events": [
+      "OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.",
+      "OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.",
+      "Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from 64,000 to 1,000,000 tokens."
+     ]
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 267926,
+  "total_output_tokens": 77503,
+  "total_api_calls": 34,
+  "total_retries": 4
+ }
+}

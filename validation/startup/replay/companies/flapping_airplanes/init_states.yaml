@@ -1,0 +1,408 @@
+default:
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.3
+      founder_statistics: 0.3
+      founder_engineering: 0.3
+    pool_fraction: 0.1
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '0':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake
+            if milestones are met.
+          active_through: 2
+        - event_type: macro_or_capital_markets
+          description: Open-weight frontier lab Reflection AI raised $2B at an $8B valuation (15x its $545M valuation
+            7 months earlier), with Nvidia, Sequoia, Lightspeed, GIC, DST.
+          active_through: 1
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+            furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 0
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+            would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+            for no change.
+          active_through: 0
+      '1':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when
+            a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS
+            and Census releases began to resume.
+          active_through: 1
+        - event_type: technology_shift
+          description: Google released Gemini 3 Pro (1501 Elo, top of LMArena) in the Gemini app, AI Studio, Vertex AI
+            and the new Antigravity agentic IDE; the Gemini app had 650M+ monthly users.
+          active_through: 3
+        - event_type: platform_or_supplier
+          description: Anthropic committed to $30B of Azure compute (up to 1GW on Nvidia Grace Blackwell/Vera Rubin).
+            Nvidia committed up to $10B and Microsoft up to $5B in Anthropic.
+          active_through: 3
+        - event_type: platform_or_supplier
+          description: Anthropic released Claude Opus 4.5, leading SWE-bench Verified, priced at $5/$25 per M tokens
+            versus $15/$75 for Opus 4.
+          active_through: 3
+        - event_type: macro_or_capital_markets
+          description: Formal-math AI startup Harmonic (Aristotle) raised a $120M Series C at a $1.45B valuation led
+            by Ribbit Capital.
+          active_through: 2
+      '2':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini
+            3 Pro, following a reported internal 'code red' memo.
+          active_through: 4
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third
+            straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would
+            begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 2
+        - event_type: macro_or_capital_markets
+          description: Naveen Rao's Unconventional AI, building an energy-efficient computer for AI, confirmed a $475M
+            seed at a $4.5B valuation led by Andreessen Horowitz and Lightspeed, a first installment toward up to $1B.
+          active_through: 3
+        - event_type: macro_or_capital_markets
+          description: Yann LeCun confirmed his new world-model startup, AMI Labs; it was reported to be seeking funding
+            at about a $5B valuation before any product (talks, not a close).
+          active_through: 2
+      '3':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: xAI closed an upsized $20B Series E (target $15B) from Valor, StepStone, Fidelity, QIA, MGX, Baron,
+            with Nvidia and Cisco as strategic investors.
+          active_through: 4
+        - event_type: competitive
+          description: Thinking Machines Lab founding members Barret Zoph and Luke Metz left to return to OpenAI; Andrew
+            Tulloch left for Meta Superintelligence Labs.
+          active_through: 4
+        - event_type: platform_or_supplier
+          description: OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.
+          active_through: 5
+        - event_type: macro_or_capital_markets
+          description: Fei-Fei Li's world-model startup World Labs was reported to be in talks to raise about $500M at
+            about a $5B valuation (talks, not a close).
+          active_through: 4
+      '4':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 4
+        - event_type: macro_or_capital_markets
+          description: SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B
+            ($1.25T combined).
+          active_through: 5
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does
+            not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs
+            under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect
+            on February 24.
+          active_through: 4
+        - event_type: technology_shift
+          description: Google released Gemini 3.1 Pro on Feb 19, 2026, a reasoning model for complex tasks across large
+            datasets and mixed text, audio, image, video and code inputs.
+          active_through: 6
+      '5':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: OpenAI closed a $122B funding round, the largest venture round on record.
+          active_through: 6
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 5
+      '6':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft,
+            Apple, Google and AWS access via Project Glasswing.
+          active_through: 8
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting
+            82.7% on Terminal-Bench 2.0.
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 6
+      '7':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B.
+            It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 7
+      '8':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 8
+      '9':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15),
+            followed by 276B-parameter Inkling Small (Jul 31).
+          active_through: 11
+        - event_type: macro_or_capital_markets
+          description: Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.
+          active_through: 10
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 9
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet
+            5 (Jun 30).
+          active_through: 11
+      '10':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: regulatory_decision
+          description: 'From Aug 2 2026 the European Commission can enforce EU AI Act GPAI obligations: information requests,
+            model access and recalls. Pre-Aug-2025 models have until Aug 2 2027.'
+          active_through: 12
+      '11':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%,
+            its first change since December 2025, saying inflation "remains elevated."
+          active_through: 11
+        - event_type: technology_shift
+          description: OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid
+            ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.
+          active_through: 13
+        - event_type: technology_shift
+          description: OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.
+          active_through: 13
+        - event_type: competitive
+          description: Nvidia announced on Sep 3, 2026 an agreement to acquire Hugging Face for $12.93B (about $11.9B
+            in cash to stockholders plus up to $1B in retention equity), expected to close in H1 2027 subject to regulatory
+            approval; Nvidia said the hub would stay open and hardware-neutral.
+          active_through: 12
+        - event_type: technology_shift
+          description: Google opened a limited preview of Gemini 4 Argon on Sep 30, 2026, raising the output limit from
+            64,000 to 1,000,000 tokens.
+          active_through: 13
+    next_id: 1
+    build_hours: 303.6
+    build_allocation: []
+    products_at_start: {}
+    active_events:
+    - description: AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake if milestones
+        are met.
+      through: 2
+    - description: Open-weight frontier lab Reflection AI raised $2B at an $8B valuation (15x its $545M valuation 7 months
+        earlier), with Nvidia, Sequoia, Lightspeed, GIC, DST.
+      through: 1
+    - description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed,
+        and BLS and Census economic data releases were suspended.
+      through: 0
+    - description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would
+        end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no
+        change.
+      through: 0
+    market_changed_month: 0
+    tape_applied_through: 0
+    changed_products: []
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: PhD student in a leading Stanford ML-systems research lab on a selective national five-year graduate
+      fellowship (2023), after undergraduate degrees in computer science and mathematics and a master's in computer science
+      at MIT; lead author of an open-source GPU-kernel framework (ICLR 2025 paper) that matched the vendor libraries
+      on matrix multiply and attention and ran 8-14x faster on some layer types, on which a GPU cloud provider built
+      and released open-source kernels for Nvidia's newest GPUs (Mar 2025); lead author of a 2025 kernel that runs a
+      whole model's inference as one GPU kernel; earlier founded and led a student-run startup incubator at MIT whose
+      alumni went on to found AI companies valued at more than $20B combined by Oct 2025; first-time company founder.
+    status: active
+    annual_salary: 133000.0
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.7
+      product_design: 0.45
+      sales: 0.1
+      marketing: 0.35
+      fundraising: 0.35
+      recruiting_leadership: 0.45
+      operations: 0.25
+  - person_id: founder_statistics
+    kind: founder
+    role: Co-founder (statistics research)
+    function: engineering_and_product
+    background: Stanford statistics PhD candidate since 2021, in the dissertation stage under a leading statistician,
+      after research in Harvard's statistics department; first author of a 2022 Annals of Statistics paper on more powerful
+      knockoff variable selection, released as open-source software, and of later papers on controlled signal discovery
+      (2022) and an exact goodness-of-fit test for factor models (2024); former North American debate champion; the CEO's
+      brother; first-time founder.
+    status: active
+    annual_salary: 133000.0
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.4
+      research: 0.7
+      product_design: 0.25
+      sales: 0.1
+      marketing: 0.2
+      fundraising: 0.2
+      recruiting_leadership: 0.1
+      operations: 0.1
+  - person_id: founder_engineering
+    kind: founder
+    role: Co-founder (engineering)
+    function: engineering_and_product
+    background: Fellow of a selective two-year program that funds young people to build companies instead of attending
+      college, whose alumni had founded more than 11 companies valued at $1B or more (over $100B combined, Aug 2025);
+      worked three years at a brain-computer-interface company while studying at Georgia Tech; previously founded a startup.
+    status: active
+    annual_salary: 133000.0
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.55
+      research: 0.3
+      product_design: 0.3
+      sales: 0.2
+      marketing: 0.2
+      fundraising: 0.3
+      recruiting_leadership: 0.3
+      operations: 0.25
+  strategy:
+    business_strategy: 'A research lab to train large models that learn from far less data than today''s frontier systems,
+      taking cues from how people learn: several long-horizon research bets rather than scaling alone, tested at small
+      scale first, with in-house GPU software (single-kernel training and inference) to get more out of each chip.'
+    product_strategy: ''
+    last_change_kind: none
+  products: []
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.7
+      go_to_market: 0.0
+      operations_and_admin: 0.2
+    founder_reputation: 0.55
+    morale: 0.8
+    build_hours: 303.6
+    seller_ftes: 0.0
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.45
+      sell: 0.0
+      raise: 0.1
+      recruit: 0.25
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 5000.0
+    product_spend: 30000.0
+  financials:
+    cash: 1000000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 74900.0
+    runway_months: 13.4
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 0.9
+    employees_fraction: 0.1
+    investors_fraction: -0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.65
+    sector_heat: 0.95
+    competitor_summary: 'OpenAI: Closed frontier lab with the largest consumer assistant and API. Anthropic: Frontier
+      lab selling usage-priced API access and an assistant. Google DeepMind (Gemini): Hyperscaler-bundled frontier models.
+      Safe Superintelligence: Research-only lab founded in 2024 by a former OpenAI chief scientist; raised $2B at a $32B
+      valuation in Apr 2025 with no product. Thinking Machines Lab: Frontier lab founded in 2025 by former OpenAI leaders;
+      raised a $2B seed at a $12B valuation in Jul 2025, before releasing a product. Periodic Labs: AI-for-science lab
+      founded by former OpenAI and Google DeepMind researchers to build AI scientists for the physical sciences; launched
+      in Sep 2025 with a $300M seed led by Andreessen Horowitz, before any product; no valuation disclosed.'
+    events:
+    - AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake if milestones are
+      met.
+    - Open-weight frontier lab Reflection AI raised $2B at an $8B valuation (15x its $545M valuation 7 months earlier),
+      with Nvidia, Sequoia, Lightspeed, GIC, DST.
+    - A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed, and
+      BLS and Census economic data releases were suspended.
+    - On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would end the reduction
+      of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no change.

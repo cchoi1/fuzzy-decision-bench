@@ -1,0 +1,362 @@
+schema_version: startup_replay_package_v1
+company: Lovable
+split: test_before_cutoff
+opening_month: 2024-09
+rows: 26
+input_provenance:
+- field: init cash 600000
+  tag: judgment
+  basis: v9 assumption; no pre-opening capital source
+- field: init headcount total 9 (2 founders + 7 employees)
+  tag: hindsight
+  basis: CEO 2025-09-15 'fewer than 10 a year earlier'
+- field: init headcount function split 6/0/1
+  tag: judgment
+  basis: assumed; growth write-ups describe zero sales hires
+- field: init founder salaries 70k each
+  tag: judgment
+  basis: Stockholm pre-seed founder pay (round 2, J2-7); no source
+- field: init employee salaries (eng 100k; ops 77.8k)
+  tag: judgment
+  basis: legacy v9 loaded costs / 1.2
+- field: init hiring targets 8/0/2
+  tag: judgment
+  basis: legacy v9 opening plan; on path to ~20 by early 2025
+- field: init marketing 2k / product 14k
+  tag: judgment
+  basis: v9 assumption
+- field: init founder_focus 0.6/0.1/0.1/0.1
+  tag: judgment
+  basis: self-serve community-led product; principle 6
+- field: init offer paying customers 850 (with MRR $12,750; ARR $153K derived)
+  tag: hindsight
+  basis: back-cast from the founder post of 1,200 paying customers on 2024-11-09 at about 20-25%/month (round 2, J2-1)
+- field: init offer price $15; gross margin 0.45
+  tag: judgment
+  basis: legacy v9 assumptions; no pre-opening price or margin published
+- field: init funnel referral 0.05; churn 0.08
+  tag: rule
+  basis: roster generic consumer self-serve seed (migrate_v1); no pre-opening referral or retention data (F-1)
+- field: init funnel growth 25%/mo (new 281, churned 68, lead_rate 894.17)
+  tag: hindsight
+  basis: growth is the rate of the J2-1 back-cast from 1,200 paying on 2024-11-09; flows derived by the funnel identity
+- field: init funnel win 0.30
+  tag: judgment
+  basis: legacy v9 value (split R10-3)
+- field: init product readiness 0.6
+  tag: contemporaneous
+  basis: public beta 2024-08-28 with free and paid plans; GA 'coming soon' 2024-09-08
+- field: init product description (beta status and launch-traction sentence)
+  tag: contemporaneous
+  basis: public beta 2024-08-28 with free and paid plans; Hacker News front page for the Aug 28 2024 beta (qualitative pre-opening
+    record, replays_v1 manifest); opening audit OA-2
+- field: init founder_cto.background (prior startups, small exit, frontend lead, assistive tech; repeat founder)
+  tag: hindsight
+  basis: KTH Innovation Launch batch-11 page (2020-08-14) for the incubator startup (OA-1); tech.eu 2024-10-07 for ventures
+    since age ten, the high-school prop-tech sale, the assistive-interface and wheelchair work (pre-opening events, amendment
+    2026-11-27; OA-6); frontend lead at Depict from two independent undated bios (London Tech Week speaker page; Stockholm
+    Chamber of Commerce profile), OA-6; genericized. The high-school sale and the incubator startup may be the same company.
+- field: init founder_ceo.background (physics training)
+  tag: hindsight
+  basis: KTH engineering-physics MSc (CorD Magazine 2025-11-05; Inc. 2025, cited by Wikipedia) and ATLAS/CERN research work
+    (Slush 2025; Narrativ 2026-01-20, cited by Wikipedia); pre-opening events, amendment 2026-11-27; OA-7
+- field: products.app_builder.effective_hours 10800
+  tag: rule
+  basis: readiness 0.6 x difficulty 18,000 (rubric medians, OA-LAT re-rating; R10-1)
+- field: customer_groups.consumer.tam_annual_usd 2,000,000,000 / sales_cycle_months 0.2 / decisions_per_seller 30
+  tag: judgment
+  basis: rubric 0db73e058c3a median of 3 blinded raters (LAT-1); kept at the pre-audit value by OA-LAT (R10-2)
+- field: _private.group_accounts.consumer 5,000,000
+  tag: judgment
+  basis: rubric 0db73e058c3a median of 3 blinded raters (LAT-1); kept at the pre-audit value by OA-LAT (R10-2)
+- field: row 1 ask 7.5M accept_at 0
+  tag: contemporaneous
+  basis: tech.eu 2024-10-07 EUR6.8M pre-seed
+- field: row 4 ask 15M
+  tag: hindsight
+  basis: TechCrunch 2025-02-25 $15M round
+- field: row 9 ask 150M
+  tag: hindsight
+  basis: TechCrunch 2025-07-02 on track to raise $150M
+- field: row 14 ask 330M
+  tag: hindsight
+  basis: company blog 2025-12-18 Series B $330M
+- field: row 21 ask 300M
+  tag: hindsight
+  basis: TechCrunch 2026-07-08 talks, $300M discussed
+- field: raise start row 1 (pre-seed)
+  tag: contemporaneous
+  basis: close month, tech.eu 2024-10-07
+- field: raise start rows 4 and 9
+  tag: judgment
+  basis: one month before the first report (2025-02-25; 2025-07-02)
+- field: raise start rows 14 and 21
+  tag: contemporaneous
+  basis: talks-report months (Forbes 2025-11-14; Forbes 2026-06-05)
+- field: row 2 price $20 usage
+  tag: contemporaneous
+  basis: Nov 2024 Starter/Launch/Scale plans
+- field: row 7 price $25
+  tag: contemporaneous
+  basis: Apr 2025 Pro from $25
+- field: row 2 headcount total 15 (non-founder target 11/0/2)
+  tag: hindsight
+  basis: Company announcement 2025-02-25 ("our 15-person team"; Sifted / TechCrunch 2025-02-25), hired on the closed Oct
+    2024 pre-seed (about $2M of it spent by Feb 2025); set in row 2, three months ahead; function split follows the opening
+    target (no sales hires yet, judgment). R11-1.
+- field: row 4 headcount total 20
+  tag: hindsight
+  basis: Lenny's Podcast 2025-03-09 (15); CEO 2026-02-27 (20 a year earlier)
+- field: row 7 headcount total 45
+  tag: hindsight
+  basis: TechCrunch 2025-07-17 (45)
+- field: row 9 headcount total 70
+  tag: hindsight
+  basis: CEO 2025-09-15 (70)
+- field: row 11 headcount total 120
+  tag: contemporaneous
+  basis: CEO 2025-07-17 plan ~120 by year end; TechCrunch 2025-11-10 (100+) confirms the path
+- field: row 14 headcount total 146
+  tag: hindsight
+  basis: TechCrunch 2026-03-11 (146)
+- field: row 18 headcount total 216
+  tag: contemporaneous
+  basis: TechCrunch 2026-03-11 146 + 70 open roles
+- field: row 20 headcount total 300
+  tag: rule
+  basis: linear interpolation of the 2026-05-07 plan (400 by year end) from 200 in April to about August
+- field: row 23 headcount total 450
+  tag: contemporaneous
+  basis: Series C plan ~450 by end-2026 (2026-08-12/18)
+- field: salary offers rows 4-23
+  tag: judgment
+  basis: v9 loaded offers / 1.2 by era
+- field: spend rows 4/9/14/21
+  tag: judgment
+  basis: scale assumptions tied to the hiring plans; product_spend is mostly free-tier and unbilled inference and hosting
+    (e.g. row 4 $210K) plus ~$3K of tooling per engineering head; marketing modest for a community-led product; no breakdown
+    published
+- field: founder_focus rows 5/10/14/18
+  tag: judgment
+  basis: running time grows with headcount (principle 6); sell up with company offer
+- field: row 14 company offer $3000 per_seat sold
+  tag: judgment
+  basis: TechCrunch 2025-11-10 corporate push (contemporaneous); Teams $30 (Apr 2025), Business $50 list; contract size
+    judgment
+- field: build targets rows 1-24
+  tag: contemporaneous
+  basis: company monthly release posts of each row's month
+- field: row 11 build_focus shares 0.2 preview / 0.8 agent reliability
+  tag: judgment
+  basis: no source gives a split (round 3, J3-3; split R10-3)
+- field: row 23 supply partnership
+  tag: contemporaneous
+  basis: company blog Cerebras partnership 2026-08-05
+- field: row 24 distribution partnership
+  tag: contemporaneous
+  basis: company blog Salesforce partnership 2026-09-15
+- field: init cap table (founders 0.9 at 0.45 each; pool 0.1; no investors)
+  tag: judgment
+  basis: v9 assumption; no pre-opening round reported (pre-seed closed Oct 2024, in-window)
+- field: init derived build_hours 1743.8 (team and _private); seller_ftes 0.12
+  tag: rule
+  basis: engine formulas (build.raw_hours, core.seller_ftes) on the opening team, rubric strengths and founder_focus (OA-LAT
+    recompute; _private.build_hours synced in F-3)
+- field: market regimes and events (financing_climate; sector_heat; events; tam_growth)
+  tag: contemporaneous
+  basis: shared market_calendar.yaml (each event dated at or before its month) and lovable_tam_growth.yaml
+- field: row 2 set_strategy product_strategy
+  tag: contemporaneous
+  basis: Nov 21 2024 public relaunch, stated as intent in neutral words (round 2, J2-6)
+- field: row 14 set_strategy business_strategy
+  tag: contemporaneous
+  basis: TechCrunch 2025-11-10 corporate-employee push; GTM lead hire Nov 2025
+- field: opening business_strategy
+  tag: contemporaneous
+  basis: v9 pitch statement, company name removed
+- field: function splits of all tape headcount targets (rows 4-23)
+  tag: judgment
+  basis: engineering ~66-75%, go_to_market small until the Nov 2025 company push, operations the rest; no split published
+- field: founder backgrounds (people[].background), genericized
+  tag: hindsight
+  basis: v9 founder_market_fit_evidence compiled after the opening from pre-opening records (repository stars, prior roles);
+    generic wording per P2
+- field: products.app_builder.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 5000.0)'
+- field: products.app_builder.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.5)'
+- field: products.app_builder.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.1)'
+input_determined_checkpoints:
+- step: 1
+  metric: round_amount
+  input: row 1 ask $7.5M (= realized pre-seed, EUR6.8M; step 1 factor is unscored EUR context, label kept for any USD round_amount)
+  kind: determined
+- step: 5
+  metric: round_amount
+  input: row 4 ask $15M (= realized)
+  kind: determined
+- step: 10
+  metric: round_amount
+  input: row 9 ask $150M (realized $200M)
+  kind: determined
+- step: 15
+  metric: round_amount
+  input: row 14 ask $330M (= realized)
+  kind: determined
+- step: 23
+  metric: round_amount
+  input: row 21 ask $300M (realized $400M)
+  kind: determined
+- step: 6
+  metric: total_headcount (at_most 25)
+  input: row 4 target 20 total, held until the Feb 2025 round closes (row-2 target 15 before); a cap of 20 or 15 fixes at_most
+    25
+  kind: determined
+- step: 6
+  metric: total_headcount (at_least 15)
+  input: row 4 target 20 total if the Feb 2025 round has closed (increase scaled by raised/asked once that raise ends),
+    else the row-2 target 15 (set after the pre-seed closed; scaled by raised/asked of the pre-seed)
+  kind: input_capped
+- step: 10
+  metric: total_headcount
+  input: row 9 target 70 total if the Series A has closed by step 10 (held until it closes); otherwise row 7 target 45;
+    increases scaled by raised/asked over ended raises
+  kind: input_capped
+- step: 12
+  metric: total_headcount
+  input: row 11 target 120 total (set Aug 2025; held if the Series A is still open; scaled by raised/asked); 70 or 45 if
+    not yet released
+  kind: input_capped
+- step: 14
+  metric: total_headcount
+  input: row 11 target 120 total (row 14 target 146 is held until the Series B closes, which is after step 14 unless it
+    closes in row 14); scaled by raised/asked
+  kind: input_capped
+- step: 17
+  metric: total_headcount
+  input: row 14 target 146 total once the Series B closes (held until then; 120 before); scaled by raised/asked
+  kind: input_capped
+- step: 19
+  metric: total_headcount
+  input: row 18 target 216 total (held only if a raise is open at row 18); scaled by raised/asked
+  kind: input_capped
+- step: 20-22
+  metric: total_headcount (no scored checkpoint today)
+  input: row 20 target 300 total (set with no raise open, so not held; increase scaled by raised/asked over ended raises);
+    listed in case a checkpoint is added
+  kind: input_capped
+- step: 23-26
+  metric: total_headcount (no scored checkpoint today)
+  input: row 23 target 450 total, held until the Series C closes (300 before); scaled by raised/asked; listed in case a
+    checkpoint is added
+  kind: input_capped
+- step: all
+  metric: cumulative_raised
+  input: built from the asks (7.5M + 15M + 150M + 330M + 300M) and a zero opening; not scored in ground_truth.yaml today,
+    labeled in case it is added
+  kind: determined
+opening_assumptions:
+- Opening is end of Sep 2024 (company age 9; age 0 = Dec 2023, source approximation). Row k is activity in calendar month
+  2024-09 + k (row 1 = Oct 2024, row 26 = Nov 2026), matching ground-truth step k.
+- 'Founders: two, CEO and CTO, both engineering_and_product. people.background carries the pre-opening founder record in
+  generic form (round 1, 2026-11-12): CEO created a widely followed open-source AI code-generation CLI (tens of thousands
+  of GitHub stars; the source figure is 52,000+), was the first technical hire at a venture-backed AI learning startup,
+  and co-founded and was CTO of a YC-backed AI e-commerce startup that raised about $20M; CTO is early career with prior
+  assistive-technology interface and wheelchair work, a small high-school startup exit, a property-management startup in
+  a university incubator (KTH 2020) and a frontend-lead role at the CEO''s prior startup; the CEO trained as a physicist
+  (opening audit OA-1, OA-6, OA-7; OA-1 removed the incorrect ''first-time founder''). Names of the project, employers and
+  the famous user are left out because they identify the founders.'
+- 'founder_reputation 0.6 (rubric 0db73e058c3a, LAT-1; kept under decision rule 7, F-2): between the anchors 0.5 (prior
+  venture-backed founders or recognized operators) and 0.7 (a prior successful exit or a wide following). The CEO co-founded
+  a YC-backed company that raised $20M and authored an open-source project with 50k+ stars, but has no exit, and the CTO
+  is early career.'
+- 'Founder pay (round 2, J2-7): $70k cash each, inside the pre-seed anchor (0-80k) for Stockholm founders before the first
+  round. Judgment; no source.'
+- 'Founder equity: 0.9 founders (0.45 each), 0.1 option pool, no investors (v9 cap table, an assumption). No round before
+  the opening: the EUR6.8M pre-seed closed in Oct 2024 (in-window).'
+- 'Opening cash $600,000: v9 assumption (no pre-opening capital source was reported).'
+- 'Headcount: 9 total = 2 founders + 7 employees (6 engineering_and_product, 0 go_to_market, 1 operations_and_admin). The
+  CEO posted on 2025-09-15 that the team was ''fewer than 10 a year earlier'' (9 is the largest consistent count); growth
+  write-ups (growthunhinged.com, SaaS22 on Medium) describe zero sales hires; the split is assumed.'
+- 'Employee salaries: legacy v9 loaded costs / 1.2 (engineering $120k loaded -> $100k; G&A $93.3k -> $77.8k).'
+- 'Opening hiring plan: +2 engineering and +1 support seats (engineering_and_product 8, operations_and_admin 2, go_to_market
+  0; 12 total). On the reported path: 9 in Sep 2024 rising to about 20 by Feb-Mar 2025.'
+- 'Opening spend: marketing_spend $2,000 (community line); product_spend $14,000 = product tooling and model usage $9k +
+  free-tier inference and hosting $5k. All v9 assumptions; nothing was published.'
+- 'Founder focus (round 1, 2026-11-12): build 0.6, sell 0.1, raise 0.1, recruit 0.1 (0.1 left to run a 9-person company).
+  Derived team.build_hours 1,743.8 and seller_ftes 0.12 recomputed from it and the rubric strengths (OA-LAT recompute; F-3).
+  Sell is low because the only offer is self-serve and growth was community-led; the CEO''s community and launch posting
+  is marketing, not selling. Judgment. run.py moves 0.4 to raising while a raise is open. Later rows step founder time toward
+  recruiting and running the company as headcount grows (see tape_decisions).'
+- 'Product difficulty 18,000 hours, readiness 0.6, quality 1.4: rubric 0db73e058c3a medians, product re-rated in the opening-audit
+  rubric rerun (OA-LAT) because its description changed; effective_hours 10,800 = readiness x difficulty (roster rule).
+  Readiness fits the anchor ''0.6: beta; customers onboard themselves with known gaps'' (public beta since 2024-08-28 with
+  free and monthly paid self-serve plans; the company said on 2024-09-08 general availability was ''coming soon''). Supersedes
+  the earlier 15,000-hour labour estimate.'
+- 'Customer group: one self-serve consumer group (individual founders, makers and non-engineers; unit person); TAM $2B,
+  sales cycle 0.2 months, 30 decisions per seller and 5,000,000 group accounts: rubric 0db73e058c3a medians (LAT-1), kept
+  at the pre-audit values by OA-LAT.'
+- 'Offer at the opening (round 2, J2-1): 850 paying customers x $15 = $12,750/month (ARR $153k), flat, self-serve, gross
+  margin 0.45. 850 is back-cast from the founder''s Nov 9, 2024 post of 1,200 paying customers at about 20-25% a month over
+  ~1.3 months (principle 1, hindsight); price and margin are legacy v9 assumptions. Opening net burn $102.5K/month, runway
+  5.9 months (engine-derived).'
+- 'Offer funnel (decisions brief, F-1): referral 0.05 and churn 0.08 are the roster''s generic consumer self-serve seed
+  (migrate_v1), because the earlier fit values (referral 0.25, churn 0.06) had no independent source. Opening net growth
+  25%/month is kept: it is the same rate the J2-1 hindsight back-cast uses to reach the reported 1,200 paying customers
+  on Nov 9 2024 from 850 at the opening. Flows on 850 paying: churned 68 (0.08 x 850), new 281 (213 net + 68), leads 936.7
+  at win 0.30 = referral 42.5 + lead_rate 894.17. Pre-opening evidence is qualitative only (HN front page, ~400K X impressions
+  for the Aug 28 2024 beta; paying subscribers ''still skyrocketing'' through Sep 2024).'
+- 'Financial history: empty (unknown is not zero).'
+- 'Market: financing climate selective (0.5), sector heat neutral (0.4), competitors Vercel v0, Replit, Cursor, GitHub Copilot
+  (public by Sep 2024); the exogenous tape (ages 9-32) and tam_growth (ages 10-32) are carried unchanged. Ages 33-35 (rows
+  24-26, Sep-Nov 2026) have no tape rows: the shared calendar covers through 2026-09 only and the tam_growth source ends
+  2026-08, so the last regime carries forward and the category TAM stops growing.'
+- 'Strategy: neutral pitch statement (company name removed); product_strategy empty at the opening and set in row 2 at the
+  public relaunch.'
+source_assumptions:
+- 'No external round closed before the opening: the EUR6.8M (~$7.5M) Hummingbird/byFounders pre-seed closed in October 2024
+  (TechCrunch, tech.eu) and is an in-window event (ground truth step 1). PitchBook''s conflicting June 2024 date is not
+  used.'
+- Opening cash $600,000 is assumed; no pre-opening capital source was reported (founder funds or an unannounced bridge).
+- No pre-opening revenue history is given. The opening level (850 paying x ~$15) is back-cast from the Nov 9, 2024 "1,200
+  paying customers" post (round 2, J2-1; hindsight under principle 1).
+- Cap-table fractions (founders 0.9, employees 0.1) are assumptions.
+- Non-payroll spend (opening plan and every tape spend row) is a documented assumption; no spending breakdown was published.
+  product_spend holds only delivery cost the engine does not already charge as cost of goods.
+- '2026-11-05 tamg variant: exogenous tam_growth from data/analysis/replay_tam_growth_20261105/lovable_tam_growth.yaml (category
+  demand excluding this company).'
+source_approximations:
+- Company age 0 is December 2023 (founded late 2023).
+- Competitors are those public by September 1, 2024 (Bolt.new and Replit Agent launched later and enter as events).
+- The September 2024 web product is treated as a public beta (readiness 0.6), not as the November 2024 general-availability
+  relaunch (row 2).
+source_disputed:
+- 'Opening cash $600K (judgment) with no outside holders: a 9-person team burning about $100K/month for the ~9 months since
+  the late-2023 founding implies roughly $1.5M of pre-opening funding (founder money, angels, grants or an unannounced bridge)
+  that the cap table does not record. PitchBook dates the pre-seed to June 2024, against TechCrunch/tech.eu (closed Oct
+  2024), which this package follows. Cash is kept; the cap table stays founders 0.9 / pool 0.1 (round 3, J3-4).'

@@ -1,0 +1,309 @@
+schema_version: startup_replay_tape_v1
+company: Mercor
+opening_month: 2024-10
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    founder_focus:
+      build: 0.35
+      sell: 0.3
+      raise: 0.1
+      recruit: 0.15
+    budget:
+      headcount_target:
+        operations_and_admin: 14
+        engineering_and_product: 10
+        go_to_market: 3
+      salary_offer:
+        operations_and_admin: 133333.33
+        engineering_and_product: 162500.0
+        go_to_market: 150000.0
+      marketing_spend: 65150.01
+      product_spend: 86866.68
+  decisions: []
+- month: 2
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 75000000.0
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    founder_focus:
+      build: 0.25
+      sell: 0.25
+      raise: 0.1
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 34
+        go_to_market: 17
+        operations_and_admin: 65
+      salary_offer:
+        engineering_and_product: 191666.67
+        go_to_market: 166666.67
+        operations_and_admin: 150000.0
+      marketing_spend: 292525.02
+      product_spend: 390033.35
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 5
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: Use short-duration contracts for experts who train and evaluate frontier AI models as the wedge
+        for improving automated talent assessment, then expand the matching platform toward longer-duration knowledge work
+        and ultimately all jobs.
+- month: 6
+  decisions:
+  - name: hire_key_person
+    args:
+      role: President
+      function: operations_and_admin
+      salary: 416666.67
+      equity: 0.01
+- month: 7
+  decisions: []
+- month: 8
+  decisions:
+  - name: set_offer
+    args:
+      product: Research benchmarks of expert-authored professional tasks with grading rubrics that measure whether AI models
+        can perform economically valuable professional work. The buyers are frontier AI labs evaluating models, whose problem
+        is that academic benchmarks do not measure realistic professional work.
+    bind:
+      product: m8
+- month: 9
+  plan:
+    build_focus:
+    - product_id: expert_talent_platform
+      target: Improve automated talent assessment and matching on the expert talent platform for short-duration expert
+        contracts that train and evaluate frontier AI models.
+      share: 0.5
+    - product_id: <product:m8>
+      target: A public report and leaderboard that evaluate frontier models on expert-authored cases in multiple professions.
+      share: 0.5
+  decisions: []
+- month: 10
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 350000000.0
+- month: 11
+  plan:
+    build_focus:
+    - product_id: expert_talent_platform
+      target: Expert-built reinforcement-learning environments for training AI agents on domain tasks such as coding, healthcare
+        and law, with rubrics and reward functions written by domain experts and longer-horizon, multi-tool tasks, delivered
+        through the expert talent platform.
+      share: 0.5
+    - product_id: <product:m8>
+      target: A public report and leaderboard that evaluate frontier models on expert-authored cases in multiple professions.
+      share: 0.5
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: Organize expert knowledge into realistic evaluations and reinforcement-learning environments that
+        help frontier models learn economically valuable work, while preserving the talent network and matching system as
+        the core data and delivery advantage.
+- month: 12
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.1
+    build_focus:
+    - product_id: <product:m8>
+      target: Publish an expert-authored benchmark of professional tasks in investment banking, law, management consulting
+        and medicine, each with source documents and a grading rubric, with a public leaderboard and a research paper.
+      share: 0.5
+    - product_id: expert_talent_platform
+      target: Expert-built reinforcement-learning environments for training AI agents on domain tasks such as coding, healthcare
+        and law, with rubrics and reward functions written by domain experts and longer-horizon, multi-tool tasks, delivered
+        through the expert talent platform.
+      share: 0.5
+    budget:
+      headcount_target:
+        operations_and_admin: 161
+        engineering_and_product: 101
+        go_to_market: 35
+      salary_offer:
+        operations_and_admin: 175000.0
+        engineering_and_product: 218560.61
+        go_to_market: 191666.67
+      marketing_spend: 866644.34
+      product_spend: 1155525.78
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: set_strategy
+    args:
+      business_strategy: Build a vast expert network, improve matching quality, and accelerate data and evaluation delivery
+        so human expertise becomes the learning signal for frontier AI and, over time, broader work.
+- month: 13
+  decisions: []
+- month: 14
+  plan:
+    build_focus:
+    - product_id: <product:m8>
+      target: Publish a consumer-task benchmark (shopping, food, gaming, DIY) with open cases and a grading harness, and
+        expand the professional-task benchmark with harder tasks, an open dev set, an open-source evaluation harness and
+        a leaderboard with confidence intervals.
+      share: 0.5
+    - product_id: expert_talent_platform
+      target: Expert-built reinforcement-learning environments for training AI agents on domain tasks such as coding, healthcare
+        and law, with rubrics and reward functions written by domain experts and longer-horizon, multi-tool tasks, delivered
+        through the expert talent platform.
+      share: 0.5
+  decisions: []
+- month: 15
+  plan:
+    build_focus:
+    - product_id: <product:m8>
+      target: Publish a benchmark of long-horizon agent tasks in investment banking, management consulting and corporate
+        law, in which agents work inside simulated workplaces built from expert-authored scenarios, with open data, open-source
+        evaluation infrastructure and a leaderboard.
+      share: 0.5
+    - product_id: expert_talent_platform
+      target: Expert-built reinforcement-learning environments for training AI agents on domain tasks such as coding, healthcare
+        and law, with rubrics and reward functions written by domain experts and longer-horizon, multi-tool tasks, delivered
+        through the expert talent platform.
+      share: 0.5
+  decisions: []
+- month: 16
+  decisions:
+  - name: set_offer
+    args:
+      product: Enterprise software and services that capture organizational context, translate expert workflows into agent
+        specifications and quality criteria, and continuously evaluate agent output. The buyers are enterprises deploying
+        AI agents into proprietary workflows, which struggle to identify valuable agent workflows, encode how expert work
+        is performed, and verify output quality continuously. The offer turns workforce context and expert judgment into
+        deployable agent specifications, quality guardrails, and feedback loops.
+    bind:
+      product: m16
+- month: 17
+  plan:
+    build_focus:
+    - product_id: <product:m8>
+      target: Publish a software-engineering benchmark with integration tasks (end-to-end systems with cloud services, business
+        apps and infrastructure-as-code) and observability tasks (diagnosing production failures from logs and dashboards),
+        with a hidden leaderboard set, an open dev set, an open-source harness and a technical report.
+      share: 0.3333
+    - product_id: <product:m16>
+      target: 'An enterprise platform and services for deploying AI agents into company workflows in law, finance, HR, accounting
+        and software engineering: map how expert work is done, turn it into agent specifications and quality criteria, and
+        evaluate agent output continuously.'
+      share: 0.3333
+    - product_id: expert_talent_platform
+      target: Contain and remediate the security incident caused by the compromised LiteLLM open-source dependency (disclosed
+        March 2026) and secure the platform and the data it holds.
+      share: 0.3334
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: Organize human intelligence at scale for both frontier AI labs and enterprises by combining an
+        expert network, realistic evaluations and environments, and software that converts workplace knowledge into verifiable
+        agent behavior.
+  - name: set_offer
+    args:
+      product_id: <product:m16>
+      customer: Large enterprises in law, finance, HR, accounting and software engineering deploying AI agents into their
+        own workflows
+      customer_unit: company
+      price: 83333.33
+      price_basis: recurring
+      pricing_structure: flat
+      motion: sold
+    bind:
+      offer: enterprise_ai
+      group: enterprise_ai
+  - name: pursue_customer
+    args:
+      customer: An independent AI-model evaluation organization that publishes model leaderboards
+      ask: partnership
+      partnership_kind: co_development
+      terms: Run an independently operated public live leaderboard on the open agent benchmark; no payment either way.
+- month: 18
+  plan:
+    build_focus:
+    - product_id: <product:m8>
+      target: Support a proposed independently operated live leaderboard of the agent benchmark with an outside evaluation
+        organization, and test whether post-training an open-weight model on the agent benchmark dev set improves held-out
+        benchmarks.
+      share: 0.3333
+    - product_id: <product:m16>
+      target: 'An enterprise platform and services for deploying AI agents into company workflows in law, finance, HR, accounting
+        and software engineering: map how expert work is done, turn it into agent specifications and quality criteria, and
+        evaluate agent output continuously.'
+      share: 0.3333
+    - product_id: expert_talent_platform
+      target: Contain and remediate the security incident caused by the compromised LiteLLM open-source dependency (disclosed
+        March 2026) and secure the platform and the data it holds.
+      share: 0.3334
+  decisions: []
+- month: 19
+  decisions: []
+- month: 20
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 750000000.0
+- month: 21
+  plan:
+    build_focus:
+    - product_id: <product:m8>
+      target: Publish an accounting benchmark of month-end-close and bookkeeping tasks in simulated companies with records,
+        accounting software, spreadsheets and documents authored by accounting professionals, graded by an open-source AI
+        judge, with a sample world, the open framework, a report and a leaderboard.
+      share: 0.3333
+    - product_id: <product:m16>
+      target: 'An enterprise platform and services for deploying AI agents into company workflows in law, finance, HR, accounting
+        and software engineering: map how expert work is done, turn it into agent specifications and quality criteria, and
+        evaluate agent output continuously.'
+      share: 0.3333
+    - product_id: expert_talent_platform
+      target: Expert-built reinforcement-learning environments for training AI agents on domain tasks such as coding, healthcare
+        and law, with rubrics and reward functions written by domain experts and longer-horizon, multi-tool tasks, delivered
+        through the expert talent platform.
+      share: 0.3334
+  decisions:
+  - name: set_offer
+    args:
+      product_id: expert_talent_platform
+      customer: AI startups and application developers buying expert-created training and evaluation data, billed per expert
+        hour including the expert's pay
+      customer_unit: company
+      price: 18360.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: ai_startups
+      group: ai_startups
+- month: 22
+  decisions: []
+- month: 23
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 750000000.0
+- month: 24
+  decisions: []
+- month: 25
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept

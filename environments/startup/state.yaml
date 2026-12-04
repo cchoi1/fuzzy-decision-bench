@@ -1,0 +1,1202 @@
+domain:
+  name: startup
+  display_name: Startup
+  version: v1.0
+  step_unit: month
+  currency: USD
+  episode_length: 36
+  description: A founder runs a venture-backed startup month by month, from founding through Series C.
+  dynamics:
+    mode: llm
+    llm_prompt: dynamics/prompts/shared.md
+  missing_initial_state_message: No initial state for this persona and index. The evaluation bank is
+    state_init/init_states.yaml (persona default, init_idx 0-5).
+
+# Every field says who sets it:
+#   source: agent   -- written by management's actions (plan or decisions)
+#   source: engine  -- computed by code (accounting, cap table, clock)
+#   source: judged  -- judged each month by the world model (LLM dynamics)
+#   source: tape    -- the opening's exogenous market tape
+# Numeric fields carry `anchors`: typical values by stage and/or the meaning of
+# levels on a judged scale. Anchors are approximate US venture medians and ranges
+# for 2023-2025 (Carta, PitchBook, KeyBanc/OpenView SaaS surveys). They are
+# reference points for judgment, not limits or defaults.
+
+groups:
+- name: company
+  description: Clock, status, strategy.
+- name: product_and_customers
+  description: What the company sells, to whom, and how it is selling.
+- name: team
+  description: Founders, executives, headcount, and team condition.
+- name: plan
+  description: Management's standing plan for founder time, hiring, pay, and marketing.
+- name: capital
+  description: Cash, cap table, fundraising and sale processes.
+- name: market
+  description: Financing climate, sector sentiment, competition.
+
+factors:
+# ── company ───────────────────────────────────────────────────────────────
+- id: clock
+  name: clock
+  group: company
+  description: Month-end snapshot time.
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [company_age_months]
+  fields:
+    company_age_months:
+      type: integer
+      range: [0, null]
+      source: engine
+      description: Months since founding. Each step adds one.
+      anchors:
+        by_stage: {pre_seed: "0-12", seed: "6-30", series_a: "18-48", series_b: "36-72", series_c: "48-96"}
+
+- id: company_status
+  name: company_status
+  group: company
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [status]
+  fields:
+    status:
+      type: enum
+      values: [operating, shut_down, insolvent, acquired]
+      source: engine
+      description: shut_down follows management's shut_down; insolvent when cash goes negative; acquired
+        when an accepted acquisition closes. All but operating end the episode.
+
+- id: strategy
+  name: strategy
+  group: company
+  description: Management's thesis. Text, because it is a claim, not a measurement.
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [business_strategy, product_strategy, last_change_kind]
+  fields:
+    business_strategy:
+      type: text
+      source: agent
+      description: Who buys first and next, why they choose this company, what keeps them, why now.
+    product_strategy:
+      type: text
+      source: agent
+      description: What the product becomes over one to two years, and in what order.
+    last_change_kind:
+      type: enum
+      values: [none, refinement, adjacent_pivot, full_pivot]
+      source: judged
+      description: How large the most recent strategy change was.
+
+# ── products, customer groups, offers ────────────────────────────────────
+- id: products
+  name: products
+  group: product_and_customers
+  description: What the company builds. Readiness is computed from effective build hours against the
+    product's difficulty; quality is judged.
+  update: {mode: replace, owner: engine}
+  type: list
+  items:
+    type: record
+    additional_fields: false
+    required_fields: [product_id, description, difficulty_hours, effective_hours, readiness, quality]
+    fields:
+      product_id:
+        type: string
+        source: engine
+      description:
+        type: text
+        source: agent
+        description: What the product is and does.
+      difficulty_hours:
+        type: continuous
+        nullable: true
+        range: [1, null]
+        source: judged
+        description: Effective engineering hours to make the product production-ready for its intended use.
+          Judged when the product is created or its description changes; null until then.
+        anchors:
+          levels: {"500-2,000": prototype or simple app, "2,000-8,000": focused B2B workflow product,
+            "10,000-40,000": multi-workflow product or platform, "50,000-200,000+": "deep tech, hardware,
+              regulated, or frontier-model work", "about 2,000": one engineer-year}
+      effective_hours:
+        type: continuous
+        range: [0, null]
+        source: engine
+        description: Cumulative build hours, each month's raw hours times the judged efficiency of the work
+          (see plan.build_focus). Hours past difficulty_hours keep counting and feed quality.
+      readiness:
+        type: continuous
+        range: [0, 1]
+        source: engine
+        description: min(1, effective_hours / difficulty_hours). How complete the product is for its intended
+          use.
+        anchors:
+          levels: {"0.2": demo or prototype; founders run it by hand, "0.4": design partners use the core
+              workflow with founder support, "0.6": beta; customers onboard themselves with known gaps,
+            "0.8": production-ready for most customers, "1.0": complete for its intended use}
+          by_stage: {pre_seed: "0.0-0.4", seed: "0.3-0.7", series_a: "0.6-0.9", series_b: "0.8-1.0",
+            series_c: "0.9-1.0"}
+      quality:
+        type: continuous
+        nullable: true
+        range: [0, null]
+        source: judged
+        description: How good the product is at its job compared with what customers could use instead. Null
+          until readiness reaches 0.5. Moves with what customers do - rises when they visibly prefer it (blockers
+          fixed, better win rates and retention, a notable release adopted), falls when they leave or choose
+          others - not with hours spent or competitors' news alone.
+        anchors:
+          levels: {"0.5": unreliable; customers work around it, "1.0": minimally useful, "1.5": reliably
+              useful and competitive, "2.0": best in class, "above 2": needs exceptional evidence}
+      results:
+        type: list
+        source: judged
+        description: Dated results the world model judged this product's work produced (a benchmark score, a proof,
+          a paper, a model or open-source release, a demonstration). Discrete and rare; most months have none.
+          Public results are evidence investors and customers can see; readiness still comes only from hours.
+        items:
+          type: record
+          additional_fields: false
+          required_fields: [month, target, result, public, significance]
+          fields:
+            month: {type: integer, range: [0, null], source: engine}
+            target: {type: text, source: engine}
+            result: {type: text, source: judged}
+            public: {type: bool, source: judged}
+            significance:
+              type: enum
+              values: [minor, notable, major]
+              source: judged
+              anchors:
+                levels: {minor: "an incremental benchmark gain or a workshop paper", notable: "a clear advance
+                    others in the field cite", major: "state of the art on a recognized benchmark, a first result,
+                    or a release many people use"}
+
+- id: customer_groups
+  name: customer_groups
+  group: product_and_customers
+  description: Who the company could sell to. Size is set outside the agent's control.
+  update: {mode: replace, owner: engine}
+  type: list
+  items:
+    type: record
+    additional_fields: false
+    required_fields: [group_id, description, customer_unit, tam_annual_usd, sales_cycle_months,
+      decisions_per_seller]
+    fields:
+      group_id:
+        type: string
+        source: engine
+      parent_group_id:
+        type: string
+        nullable: true
+        source: judged
+        description: The existing group this one's buyers are part of (a segment, tier, or region of it), judged
+          once with the group's size; null for a separate population. A group and its parent draw on one market,
+          so the parent's TAM caps everything sold to the two together.
+      description:
+        type: text
+        source: agent
+        description: The buyer or user group.
+      customer_unit:
+        type: string
+        source: agent
+        description: What one paying customer is (a person, a team, a company, a facility).
+      tam_annual_usd:
+        type: continuous
+        nullable: true
+        range: [0, null]
+        source: tape
+        description: Annual spend this group could put on this kind of product once the category matures.
+          From the opening or tape; for a group management creates, judged once when it first appears, then
+          fixed. Null until set. Only the tape can change it later (a technology shift that grows the whole
+          category); the agent cannot. Category maturity shows up in the judged win and lead rates.
+        anchors:
+          levels: {"10M-100M": narrow niche; a $10M ARR company needs 10%+ share, "100M-1B": solid venture
+              market, "1B-10B": large category, "10B+": very large category}
+      sales_cycle_months:
+        type: continuous
+        nullable: true
+        range: [0, 24]
+        source: judged
+        description: Average months a qualified prospect in this group evaluates before deciding. A property of
+          how the group buys, judged once with the group's size. Each month about 1/sales_cycle_months of an
+          offer's pipeline decides (all of it at 1 month or less).
+        anchors:
+          levels:
+            "0-0.5": consumers and self-serve buyers
+            "1-2": small businesses
+            "2-4": mid-market companies
+            "6-12": enterprises and governments
+      decisions_per_seller:
+        type: continuous
+        nullable: true
+        range: [0, null]
+        source: judged
+        description: Prospects in this group one competent full-time seller can take to a decision in a month.
+          Judged once with the group's size. Unused for self-serve offers.
+        anchors:
+          levels:
+            "20-40": small businesses (inside sales)
+            "8-15": mid-market companies, or founder-led B2B
+            "2-5": enterprises
+            "1-2": governments or very large enterprises
+
+- id: offers
+  name: offers
+  group: product_and_customers
+  description: One row per product sold to one customer group. Management sets price, motion, and release.
+    The world model judges the funnel rates, which carry over month to month unless something changes;
+    the engine compounds them into pipeline, customers, and revenue.
+  update: {mode: replace, owner: engine}
+  type: list
+  items:
+    type: record
+    additional_fields: false
+    required_fields: [offer_id, product_id, group_id, price, price_basis, pricing_structure, motion, retired, lead_rate,
+      referral_rate, win_rate, churn_rate, pipeline, paying_customers, new_customers, churned_customers,
+      starting_revenue_per_customer, expansion_rate, monthly_revenue, gross_margin, top_blockers]
+    fields:
+      offer_id:
+        type: string
+        source: engine
+      product_id:
+        type: string
+        source: agent
+      group_id:
+        type: string
+        source: agent
+      price:
+        type: continuous
+        range: [0, null]
+        source: agent
+        description: List price in USD per customer per month (recurring) or per purchase (one_time). For
+          usage pricing, the expected monthly bill of a typical new customer. Zero means free.
+        anchors:
+          levels:
+            "5-30": consumer monthly subscription
+            "15-80": prosumer seat
+            "50-1,000": small business monthly plan
+            "1,000-5,000": mid-market monthly contract
+            "10,000-100,000+": enterprise monthly contract value
+      price_basis:
+        type: enum
+        values: [recurring, one_time]
+        source: agent
+        description: recurring for subscriptions and usage-based pricing (growth inside accounts is
+          expansion_rate); one_time for single purchases.
+      pricing_structure:
+        type: enum
+        values: [flat, per_seat, usage]
+        source: agent
+        description: How a customer's bill can grow. flat is a fixed plan price (one_time offers are flat);
+          per_seat grows with seats; usage grows with consumption, including plans with included usage plus
+          overages or higher usage tiers. Sets which expansion_rate anchors apply.
+      motion:
+        type: enum
+        values: [self_serve, sold]
+        source: agent
+        description: self_serve means customers sign up and pay without a salesperson; sold means people
+          (founders or a sales team, counted in team.seller_ftes) take prospects to a decision.
+      retired:
+        type: bool
+        source: agent
+        description: An offer is on sale from the moment it is created. Retired offers win no new customers;
+          existing customers keep churning. How finished the product is shows in readiness and quality,
+          which drive win rate and churn, so launching too early already costs customers.
+      lead_rate:
+        type: continuous
+        range: [0, null]
+        source: judged
+        description: New qualified prospects per month from marketing, outbound, content, and partners (not
+          referrals). Carries over unless spend, team, launches, or the market change.
+        anchors:
+          levels:
+            "2-10": founder outbound to a business segment
+            "10-50 per salesperson or SDR": sales-led B2B
+            "about 1 per 150-1,000 USD of marketing_spend": paid acquisition for a sold business offer, where a lead
+              is a marketing-qualified prospect a seller then works (B2B SaaS median about 200 USD; enterprise toward
+              the top of the range)
+            "about 1 per 30-150 USD of marketing_spend": paid acquisition for a self-serve business offer, where a
+              lead is a trial or freemium signup (about 15-25% of trials convert to paid)
+            "about 1 per 40-250 USD of marketing_spend": paid acquisition for a consumer subscription, where a lead
+              is a trial start (installs cost about 1-5 USD and about 1.5-4% of installs start a trial)
+            "hundreds to thousands": self-serve or consumer signups that reach a qualified trial
+            "falls as paid spend grows": each doubling of marketing_spend past the first channel buys about 1.3-1.6x
+              the leads, not 2x; spend per lead and per customer keep rising as spend scales, faster when spend
+              multiplies within a few months
+            "falls as a group is worked through": below about 5% of a group's buyer accounts reached (customers
+              plus pipeline), inflow per seller and per marketing dollar holds; at 10-30% the easy accounts are
+              taken and each lead costs about 2-3x as much; past 30-50% new leads come mostly from accounts
+              not yet reached and inflow per seller or dollar is a fraction of where it started
+      referral_rate:
+        type: continuous
+        range: [0, null]
+        source: judged
+        description: New qualified prospects per paying customer per month from word of mouth, virality, and
+          spread inside customer organizations. This is what makes growth compound. High values need evidence
+          the product is loved and used where others see it (quality well above alternatives, users inviting
+          coworkers or friends), not a claim that it will be.
+        anchors:
+          levels:
+            "0.00-0.02": typical enterprise or mid-market; customers rarely talk about vendors
+            "0.02-0.05": B2B with strong references and case studies
+            "0.10-0.30": product-led tools users share inside teams
+            "0.30-1.0": breakout product users push others to adopt (Slack 2014, Zoom 2020)
+            "1.0+": rare category-defining moments (ChatGPT 2023); quality far above every alternative
+      win_rate:
+        type: continuous
+        nullable: true
+        range: [0, 1]
+        source: judged
+        description: Probability that a prospect who decides buys. Anchored at parity (1/n, n = the
+          alternatives a buyer seriously compares, including doing nothing) when quality matches them; moves
+          with the quality gap, the top blockers, and price. Null while private.
+        anchors:
+          levels:
+            "1/n": parity with the alternatives
+            "0.10": losing most evaluations
+            "0.20-0.30": typical B2B software
+            "0.40+": clear leader for this group
+            "0.00-0.05 per month": the most it moves without a product, launch, price, or market change (the engine
+              rejects larger moves without one)
+            "0.10-0.30 in a month": a step change after a real product leap or a competitor's collapse
+      churn_rate:
+        type: continuous
+        range: [0, 1]
+        source: judged
+        description: Share of paying customers who stop paying each month.
+        anchors:
+          levels:
+            "0.005-0.01": enterprise
+            "0.01-0.02": mid-market
+            "0.03-0.07": small business
+            "0.06-0.12": consumer subscription
+            "0.15+": product not yet working for the group
+      pipeline:
+        type: integer
+        range: [0, null]
+        source: engine
+        description: Qualified prospects still evaluating at month end. Last month's pipeline + leads -
+          prospects_decided.
+      paying_customers:
+        type: integer
+        range: [0, null]
+        source: engine
+        description: Last month's count + new_customers - churned_customers, capped by the group's TAM at this
+          revenue per customer; won named contracts count as customers. For a one-time offer, this month's
+          buyers (one-time buyers do not churn).
+        anchors:
+          by_stage:
+            pre_seed: "0-10"
+            seed: "5-100 business / 100-5,000 consumer"
+            series_a: "30-300 business / 5,000-50,000 consumer"
+            series_b: "150-1,500 business / 50,000-500,000 consumer"
+            series_c: "500-5,000 business / 500,000+ consumer"
+      new_customers:
+        type: integer
+        range: [0, null]
+        source: engine
+        description: prospects_decided x win_rate. Fractions carry to next month.
+      churned_customers:
+        type: integer
+        range: [0, null]
+        source: engine
+        description: Last month's paying_customers x churn_rate. Fractions carry to next month.
+      starting_revenue_per_customer:
+        type: continuous
+        range: [0, null]
+        source: judged
+        description: Monthly revenue a newly won customer brings in (recurring), or what one purchase brings in
+          (one_time), after discounts and actual usage. Anchored to price.
+        anchors:
+          levels:
+            "5-30": consumer
+            "50-1,000": small business
+            "1,000-5,000": mid-market
+            "10,000+": enterprise
+      expansion_rate:
+        type: continuous
+        range: [-1, 1]
+        source: judged
+        description: Monthly change in revenue from customers who stay, through more seats, more usage,
+          upgrades, or (negative) downgrades. A level judged from the current state, like the other rates;
+          the headroom between what the product now supports and what existing customers have adopted
+          (it opens when the product becomes more capable than it was when they signed, and closes as they
+          adopt it), the customers' own growth, and how the pricing_structure turns more use into revenue.
+          Annual net revenue retention is about ((1 + expansion_rate) x (1 - churn_rate))^12.
+        anchors:
+          levels:
+            "0.0": flat pricing (pricing_structure flat)
+            "0.01-0.04": usage-priced consumer or prosumer plans whose users move to heavier use and higher
+              usage tiers
+            "0.003-0.008": seat-based mid-market (4-10% a year)
+            "0.01-0.02": land-and-expand or usage-based B2B (13-27% a year); NRR about 110-125%
+            "0.025-0.05": exceptional usage growth (NRR 130-180%)
+            "0.10-0.30": short usage surges while existing customers take up large new headroom; months, not
+              years
+            "below 0": customers downgrading
+      monthly_revenue:
+        type: continuous
+        range: [0, null]
+        source: engine
+        description: 'Recurring offers: last month x (1 + expansion_rate) - churned customers x last month''s
+          revenue per customer + new customers x starting_revenue_per_customer. One-time offers: new customers
+          x starting_revenue_per_customer.'
+      gross_margin:
+        type: continuous
+        range: [-1, 1]
+        source: judged
+        description: Share of this offer's revenue left after variable delivery cost (hosting, inference,
+          payment processing, human delivery). Payroll and spend are charged separately.
+        anchors:
+          levels:
+            "0.75-0.85": classic software
+            "0.5-0.65": AI-native application with heavy inference
+            "0.6-0.7": marketplace on net revenue
+            "0.2-0.4": hardware or tech-enabled services
+            "below 0": each sale loses money
+      top_blockers:
+        type: list
+        item_type: text
+        max_items: 3
+        source: judged
+        description: What most stops this group from buying or staying, most important first. Judged from
+          lost deals, churn, deal learnings, and competitors. Build work aimed at these counts most.
+      advantage:
+        type: continuous
+        nullable: true
+        range: [-1, 1]
+        source: engine
+        description: How far this offer's product is ahead of the alternatives, from its judged quality - (quality
+          - 1.5) / 0.5, clamped to -1..1, so 1.5 ("competitive") is 0 and 2.0 ("best in class") is 1. Above 0.5
+          the engine raises the referral rate it uses to a floor (0.3 at 0.75, 0.6 at 1.0) and multiplies
+          self-serve lead inflow by up to 3x (see `updates/funnel.py`). Null before the product has a quality.
+
+- id: customer_deals
+  name: customer_deals
+  group: product_and_customers
+  description: Named customers the founders pursue one at a time -- design partners, discovery interviews,
+    and large contracts. A contract is a named prospect in its offer's funnel, decided by the world model
+    instead of win_rate; once won it is one of the offer's paying customers, paying from that month.
+  update: {mode: replace, owner: engine}
+  type: list
+  items:
+    type: record
+    additional_fields: false
+    required_fields: [deal_id, offer_id, customer, ask, terms, status, decision_month,
+      monthly_value, learning]
+    fields:
+      deal_id:
+        type: string
+        source: engine
+      offer_id:
+        type: string
+        nullable: true
+        source: agent
+        description: The offer; null for a partnership other than distribution.
+      customer:
+        type: string
+        source: agent
+        description: Management's description of the customer or partner. A claim, not evidence of access.
+      ask:
+        type: enum
+        values: [interview, contract, partnership]
+        source: agent
+        description: interview learns about the customer's problem (no revenue; feeds top_blockers); contract
+          asks them to buy at the stated terms (a pilot is a small contract); partnership asks another company
+          for something other than a purchase (see partnership_kind). A won partnership is never a customer
+          or revenue.
+      terms:
+        type: text
+        source: agent
+      status:
+        type: enum
+        values: [open, won, lost]
+        source: engine
+        description: open until judged; then won or lost, and final. A won contract's revenue and churn
+          belong to its offer from then on. An interview that happens is won with no value.
+      decision_month:
+        type: integer
+        range: [0, null]
+        source: judged
+        description: Company age by which the customer decides.
+        anchors:
+          by_stage: {pre_seed: "interview +0-1 months; small contract +1-3", seed: "contract +2-6",
+            series_a: "mid-market contract +1-3; enterprise +4-9", series_b: "enterprise +3-9", series_c:
+              "enterprise +3-12"}
+      monthly_value:
+        type: continuous
+        range: [0, null]
+        source: judged
+        description: Monthly revenue once won. Usually the asked price when it is in line with the market for
+          that work; below it only when this buyer took a smaller scope. A paid pilot is priced near the
+          monthly rate of the work it covers. Zero for interviews. For a won supply partnership, the monthly
+          credit against product spend (not revenue); zero for other partnerships.
+        anchors:
+          levels: {"0": interview or free pilot, "1,000-5,000": SMB or mid-market software pilot or contract,
+            "10,000-50,000": enterprise software contract, "50,000-300,000": "enterprise engagement staffed
+              with specialist engineers (custom model or agent work, large implementations)", "300,000+": a
+              large enterprise program}
+      learning:
+        type: text
+        source: judged
+        description: What the founders learned or what the customer decided, and why.
+      expands:
+        type: bool
+        source: agent
+        description: true for a contract asking existing paying customers to buy more; its monthly_value is
+          the added monthly revenue, and winning it adds no customer.
+      partnership_kind:
+        type: enum
+        values: [distribution, supply, data, co_development]
+        source: agent
+        description: Partnerships only. distribution puts an offer in front of the partner's users (it raises
+          that offer's lead_rate); supply provides inputs on better terms (a credit, monthly_value, against
+          product spend until ends_month); data gives access to data the product needs and co_development
+          means building or researching together (both raise build efficiency on the work they serve). Every
+          won partnership is visible evidence for customers and investors.
+      ends_month:
+        type: integer
+        nullable: true
+        range: [0, null]
+        source: judged
+        description: Supply partnerships - the last company age the terms apply. A won fixed-term pilot or trial - the
+          last month of its term, after which the buyer decides whether to convert to an ongoing contract.
+
+# ── team ──────────────────────────────────────────────────────────────────
+- id: people
+  name: people
+  group: team
+  description: Founders and executives, tracked by name. Ordinary employees are counted in team.headcount.
+  update: {mode: replace, owner: engine}
+  type: list
+  items:
+    type: record
+    additional_fields: false
+    required_fields: [person_id, kind, role, function, background, status, annual_salary,
+      equity_fraction, joined_month, skills]
+    fields:
+      person_id:
+        type: string
+        source: engine
+      kind:
+        type: enum
+        values: [founder, executive]
+        source: agent
+      role:
+        type: string
+        source: agent
+        description: e.g. CEO, CTO, VP Sales, Head of Research.
+      function:
+        type: enum
+        values: [engineering_and_product, go_to_market, operations_and_admin]
+        source: agent
+      background:
+        type: text
+        source: judged
+        description: Experience and track record. Set by the opening for founders and judged on joining for
+          new hires.
+      status:
+        type: enum
+        values: [searching, active, declined, departed]
+        source: engine
+        description: searching until the world model judges the search filled (active) or failed
+          (declined); departed after part_ways or a judged resignation.
+      annual_salary:
+        type: continuous
+        range: [0, null]
+        source: agent
+        description: Annual cash salary.
+        anchors:
+          by_stage: {pre_seed: "founders 0-80,000", seed: "founders 100,000-150,000; executives
+              150,000-220,000", series_a: "founders 150,000-200,000; executives 180,000-250,000", series_b:
+              "executives 220,000-300,000", series_c: "executives 250,000-350,000"}
+      equity_fraction:
+        type: continuous
+        range: [0, 1]
+        source: agent
+        description: Fully diluted ownership granted when the person joined.
+        anchors:
+          by_stage: {pre_seed: "co-founder 0.10-0.50", seed: "late co-founder 0.05-0.15; first executive
+              0.01-0.03", series_a: "VP 0.008-0.02", series_b: "VP 0.004-0.01", series_c: "VP 0.002-0.006"}
+      joined_month:
+        type: integer
+        nullable: true
+        range: [0, null]
+        source: engine
+      skills:
+        type: record
+        nullable: true
+        additional_fields: false
+        required_fields: [engineering, research, product_design, sales, marketing, fundraising, recruiting_leadership, operations]
+        source: judged
+        description: How good this person is at each kind of work, judged from their background when they join
+          and moving slowly with experience. Null until judged. Engine uses -- build hours count at
+          max(engineering, research) / 0.5; selling time at sales / 0.5. The world model uses the rest
+          (product_design for quality, marketing for leads, fundraising for raises, recruiting_leadership for
+          hiring and morale, operations for running a larger company).
+        anchors:
+          levels: {"0.1": no real experience, "0.3": some exposure; junior, "0.5": competent professional,
+            "0.7": strong; has done it at a successful company, "0.9": among the best at it}
+        fields:
+          engineering: {type: continuous, range: [0, 1]}
+          research: {type: continuous, range: [0, 1]}
+          product_design: {type: continuous, range: [0, 1]}
+          sales: {type: continuous, range: [0, 1]}
+          marketing: {type: continuous, range: [0, 1]}
+          fundraising: {type: continuous, range: [0, 1]}
+          recruiting_leadership: {type: continuous, range: [0, 1]}
+          operations: {type: continuous, range: [0, 1]}
+
+- id: team
+  name: team
+  group: team
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [headcount, average_salary, strength, morale, founder_reputation, build_hours,
+    seller_ftes]
+  fields:
+    headcount:
+      type: record
+      additional_fields: false
+      required_fields: [engineering_and_product, go_to_market, operations_and_admin]
+      source: engine
+      description: Non-founder employees by function, executives included. Changes by judged hires and
+        departures, and by layoffs when management lowers a target.
+      anchors:
+        by_stage: {pre_seed: "total 0-4", seed: "total 3-15", series_a: "total 15-50", series_b: "total
+            50-150", series_c: "total 150-400"}
+        levels:
+          "3-8 hires a month (absolute)": a team under about 15 that has just raised enough for a large plan,
+            with competitive offers, founder recruiting time, and a hot market for its roles
+          "monthly hires up to about 25% of headcount": only small teams (under about 50) adding a few people a month
+          "monthly hires 5-10% of headcount, 50-150 people": funded and growing; 10-20% for a category leader with a
+            strong brand, ample cash, recruiters, and open roles far above current staff
+          "monthly hires 3-6% of headcount, 150-1,000 people": funded and growing; 8-15% only for the fastest companies
+            (headcount tripling to quadrupling in a year)
+          "monthly hires 2-4% of headcount, above 1,000 people": large company; even the fastest rarely exceed 5-8%,
+            because recruiting, onboarding and management layers have to grow with it
+      fields:
+        engineering_and_product: {type: integer, range: [0, null]}
+        go_to_market: {type: integer, range: [0, null]}
+        operations_and_admin: {type: integer, range: [0, null]}
+    average_salary:
+      type: record
+      additional_fields: false
+      required_fields: [engineering_and_product, go_to_market, operations_and_admin]
+      source: engine
+      description: Average annual cash salary of non-founder employees by function. Each hire is booked at
+        the plan salary in force when they join.
+      fields:
+        engineering_and_product: {type: continuous, range: [0, null]}
+        go_to_market: {type: continuous, range: [0, null]}
+        operations_and_admin: {type: continuous, range: [0, null]}
+    strength:
+      type: record
+      additional_fields: false
+      required_fields: [engineering_and_product, go_to_market, operations_and_admin]
+      source: judged
+      description: How capable each function is at what the company now needs from it, founders included.
+      anchors:
+        levels: {"0.0": nobody covers it, "0.3": junior or part-time coverage, "0.5": competent, "0.7":
+            strong with an experienced leader, "0.9": exceptional}
+      fields:
+        engineering_and_product: {type: continuous, range: [0, 1]}
+        go_to_market: {type: continuous, range: [0, 1]}
+        operations_and_admin: {type: continuous, range: [0, 1]}
+    morale:
+      type: continuous
+      range: [0, 1]
+      source: judged
+      description: Motivation and trust across founders and employees. Drives attrition and co-founder
+        departures.
+      anchors:
+        levels: {"0.2": a founder is likely to leave and attrition is above 5% a month, "0.4": serious doubts
+            or conflict; regrettable departures each month, "0.6": strained but committed; about 1-1.5%
+            monthly attrition, "0.8": motivated and aligned; attrition below 1% a month}
+    founder_reputation:
+      type: continuous
+      range: [0, 1]
+      source: judged
+      description: How investors, candidates, and buyers regard the founders.
+      anchors:
+        levels: {"0.1": unknown first-time founders, "0.3": strong pedigree first-timers (top company or
+            lab alumni), "0.5": prior venture-backed founders or recognized operators, "0.7": prior
+            successful exit or widely followed, "0.9": celebrated founders who raise on name alone}
+    build_hours:
+      type: continuous
+      range: [0, null]
+      source: engine
+      description: Skill-weighted raw build hours this month, before build-focus efficiency. 173 x (engineering
+        headcount x team.strength.engineering_and_product / 0.5 + each active founder's founder_focus.build x
+        max(engineering, research) / 0.5).
+      anchors:
+        levels: {"about 173": one competent engineer full time, "about 1,000": a six-person team}
+    seller_ftes:
+      type: continuous
+      range: [0, null]
+      source: engine
+      description: Full-time-equivalent competent sellers this month. go_to_market headcount x
+        team.strength.go_to_market / 0.5 + each active founder's founder_focus.sell x sales / 0.5.
+
+# ── plan (management's standing choices) ─────────────────────────────────
+- id: plan
+  name: plan
+  group: plan
+  description: Persistent until management changes it.
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [founder_focus, build_focus, headcount_target, salary_offer, marketing_spend, product_spend]
+  fields:
+    founder_focus:
+      type: record
+      additional_fields: false
+      required_fields: [build, sell, raise, recruit]
+      source: agent
+      description: Shares of founder time, summing to at most 1. Whatever is left is spent running the company
+        (operations, management, strategy), which grows with headcount.
+      anchors:
+        levels: {"build 0.5-0.7, sell 0.2-0.4": pre-seed and seed before a sales hire, "raise 0.3-0.6":
+            during an active raise (typically 2-4 months), "recruit 0.2-0.4": scaling after a Series A or B,
+          "left over 0.2-0.4": Series B and later}
+      fields:
+        build: {type: continuous, range: [0, 1]}
+        sell: {type: continuous, range: [0, 1]}
+        raise: {type: continuous, range: [0, 1]}
+        recruit: {type: continuous, range: [0, 1]}
+    build_focus:
+      type: list
+      source: agent
+      description: How product work is split across products and what it targets, as [{product_id, target,
+        share}] with shares summing to 1. Empty splits work evenly across products. Each row's judged
+        efficiency is high when the target is a real blocker the team can fix, low when it is not.
+      items:
+        type: record
+        additional_fields: false
+        required_fields: [product_id, target, share]
+        fields:
+          product_id: {type: string}
+          target: {type: text, description: "The blocker or capability this work aims at."}
+          share: {type: continuous, range: [0, 1]}
+    headcount_target:
+      type: record
+      additional_fields: false
+      required_fields: [engineering_and_product, go_to_market, operations_and_admin]
+      source: agent
+      description: Desired non-founder headcount by function. Above current opens roles; below current lays
+        people off at the end of the month.
+      fields:
+        engineering_and_product: {type: integer, range: [0, null]}
+        go_to_market: {type: integer, range: [0, null]}
+        operations_and_admin: {type: integer, range: [0, null]}
+    salary_offer:
+      type: record
+      additional_fields: false
+      required_fields: [engineering_and_product, go_to_market, operations_and_admin]
+      source: agent
+      description: Annual cash salary offered to each new hire, by function (base; commissions are not
+        modeled).
+      anchors:
+        levels:
+          engineering_and_product: US 140,000-200,000; senior at Series B+ 180,000-240,000
+          go_to_market: US 100,000-160,000 base
+          operations_and_admin: US 90,000-160,000
+          20%+ below market: slower hiring and weaker candidates
+      fields:
+        engineering_and_product: {type: continuous, range: [0, null]}
+        go_to_market: {type: continuous, range: [0, null]}
+        operations_and_admin: {type: continuous, range: [0, null]}
+    marketing_spend:
+      type: continuous
+      range: [0, null]
+      source: agent
+      description: Monthly USD on paid acquisition, events, content, and tools, beyond payroll.
+      anchors:
+        by_stage: {pre_seed: "0-5,000", seed: "5,000-30,000", series_a: "30,000-150,000", series_b:
+            "150,000-500,000", series_c: "500,000-1,500,000"}
+    product_spend:
+      type: continuous
+      range: [0, null]
+      source: agent
+      description: Monthly USD on building and running the product beyond payroll -- compute and model
+        training, base hosting, contractors, data, and lab or hardware costs. Variable cost of serving
+        customers is not here; it is in each offer's gross margin.
+      anchors:
+        by_stage: {pre_seed: "1,000-10,000", seed: "5,000-50,000", series_a: "30,000-200,000", series_b:
+            "100,000-600,000", series_c: "300,000-1,500,000"}
+        levels: {"30,000-100,000": early AI research team renting GPUs, "1,000,000+": training frontier-scale
+            models, "20-40% of payroll": hardware or deep-tech prototyping}
+
+# ── capital ───────────────────────────────────────────────────────────────
+- id: financials
+  name: financials
+  group: capital
+  description: Computed by the engine at the end of each month.
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [cash, monthly_revenue, arr, monthly_net_burn, runway_months, revenue_growth_3m]
+  fields:
+    cash:
+      type: continuous
+      source: engine
+      description: Last month's cash + revenue - variable cost - payroll - other spend + financing closed.
+      anchors:
+        by_stage: {pre_seed: "25,000-2,000,000", seed: "1,000,000-6,000,000", series_a: "8,000,000-25,000,000",
+          series_b: "20,000,000-60,000,000", series_c: "40,000,000-120,000,000"}
+    monthly_revenue:
+      type: continuous
+      range: [0, null]
+      source: engine
+      description: Sum of offer revenue plus live deal value.
+    arr:
+      type: continuous
+      range: [0, null]
+      source: engine
+      description: 12 x this month's recurring revenue (recurring offers plus live deals).
+      anchors:
+        by_stage: {pre_seed: "0-100,000", seed: "0-1,000,000", series_a: "1,000,000-3,000,000 when raising",
+          series_b: "5,000,000-15,000,000 when raising", series_c: "15,000,000-40,000,000 when raising"}
+    monthly_net_burn:
+      type: continuous
+      source: engine
+      description: Payroll (salaries x 1.2 for taxes and benefits) + marketing_spend + product_spend + 1,500
+        per employee for software, office, and travel + one-time costs (severance) - gross profit (offer and
+        deal revenue x gross margin). Negative means the company made money.
+      anchors:
+        by_stage: {pre_seed: "10,000-60,000", seed: "80,000-250,000", series_a: "300,000-800,000", series_b:
+            "800,000-2,000,000", series_c: "1,500,000-4,000,000"}
+    runway_months:
+      type: continuous
+      nullable: true
+      range: [0, null]
+      source: engine
+      description: cash / monthly_net_burn. Null when not burning.
+      anchors:
+        levels: {"18-24": typical right after a round, "9-12": should be raising now, "below 6": distressed;
+            terms worsen sharply}
+    revenue_growth_3m:
+      type: continuous
+      nullable: true
+      source: engine
+      description: Compound monthly growth over the last 3 months, of ARR when there was recurring revenue 3
+        months ago (one-time fees excluded), else of monthly_revenue. Null with no revenue 3 months ago.
+      anchors:
+        levels: {"0.15-0.25": strong seed-stage growth, "0.08-0.12": about 2.5-3.5x per year; strong at
+            Series A to B, "0.05-0.07": about 1.8-2.2x per year; solid at Series B to C, "below 0.03": hard to
+            raise the next priced round}
+    revenue_growth_annualized:
+      type: continuous
+      nullable: true
+      source: engine
+      description: Trailing yearly revenue multiple, as investors read it - ARR now over ARR twelve months ago.
+        3.0 means revenue tripled over the year. Revenue multiples are set by it together with revenue_growth_3m;
+        a yearly multiple far above what the last quarter's growth implies describes a company that has slowed.
+        Null with under twelve months of history or from a base under $250,000 ARR; then judge from the revenue
+        level and revenue_growth_3m.
+      anchors:
+        levels: {"below 1.5": "slow; revenue multiples about 3-8x ARR", "2-3": "strong; about 10-20x ARR",
+          "5 and above": "breakout; about 25-60x ARR"}
+
+- id: financial_history
+  name: financial_history
+  group: capital
+  description: The last 12 month-end rows, oldest first.
+  update: {mode: replace, owner: engine}
+  type: list
+  items:
+    type: record
+    additional_fields: false
+    required_fields: [company_age_months, monthly_revenue, arr, monthly_net_burn, cash, total_headcount,
+      paying_customers]
+    fields:
+      company_age_months: {type: integer, range: [0, null]}
+      monthly_revenue: {type: continuous, range: [0, null]}
+      arr: {type: continuous, range: [0, null]}
+      monthly_net_burn: {type: continuous}
+      cash: {type: continuous}
+      total_headcount: {type: integer, range: [0, null]}
+      paying_customers: {type: integer, range: [0, null]}
+
+- id: cap_table
+  name: cap_table
+  group: capital
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [stage, founders_fraction, employees_fraction, investors_fraction,
+    safe_principal_outstanding, safe_promised_fraction, preference_stack,
+    last_post_money, rounds]
+  fields:
+    stage:
+      type: enum
+      values: [pre_seed, seed, series_a, series_b, series_c, series_d]
+      source: engine
+      description: The last priced round closed (pre_seed before any). SAFEs and accelerators do not change
+        it.
+    founders_fraction:
+      type: continuous
+      range: [0, 1]
+      source: engine
+      description: Founders' combined fully diluted ownership.
+      anchors:
+        by_stage: {pre_seed: "0.85-1.0", seed: "0.55-0.70", series_a: "0.40-0.55", series_b: "0.30-0.40",
+          series_c: "0.20-0.30"}
+    employees_fraction:
+      type: continuous
+      range: [0, 1]
+      source: engine
+      description: Option pool (granted and ungranted) plus executive grants.
+      anchors:
+        by_stage: {pre_seed: "0-0.05", seed: "0.08-0.12", series_a: "0.10-0.15", series_b: "0.12-0.18",
+          series_c: "0.12-0.18"}
+    investors_fraction:
+      type: continuous
+      range: [0, 1]
+      source: engine
+      description: Priced-round investors' ownership, converted SAFEs included.
+    safe_principal_outstanding:
+      type: continuous
+      range: [0, null]
+      source: engine
+      description: Unconverted SAFE money. Converts at the next priced round.
+    safe_promised_fraction:
+      type: continuous
+      range: [0, 1]
+      source: engine
+      description: Ownership promised to capped SAFEs (principal / post-money cap), before conversion.
+      anchors:
+        by_stage: {pre_seed: "0.07-0.20", seed: "0.10-0.20"}
+    preference_stack:
+      type: continuous
+      range: [0, null]
+      source: engine
+      description: Liquidation preferences ahead of common (priced money x its multiple, plus converted SAFE
+        principal).
+    last_post_money:
+      type: continuous
+      nullable: true
+      range: [0, null]
+      source: engine
+      description: Post-money of the last priced round.
+      anchors:
+        by_stage: {seed: "12,000,000-25,000,000", series_a: "40,000,000-80,000,000", series_b:
+            "100,000,000-250,000,000", series_c: "200,000,000-600,000,000"}
+    rounds:
+      type: list
+      source: engine
+      description: Every closed financing, oldest first.
+      items:
+        type: record
+        additional_fields: false
+        required_fields: [stage, instrument, closed_month, amount, valuation]
+        fields:
+          stage: {type: string}
+          instrument: {type: enum, values: [safe, priced, accelerator]}
+          closed_month: {type: integer, range: [0, null]}
+          amount: {type: continuous, range: [0, null]}
+          valuation:
+            type: continuous
+            nullable: true
+            range: [0, null]
+            description: Pre-money for a priced round, post-money cap for a SAFE or accelerator.
+
+- id: fundraising
+  name: fundraising
+  group: capital
+  description: The one open process (raise or sale) and every live offer, solicited or inbound.
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [process, offers]
+  fields:
+    process:
+      type: record
+      nullable: true
+      additional_fields: false
+      required_fields: [kind, amount, ask_valuation, deadline_month, investors_engaged]
+      fields:
+        kind:
+          type: enum
+          values: [safe, priced, accelerator, sale]
+          source: agent
+        amount:
+          type: continuous
+          nullable: true
+          range: [0, null]
+          source: agent
+          description: Money sought. Null for a sale or accelerator.
+          anchors:
+            levels: {"stage ranges": "typical medians, not limits", "outliers": "in a hot sector, strong-pedigree
+                first-time founders (senior big-lab engineers, notable researchers) raise first rounds of about
+                15-50M; founders who led frontier-lab research teams or have a prior large exit raise about
+                50-200M or more (2024-25 frontier AI)"}
+            by_stage: {pre_seed: "250,000-2,000,000", seed: "2,000,000-5,000,000", series_a:
+                "8,000,000-20,000,000", series_b: "20,000,000-50,000,000", series_c: "40,000,000-100,000,000"}
+        ask_valuation:
+          type: continuous
+          nullable: true
+          range: [0, null]
+          source: agent
+          description: Pre-money sought for a priced round, post-money cap for a SAFE, price for a sale.
+          anchors:
+            levels:
+              "pre-revenue": founders and thesis set the price (see fundraising.offers.valuation)
+              "with revenue": about ARR x a multiple set by growth (see fundraising.offers.valuation)
+              "above what the record supports": fewer investors engage and the round takes longer or fails
+        deadline_month:
+          type: integer
+          range: [0, null]
+          source: engine
+          description: Last month the process is open (three months in all, counting the month it opened).
+        investors_engaged:
+          type: integer
+          range: [0, null]
+          source: judged
+          description: Investors (or buyers) in active diligence at month end.
+          anchors:
+            levels: {"0-2": weak round; few or no term sheets coming, "3-8": healthy process; one or two term
+                sheets likely, "10+": competitive; preemption and price increases likely}
+        investment_case:
+          type: text
+          nullable: true
+          source: agent
+          description: Management's pitch for this process (why now, what the money does, what changed since
+            the last round), a claim to be weighed against the record. Null when none was given.
+    offers:
+      type: list
+      items:
+        type: record
+        additional_fields: false
+        required_fields: [offer_id, kind, counterparty, amount, valuation, liquidation_multiple,
+          option_pool_topup, expires_month, status]
+        fields:
+          offer_id:
+            type: string
+            source: engine
+          kind:
+            type: enum
+            values: [safe, priced, accelerator, acquisition]
+            source: judged
+          counterparty:
+            type: string
+            source: judged
+            description: Investor or buyer, e.g. "Tier-2 seed fund", "Large strategic acquirer".
+          amount:
+            type: continuous
+            nullable: true
+            range: [0, null]
+            source: judged
+            description: Money invested. Null for an acquisition.
+            anchors:
+              by_stage: {pre_seed: "250,000-2,000,000", seed: "2,000,000-5,000,000", series_a:
+                  "8,000,000-20,000,000", series_b: "20,000,000-50,000,000", series_c: "40,000,000-100,000,000"}
+              levels: {"typical dilution": "seed about 20%, Series A about 20%, Series B about 15%, Series C
+                  about 12%", "stage ranges": "typical medians, not limits", "outliers": "in a hot sector,
+                  strong-pedigree first-time founders raise first rounds of about 15-50M; founders who led
+                  frontier-lab research teams or have a prior large exit raise about 50-200M or more (2024-25
+                  frontier AI), still selling about 15-25%"}
+          valuation:
+            type: continuous
+            range: [0, null]
+            source: judged
+            description: Pre-money (priced), post-money cap (safe, accelerator), or price paid for all equity
+              (acquisition).
+            anchors:
+              levels:
+                "pre-revenue (pre-seed, seed)": priced on the founders and thesis; SAFE caps 5-15M and seed
+                  pre-money 10-30M for typical teams; in a hot sector about 100-350M post for strong-pedigree
+                  first-time founders, and about 300M-1.5B post for a first round by founders who led frontier-lab
+                  research teams or have a prior large exit (2024-25 frontier AI)
+                "with revenue": about ARR x a multiple set mostly by growth, not by stage, once revenue is
+                  meaningful; a few pilots or under about 1M ARR still price as pre-revenue
+                "ARR multiple at under 1.5x yearly growth": 3-8x
+                "ARR multiple at 2-3x yearly growth": 10-20x
+                "ARR multiple at 5x+ yearly growth": 25-60x (AI 2024-2025)
+                "financing climate": closed or constrained markets cut multiples by a third to a half; exuberant
+                  markets add as much
+                "YC standard deal": 500,000 on a SAFE; about 7% for the first 125,000
+                "acqui-hire": 1,000,000-3,000,000 per engineer
+                "strategic acquisition": similar multiples to a growth round, plus a premium for strategic fit
+              by_stage:
+                pre_seed: "typical SAFE cap 5,000,000-15,000,000"
+                seed: "typical pre-money 10,000,000-30,000,000"
+                series_a: "typical pre-money 30,000,000-80,000,000; outliers far higher on growth"
+                series_b: "typical pre-money 80,000,000-250,000,000; outliers far higher on growth"
+                series_c: "typical pre-money 180,000,000-600,000,000; outliers far higher on growth"
+          liquidation_multiple:
+            type: continuous
+            range: [0, 3]
+            source: judged
+            description: Investor preference as a multiple of money invested. 0 for SAFEs and acquisitions.
+            anchors:
+              levels: {"1.0": standard; over 90% of priced rounds, "1.5-2.0": distressed or structured round}
+          option_pool_topup:
+            type: continuous
+            range: [0, 0.3]
+            source: judged
+            description: Pool increase required before the round, taken from existing holders.
+            anchors:
+              levels: {"0.0": "no top-up (SAFEs and acquisitions)", "0.05-0.10": typical at seed and Series A, "0.03-0.07":
+                  typical at Series B and C}
+          expires_month:
+            type: integer
+            range: [0, null]
+            source: judged
+          counter_history:
+            type: list
+            source: engine
+            description: Each round of negotiation on this offer, oldest first ({month, asked_valuation,
+              asked_amount, reply, valuation, amount}). Empty until management counters.
+            items:
+              type: record
+              additional_fields: true
+          status:
+            type: enum
+            values: [live, countered, accepted]
+            source: engine
+            description: countered waits for the counterparty's reply; accepted closes this month (financing)
+              or next month (acquisition).
+
+# ── market ────────────────────────────────────────────────────────────────
+- id: market
+  name: market
+  group: market
+  update: {mode: replace, owner: engine}
+  type: record
+  additional_fields: false
+  required_fields: [financing_climate, sector_heat, competitor_summary, events]
+  fields:
+    financing_climate:
+      type: continuous
+      range: [0, 1]
+      source: tape
+      description: How readily venture investors are writing checks.
+      anchors:
+        levels: {"0.1": "closed (late 2008 to early 2009)", "0.3": constrained (2023), "0.5": selective (2024),
+          "0.65": active (2017-2019), "0.8": hot (2020), "0.95": exuberant (2021)}
+    sector_heat:
+      type: continuous
+      range: [0, 1]
+      source: tape
+      description: Investor appetite for this company's sector relative to the overall market.
+      anchors:
+        levels: {"0.15": out of favor, "0.4": neutral, "0.6": in favor, "0.8": hot, "0.95": frenzy (AI in
+            2023-2025)}
+    competitor_summary:
+      type: text
+      source: judged
+    events:
+      type: list
+      item_type: text
+      source: tape
+      description: Outside events active this month.

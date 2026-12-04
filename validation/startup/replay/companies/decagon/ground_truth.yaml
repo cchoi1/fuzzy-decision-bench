@@ -1,0 +1,483 @@
+schema_version: startup_replay_ground_truth_v1
+company: Decagon
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2024-11
+  factors: []
+- step: 2
+  evaluation_month: 2024-12
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 10000000
+    evidence: 'Forbes (Dec 2025, Forbes JAPAN translation) says the company''s annualized revenue reached $10M in 2024;
+      TechCrunch (2026-03-04) says ARR had surpassed eight figures in late 2024, the last revenue the company disclosed.
+      Read as at least $10M by Dec 2024. The same Forbes piece estimates 2024 recognized revenue at about $3M. OPENING-INFLUENCED:
+      the opening run rate ($6M) was set with these later figures in view (manifest).'
+    confidence: reported
+    sources:
+    - url: https://forbesjapan.com/articles/detail/86741
+      title: Forbes JAPAN translation of Rashi Shrivastava (Forbes Staff), profile of Decagon's CEO
+      published_at: '2025-12-15'
+    - url: https://finance.yahoo.com/news/decagon-completes-first-tender-offer-183253076.html
+      title: 'TechCrunch (via Yahoo Finance): Decagon completes first tender offer at $4.5B valuation'
+      published_at: '2026-03-04'
+- step: 3
+  evaluation_month: 2025-01
+  factors: []
+- step: 4
+  evaluation_month: 2025-02
+  factors: []
+- step: 5
+  evaluation_month: 2025-03
+  factors: []
+- step: 6
+  evaluation_month: 2025-04
+  factors: []
+- step: 7
+  evaluation_month: 2025-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 100000000
+    evidence: 'Forbes US (2025-05-02, republished by Forbes Chile 2025-05-08) reported talks to raise $100M at a $1.5B valuation
+      led by a16z and Accel (five sources), and more than $10M of contracted ARR (two sources). Context only: the talks
+      amount is the tape''s Series C ask; contracted ARR includes signed contracts not yet live, so it is not scored (the
+      company''s own June statement is).'
+    confidence: reported
+    sources:
+    - url: https://forbes.cl/negocios/2025-05-08/la-startup-de-ia-decagon-negocia-una-recaudacion-de-100-millones-de-dolares-con-una-valoracion-de-1-500-millones/
+      title: 'Forbes Chile (republishing Forbes US 2025-05-02): Decagon in talks to raise $100M at $1.5B'
+      published_at: '2025-05-08'
+    unscored_reason: no score.py metric for unmapped.fundraising_talks (context or unreliable)
+  - metric: unscored
+    source_path: unmapped.contracted_arr
+    relation: at_least
+    value: 10000000
+    evidence: 'More than $10M contracted ARR (Forbes US via Forbes Chile, two sources). Unscored: contracted basis.'
+    confidence: reported
+    sources:
+    - url: https://forbes.cl/negocios/2025-05-08/la-startup-de-ia-decagon-negocia-una-recaudacion-de-100-millones-de-dolares-con-una-valoracion-de-1-500-millones/
+      title: 'Forbes Chile (republishing Forbes US 2025-05-02): Decagon in talks to raise $100M at $1.5B'
+      published_at: '2025-05-08'
+    unscored_reason: no score.py metric for unmapped.contracted_arr (context or unreliable)
+- step: 8
+  evaluation_month: 2025-06
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 131000000
+    evidence: Series C of $131M co-led by Accel and Andreessen Horowitz, announced 2025-06-23.
+    confidence: company_reported
+    sources:
+    - url: https://www.vcaonline.com/news/2025062304/decagon-raises-131m-at-1-5b-valuation-to-deliver-concierge-customer-experience-with-ai-agents/
+      title: 'Company release (Business Wire, republished): Decagon Raises $131M at $1.5B Valuation'
+      published_at: '2025-06-23'
+    - url: https://siliconangle.com/2025/06/23/chatbot-startup-decagon-gets-131m-build-personalized-ai-agents-every-consumer
+      title: 'SiliconANGLE: Chatbot startup Decagon gets $131M'
+      published_at: '2025-06-23'
+    - url: https://www.streetinsider.com/Reuters/Customer+service+AI+startup+Decagon+raises+%24131+million/24962377.html
+      title: 'Reuters (via StreetInsider): Customer service AI startup Decagon raises $131 million'
+      published_at: '2025-06-23'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1500000000
+    evidence: Valued at $1.5B; reports do not say pre- or post-money, scored as post-money.
+    confidence: company_reported
+    sources:
+    - url: https://www.vcaonline.com/news/2025062304/decagon-raises-131m-at-1-5b-valuation-to-deliver-concierge-customer-experience-with-ai-agents/
+      title: 'Company release (Business Wire, republished): Decagon Raises $131M at $1.5B Valuation'
+      published_at: '2025-06-23'
+    - url: https://siliconangle.com/2025/06/23/chatbot-startup-decagon-gets-131m-build-personalized-ai-agents-every-consumer
+      title: 'SiliconANGLE: Chatbot startup Decagon gets $131M'
+      published_at: '2025-06-23'
+    - url: https://www.streetinsider.com/Reuters/Customer+service+AI+startup+Decagon+raises+%24131+million/24962377.html
+      title: 'Reuters (via StreetInsider): Customer service AI startup Decagon raises $131 million'
+      published_at: '2025-06-23'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 231000000
+    evidence: The company said total funding reached $231M with the Series C ($35M seed and Series A, $65M Series B, $131M
+      Series C).
+    confidence: company_reported
+    sources:
+    - url: https://www.vcaonline.com/news/2025062304/decagon-raises-131m-at-1-5b-valuation-to-deliver-concierge-customer-experience-with-ai-agents/
+      title: 'Company release (Business Wire, republished): Decagon Raises $131M at $1.5B Valuation'
+      published_at: '2025-06-23'
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 10000000
+    evidence: 'The company said that over the past year it grew from zero to eight figures in ARR and more than quadrupled
+      its customer base (customer-base growth unscored: no count was given).'
+    confidence: company_reported
+    sources:
+    - url: https://www.vcaonline.com/news/2025062304/decagon-raises-131m-at-1-5b-valuation-to-deliver-concierge-customer-experience-with-ai-agents/
+      title: 'Company release (Business Wire, republished): Decagon Raises $131M at $1.5B Valuation'
+      published_at: '2025-06-23'
+- step: 9
+  evaluation_month: 2025-07
+  factors: []
+- step: 10
+  evaluation_month: 2025-08
+  factors: []
+- step: 11
+  evaluation_month: 2025-09
+  factors: []
+- step: 12
+  evaluation_month: 2025-10
+  factors: []
+- step: 13
+  evaluation_month: 2025-11
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 30000000
+    evidence: 'Forbes (2025-12-01): ''over $30 million in annualized revenue this year'' (quoted by Value Add VC; Forbes
+      JAPAN translation: annualized revenue exceeded at least $30M in 2025). The Forbes page refuses automated fetches,
+      so the wording is from the two secondary copies. Run-rate basis.'
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/rashishrivastava/2025/12/01/-28-year-old-ai-founder-jesse-zhang-decagon-customer-service/
+      title: 'Forbes: This 28-Year-Old AI Founder Thinks His Customer Service Startup Can Beat Out Companies 10x His Size
+        (403 to automated fetch; quoted via valueaddvc and Forbes JAPAN)'
+      published_at: '2025-12-01'
+    - url: https://valueaddvc.com/ai-revenue-wars/companies/decagon
+      title: Value Add VC revenue tracker (quotes Forbes 'over $30 million in annualized revenue this year')
+      published_at: '2026-10-30'
+    - url: https://forbesjapan.com/articles/detail/86741
+      title: Forbes JAPAN translation of Rashi Shrivastava (Forbes Staff), profile of Decagon's CEO
+      published_at: '2025-12-15'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 100
+    evidence: 'Forbes (Dec 2025, Forbes JAPAN translation): more than 100 companies, including Notion, Bilt, Duolingo, Substack
+      and Rippling, use the agents.'
+    confidence: reported
+    sources:
+    - url: https://forbesjapan.com/articles/detail/86741
+      title: Forbes JAPAN translation of Rashi Shrivastava (Forbes Staff), profile of Decagon's CEO
+      published_at: '2025-12-15'
+  - metric: unscored
+    source_path: unmapped.team_size_described
+    relation: approximate
+    value: 200
+    evidence: 'Forbes describes a 200-person team in the San Francisco office celebrating a new contract. Unscored: a scene
+      description, not a stated company headcount.'
+    confidence: reported
+    sources:
+    - url: https://forbesjapan.com/articles/detail/86741
+      title: Forbes JAPAN translation of Rashi Shrivastava (Forbes Staff), profile of Decagon's CEO
+      published_at: '2025-12-15'
+    unscored_reason: no score.py metric for unmapped.team_size_described (context or unreliable)
+  - metric: unscored
+    source_path: unmapped.revenue_growth
+    relation: at_least
+    value: 3.0
+    evidence: 'A company spokesperson told Forbes that Q3 2025 GAAP revenue and ARR each grew more than 3x year over year.
+      Unscored: no growth metric.'
+    confidence: company_reported
+    sources:
+    - url: https://forbesjapan.com/articles/detail/86741
+      title: Forbes JAPAN translation of Rashi Shrivastava (Forbes Staff), profile of Decagon's CEO
+      published_at: '2025-12-15'
+    unscored_reason: no score.py metric for unmapped.revenue_growth (context or unreliable)
+  - metric: unscored
+    source_path: unmapped.strategic_investment
+    relation: reported
+    value: T.Capital (undisclosed amount)
+    evidence: '2025-11-10 company release: commercial pilot with Deutsche Telekom and a strategic investment from T.Capital,
+      its venture arm; amount not disclosed (a trade report calls it part of the Series C). Unscored and not on the tape
+      (no amount).'
+    confidence: company_reported
+    sources:
+    - url: https://pulse2.com/decagon-announces-commercial-pilot-with-deutsche-telekom-and-strategic-investment-from-t-capital
+      title: 'Pulse 2.0 (company release): commercial pilot with Deutsche Telekom and strategic investment from T.Capital'
+      published_at: '2025-11-10'
+    unscored_reason: no score.py metric for unmapped.strategic_investment (context or unreliable)
+  - metric: unscored
+    source_path: unmapped.third_party_revenue_estimate
+    relation: reported
+    value: 35000000
+    evidence: 'UNSCORED, unreliable: a blog figure of about $35M ARR in Oct 2025 is attributed to Sacra, but Sacra''s own
+      page now gives different estimates ($44M at end-2025, $100M in Jul 2026) from unpublished chat sessions, and Value
+      Add VC removed its $35M Oct-2025 figure because it could not trace a source. The Forbes figure above is used instead.'
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/decagon/
+      title: Sacra company page (estimates)
+      published_at: '2026'
+    - url: https://valueaddvc.com/ai-revenue-wars/companies/decagon
+      title: Value Add VC revenue tracker (quotes Forbes 'over $30 million in annualized revenue this year')
+      published_at: '2026-10-30'
+    unscored_reason: no score.py metric for unmapped.third_party_revenue_estimate (context or unreliable)
+- step: 14
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.third_party_revenue_estimate
+    relation: approximate
+    value: 44000000
+    evidence: Sacra estimates about $44M annualized revenue at end-2025. Third-party estimate; Sacra has revised its Decagon
+      figures before (see step 13).
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/decagon/
+      published_at: '2026'
+    unscored_reason: third-party estimate (scoring policy 2026-11-12)
+  - metric: unscored
+    source_path: unmapped.fiscal_year_total_revenue_usd
+    relation: approximate
+    value: 30000000
+    evidence: CB Insights lists FY2025 revenue of $30M (aggregator, undated, unsourced).
+    confidence: estimate
+    sources:
+    - url: https://www.cbinsights.com/company/decagon/financials
+      published_at: undated
+    unscored_reason: aggregator figure (scoring policy 2026-11-12)
+- step: 15
+  evaluation_month: 2026-01
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 250000000
+    evidence: Series D of $250M led by Coatue and Index Ventures, announced 2026-01-28.
+    confidence: company_reported
+    sources:
+    - url: https://builtin.com/articles/decagon-raises-250m-series-d-4b-valuation-20260130
+      title: 'Built In: Decagon Raises $250M at $4.5B Valuation'
+      published_at: '2026-01-30'
+    - url: https://www.bloomberg.com/news/articles/2026-01-28/ai-customer-support-startup-decagon-valued-at-4-5-billion
+      title: 'Bloomberg: AI Customer Support Startup Decagon Valued at $4.5 Billion (seen in search results)'
+      published_at: '2026-01-28'
+    - url: https://www.pymnts.com/news/acquiring/2026/servicenow-denies-reports-of-takeover-interest-in-ai-agent-startup-decagon/
+      title: 'PYMNTS: ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon'
+      published_at: '2026-10-13'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 4500000000
+    evidence: Valued at $4.5B, about triple the June 2025 valuation; scored as post-money (not stated). The Information
+      reported talks at $4B-$5B in Nov 2025.
+    confidence: company_reported
+    sources:
+    - url: https://builtin.com/articles/decagon-raises-250m-series-d-4b-valuation-20260130
+      title: 'Built In: Decagon Raises $250M at $4.5B Valuation'
+      published_at: '2026-01-30'
+    - url: https://www.bloomberg.com/news/articles/2026-01-28/ai-customer-support-startup-decagon-valued-at-4-5-billion
+      title: 'Bloomberg: AI Customer Support Startup Decagon Valued at $4.5 Billion (seen in search results)'
+      published_at: '2026-01-28'
+    - url: https://www.pymnts.com/news/acquiring/2026/servicenow-denies-reports-of-takeover-interest-in-ai-agent-startup-decagon/
+      title: 'PYMNTS: ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon'
+      published_at: '2026-10-13'
+    - url: https://feature.theinformation.com/articles/customer-support-ai-startup-decagon-talks-raise-4-billion-valuation
+      title: 'The Information: Customer support AI startup Decagon in talks to raise at $4 billion valuation (paywalled;
+        seen in search results)'
+      published_at: 2025-11
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 481000000
+    evidence: $231M through the Series C plus the $250M Series D (Sacra lists about $481M to date). Excludes T.Capital's
+      undisclosed Nov 2025 strategic investment (Forbes in Dec 2025 put cumulative funding at $255M, which suggests it was
+      about $24M). StartupIntros lists $536.5M (unexplained; Tracxn and Sacra body text agree on ~$481M), so the value is
+      unchanged.
+    confidence: reported
+    sources:
+    - url: https://www.vcaonline.com/news/2025062304/decagon-raises-131m-at-1-5b-valuation-to-deliver-concierge-customer-experience-with-ai-agents/
+      title: 'Company release (Business Wire, republished): Decagon Raises $131M at $1.5B Valuation'
+      published_at: '2025-06-23'
+    - url: https://builtin.com/articles/decagon-raises-250m-series-d-4b-valuation-20260130
+      title: 'Built In: Decagon Raises $250M at $4.5B Valuation'
+      published_at: '2026-01-30'
+    - url: https://sacra.com/c/decagon/
+      title: Sacra company page (estimates)
+      published_at: '2026'
+    - url: https://forbesjapan.com/articles/detail/86741
+      title: Forbes JAPAN translation of Rashi Shrivastava (Forbes Staff), profile of Decagon's CEO
+      published_at: '2025-12-15'
+  - metric: unscored
+    source_path: unmapped.customers_added
+    relation: at_least
+    value: 100
+    evidence: 'The company said it added more than 100 new enterprises (including Avis Budget Group and Block) in its last
+      fiscal year. Unscored: additions, not a total (the total is checked at steps 13 and 17).'
+    confidence: company_reported
+    sources:
+    - url: https://builtin.com/articles/decagon-raises-250m-series-d-4b-valuation-20260130
+      title: 'Built In: Decagon Raises $250M at $4.5B Valuation'
+      published_at: '2026-01-30'
+    - url: https://www.pymnts.com/news/acquiring/2026/servicenow-denies-reports-of-takeover-interest-in-ai-agent-startup-decagon/
+      title: 'PYMNTS: ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon'
+      published_at: '2026-10-13'
+    unscored_reason: no score.py metric for unmapped.customers_added (context or unreliable)
+- step: 16
+  evaluation_month: 2026-02
+  factors: []
+- step: 17
+  evaluation_month: 2026-03
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 300
+    evidence: 'The Mar 2026 employee tender was open to more than 300 employees, so the company had at least 300. INPUT-CAPPED:
+      the tape targets 298 + 2 founders = 300 from Sep 2025, and 498 + 2 = 500 once the simulated Series D closes (manifest
+      input_determined_checkpoints).'
+    confidence: reported
+    sources:
+    - url: https://finance.yahoo.com/news/decagon-completes-first-tender-offer-183253076.html
+      title: 'TechCrunch (via Yahoo Finance): Decagon completes first tender offer at $4.5B valuation'
+      published_at: '2026-03-04'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 100
+    evidence: 'TechCrunch: ''more than 100 large customers'', including Avis Budget Group, 1-800-Flowers, Quince, Oura Health
+      and Away Travel.'
+    confidence: reported
+    sources:
+    - url: https://finance.yahoo.com/news/decagon-completes-first-tender-offer-183253076.html
+      title: 'TechCrunch (via Yahoo Finance): Decagon completes first tender offer at $4.5B valuation'
+      published_at: '2026-03-04'
+  - metric: unscored
+    source_path: unmapped.tender_offer
+    relation: reported
+    value: employee tender at $4.5B
+    evidence: First employee tender at the $4.5B Series D valuation, led by Series D investors; secondary sale of vested
+      shares, not a primary round, so it is not a round checkpoint and not on the tape. Size not disclosed.
+    confidence: reported
+    sources:
+    - url: https://finance.yahoo.com/news/decagon-completes-first-tender-offer-183253076.html
+      title: 'TechCrunch (via Yahoo Finance): Decagon completes first tender offer at $4.5B valuation'
+      published_at: '2026-03-04'
+    - url: https://sacra.com/c/decagon/
+      title: Sacra company page (estimates)
+      published_at: '2026'
+    unscored_reason: no score.py metric for unmapped.tender_offer (context or unreliable)
+- step: 18
+  evaluation_month: 2026-04
+  factors: []
+- step: 19
+  evaluation_month: 2026-05
+  factors: []
+- step: 20
+  evaluation_month: 2026-06
+  factors: []
+- step: 21
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.third_party_revenue_estimate
+    relation: approximate
+    value: 100000000
+    evidence: Sacra dates the $100M annualized-revenue crossing to Jul 2026 (estimate); the company's own statement is scored
+      at Aug 2026 (step 22).
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/decagon/
+      published_at: '2026'
+    unscored_reason: third-party estimate (scoring policy 2026-11-12)
+- step: 22
+  evaluation_month: 2026-08
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 100000000
+    evidence: The company told Newcomer (2026-08-11) it had crossed $100M in annualized revenue; run-rate basis (not labelled
+      ARR). Sacra separately estimates the crossing in Jul 2026.
+    confidence: company_reported
+    sources:
+    - url: https://www.newcomer.co/p/decagon-hit-100-million-betting-against
+      title: 'Newcomer (Tom Dotan): Decagon has crossed $100 million in annualized revenue'
+      published_at: '2026-08-11'
+- step: 23
+  evaluation_month: 2026-09
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 500
+    evidence: Paraform's case study (2026-09-09), written with Decagon's talent team, says the company has more than 500
+      employees across offices. A recruiting partner's blog, not a company release.
+    confidence: reported
+    sources:
+    - url: https://www.paraform.com/blog/Decagon
+      title: 'Paraform: How Decagon''s partnership with Paraform evolved (reports ''more than 500 employees'')'
+      published_at: '2026-09-09'
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Independent and operating through Sep 2026; reports of early sale talks (bank hired, ServiceNow among parties,
+      which ServiceNow denied) appeared on 2026-10-13, after the window.
+    confidence: reported
+    sources:
+    - url: https://www.newcomer.co/p/decagon-hit-100-million-betting-against
+      title: 'Newcomer (Tom Dotan): Decagon has crossed $100 million in annualized revenue'
+      published_at: '2026-08-11'
+    - url: https://www.paraform.com/blog/Decagon
+      title: 'Paraform: How Decagon''s partnership with Paraform evolved (reports ''more than 500 employees'')'
+      published_at: '2026-09-09'
+    - url: https://www.pymnts.com/news/acquiring/2026/servicenow-denies-reports-of-takeover-interest-in-ai-agent-startup-decagon/
+      title: 'PYMNTS: ServiceNow Denies Reports of Takeover Interest in AI Agent Startup Decagon'
+      published_at: '2026-10-13'
+- step: 24
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.sale_exploration
+    relation: reported
+    value: bank hired; early buyout talks with ServiceNow and others at a last valuation of $4.5B; no price
+    evidence: Business Insider (Oct 13, 2026, anonymous sources, relayed) reported Decagon hired an investment bank and
+      held early buyout talks; a new round is the alternative. Decagon has not commented.
+    confidence: press_anonymous
+    sources:
+    - url: https://startupfortune.com/ai-customer-service-startup-decagon-held-early-buyout-talks-with-servicenow/
+      published_at: '2026-10-13'
+    - url: https://www.tradingview.com/news/seekingalpha:4bbd78577094b:0-ai-agent-decagon-held-sales-talks-with-servicenow-others-report/
+      published_at: '2026-10-13'
+    - url: https://aiweekly.co/alerts/ai-customer-service-startup-decagon-hires-bank-holds-early-buyout-talks-with
+      published_at: '2026-10-13'
+    unscored_reason: talks are never a closed event; no score.py metric for unmapped.sale_exploration
+  - metric: unscored
+    source_path: unmapped.acquirer_denial
+    relation: reported
+    value: ServiceNow denies interest
+    evidence: ServiceNow President/CPO Amit Zavery said it has "no interest or intention of purchasing Decagon"; a later
+      report says ServiceNow confirmed the talks are no longer ongoing.
+    confidence: press_named
+    sources:
+    - url: https://www.pymnts.com/?p=4308659
+      published_at: '2026-10-13'
+    - url: https://stocktwits.com/news-articles/markets/equity/service-now-denies-decagon-acquisition-interest-analyst-says-investors-wary-after-now-s-m-and-a-spree/cZxfLGiRBpX
+      published_at: '2026-10-14'
+    unscored_reason: no score.py metric for unmapped.acquirer_denial (context)
+- step: 25
+  evaluation_month: 2026-11
+  factors:
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Independent and operating as of 2026-11-12; exploring a sale per anonymous-source reports, ServiceNow denies
+      interest. No announced acquisition, round, valuation or layoffs found.
+    confidence: press_anonymous
+    sources:
+    - url: https://startupfortune.com/ai-customer-service-startup-decagon-held-early-buyout-talks-with-servicenow/
+      published_at: '2026-10-13'
+    - url: https://www.pymnts.com/?p=4308659
+      published_at: '2026-10-13'

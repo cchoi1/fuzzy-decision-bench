@@ -1,0 +1,303 @@
+schema_version: startup_replay_package_v1
+company: Decagon
+split: test_before_cutoff
+opening_month: 2024-10
+opening_cutoff_date: '2024-10-31'
+rows: 25
+source_summary: 'Opening at the end of Oct 2024, the month of the $65M Series B (Bain Capital Ventures, announced 2024-10-15,
+  $650M post-money as first reported by Forbes US), age 14 months (founded Aug 2023). Window choice: the Series B is the
+  last company milestone before the scored window and the first month after the dynamics cutoff; opening there gives a fully
+  post-cutoff window (Nov 2024 - Sep 2026, 23 rows; extended to Nov 2026, 25 rows, on 2026-11-12) that contains both scored
+  rounds (Series C Jun 2025, Series D Jan 2026), and the opening can carry the B round as a closed fact rather than a tape
+  outcome. The opening holds the two founders and their prior exits, the $35M seed/A and the $65M B, the customers named
+  by Oct 2024, the product as described then, and declared assumptions for revenue, team, spend, cash and price (below):
+  no revenue, headcount or customer count was public by the opening.'
+input_provenance:
+- field: financials.cash
+  tag: judgment
+  basis: $100M raised to date (company, 2024-10-15) less an assumed ~$10M burn
+- field: cap_table (rounds, fractions, preference stack)
+  tag: judgment
+  basis: round amounts contemporaneous (company 2024-06 and 2024-10-15); Series A post-money from "quadrupled its valuation"
+    at the B (contemporaneous); fractions and 1x preference assumed
+- field: team.headcount (48 staff, 30/15/3)
+  tag: judgment
+  basis: no headcount public by the opening; aggregator 40-60 unsourced
+- field: team.average_salary / tape salary_offer
+  tag: judgment
+  basis: San Francisco loaded costs $250k / $200k / $160k (comparables), salary = loaded / 1.2
+- field: people[*].annual_salary (founders)
+  tag: judgment
+  basis: $200k loaded each, assumed
+- field: people[*].background
+  tag: contemporaneous
+  basis: TechCrunch 2024-06-18, genericized; CEO's prior startup record (YC S18, $7M from a16z, over a million users, acquired
+    by Niantic) from TechCrunch 2021-12-01 and the YC company page; trading internship from TechCrunch 2024-06-18 (opening
+    audit OA-1)
+- field: people[*].background (CTO's Stanford CS BS 2017 and MS 2019)
+  tag: hindsight
+  basis: Contrary Research (updated 2025-02-06) and Knuckle Up (2026-05-19), pre-opening events from later sources, amendment
+    2026-11-27 (OA-6; split R10-4)
+- field: plan.founder_focus (opening) and tape rows 8, 15 founder_focus
+  tag: judgment
+  basis: 'principle 6: running time grows with headcount; CEO leads selling'
+- field: offers[0].price ($25k/month) and pricing_structure usage
+  tag: hindsight
+  basis: geometric midpoint of a $105k-$923k a year contract range attributed to Vendr data (third-party pages published
+    2026); per-conversation billing stated 2024-12-10
+- field: offers[0].paying_customers (20) / monthly_revenue ($500k)
+  tag: hindsight
+  basis: ~8 customers named by Oct 2024; later Forbes $10M annualized 2024 and ~$3M recognized 2024 seen when choosing
+- field: offers[0] funnel rates (lead, referral, win, churn, expansion) and gross_margin 0.6
+  tag: rule
+  basis: migrate_v1 enterprise defaults; gross margin state anchor for AI-native applications
+- field: plan.marketing_spend / product_spend (opening)
+  tag: judgment
+  basis: assumed $150k marketing, $300k research + $250k hosting
+- field: tape rows 1, 6, 11, 13 headcount_target
+  tag: hindsight
+  basis: 'reported headcount path: Forbes 200-person scene (2025-12), TechCrunch >300 (2026-03-04), Paraform >500 (2026-09-09);
+    row 1 step in line with the B funding (rule); function split = opening shares (rule)'
+- field: tape rows 1, 6, 11, 13 marketing_spend / product_spend
+  tag: rule
+  basis: marketing and research scale with the planned team (x2 / x4 / x6 / x10); base hosting held at the opening $250k
+    (serving cost is in gross margin; state.yaml product_spend)
+- field: tape row 4 set_offer product revision (adds voice channels)
+  tag: contemporaneous
+  basis: Series B use of funds (2024-10-15) and the voice-agent launch with a partner voice model (partner blog 2025-02-24)
+- field: opening strategy, products.agent_platform.description and customer_groups.enterprise.description
+  tag: contemporaneous
+  basis: pre-opening company and press sources (TechCrunch 2024-06-18; company 2024-10-15); 'consumer fintech' added to
+    the group's verticals from the Chime testimonial in the Series B post (company 2024-10-14; opening audit OA-3)
+- field: _private.tape market events, financing_climate and sector_heat
+  tag: rule
+  basis: shared replays/market_calendar.yaml with its dated citations, derived by derive_market_tapes.py (hard rule 5)
+- field: tape row 6 Series C ask $100M
+  tag: contemporaneous
+  basis: Forbes US 2025-05-02 talks amount
+- field: tape row 6 Series C start month
+  tag: judgment
+  basis: one month before the 2025-05-02 talks report; start not dated
+- field: tape row 7 accept
+  tag: hindsight
+  basis: close announced 2025-06-23 (talks reported 2025-05-02)
+- field: tape row 13 Series D ask $250M and start row
+  tag: hindsight
+  basis: realized round announced 2026-01-28; talks month Nov 2025 (The Information)
+- field: tape row 14 accept
+  tag: hindsight
+  basis: close announced 2026-01-28
+- field: tape row 24 sale process start
+  tag: contemporaneous
+  basis: Business Insider 2026-10-13 (anonymous sources, relayed); start month judgment
+- field: tape build_focus rows 1, 4, 6, 11, 17 and strategy rows 2, 8, 9, 13, 15, 19
+  tag: contemporaneous
+  basis: dated company releases and posts in tape_rows
+- field: products.agent_platform.effective_hours
+  tag: rule
+  basis: readiness 0.8 x difficulty_hours 20000 = 16000 (keeps the rubric readiness under build.py recompute)
+- field: customer_groups.enterprise.sales_cycle_months (6) and decisions_per_seller (3)
+  tag: rule
+  basis: migrate_v1 enterprise defaults (SEGMENT_FUNNEL, DECISIONS_PER_SELLER)
+- field: offers[0].pipeline (50)
+  tag: rule
+  basis: 'migrate_v1 steady state: pipeline = prospects decided x (cycle - 1)'
+- field: customer_groups.enterprise.tam_annual_usd (5e9)
+  tag: judgment
+  basis: rubric pre-audit medians (latents/out/decagon_superseded_20261127_preOA), restored by OA-LAT (R10-3)
+- field: _private.group_accounts.enterprise (25,000)
+  tag: judgment
+  basis: rubric pre-audit medians (latents/out/decagon_superseded_20261127_preOA), restored by OA-LAT (R10-3)
+- field: tape rows 6, 13 investment_case
+  tag: hindsight
+  basis: use of funds the company stated in its round announcements (2025-06-23, 2026-01-28), dated after rows 6 and 13,
+    restated as intent
+- field: tape row 24 investment_case
+  tag: judgment
+  basis: intent-only paraphrase of the 2026-10-13 report
+- field: market.competitor_summary
+  tag: contemporaneous
+  basis: all named products public before Nov 2024
+- field: tape build_focus share 1.0
+  tag: judgment
+  basis: single product; whole build on the dated release direction
+- field: products.agent_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 6000.0)'
+- field: products.agent_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: products.agent_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 15
+  metric: round_amount
+  input: row 13 Series D ask $250M = the realized round
+  kind: determined
+- step: 15
+  metric: cumulative_raised
+  input: opening $100M + simulated Series C + row 13 Series D ask $250M (the realized round); $350M of the $481M is input
+  kind: determined
+- step: 17
+  metric: total_headcount
+  input: row 13 target 498 non-founders (+2 = 500) once the simulated Series D closes, scaled by raised / asked; row 11
+    target 298 (+2 = 300) while the D is open (FundingGate holds the row-13 step-up)
+  kind: input_capped
+- step: 23
+  metric: total_headcount
+  input: row 13 target 498 non-founders + 2 founders = 500 (the at_least bound)
+  kind: input_capped
+- step: 23
+  metric: status
+  input: no sale accept on the tape, so no acquisition can close
+  kind: determined
+- step: 25
+  metric: status
+  input: row 24 sale process with no accept; an acquisition cannot close
+  kind: determined
+opening_assumptions:
+  clock: company_age_months 14 at end of Oct 2024 (founded Aug 2023). Row k = activity in 2024-10 + k; checkpoint k is that
+    month (row 1 = Nov 2024, row 25 = Nov 2026). Cutoff 2024-10-31.
+  founders: CEO (go_to_market) and CTO (engineering_and_product); backgrounds from TechCrunch 2024-06-18, genericized in
+    model-facing text (no prior employer, product or acquirer named; the manifest does not name the founders by design);
+    equity 0.30 each (founders_fraction 0.60, assumed).
+  founder_pay: ASSUMED $200,000 loaded each, salary = loaded / 1.2.
+  founder_reputation: 0.6, set by the frozen rubric, OA-LAT rerun 2026-11-27 (supersedes the pre-audit 0.55); not changed
+    here.
+  founder_focus: '{''build'': 0.35, ''sell'': 0.3, ''raise'': 0.05, ''recruit'': 0.15} (judgment, principle 6: 0.15 runs
+    the company); tape rows 8 and 15 step it down as the team grows; run.py moves 0.4 to raising while a process is open.'
+  team: ASSUMED 48 staff (engineering 30, go-to-market 15, operations 3) at $250k / $200k / $160k loaded (salaries / 1.2);
+    strength set by the rubric (ledger LAT-1); no headcount was public.
+  cash: ASSUMED $90,000,000 ($100M raised less ~$10M burn).
+  cap_table: 'series_b; rounds: seed+A $35M (one series_a row, age 10, $127.5M pre, from ''quadrupled its valuation'' at
+    the B) and B $65M at $585M pre / $650M post (age 14). Fractions assumed.'
+  product: one generally available platform; readiness, difficulty and quality set by the rubric (ledger LAT-1).
+  offer: one sold, usage-priced enterprise offer at $25,000 a month for a typical new customer (geometric midpoint of a
+    third-party $105k-$923k a year contract range), 20 paying customers, $500k a month, gross margin 0.6; funnel rates seeded
+    by migrate_v1's enterprise defaults (win 0.20, churn 0.01, referral 0.015... see init_states.yaml) from 2 new customers
+    last month. Customer count and revenue are ASSUMED (hindsight disclosure in the source manifest).
+  spend: marketing $150k; product spend $550k (research $300k + hosting $250k; G&A $150k is covered by the engine's per-employee
+    overhead, as on the tape).
+  market: climate, heat and opening events from replays/market_calendar.yaml (sector ai_agents_and_applications); competitor
+    summary names Sierra, Salesforce Agentforce, Intercom Fin / Zendesk, Parloa / Cognigy / Retell AI (all public before
+    Nov 2024), no figures.
+source_assumptions:
+- 'Month convention: row k is calendar month 2024-10 + k (row 1 = Nov 2024, row 25 = Nov 2026); checkpoint k is that month.
+  The opening is end of Oct 2024, company age 14 (Aug 2023 = 0). The shared market calendar ends at 2026-09 (age 37), so
+  rows 24-25 carry the Sep 2026 regime and its still-active events.'
+- 'Opening cash $90M: $100M raised to date (company, 2024-10-15) less an assumed ~$10M cumulative burn; nothing disclosed.'
+- 'Opening cap table: the $35M seed and Series A are one series_a round (split never disclosed) closed at age 10 (Jun 2024
+  announcement) at $162.5M post: the company said the Series B quadrupled its valuation "in just a few months" ($650M /
+  4). Founders 0.60, employee pool 0.11, investors 0.29 are assumed (investors: 21.5% after A diluted by the B, plus 10%
+  in the B). Preference stack $100M (1x non-participating assumed).'
+- 'Opening team ASSUMED: 50 people = 2 founders + 48 staff (engineering 30, go-to-market 15, operations 3); no headcount
+  was disclosed by the opening (aggregator estimates of 40-60 for late 2024 are unsourced). Loaded costs $250k / $200k /
+  $160k a year (San Francisco), founders $200k loaded each. talent_quality solid (neutral default), talent_brand unknown.'
+- 'Founder functions: CEO go_to_market (enterprise selling; the company won customers in competitive evaluations per the
+  Oct 2024 Forbes headline), CTO engineering_and_product. founder_reputation 0.6 is set by the frozen rubric from blinded
+  ratings, OA-LAT rerun 2026-11-27 (supersedes the pre-audit 0.55); both founders sold a prior startup, sizes undisclosed,
+  and the company closed tier-1 rounds.'
+- 'Founder focus (judgment, principle 6; no source gives founder time): opening build 0.35 / sell 0.3 / raise 0.05 / recruit
+  0.15 (0.15 left to run a 50-person company); row 8 (Series C close, planned team about 200) 0.3 / 0.25 / 0.05 / 0.15 (0.25
+  to run it); row 15 (Series D close, planned team 300-500) 0.2 / 0.2 / 0.05 / 0.15 (0.4 to run it). The CEO leads enterprise
+  selling, so sell stays the largest non-build share. run.py moves 0.4 to raising while any process (raise or sale) is open
+  and scales the other shares down, keeping the running-the-company remainder in proportion. Working hours left at defaults
+  (no source).'
+- 'Opening offer ASSUMED: one sold, usage-priced enterprise offer (per-conversation billing was stated publicly on 2024-12-10,
+  after the opening; the tape states it in row 2). Price $25,000 a month for a typical new customer: geometric midpoint
+  of the $105k-$923k a year contract range that third-party pricing pages attribute to Vendr data (undated, published 2026;
+  fin.ai / vantaige.io), about $311k a year; consistent with the pre-opening Bilt disclosure (about 60,000 tickets a month,
+  70% handled by the agents) at third-party per-conversation estimates of about $1 (Quiq). Gross margin 0.6 (AI-native application
+  with heavy inference, state anchor).'
+- 'Break-even statement (opening audit OA-4, not applied): TechCrunch 2024-06-18 says client wins helped the company "reach
+  break-even". The opening (end Oct 2024) keeps a ~$1.4M monthly burn: the statement is four months earlier, before the
+  $65M Series B and the hiring it funded, and making Oct 2024 near break-even would need either about $2M+ a month of revenue
+  (contradicted by the ~$3M recognized 2024 revenue and $10M year-end annualized figures) or a team of roughly 10-15 (no
+  source; the 48-staff team is itself an assumption). Recorded here; no value changed.'
+- 'Opening revenue ASSUMED: 20 paying customers x $25k = $500k a month ($6M run rate), 2 new customers last month. About
+  eight customers were named publicly by Oct 2024 (Duolingo, Notion, Rippling, Eventbrite, Bilt, Substack, Webflow, Vanta
+  in secondary coverage); 20 assumes the named ones are under half the base. HINDSIGHT DISCLOSURE: the later Forbes figures
+  ($10M annualized revenue reached in 2024; ~$3M recognized 2024 revenue) and the company''s June 2025 "zero to eight figures
+  over the past year" were seen when choosing; $6M sits between them. The step-2 ARR checkpoint is therefore opening-influenced.'
+- 'Opening non-payroll spend ASSUMED: product and research $300k, hosting $250k, sales and marketing $150k, G&A $150k a
+  month ($850k); burn about $1.5M a month.'
+- 'Hiring targets follow the reported headcount path (AGENTS.md principle 1), non-founders, split by the opening function
+  shares (30 / 15 / 3 of 48, about 62.5% / 31% / 6%; no source gives a split). Path: opening 50 (assumed) -> about 200 in
+  Nov 2025 (Forbes scene of a 200-person team, unscored; consistent with the second-hand "at least 100 more employees by
+  end of 2025", IPG 2026-02-05) -> at least 300 in Mar 2026 (tender open to more than 300 employees, TechCrunch 2026-03-04)
+  -> more than 500 in Sep 2026 (Paraform 2026-09-09). Targets: row 1 (after the Oct 2024 B) 98 = a step toward the next
+  report in line with the B funding (the old doubling rule); row 6 (Series C start) 198 = the Nov 2025 report less founders;
+  row 11 (Sep 2025, about six months before the Mar 2026 report, funded by the C) 298; row 13 (Series D start) 498 = the
+  Sep 2026 report less founders. run.py FundingGate holds the row-6 and row-13 step-ups (and the row-11 one if the C is
+  still open) until the simulated round closes, and scales later budgets by raised / asked. No target is above the reported
+  path. The step-17 and step-23 headcount checkpoints are input_capped (step 17 by 298 or, once the simulated D closes,
+  498) (manifest input_determined_checkpoints).'
+- 'Spend rule: marketing ($150k) and the research part of product spend ($300k) scale with the planned team (x2 row 1, x4
+  row 6, x6 row 11, x10 row 13); base hosting stays at the opening $250k, because the variable cost of serving customers
+  is in the offer''s gross margin 0.6 (state.yaml product_spend), so scaling hosting with headcount would count it twice
+  (decision F-4). Product spend: $850k / $1.45M / $2.05M / $3.25M.'
+- 'Product revision (row 4, Feb 2025): voice was in the Series B use of funds (Oct 2024) and voice agents launched with
+  a partner voice model in Feb 2025 (partner blog 2025-02-24), so row 4 revises the product description to add voice channels
+  (set_offer on the existing offer; the engine re-judges difficulty, effective hours kept). Decision F-3.'
+- 'Series C ask: $100M, the amount reported in talks on 2025-05-02 (Forbes US, five sources), 0.76x the realized $131M,
+  outside the 0.8-1.25x band. The reported $1.5B valuation equals the realized post-money, so no ask valuation is passed.
+  Start row 6 (Apr 2025): talks were under way by 2025-05-02, so the process opened about a month earlier (not dated); accept
+  row 7 (May 2025), from which run.py signs the best sheet the month it arrives.'
+- 'Series D ask: $250M, the realized round (announced 2026-01-28), used as the best evidence of what was being raised (principle
+  1, hindsight); no amount was reported for the Nov 2025 talks (The Information: equity from new investors at $4B-$5B).
+  The previous rule amount (24 months of planned payroll) gives about $228M on the 500-person plan, within 10% of it. The
+  step-15 round_amount checkpoint is therefore input-determined. Start row 13 (Nov 2025, the reported talks month), accept
+  row 14 (Dec 2025; announced 2026-01-28). The reported $4B-$5B valuation brackets the realized $4.5B, so no ask valuation
+  is passed.'
+- Raise floors non-binding (min_pre_money 1, max_amount 1e13), deadline 12 months; investment_case text restates the use
+  of funds the company gave for its rounds.
+- 'No named-customer pursuits: the public customer list is survivor-biased (only wins are announced, on or after signing),
+  so pursuing exactly the later-announced logos would hand the world model outcomes. New customers come from the judged
+  funnel of the opening offer.'
+- 'Sale exploration (row 24, Oct 2026): Business Insider (2026-10-13, anonymous sources, relayed by several outlets) reported
+  that the company hired an investment bank and held early buyout talks, with a new round as the alternative; the company
+  did not comment and ServiceNow denied interest. Hiring a bank to explore a sale is a management action, so row 24 opens
+  a sale process (no ask price, no accept: no deal was reported). The start month is the report month; the actual start
+  is not dated (judgment). Rows 24-25 are otherwise empty: no other dated decision was found for Oct-Nov 2026.'
+source_approximations:
+- Round valuations are scored as post-money; reports do not say pre or post.
+- Annualized-revenue figures (Forbes Dec 2025, Newcomer Aug 2026) are scored on the run-rate basis; the 2024 and June 2025
+  "eight figures ARR" statements on the arr basis.
+- The legacy hiring targets include founders; the port subtracts them (non-founder targets 98 / 198 / 298 / 498).
+source_not_encodable:
+- T.Capital (Deutsche Telekom) strategic investment, 2025-11-10, amount undisclosed (a trade report calls it part of the
+  Series C); a raise needs an amount, so it is left off the tape and recorded in ground truth as unscored.
+- Deutsche Telekom commercial pilot (2025-11-10), a signed pilot, is an outcome; not pursued by name (see assumptions).
+- Employee tender offer at $4.5B (Mar 2026), a secondary sale, not a primary round; no v11 action; unscored.
+- Headquarters lease of about 70,000 sq ft at 680 Folsom St (reported Feb-Apr 2026); no office action.
+- Decagon University training program and the Decagon Dialogues customer event (Sep 2025), no action.
+source_disputed:
+- Seed/Series A split ($35M total) and lead differ across sources (TechCrunch says Accel led the A; aggregators list a16z);
+  total used.
+- Third-party revenue estimates conflict (Sacra $10M end-2024 / $35M Nov 2025 / $44M end-2025 / $100M Jul 2026; a blog's
+  $35M Oct 2025 "via Sacra" could not be traced). None is scored; Forbes and company statements are.
+- Cumulative funding by Dec 2025 is $231M (company, Jun 2025) or $255M (Forbes, Dec 2025, likely including T.Capital).

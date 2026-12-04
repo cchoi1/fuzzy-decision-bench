@@ -1,0 +1,280 @@
+{
+  "actions": [
+    {
+      "star_moves": [],
+      "coordinator_moves": [],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "sec",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "balanced",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "oc",
+            "action": "fire"
+          }
+        },
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "dc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "none",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "auto",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "aggressive_blitz",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [],
+      "cap_budget": {
+        "fa_push": "none",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "auto",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "aggressive_blitz",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "dc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "dl",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "aggressive_blitz",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "dc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "sec",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "coverage",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [
+        {
+          "name": "star_decision",
+          "args": {
+            "star_id": "S-RB-1",
+            "move": "extend",
+            "extension_years": 2
+          }
+        }
+      ],
+      "coordinator_moves": [],
+      "cap_budget": {
+        "fa_push": "none",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "auto",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "coverage",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [],
+      "cap_budget": {
+        "fa_push": "none",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "auto",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "coverage",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [],
+      "cap_budget": {
+        "fa_push": "none",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "dl",
+        "set_offensive_scheme": "balanced",
+        "set_defensive_scheme": "coverage",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "oc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "sec",
+        "set_offensive_scheme": "pass_heavy",
+        "set_defensive_scheme": "coverage",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "dc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "trade_up",
+        "fa_target_position": "rb",
+        "set_offensive_scheme": "pass_heavy",
+        "set_defensive_scheme": "aggressive_blitz",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    }
+  ]
+}

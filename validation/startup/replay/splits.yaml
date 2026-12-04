@@ -1,0 +1,22 @@
+# Companies in the Startup historical replay and the run that produced each recorded trace.
+# Dynamics model for every replay: gpt-5.1, medium reasoning (knowledge cutoff 2024-09-30), seed 0.
+splits:
+  # Test, founded after the dynamics model's knowledge cutoff (13).
+  test_after_cutoff: [ricursive_intelligence, humans_and, afterquery, periodic_labs, comp_ai, flapping_airplanes,
+                      mirendil, arda_industries, proximal, wafer, antioch, warp_sciences, core_automation]
+  # Test, founded before the cutoff, with replay windows that start after it (7).
+  test_before_cutoff: [harvey, decagon, lovable, windsurf, openrouter, yupp, mercor]
+  # Development: used while building the environment (5).
+  development: [wonderful, applied_compute, thinking_machines, axiom_math, cursor]
+  # Companies that shut down (Yupp is also a test company). Each tape ends the month before the shutdown
+  # (Val Town: its last month of data).
+  shutdown: [vega_cloud, ollie, climateai, val_town]
+
+# Documented shutdown cause: "out" = ran out of money (expected runway <= 3 months), "wind" = chose to wind down
+# (expected runway > 3 months).
+shutdown_causes: {vega_cloud: out, ollie: out, climateai: wind, yupp: wind, val_town: wind}
+
+# Traces: recorded_runs/test/ holds the 20 test companies and recorded_runs/dev/ the 5 development companies, run on
+# the released environment. recorded_runs/shutdown/ holds the 4 shutdown companies plus Yupp, from an earlier replay run
+# on a development version of the environment; Yupp's shutdown runway is measured on that run
+# (recorded_runs/shutdown/yupp__s0.json), and its test-set valuation on recorded_runs/test/yupp__s0.json.

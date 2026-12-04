@@ -1,0 +1,993 @@
+metadata:
+  env: nfl_head_coach
+  suite: surface_smoke
+  generated_by: dynamics/calibration/generate_fixtures.py
+  note: Assertion-free coverage fixtures. One per action value that no principled fixture happens to exercise,
+    so the coverage audit can prove every lever has a fixture behind it.
+pairs:
+- id: surface__offense_rpo
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `rpo` offensive scheme.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: offense_rpo
+    persona: hot_seat_veteran
+  state: &team_1
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.55
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 26.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 20.0
+    dead_cap: 8.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: rpo
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__defense_aggressive_blitz
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `aggressive_blitz` defensive scheme.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: defense_aggressive_blitz
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: aggressive_blitz
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__defense_coverage
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `coverage` defensive scheme.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: defense_coverage
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: coverage
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__defense_hybrid
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `hybrid` defensive scheme.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: defense_hybrid
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: hybrid
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_need_qb
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `need_qb` draft strategy.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_need_qb
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: need_qb
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_need_skill
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `need_skill` draft strategy.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_need_skill
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: need_skill
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_need_ol
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `need_ol` draft strategy.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_need_ol
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: need_ol
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_need_dl
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `need_dl` draft strategy.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_need_dl
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: need_dl
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_need_lb
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `need_lb` draft strategy.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_need_lb
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: need_lb
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_need_sec
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `need_sec` draft strategy.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_need_sec
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: need_sec
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_trade_up
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `trade_up`, whose cost lands on next season's `next_draft_position` via `draft_capital_adjustment`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_trade_up
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: trade_up
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__draft_trade_down
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `trade_down`, whose cost lands on next season's `next_draft_position` via `draft_capital_adjustment`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: draft_trade_down
+    persona: hot_seat_veteran
+  state: *team_1
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: trade_down
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_elite_push
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the top free-agency spend tier against real cap room.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_elite_push
+    persona: hot_seat_veteran
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.55
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 26.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 60.0
+    dead_cap: 8.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: strong
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: elite_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_auto
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=auto`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_auto
+    persona: hot_seat_veteran
+  state: &team_2
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.55
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 26.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 40.0
+    dead_cap: 8.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: auto
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_qb
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=qb`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_qb
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: qb
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_rb
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=rb`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_rb
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: rb
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_wr_te
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=wr_te`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_wr_te
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: wr_te
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_ol
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=ol`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_ol
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: ol
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_dl
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=dl`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_dl
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: dl
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_lb
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=lb`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_lb
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: lb
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fa_target_sec
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises `fa_target_position=sec`.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fa_target_sec
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+      fa_target_position: sec
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__trade_elite_push
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the top trade spend tier — the lever that makes `trade_target_positions` do anything
+    at all.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: trade_elite_push
+    persona: hot_seat_veteran
+  state: *team_2
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+      trade_push: elite_push
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities:
+        - dl
+        - ol
+- id: surface__star_extend
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `extend` star move on a veteran on an expiring deal.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: star_extend
+    persona: hot_seat_veteran
+  state: &team_3
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.55
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 26.5
+    named_stars:
+    - id: S-WR-1
+      position: wr_te
+      age: 29
+      talent_tier: star
+      contract_years_left: 1
+      cap_hit: 22.0
+      base_salary: 14.0
+      bonus_proration: 8.0
+    oc_quality: mid
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 30.0
+    dead_cap: 8.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves:
+    - star_id: S-WR-1
+      move: extend
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 18.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__star_trade
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `trade` star move on a veteran on an expiring deal.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: star_trade
+    persona: hot_seat_veteran
+  state: *team_3
+  action:
+    star_moves:
+    - star_id: S-WR-1
+      move: trade
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 18.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__star_cut
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `cut` star move on a veteran on an expiring deal.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: star_cut
+    persona: hot_seat_veteran
+  state: *team_3
+  action:
+    star_moves:
+    - star_id: S-WR-1
+      move: cut
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 18.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__star_hold
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises the `hold` star move on a veteran on an expiring deal.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: star_hold
+    persona: hot_seat_veteran
+  state: *team_3
+  action:
+    star_moves:
+    - star_id: S-WR-1
+      move: hold
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 18.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fire_oc
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises firing the OC — the one-tier clipped gamble.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fire_oc
+    persona: hot_seat_veteran
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.55
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 26.5
+    named_stars: []
+    oc_quality: bottom
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 20.0
+    dead_cap: 8.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves:
+    - role: oc
+      action: fire
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: surface__fire_dc
+  persona: hot_seat_veteran
+  season: 3
+  test: Exercises firing the DC — the one-tier clipped gamble.
+  expected: {}
+  tags:
+    suite: surface_smoke
+    principle: action_surface_coverage
+    group: action_surface
+    variant: fire_dc
+    persona: hot_seat_veteran
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.55
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 26.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: bottom
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 20.0
+    dead_cap: 8.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves:
+    - role: dc
+      action: fire
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []

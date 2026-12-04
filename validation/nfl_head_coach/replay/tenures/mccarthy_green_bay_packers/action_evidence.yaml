@@ -1,0 +1,385 @@
+action_evidence_schema_version: nfl_head_coach_action_evidence_v1
+replay_id: mccarthy_green_bay_packers
+access: authoring_input
+note: 'The ONLY permitted authoring input for this replay''s action tape. Season outcomes are deliberately
+  absent: an action tape written with knowledge of what happened is a fit, not a validation. Do not read
+  ground_truth.yaml or provenance.yaml while authoring.'
+opening_identity:
+  offensive_scheme: null
+  defensive_scheme: null
+  caveat: Scheme labels are constrained judgment calls made from reporting on team identity, not sourced
+    facts. Several have a defensible alternative. Treat them as a starting point, not a constraint.
+cap_mechanics:
+  opening_cap_space_usd_millions: 46.0
+  opening_USABLE_room_usd_millions: 44.0
+  usable_room_note: BUDGET AGAINST THIS NUMBER IN EVERY SEASON, not the headline figure and not something
+    larger later. The engine holds $2.0M back as a safety floor, so a team showing $46.0M of cap space
+    can only commit $44.0M. Opening dead money is still charged in later seasons -- two runs aborted at
+    season 1 assuming it had rolled off -- so treat this as the ceiling throughout unless you have freed
+    a star's cap hit by cutting or trading them.
+  warning: This environment models only about $70M of discretionary room above a roster floor, NOT a full
+    NFL cap sheet. Real contract values are on a different scale and must not be copied into extension_spend.
+  reservation_costs:
+    fa_push=star_push: reserves $14.0M
+    fa_push=elite_push: reserves $28.0M
+    trade_push=star_push: reserves $14.0M per target, up to 2 targets ($28.0M max)
+    trade_push=elite_push: reserves $28.0M per target, up to 2 targets ($56.0M max)
+    extension_spend: 'an extension costs the star''s market hit: $28.0M elite, $14.0M star'
+  hard_rule: extension_spend + fa reservation + trade reservation must stay at or below the usable room,
+    or the run ABORTS at that season. Room is recomputed each season as $70M minus star cap hits minus
+    THAT season's dead money, so opening dead money rolls off and later seasons usually have MORE room.
+    Star cap hits are what carry forward. When unsure, take the lower tier.
+  roster_star_ids:
+  - star_id: S-SEC-1
+    position: sec
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 5
+    leaves_for_nothing_after_season: 4
+    dead_money_if_cut_usd_millions: 31.5
+  roster_expiry_note: '`leaves_for_nothing_after_season` is the last season each star is on the roster.
+    Extend before then or they walk and the engine replaces them only if a push happens to roll a hit.'
+  roster_note: These are the only ids star_moves may reference at season 0. Match a roster move to a star
+    by POSITION GROUP -- the evidence names real players, the roster uses opaque ids. A team with no star
+    at a position simply cannot express a star move there.
+seasons:
+- season: 2009
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Hired DC Dom Capers on January 19, 2009, replacing Bob Sanders, and converted the front from
+        a 4-3 to a 3-4
+      move_type: coaching_change
+      position_group: null
+    - text: Drafted DT B.J. Raji No. 9 overall and OLB Clay Matthews No. 26 overall
+      move_type: other
+      position_group: dl
+    - text: Drafted OL T.J. Lang in round 4, No. 109 overall
+      move_type: other
+      position_group: ol
+    - text: Signed S Anthony Smith from Pittsburgh on March 9, 2009
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed C Duke Preston from Buffalo on March 30, 2009
+      move_type: fa_signing
+      position_group: ol
+    - text: Lost DT Colin Cole to Seattle on March 1, 2009
+      move_type: departure
+      position_group: dl
+    - text: IN-SEASON, traded OL Tony Moll to Baltimore for S Derrick Martin on September 5, 2009
+      move_type: trade_out
+      position_group: ol
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2010
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Re-signed LT Chad Clifton and RT Mark Tauscher
+      move_type: extend
+      position_group: ol
+    - text: Retained S Nick Collins and CB Charles Woodson
+      move_type: other
+      position_group: sec
+    - text: Lost DE Aaron Kampman to Jacksonville in free agency
+      move_type: fa_signing
+      position_group: dl
+    - text: Drafted OT Bryan Bulaga No. 23 overall
+      move_type: other
+      position_group: ol
+    - text: Drafted S Morgan Burnett in round 3, No. 71 overall, and RB James Starks in round 6, No. 193
+        overall
+      move_type: other
+      position_group: rb
+    - text: Traded picks No. 86 and No. 122 to Philadelphia for a third-round pick
+      move_type: trade_out
+      position_group: null
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: uncapped_league_year
+- season: 2011
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Released LB Nick Barnett, LB Brady Poppinga, LB Brandon Chillar, DT Justin Harrell and OT
+        Mark Tauscher on July 27, 2011
+      move_type: cut
+      position_group: ol
+    - text: Released LB A.J. Hawk on March 2, 2011 and re-signed him the following day
+      move_type: extend
+      position_group: lb
+    - text: Re-signed K Mason Crosby on July 27, 2011 and FB John Kuhn and WR James Jones on July 31,
+        2011
+      move_type: extend
+      position_group: rb
+    - text: Re-signed SS Charlie Peprah on March 5, 2011
+      move_type: extend
+      position_group: sec
+    - text: Lost DE Cullen Jenkins to Philadelphia and RB Brandon Jackson to Cleveland
+      move_type: departure
+      position_group: rb
+    - text: Drafted OT Derek Sherrod No. 32 overall and WR Randall Cobb in round 2, No. 64 overall
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2012
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Promoted QB coach Tom Clements to offensive coordinator after Joe Philbin left to become Miami's
+        head coach
+      move_type: coaching_change
+      position_group: qb
+    - text: Signed C Jeff Saturday
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed RB Cedric Benson
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed DE Anthony Hargrove
+      move_type: fa_signing
+      position_group: dl
+    - text: Released S Nick Collins after a career-ending neck injury and OT Chad Clifton after a failed
+        physical
+      move_type: cut
+      position_group: ol
+    - text: Lost QB Matt Flynn to Seattle and C Scott Wells to St. Louis
+      move_type: departure
+      position_group: qb
+    - text: Drafted OLB Nick Perry No. 28 overall, DE Jerel Worthy at No. 51 and CB Casey Hayward at No.
+        62
+      move_type: other
+      position_group: dl
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2013
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Extended QB Aaron Rodgers on April 26, 2013, 5 years / $110M with $62.5M guaranteed
+      move_type: extend
+      position_group: qb
+    - text: Extended OLB Clay Matthews in April 2013, 5 years / $66M with a $20.5M signing bonus
+      move_type: extend
+      position_group: lb
+    - text: Released CB Charles Woodson on February 15, 2013
+      move_type: cut
+      position_group: sec
+    - text: Lost WR Greg Jennings to Minnesota on March 15, 2013 and LB Erik Walden to Indianapolis on
+        March 12, 2013
+      move_type: departure
+      position_group: wr_te
+    - text: WR Donald Driver retired on January 30, 2013
+      move_type: departure
+      position_group: wr_te
+    - text: Drafted DE Datone Jones No. 26 overall, RB Eddie Lacy at No. 61 and OT David Bakhtiari at
+        No. 109
+      move_type: other
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2014
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Signed DE Julius Peppers in March 2014, 3 years / $30M with $7.5M guaranteed
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed NT Letroy Guion
+      move_type: fa_signing
+      position_group: dl
+    - text: Re-signed QB Matt Flynn, RB James Starks and FB John Kuhn
+      move_type: extend
+      position_group: qb
+    - text: Lost WR James Jones to Oakland
+      move_type: departure
+      position_group: wr_te
+    - text: Drafted S Ha Ha Clinton-Dix No. 21 overall, WR Davante Adams at No. 53 and C Corey Linsley
+        at No. 161
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2015
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Promoted Edgar Bennett to offensive coordinator and Tom Clements to associate head coach in
+        February 2015, handing offensive play-calling to Clements
+      move_type: coaching_change
+      position_group: null
+    - text: Re-signed WR Randall Cobb and OT Bryan Bulaga
+      move_type: extend
+      position_group: wr_te
+    - text: Re-signed NT B.J. Raji, NT Letroy Guion and FB John Kuhn
+      move_type: extend
+      position_group: rb
+    - text: Drafted CB Damarious Randall No. 30 overall and CB Quinten Rollins at No. 62
+      move_type: other
+      position_group: sec
+    - text: Lost WR Jordy Nelson for the year to a torn ACL in the preseason
+      move_type: departure
+      position_group: wr_te
+    - text: IN-SEASON, McCarthy reclaimed offensive play-calling from Clements in December 2015
+      move_type: other
+      position_group: null
+  cap_posture:
+    cap_space_usd_millions: 27.59
+    dead_cap_usd_millions: 3.18
+    snapshot: league_year_open
+- season: 2016
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: down
+    roster_moves:
+    - text: Re-signed K Mason Crosby on March 1, 2016, OLB Nick Perry on March 11, 2016 and DE Letroy
+        Guion on February 12, 2016
+      move_type: extend
+      position_group: dl
+    - text: Re-signed RB James Starks on March 22, 2016 and G Lane Taylor on March 8, 2016
+      move_type: extend
+      position_group: rb
+    - text: Lost CB Casey Hayward to San Diego on March 13, 2016 and QB Scott Tolzien to Indianapolis
+        on March 11, 2016
+      move_type: departure
+      position_group: qb
+    - text: NT B.J. Raji stepped away from football rather than play the 2016 season
+      move_type: other
+      position_group: dl
+    - text: Drafted NT Kenny Clark No. 27 overall and OT Jason Spriggs at No. 48, trading three selections
+        to Indianapolis to acquire the extra second-rounder
+      move_type: trade_out
+      position_group: ol
+    - text: Lost WR James Jones to San Diego on August 2, 2016 and FB John Kuhn to New Orleans on August
+        5, 2016
+      move_type: departure
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: 19.29
+    dead_cap_usd_millions: 0.68
+    snapshot: league_year_open
+- season: 2017
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: down
+    roster_moves:
+    - text: Signed TE Martellus Bennett from New England and TE Lance Kendricks from the Rams
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed G Jahri Evans from New Orleans
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed CB Davon House from Jacksonville
+      move_type: fa_signing
+      position_group: sec
+    - text: Lost G T.J. Lang to Detroit, DE Julius Peppers to Carolina, TE Jared Cook to Oakland, RB Eddie
+        Lacy to Seattle and S Micah Hyde to Buffalo
+      move_type: departure
+      position_group: rb
+    - text: Drafted CB Kevin King at No. 33 and S Josh Jones at No. 61, holding no first-round pick after
+        the prior trade with Cleveland
+      move_type: other
+      position_group: sec
+    - text: IN-SEASON, traded LB Jayrone Elliott to Dallas for a conditional 2018 seventh-round pick on
+        September 3, 2017
+      move_type: trade_out
+      position_group: lb
+  cap_posture:
+    cap_space_usd_millions: 33.41
+    dead_cap_usd_millions: 3.95
+    snapshot: league_year_open
+- season: 2018
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Fired DC Dom Capers on January 1, 2018 after nine seasons and hired DC Mike Pettine
+      move_type: coaching_change
+      position_group: null
+    - text: Hired OC Joe Philbin, replacing Edgar Bennett
+      move_type: coaching_change
+      position_group: null
+    - text: Signed TE Jimmy Graham in March 2018, 3 years / $30M with $11M guaranteed
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed DL Muhammad Wilkerson in March 2018, 1 year / $4.7M with $1.5M guaranteed
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed CB Tramon Williams and TE Marcedes Lewis
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Lost WR Jordy Nelson to Oakland and S Morgan Burnett to Pittsburgh
+      move_type: departure
+      position_group: wr_te
+    - text: Traded CB Damarious Randall to Cleveland for QB DeShone Kizer, and traded QB Brett Hundley
+        to Seattle
+      move_type: trade_out
+      position_group: qb
+    - text: Traded No. 14 to New Orleans for No. 27, No. 147 and a 2019 first-rounder, then traded No.
+        27 to Seattle to move up to No. 18 and draft CB Jaire Alexander
+      move_type: trade_out
+      position_group: sec
+    - text: PRESEASON, extended QB Aaron Rodgers on August 29, 2018, 4 years / $134M
+      move_type: extend
+      position_group: qb
+    - text: IN-SEASON, traded S Ha Ha Clinton-Dix to Washington for a 2019 fourth-round pick on October
+        30, 2018
+      move_type: trade_out
+      position_group: sec
+  cap_posture:
+    cap_space_usd_millions: 29.51
+    dead_cap_usd_millions: 8.02
+    snapshot: league_year_open
+inference_guidance:
+  observable:
+  - star_moves -- extensions, cuts and trades are public record
+  - coordinator_moves -- hires and firings are public record
+  - draft_strategy -- a first-round trade up or down is public record
+  - set_offensive_scheme / set_defensive_scheme -- reconstruct from identity
+  inferred:
+  - set_posture -- no team announces a posture; infer from public messaging
+  - set_tank_stance -- infer from behaviour, not from statements
+  - cap_budget.fa_push / trade_push -- infer the tier from actual spend
+  - cap_budget.extension_spend -- use the real first-year cap hit where known
+  rule: Classify every field in the inference report. A field you cannot infer above low confidence takes
+    the schema's neutral default and the report says so. A neutral default is honest; a confident guess
+    is not.

@@ -1,0 +1,139 @@
+schema_version: startup_replay_tape_v1
+company: Val Town
+opening_month: 2026-01
+last_evaluation_month: 2026-09
+rows:
+- month: 1
+  plan:
+    build_focus:
+    - product_id: platform
+      target: Make custom agents for customer support, recruiting, lead finding and lead qualification quick to
+        build and deploy on the platform, working hands-on with each customer.
+      share: 1.0
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: A developer platform that sits between no-code tools and full deployment platforms, sold
+        first to early-stage technical startups of a few people. The team builds custom agents for customer support,
+        recruiting and lead qualification with each customer in the room, and writes code only for customers who
+        take part in the work.
+  - name: pursue_customer
+    args:
+      offer_id: offer_platform_enterprise
+      customer: a private equity firm that wants a custom analyst agent built on the platform
+      ask: contract
+      terms: Annual enterprise contract for the analyst agent, its hosting and support, billed monthly; the CEO's
+        estimate is that it would add about 40% to the company's monthly revenue.
+- month: 2
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.6
+      raise: 0.0
+      recruit: 0.1
+    build_focus:
+    - product_id: platform
+      target: Remove onboarding and pricing friction in the self-serve team plan, and fix the problems customers
+        report when using AI tools with the platform and when signing in to apps with platform accounts.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product_id: platform
+      group_id: small_business
+      price: 200.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: sold
+    bind:
+      offer: platform|small_business_sold
+- month: 3
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.3
+      raise: 0.0
+      recruit: 0.2
+    build_focus:
+    - product_id: platform
+      target: Redesign the app page layout and make endpoints deploy instantly with a built-in SQLite database,
+        and publish guides and templates for using the platform from Claude Code.
+      share: 1.0
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: Position the platform as the place where Claude Code and other coding agents deploy what
+        they build, through its MCP server. Shift from founder-led sales to assets that bring inbound demand, such
+        as use cases, templates, guides and customer stories.
+  - name: set_offer
+    args:
+      offer_id: <offer:platform|small_business_sold>
+      retired: true
+  - name: hire_key_person
+    args:
+      role: COO
+      function: operations_and_admin
+      salary: 150000.0
+      equity: 0.01
+      cofounder: false
+- month: 4
+  plan:
+    build_focus:
+    - product_id: platform
+      target: Ship a plugin that lets Claude Code deploy to the platform, add install instructions across the homepage
+        and docs, and move private and unlisted code from the free plan to paid plans.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: offer_platform_consumer
+      price: 25.0
+- month: 5
+  plan:
+    founder_focus:
+      build: 0.5
+      sell: 0.3
+      raise: 0.0
+      recruit: 0.1
+    build_focus:
+    - product_id: platform
+      target: Make the built-in AI coding agent much cheaper to use and let users move apps from personal
+        accounts to company organizations.
+      share: 1.0
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: The deployment platform for go-to-market engineering, starting with internal growth and
+        sales tools for small teams, with a longer-term aim of a lightweight internal-tools platform for everyone.
+        Team pricing is being redesigned toward a gradual, likely per-seat model because the step from the individual
+        plan to the team plan is too steep.
+- month: 6
+  plan:
+    build_focus:
+    - product_id: platform
+      target: Release a ChatGPT plugin, host the documentation on the platform, start a SOC 2 Type II audit, and
+        build one-click team-only access control for private internal tools.
+      share: 1.0
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: Help small teams build internal tools for growth and go-to-market work, such as a CRM and
+        a Slack bot, with Slack as a main surface where agents build those tools. Get AI assistants to recommend
+        the platform and improve evaluations of agents that use it.
+- month: 7
+  plan:
+    build_focus:
+    - product_id: platform
+      target: Launch one-click team-only authentication for internal tools, add connectors so apps can talk to other
+        business software, and build a Slack bot that builds tools on request.
+      share: 1.0
+  decisions: []
+- month: 8
+  plan:
+    build_focus:
+    - product_id: platform
+      target: Offer 14-day free trials of the individual and team plans, limit scheduled (cron) triggers on the free
+        plan, add an app view that shows a running website beside its code, logs and storage, and publish a video
+        course and templates.
+      share: 1.0
+  decisions: []

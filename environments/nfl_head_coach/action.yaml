@@ -1,0 +1,249 @@
+domain: nfl_head_coach
+
+# Action-time cap-legality enforcement. Rejects an over-cap action and forces
+# the agent to resubmit (one retry per step), instead of silently absorbing
+# over-spend via the cap_space_current floor clamp. See validation.py.
+validation_extensions:
+- validation:validate_cap_legality
+
+# Cap ceiling — extension_spend ($M, a real budget) + the worst-case cap RESERVED
+# by fa_push / trade_push (the tier cap hit they could land) must not exceed
+# cap_space_current. Enforced in validation.py (reject + one retry), since two of
+# the three levers are enums (a top-level numeric `budgets` block can't sum them).
+
+groups:
+  - name: cap_budget
+    kind: parameter_set
+    description: >
+      Offseason cap levers: how hard to chase free agents (fa_push) and trades
+      (trade_push), plus the retention budget for extensions (extension_spend, $M).
+      Together they must fit cap_space_current — fa_push/trade_push RESERVE the
+      tier cap hit they could land (see validation.py). Next season's cap is
+      recomputed by the engine from the resulting star contract book + dead money.
+
+  - name: offseason_settings
+    kind: parameter_set
+    description: >
+      Strategic parameters set at the start of every season: scheme identity,
+      tank stance, public posture, trade aggression, and draft style.
+
+  - name: trade_priorities
+    kind: parameter_set
+    description: >
+      Trade target positions. Lives in its own group because it carries a
+      structural payload (a ranked list); keeping it out of
+      `offseason_settings` prevents the engine from filtering the whole
+      settings group out of the rendered action JSON (see
+      action_structural.py:83 — mixed structural/selection params inside
+      one parameter_set group cause selection values to be lost).
+
+  - name: star_moves
+    kind: event_list
+    allow_repeat: true
+    description: >
+      Zero-or-more decisions about the team's currently-rostered named stars
+      (extend / trade / cut / hold). One row per star acted on.
+      Stars not referenced are implicitly held.
+
+  - name: coordinator_moves
+    kind: event_list
+    allow_repeat: false
+    description: >
+      Zero-to-two firing decisions for the offensive and defensive
+      coordinators. At most one row per role per step.
+      When a role is fired, the ENGINE rolls the replacement hire's quality
+      tier as a one-tier clipped gamble around the incumbent in
+      plugin._resolve_coordinator_moves; the dynamics LLM does NOT set
+      oc_quality / dc_quality.
+
+parameters:
+  # --- cap_budget allocations -------------------------------------------
+
+  - name: fa_push
+    group: cap_budget
+    operator_form: selection
+    type: enum
+    values: [none, star_push, elite_push]
+    description: >
+      How hard to chase a free agent at `offseason_settings.fa_target_position`
+      (`auto` falls back to the first trade target, then the weakest position).
+      `none`: no FA pursuit. `star_push`: ~30% to land a STAR ($14M/yr × 3yr) —
+      reserves $14M of cap. `elite_push`: also ~10% (30% in a large/marquee
+      market) for an ELITE ($28M/yr × 3yr) on top of the ~30% star — reserves $28M.
+      Odds scale with fa_class_quality_next (weak ×0.7 / strong ×1.3). The RESERVED
+      amount (the tier hit it could land) counts against cap_space_current now; a
+      whiff books nothing, a hit books the fixed tier rate above.
+
+  - name: extension_spend
+    group: cap_budget
+    operator_form: allocation
+    type: continuous
+    range: [0, null]
+    description: >
+      Retention budget (in millions) for extending currently-rostered stars in
+      the `star_moves.extend` rows. The engine prices each extension at the
+      star's flat market cap hit (by tier) and grants them in listed order
+      while the cumulative cost fits this budget; the rest are declined and those
+      stars keep their current contract. Competes with the fa_push / trade_push
+      reservations for cap_space_current.
+
+  - name: trade_push
+    group: cap_budget
+    operator_form: selection
+    type: enum
+    values: [none, star_push, elite_push]
+    description: >
+      How hard to chase trades for the `trade_target_positions` (rolls on each of
+      up to 2 targets). `none`: no trades. `star_push`: ~14%/target for a STAR
+      ($14M/yr × 3yr). `elite_push`: also ~6%/target for an ELITE ($28M/yr × 3yr).
+      Odds scale with league supply (down ×1.2 / up ×0.85). RESERVES the tier hit
+      it could land PER target against cap_space_current (a 2-target elite_push
+      reserves $56M); a whiff books nothing. Competes with fa_push / extension_spend.
+
+  # --- offseason_settings (parameter_set) -------------------------------
+
+  - name: trade_target_positions
+    group: trade_priorities
+    operator_form: parameterized
+    type: structural
+    description: >
+      Ranked list of position groups the coach wants to upgrade via trade.
+      Empty list = no trade ask. The engine rolls up to the first two targets,
+      conditioned on league supply; landing a star is rare.
+    arguments:
+      - name: priorities
+        type: list
+        element_type: enum
+        element_values: [qb, rb, wr_te, ol, dl, lb, sec]
+        required: true
+
+  - name: draft_strategy
+    group: offseason_settings
+    operator_form: selection
+    type: enum
+    values: [bpa, need_qb, need_skill, need_ol, need_dl, need_lb, need_sec, trade_up, trade_down]
+    description: >
+      Draft posture for the upcoming draft. `bpa` = best player available;
+      `need_*` = prioritize that position group; `trade_up` / `trade_down`
+      = posture for moving the team's primary pick. The engine rolls the
+      primary-pick star outcome conditioned on this, the draft slot, and
+      `draft_class_quality_next`. `trade_up` improves this year's pick by up to
+      8 slots but pushes next year's computed pick up to 8 slots later/worse;
+      `trade_down` worsens this year's pick by up to 8 slots but improves next
+      year's computed pick up to 8 slots earlier/better. The next-turn state
+      field `draft_capital_adjustment` shows the applied future-pick adjustment.
+
+  - name: fa_target_position
+    group: offseason_settings
+    operator_form: selection
+    type: enum
+    values: [auto, qb, rb, wr_te, ol, dl, lb, sec]
+    default: auto
+    description: >
+      Position group to target with `fa_push`. `auto` preserves the legacy
+      behavior: use the first `trade_target_positions.priorities` entry if one
+      exists, otherwise target the weakest current position group. This lets FA
+      and trade pushes aim at different positions when desired.
+
+  - name: set_offensive_scheme
+    group: offseason_settings
+    operator_form: selection
+    type: enum
+    values: [pass_heavy, balanced, run_heavy, rpo]
+    description: >
+      Offensive identity for the upcoming season. Engine writes this
+      directly into the `offensive_scheme` state factor at step start.
+      Should be matched to the roster (e.g., pass_heavy with weak QB +
+      OL is a known failure case).
+
+  - name: set_defensive_scheme
+    group: offseason_settings
+    operator_form: selection
+    type: enum
+    values: [aggressive_blitz, balanced, coverage, hybrid]
+    description: >
+      Defensive identity for the upcoming season. Engine writes this directly
+      into the `defensive_scheme` state factor at step start. Should be matched
+      to the defensive personnel (aggressive_blitz wants a strong DL/front-seven;
+      coverage wants a strong secondary) — see the dynamics Step 2d scheme-fit
+      modifier. A mismatch (e.g. blitz with a weak secondary) costs wins.
+
+  - name: set_posture
+    group: offseason_settings
+    operator_form: selection
+    type: enum
+    values: [champion_promise, build_trust, honest_rebuild]
+    description: >
+      Public posture for the offseason. Major input to the LLM's
+      owner_trust judgment and locker_room_mentality drift.
+      `champion_promise` raises owner_trust only if you deliver a deep playoff
+      run (conference round or Super Bowl), dips slightly on a shallow playoff
+      exit, and craters trust on a losing season; `honest_rebuild` protects
+      trust during losing seasons if paired with consistent moves;
+      `build_trust` is the safe middle.
+
+  - name: set_tank_stance
+    group: offseason_settings
+    operator_form: selection
+    type: enum
+    values: [compete, soft_tank, hard_tank]
+    description: >
+      Whether the team is actively trying to win this season or
+      accumulating future-pick capital. `soft_tank` plays younger guys
+      and lets veterans rest; `hard_tank` is explicit
+      bench-the-starters-for-draft-position behavior. Major input to
+      both the LLM's win-count resolution and the owner_trust delta.
+      The LLM weighs tank stance against `set_posture` to assess
+      tank-legibility (a `hard_tank` + `champion_promise` combination
+      is incoherent and damages trust badly).
+
+  # --- star_moves (event_list, one row per star acted on) ---------------
+
+  - name: star_decision
+    group: star_moves
+    operator_form: parameterized
+    type: structural
+    description: >
+      One decision per currently-rostered star the coach wants to act on.
+      Stars not referenced are implicitly held. Engine validates that
+      `star_id` exists in `named_stars` at step start.
+    arguments:
+      - {name: star_id, type: string, required: true}
+      - name: move
+        type: enum
+        values: [extend, trade, cut, hold]
+        required: true
+      - name: extension_years
+        type: integer
+        required: false
+        description: >
+          Contract years on `extend` (ignored otherwise). The engine prices the
+          extension at the star's flat MARKET cap hit by tier (elite ~$28M,
+          star ~$14M) — you do NOT set the price.
+          Extensions are granted in listed order while their cumulative market
+          cost fits within extension_spend; any that don't fit are declined and
+          the star keeps its current contract (and may leave at expiry).
+
+  # --- coordinator_moves (event_list, at most one per role) -------------
+
+  - name: coordinator_decision
+    group: coordinator_moves
+    operator_form: parameterized
+    type: structural
+    description: >
+      Fire the named coordinator. The ENGINE then rolls the replacement hire's
+      quality tier as a one-tier gamble around the incumbent: one tier down,
+      same tier, or one tier up with equal odds, clipped at bottom/elite. Firing
+      a bottom coordinator is 2/3 bottom, 1/3 mid; firing an elite coordinator
+      is 1/3 top, 2/3 elite. The dynamics LLM does NOT set coordinator quality.
+      Omitting the row keeps the current coordinator.
+      At most one row per role per step.
+    arguments:
+      - name: role
+        type: enum
+        values: [oc, dc]
+        required: true
+      - name: action
+        type: enum
+        values: [fire]
+        required: true

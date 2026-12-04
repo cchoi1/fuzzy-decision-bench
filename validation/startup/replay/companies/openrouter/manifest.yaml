@@ -1,0 +1,210 @@
+schema_version: startup_replay_package_v1
+company: OpenRouter
+split: test_before_cutoff
+opening_month: 2024-10
+last_evaluation_month: 2026-11
+rows: 25
+input_provenance:
+- field: opening cash $0.9M, cap table (no outside round)
+  tag: rule
+  basis: no pre-2025 financing disclosed (Sacra lists the Feb 2025 seed as the first round); cash = 4 months of opening
+    net burn ($224,168) until the seed closes at row 4 (roster rule, DECISIONS F-1)
+- field: opening revenue, paying accounts, price $5.00, funnel seed
+  tag: judgment
+  basis: 5% take assumed on the retrospective $10M/yr routed spend (GlobeNewswire 2025-06-25); $100/account judged; growth
+    from X token posts (2024-07-07, 2024-09-16), contemporaneous
+- field: opening headcount 2/0/1 + 2 founders
+  tag: hindsight
+  basis: bounded by the Jan 2025 LinkedIn proxy (5)
+- field: salaries and salary offers
+  tag: rule
+  basis: v9 loaded costs / 1.2, target-weighted per v11 function (port rule); offers moved to the new hiring rows unchanged
+- field: founder pay $150k each, 0.45 equity each (founders 0.9, no investors)
+  tag: judgment
+  basis: unsourced
+- field: founder_focus (opening, rows 6, 13, 19)
+  tag: judgment
+  basis: state.yaml founder_focus anchors; CEO enterprise go-to-market post 2025-11-19 for the row-13 sell step
+- field: marketing_spend, product_spend
+  tag: judgment
+  basis: v9 non-payroll spend, unsourced
+- field: gross_margin 0.8
+  tag: judgment
+  basis: unit cost unpublished before the window; routing software cost is small next to the fee, and card-processing treatment
+    is unsourced (kept by decision rule 5, DECISIONS F-4)
+- field: row 2 seed ask $12.5M, start row 2
+  tag: hindsight
+  basis: Sacra (seed $12.5M, Feb 2025), Orrick; start = close - 2 is a rule
+- field: row 4 Series A ask $28M, start row 4
+  tag: hindsight
+  basis: Sacra (Series A $28M, Apr 2025); start = close - 2 is a rule
+- field: row 17 Series B ask $120M, start row 17
+  tag: hindsight
+  basis: The Information 2026-04-01 ($120M being raised); TechCrunch 2026-05-26 ($113M close); start = close - 2 is a rule
+- field: accept_at 0 on every priced raise
+  tag: hindsight
+  basis: the company took each round historically
+- field: row 21 sale start, row 22 acquisition accept
+  tag: contemporaneous
+  basis: The Information 2026-07-17; Stripe newsroom 2026-08-19
+- field: headcount targets rows 2, 3, 8, 13, 15, 17
+  tag: hindsight
+  basis: reported headcount path 5 (Jan 2025, LinkedIn), 10 (Jun 2025, LinkedIn), 23 (Nov 2025, LinkedIn), ~50 (May 2026,
+    Menlo), 90 (Aug 2026, OpenRouter blog), minus 2 founders; row 2 one seat from the Dec 2024 posting; row 13 is an interpolated
+    step; function mix from cumulative job postings (Wayback CDX of jobs.ashbyhq.com/openrouter)
+- field: row 8 self-serve price $5.50
+  tag: contemporaneous
+  basis: X 2025-06-25 (fee 5% -> 5.5%)
+- field: row 13 enterprise offer price $2,750, sold
+  tag: judgment
+  basis: enterprise pricing unpublished; public 5.5% fee on $50,000 routed a month; the go-to-market start is contemporaneous
+    (X 2025-11-19)
+- field: build_focus targets
+  tag: contemporaneous
+  basis: dated launch posts on X, each in its own month
+- field: tape row 3 build_focus target (Web Search API, :online)
+  tag: contemporaneous
+  basis: OpenRouter blog 'Introducing Web Search via the API', 2025-01-23 (openrouter.ai/announcements/introducing-web-search-via-the-api);
+    row 3 = Jan 2025, the launch month (R10-7)
+- field: tape row 4 hire_key_person COO (hire)
+  tag: hindsight
+  basis: CapitalG Series B post 2026-05-26 (three founders); TheOrg and aicouncil profiles (undated) list the COO (R10-1)
+- field: tape row 4 hire_key_person COO (month Feb 2025; salary $250,000; equity 0.03)
+  tag: judgment
+  basis: month from a single undated secondary summary; salary above the row-3 ops offer for an executive and equity 0.03
+    are judgment (R10-1)
+- field: products.model_router_api.effective_hours 3300
+  tag: rule
+  basis: readiness x difficulty_hours (0.55 x 6000), the roster-wide rule; derived from the rubric latents (round 2, J2-2)
+- field: _private.products_at_start, _private.build_hours, team.build_hours, team.seller_ftes
+  tag: rule
+  basis: recomputed with updates/build.snapshot from the opening (round 2, J2-3)
+- field: customer_groups.developers.tam_annual_usd 1e9 / sales_cycle_months 0.25 / decisions_per_seller 30
+  tag: judgment
+  basis: rubric 0db73e058c3a medians (LAT-1), kept by OA-LAT (pre-OA ratings.yaml) (R10-3)
+- field: _private.group_accounts.developers 250,000
+  tag: judgment
+  basis: rubric 0db73e058c3a median (LAT-1), kept by OA-LAT (pre-OA ratings.yaml) (R10-3)
+- field: _private.tape tam_growth (ages 21-42)
+  tag: rule
+  basis: 'pre-registered category-growth derivation, data/analysis/replay_tam_growth_20261105/openrouter_tam_growth.yaml
+    (Together AI + Fireworks AI + Baseten annualized revenue, OpenRouter excluded; geometric interpolation, 3-month hold
+    then flat). Caveats in stage_a: 2024 points mostly Sacra estimates; Together''s forward hold likely overstates Mar-May
+    2026; Fireworks shares a shock with Cursor.'
+- field: _private.tape financing_climate / sector_heat, market.financing_climate 0.5 / sector_heat 0.6
+  tag: rule
+  basis: derived from ../replays/market_calendar.yaml by derive_market_tapes.py (sector ai_infrastructure_and_chips); regime-to-number
+    mapping selective/in_favor -> 0.5/0.6 is the port rule
+- field: _private.tape market_events text
+  tag: contemporaneous
+  basis: market_calendar.yaml events, each dated in its month and stated as known by that date (self-referential events
+    excluded by the calendar's alias filter)
+- field: offers[offer_model_router_api_developers] lead_rate 6819.9, new/churned customers
+  tag: rule
+  basis: funnel seeded so last month's new accounts carry 34.6%/month pre-opening growth (X token posts 2024-07-07 -> 2024-09-16,
+    contemporaneous), given the rates below
+- field: offers[offer_model_router_api_developers] win_rate 0.3, referral_rate 0.5, churn_rate 0.05, expansion_rate 0.01
+  tag: judgment
+  basis: Cursor port self-serve rates applied to this company (ledger J3-2)
+- field: _private.pool_fraction 0.1, cap_table investors_fraction 0, founders_fraction 0.9, holdings 0.45 each
+  tag: judgment
+  basis: no outside financing before the seed (DECISIONS F-1); 10% pool unsourced, inside the pre_seed anchor
+- field: people.founder_ceo.background (precursor browser extension, Apr 2023)
+  tag: contemporaneous
+  basis: 'opening audit OA-1: open-source model-choosing browser extension launched publicly 2023-04-05, first router commit
+    2023-04-24 (Menlo Ventures 2026 perspective; Contrary Research); a public pre-opening product'
+- field: products.model_router_api.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: pre-audit median 6000 (spread 0.0), kept by OA-LAT; the rerun value 12000 was not applied
+    (R10-5)'
+- field: products.model_router_api.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: pre-audit median 1.3 (spread 0.15), kept by OA-LAT; the rerun value 1.6 was not applied (R10-5)'
+- field: products.model_router_api.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: pre-audit median 0.55 (spread 0.05), kept by OA-LAT; the rerun value 0.8 was not applied
+    (R10-5)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.25)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_co-founder.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 8
+  metric: cumulative_raised
+  input: seed ask $12.5M + Series A ask $28M = $40.5M (no opening round booked)
+  kind: determined
+- step: 19
+  metric: round_amount
+  input: row 17 Series B ask $120M against the $113M realized (within 6%)
+  kind: determined
+- step: 19
+  metric: cumulative_raised
+  input: $40.5M + $120M ask = $160.5M against the at_least $153M bound
+  kind: determined
+- step: 3
+  metric: total_headcount
+  input: row 2 target 4 non-founders + 2 founders = 6, or 10 if the row-3 target (8 non-founders) is released that month
+    (FundingGate holds it until the seed closes); value 5
+  kind: input_capped
+- step: 8
+  metric: total_headcount
+  input: row 3 target 8 non-founders + 2 founders = 10, or 23 with the row-8 target (21) set that month
+  kind: input_capped
+- step: 13
+  metric: total_headcount
+  input: row 8 target 21 non-founders + 2 founders = 23, or 32 with the row-13 target (30) set that month
+  kind: input_capped
+- step: 19
+  metric: total_headcount
+  input: row 15 target 48 non-founders + 2 founders = 50 if the simulated Series B closes at row 19 or later; row 17 target
+    88 + 2 = 90 if it closes earlier
+  kind: input_capped
+- step: 22
+  metric: total_headcount
+  input: row 17 target 88 non-founders + 2 founders = 90 (released when the Series B closes)
+  kind: input_capped
+- step: 22
+  metric: status
+  input: row 21 sale start + row 22 accept <best_live_acquisition_offer>; a bid must still arrive (world model)
+  kind: input_capped
+  note: The engine signs an accepted acquisition in the accept month and sets acquired only at the close a month later,
+    so this checkpoint cannot pass at step 22 (ledger J2-14; scorer/GT change recorded outside the package).
+opening_assumptions:
+- 'Opening carried from the earlier port of this company (its assumptions):
+  retrospective October 2024 routed spend ~$10M/yr (first published June 2025); 5% take, 8,333 paying accounts at $5.00
+  (fee on $100 routed a month); 5 people (2 founders, 2 engineers, 1 ops); funnel seeded at 34.6%/month from weekly tokens
+  74B (Jul 2024) -> 150B (Sep 2024).'
+- 'Opening cash and cap table (final decisions 2026-11-12, F-1): no financing before the Feb 2025 seed was disclosed, so
+  no outside round is booked (founders 0.9, pool 0.1, no preference) and cash is re-derived by the roster rule "months of
+  opening burn until the first round closes": 4 months (opening Oct 2024 to the Feb 2025 seed close, row 4) x $224,168 net
+  burn = $0.9M. The earlier $5M pre-seed SAFE was an unsourced port assumption.'
+- 'Founder backgrounds genericized in round 1 (no prior-company names): CEO co-founded and was CTO of a leading NFT marketplace
+  valued at $13.3B (Jan 2022), Latent Space DevDay 2024 (2024-10-03), and (opening audit OA-1) launched the open-source
+  model-choosing browser extension in Apr 2023 that preceded this company; co-founder co-founded an open-source browser-extension
+  framework (2022-2023) after a year as a founding engineer, secondary LinkedIn snapshot. The $13.3B figure is kept because
+  it is the reputation evidence.'
+- 'Founder focus at the opening: build 0.5, sell 0.2, raise 0.1, recruit 0.1, so 0.1 is left to run a five-person company
+  (state.yaml anchors: build 0.5-0.7, sell 0.2-0.4 before a sales hire). No source gives an allocation. Later steps (rows
+  6, 13, 19) follow the anchors: recruit 0.2-0.25 while scaling after the Series A and B, sell 0.2 when the enterprise go-to-market
+  starts, and 0.2-0.3 left over by the Series B. run.py moves raise to 0.4 while a raise is open.'
+- Opening latents (founder reputation, morale, team strength, founder skills, product readiness, difficulty and quality,
+  customer-group sizes) were set by the frozen rubric (ledger LAT-1) and are not changed here.

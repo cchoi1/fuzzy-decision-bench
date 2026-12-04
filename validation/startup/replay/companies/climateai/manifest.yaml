@@ -1,0 +1,240 @@
+schema_version: startup_replay_package_v1
+company: ClimateAi
+split: shutdown
+opening_month: 2024-12
+opening_cutoff_date: '2024-12-31'
+rows: 19
+input_provenance:
+- field: customer_groups.enterprise.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 5000.0)'
+- field: customer_groups.enterprise.decisions_per_seller
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 2.0)'
+- field: customer_groups.enterprise.sales_cycle_months
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 3.0)'
+- field: customer_groups.enterprise.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: products.climate_risk_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 65000.0)'
+- field: products.climate_risk_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: products.climate_risk_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.25)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cofounder.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+- field: financials.cash
+  tag: rule (runway convention judgment)
+  basis: 'DECISIONS_BRIEF rule 2: $22M Series B + $4.24M left at the B close (six months of then-burn, judgment convention)
+    - $12.99M modeled May 2023 - Dec 2024 net burn = $13.25M (P3)'
+- field: financial_history.cash
+  tag: rule
+  basis: rolled back from the opening cash by the monthly burn
+- field: financial_history (revenue, partners, burn)
+  tag: judgment
+  basis: partners 40 -> 56 geometric (A6), revenue = partners x price, cost flat
+- field: products.climate_risk_platform.effective_hours
+  tag: rule
+  basis: readiness 0.85 x difficulty 50,000 (LAT-1 values)
+- field: _private.products_at_start, _private.build_hours, team.build_hours, team.seller_ftes
+  tag: rule
+  basis: engine snapshot formulas on the opening state (build.snapshot)
+- field: team.headcount (22/11/5 + 2 founders)
+  tag: judgment
+  basis: '"very lean team" (CEO, Dec 2024); aggregator readings 37-64; Dealroom 43 (2023)'
+- field: team.average_salary, plan.salary_offer
+  tag: judgment
+  basis: unsourced; remote staff outside the US lower the averages
+- field: people.*.annual_salary
+  tag: judgment
+  basis: unsourced, $180k each
+- field: people.*.equity_fraction, cap_table fractions
+  tag: judgment
+  basis: unsourced; stage anchors
+- field: cap_table.rounds (Series A $12M Jul 2021, Series B $22M Apr 2023)
+  tag: contemporaneous
+  basis: AgFunderNews 2021-07-21; company release 2023-04-13 (total $38M)
+- field: cap_table.rounds (pre-A $4M amount)
+  tag: rule
+  basis: $16M total at the Series A (AgFunderNews 2021-07-21) - $12M
+- field: cap_table.rounds (pre-A label seed, priced, closed at age 24)
+  tag: judgment
+  basis: date and label unknown
+- field: offers.offer_climate_risk_platform_enterprise.paying_customers (count 56)
+  tag: contemporaneous
+  basis: '"more than 56" partners (CEO, AgFunderNews 2024-12-23)'
+- field: offers.offer_climate_risk_platform_enterprise.paying_customers (all partners as paying subscribers)
+  tag: judgment
+  basis: partner terms undisclosed
+- field: offers.offer_climate_risk_platform_enterprise.price
+  tag: judgment
+  basis: $7,000 per partner a month; no price published (A2, $3-12k)
+- field: offers.offer_climate_risk_platform_enterprise.gross_margin
+  tag: judgment
+  basis: 0.7; data and compute costs undisclosed (A5)
+- field: offers funnel seeds (lead, win, churn, referral, expansion, pipeline)
+  tag: rule
+  basis: sold-motion defaults; new partners reproduce the declared 2024 growth
+- field: strategy.business_strategy
+  tag: contemporaneous
+  basis: CEO, AgFunderNews 2024-12-23
+- field: people.*.background
+  tag: contemporaneous
+  basis: Stanford TomKat 2021-05-12 (genericized)
+- field: plan.founder_focus (opening)
+  tag: rule
+  basis: running share 0.1 + 0.05 x floor(38 / 10) = 0.25; split judgment (sell-led CEO)
+- field: plan.build_focus (opening) targets 1-2
+  tag: contemporaneous
+  basis: CEO, AgFunderNews 2024-12-23
+- field: plan.build_focus (opening) reliability target and 0.4/0.3/0.3 shares
+  tag: judgment
+  basis: standing maintenance row; split unsourced
+- field: plan.marketing_spend, plan.product_spend
+  tag: judgment
+  basis: unsourced non-payroll spend ($40k / $160k a month)
+- field: market.competitor_summary
+  tag: judgment
+  basis: categories only
+- field: tape row 4 headcount_target
+  tag: hindsight
+  basis: ~52 staff Aug 2025 (Failory 2026-08-20), ~51 Oct 2025 (LeadIQ); minus 2 founders; mix judgment
+- field: tape row 4 founder_focus
+  tag: rule
+  basis: running share 0.1 + 0.05 x floor(50 / 10) = 0.35
+- field: tape row 13 build_focus GDD target text and timing
+  tag: contemporaneous
+  basis: AgFunderNews 2026-01-14
+- field: tape row 13 build_focus reliability target and 0.7/0.3 shares
+  tag: judgment
+  basis: standing maintenance row; split unsourced
+- field: tape row 13 set_strategy
+  tag: contemporaneous
+  basis: COO, AgFunderNews 2026-01-14
+- field: market.events and _private.tape market_events
+  tag: contemporaneous
+  basis: replays/market_calendar.yaml (sha in calendar_sha256; each event dated and sourced there; derived by tools/derive_market_tapes.py)
+- field: market.financing_climate and _private.tape financing_climate
+  tag: rule
+  basis: calendar market-wide series
+- field: market.sector_heat and _private.tape sector_heat
+  tag: judgment
+  basis: proxy consumer_ai series, neutral throughout (no climate/agrifood sector; ESCALATIONS E5)
+- field: market.competitor_summary public-forecast clause
+  tag: contemporaneous
+  basis: NOAA CPC seasonal outlooks / ECMWF SEAS5 (operational 2017-11)
+input_determined_checkpoints:
+- step: 12
+  metric: cumulative_raised
+  input: no financing start on the tape; the opening rounds sum to $38M and nothing can add to them
+  kind: determined
+- step: 19
+  metric: cumulative_raised
+  input: no financing start on the tape; the opening rounds sum to $38M and nothing can add to them
+  kind: determined
+opening_assumptions:
+  clock: company age 90 at the end of Dec 2024 (age 0 = Jun 2017). Row k = calendar month 2024-12 + k; checkpoint k is that
+    month (row 1 = Jan 2025, row 19 = Jul 2026).
+  founders: CEO (go_to_market) and co-founder (operations_and_admin, COO in 2021); backgrounds from Stanford TomKat 2021-05-12,
+    names left out and genericized; equity 0.20 each (founders 0.40, unsourced); salary $180k each (ASSUMED); skills by
+    the rubric (LAT-2).
+  founder_reputation: 0.35, set by the frozen rubric (ledger LAT-1); not a proposer input.
+  team: '38 staff + 2 founders = 40 (ASSUMED; ''very lean team'', Dec 2024; aggregator readings 37-64): 22 engineering and
+    product, 11 go-to-market, 5 operations; cash salaries $165k / $140k / $105k; strength 0.7 / 0.5 / 0.6 and morale 0.7
+    (rubric, LAT-1).'
+  product: one platform product, difficulty 50,000 hours, readiness 0.85, quality 1.5 (rubric, LAT-1; commercial for several
+    years); effective hours 42,500 = readiness x difficulty.
+  offer: 'one sold enterprise subscription, flat $7,000 per partner a month (ASSUMED, bounds $3-12k), 56 paying partners
+    (sourced: ''more than 56'', Dec 2024), $392k a month = $4.7M ARR (ASSUMED; never disclosed); gross margin 0.7 (ASSUMED);
+    funnel seeds win 0.2, churn 0.01, referral 0.01, expansion 0.01 (sold-motion defaults) with new partners reproducing
+    an ASSUMED 2024 growth 40 -> 56.'
+  financial_history: '12 months (Dec 2023 - Nov 2024): partners 40 -> 56 geometric, revenue = partners x price, headcount
+    flat at 40, cost flat; cash rolled back from the $13.25M opening (no round in the period).'
+  cash: '$13.25M (rule, DECISIONS_BRIEF rule 2): raised capital minus burn to the opening (the Series B plus the runway
+    left at its close, less burn since). Burn May 2023 - Dec 2024 = $12.99M from the package''s own cost model (gross cost
+    $862.5k a month less 0.7 x revenue, revenue rolled back at the 2.84% monthly seed growth); runway left at the Apr 2023
+    Series B close = 6 months of the then-burn ($0.706M) = $4.24M (convention: a round closes with about six months of runway).
+    $22M + $4.24M - $12.99M = $13.25M. Last round Apr 2023.'
+  cap_table: series_b; seed $4M (age 24, date unknown), A $12M (age 49), B $22M (age 70); no valuation ever disclosed (valuations
+    and last post-money null); preference stack $38M; founders 0.40, pool 0.15, investors 0.45 (ASSUMED).
+  plan: founder focus build 0.2, sell 0.4, raise 0.05, recruit 0.1 (running share 0.25 by the roster rule 0.1 + 0.05 x floor(planned
+    non-founders / 10)); build focus from the Dec 2024 interview (more crops and regions; the named expansion buyers) plus
+    a standing reliability target; headcount targets = current staff at the opening, raised on row 4 to the reported path;
+    marketing $40k, product spend $160k a month (ASSUMED).
+  market: climate selective, heat neutral at the opening (calendar; heat from the PROVISIONAL consumer_ai series, neutral
+    in every window month, equal to the proposed climate_and_agrifood_tech value); the Dec 18, 2024 FOMC cut is active;
+    competitor summary names categories only, no figures.
+  customer_group: 'enterprise: 5,000 buyer accounts, TAM $500M a year, 7-month sales cycle, 4 decisions per seller a month
+    (rubric, LAT-1).'
+source_assumptions:
+- 'Month convention: row k is calendar month 2024-12 + k (row 1 = 2025-01, row 19 = 2026-07); checkpoint k is that month.'
+- 'Team (no reputable source; Dec 2024 interview: "very lean team"): 40 people including the two founders - 22 engineering
+  and product (climate science and ML), 12 go-to-market (CEO included), 6 operations (co-founder included). Declared range
+  35-60. Aggregator readings, not used as facts: Dealroom 43 (2023), LeadIQ ~51 (Oct 2025), Failory newsletter ~52 (Aug
+  2025), TipRanks 37 (Aug 2026), BuiltIn 64.'
+- 'Co-founder role: COO in 2021 (Stanford TomKat); his 2024 role is not reported, and by Jan 2026 another executive is COO.
+  Kept active in operations_and_admin.'
+- 'Pay (unsourced): staff loaded $198k engineering, $168k go-to-market, $126k operations (remote staff outside the US lower
+  the averages); founders $180k cash each.'
+- 'Revenue (never disclosed): 56 partners (the Dec 2024 "more than 56") x $7,000 a month = $392k a month ($4.7M ARR), annual
+  subscriptions, gross margin 0.7. Declared ranges: $3-12k a month per partner, $2-8M ARR. Getlatka''s "$15.2M revenue 2024"
+  is not used (it misdescribes the company as founded 2024 and bootstrapped).'
+- 'Opening cash $13.25M (rule; see opening_assumptions.cash): $38M raised minus a modeled $12.99M burn after the Series
+  B and about six months of runway left at its close. A Rabobank debt facility is reported (amount unknown) and not encoded.'
+- 'Cap table (unsourced): founders 0.40, pool 0.15, investors 0.45; preference stack $38M; rounds seed $4M (age 24; the
+  Series A brought the total to $16M, AgFunderNews 2021-07-21, so $4M came before it; date and label unknown), Series A
+  $12M (Jul 2021, age 49), Series B $22M (Apr 2023, age 70; the Dec 2024 interview''s "last March" conflicts with the Apr
+  13, 2023 release, which is used). No valuation was ever disclosed: last post-money null.'
+- 'Non-payroll spend (unsourced): product and research $120k, hosting $40k, sales and marketing $40k, G&A $30k a month (G&A
+  dropped in the port; per-employee overhead covers it).'
+- 'Founder reputation 0.35 (rubric, LAT-1): first-time founders, Stanford MS/MBA, a decade of climate policy work (CEO),
+  three rounds raised; no tier-1 lead, no exit.'
+- 'Pre-opening customer growth for the funnel seed (unsourced): 40 partners at the end of 2023 -> 56 at the end of 2024.
+  Declared range 30-50 at the start.'
+- 'Series C: the CEO planned one "probably by the end of next year" after reaching about 200 partners (Dec 2024). No start
+  date, ask, attempt or investor pass is reported, so no raise is on the tape (FAILURES_ADDENDUM rule 3; round-1 P2). The
+  plan stays in the opening business strategy as an intention.'
+- 'Row 13 (Jan 2026): build focus on the agentic Growing Degree Days tool (AgFunderNews 2026-01-14 calls it new; a webinar
+  and free trials had just run), written as the problem it solves; set_strategy with the COO''s stated priority (technical
+  team over immediate profitability). The tool is embedded in the platform and was offered free on trial, so no new product
+  or offer.'
+- 'Hiring follows the reported path (row 4, target 50 non-founders; aggregator readings ~52 Aug 2025, ~51 Oct 2025). No
+  pricing or spend changes are on the tape: none is dated. Hours, founder history and working norms left at defaults (no
+  source).'
+source_approximations:
+- Status operating at Jul 2026 is read from the Aug 7, 2026 announcement that capital would be returned (still solvent at
+  the decision).
+- 'Cumulative raised: the $38M company total; the $34M seen on some aggregators omits the pre-A money.'
+source_not_encodable:
+- Rabobank debt (amount and terms unknown).
+- 'Planned expansion into government food/water security and transport/port risk (Dec 2024): no dated action.'
+- 'Profitability target (Q3/Q4 2025): a plan, carried in the strategy text; no action encodes it.'
+source_disputed:
+- 'Series B date: Apr 13, 2023 (company release, AgFunderNews) vs "last March" (CEO, Dec 2024).'
+- 'Total raised: $38M (company, Crunchbase via AgFunderNews) vs $34M (Welcome to the Jungle, a Dealroom sidebar).'
+- 'Founding year: 2017 (company site, AgFunderNews) vs about 2018 ("eight years ago", Aug 2026).'
+- 'COO surname: Kletter vs Klepper (AgFunderNews captions).'

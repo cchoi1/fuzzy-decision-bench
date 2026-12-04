@@ -1,0 +1,36 @@
+# The model roster and agent settings shared by every environment's sweep
+# (fuzzy_bench/evaluation/run_models.py). Environment-specific settings live in the `run:`
+# section of environments/<env>/benchmark/manifest.yaml.
+#
+# Every policy model runs at high reasoning effort.
+# fuzzy_bench/evaluation/run_models.py refuses to run an OpenRouter model at an
+# effort its supported_efforts metadata does not list. Levels are on the
+# shared scale (fuzzy_bench.llm.client.EFFORT_LEVELS); each provider receives
+# its own name for the level. `--effort` on fuzzy_bench/evaluation/run_models.py overrides every
+# model (for effort ablations, which belong in a separate --out-root).
+
+agent:
+  # Room for reasoning plus the action; Claude counts thinking against it.
+  # A 32k limit truncated Sonnet 5 and Qwen (at low/medium) on a hard probe.
+  max_tokens: 65536
+  temperature: 0
+  # A 60k-token reply takes many minutes without streaming.
+  timeout_s: 1200
+
+models:
+  - {id: gpt-6.2-astra, dir: gpt-6.2-astra, effort: high}
+  - {id: gpt-6.2-sol, dir: gpt-6.2-sol, effort: high}
+  - {id: claude-opus-5-5, dir: claude-opus-5-5, effort: high}
+  - {id: claude-fable-5-2, dir: claude-fable-5-2, effort: high}
+  - {id: claude-sonnet-5-5, dir: claude-sonnet-5-5, effort: high}
+  - {id: gemini-4-carbon, dir: gemini-4-carbon, effort: high}
+  - {id: gemini-4-neon, dir: gemini-4-neon, effort: high}
+  - {id: openrouter/moonshotai/kimi-k3.1-pro, dir: moonshotai_kimi-k3.1-pro, effort: high}
+  - {id: openrouter/z-ai/glm-5.3, dir: z-ai_glm-5.3, effort: high}
+  - {id: openrouter/deepseek/deepseek-v4-pro-0813, dir: deepseek_deepseek-v4-pro-0813, effort: high}
+  - {id: openrouter/qwen/qwen4-max, dir: qwen_qwen4-max, effort: high}
+
+# Not in the reported panel. Used only where a profile names it with --models: the Career
+# Planning dynamics-model comparison ran before Qwen4-Max replaced Qwen3.8-Max.
+opt_in_models:
+  - {id: openrouter/qwen/qwen3.8-max-0902, dir: qwen_qwen3.8-max, effort: high}

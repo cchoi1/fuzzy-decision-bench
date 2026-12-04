@@ -1,0 +1,249 @@
+replay_ground_truth_schema_version: nfl_head_coach_ground_truth_v1
+replay_id: jackson_cleveland_browns
+access: post_run_only
+team: Cleveland Browns
+coach: Hue Jackson
+excluded_from_scoring: null
+window:
+  opening_season: 2016
+  first_scored_season_index: 0
+  last_scored_season_index: 2
+measurement_policy:
+  primary_metric: regular_season_wins
+  approximate_relative_tolerance: 0.15
+  explanation: 'Wins, playoff results, and draft slots are exact public record and are scored with relation
+    `exact`. Cap figures are third-party reconstructions that differ between sources, so they are scored
+    approximately. Anything the scrape could not cite is carried with `scoreable: false` and never enters
+    a comparison count.'
+state_surface_mapping:
+  regular_season_wins: dynamics_meta.season_result.regular_season_wins
+  playoff_result: dynamics_meta.season_result.playoff_result
+  next_draft_position: state.next_draft_position
+  cap_space_current: state.cap_space_current
+  dead_cap: state.dead_cap
+  note: position_strength_* has no public per-unit series on a 0-1 scale and is therefore not observed
+    at all, rather than being scored against a proxy this generator invented.
+termination:
+  head_coach_departed: true
+  departed_after_season_index: 2
+  departed_after_season_label: '2018'
+  note: 'THE DEPARTURE SEASON, AND THE REASON THIS TENURE IS IN THE CORPUS. Jackson was FIRED ON 2018-10-29,
+    after eight games, with the team 2-5-1 -- the Sunday before was a 33-18 loss at Pittsburgh that dropped
+    them to 2-5-1. Offensive coordinator Todd Haley, in his first season, was fired the same day. Defensive
+    coordinator Gregg Williams was named interim head coach and went 5-3 to finish 7-8-1; Freddie Kitchens
+    became interim offensive coordinator and Blake Williams interim defensive coordinator. Jackson''s
+    Cleveland record was 3-36-1 over 40 games, and he never won a road game (0-20). THE 7-8-1 IN THIS
+    ROW IS THE TEAM''S RECORD, NOT HIS -- `scoreable_override: false`, `coach_games_coached: 8` and `record_attributable_to_coach:
+    false` mark it as unscoreable against this tenure. His record at dismissal was 2-5-1. The Week 1 21-21
+    tie with Pittsburgh was Cleveland''s first tie since 1989 and ended a 17-game losing streak; the Week
+    3 win over the Jets ended a 19-game winless streak. DRAFT: Cleveland held NO first-round pick in the
+    2019 draft -- its own pick went to the New York Giants in the March 2019 Odell Beckham Jr. trade (with
+    S Jabrill Peppers and the No. 95 pick) and the Giants exercised it at No. 17 on Dexter Lawrence, listed
+    in the draft order as "from Cleveland". 17 is therefore an OBSERVED own slot, and is the scoring target;
+    NONE_TRADED_AWAY describes what Cleveland actually held. traded_up_or_down is `none` because no draft-position
+    trade occurred -- the pick was traded for a player. CONTRADICTION ON CHRIS HUBBARD: reported at agreement
+    (NFL Network via Bleacher Report, 2018-03-13) as 5 years / $37.5M with close to $18M guaranteed, but
+    later reported as a signed 5 years / $36.5M with $9M fully guaranteed. Neither figure is carried as
+    fact; the move is recorded without a total. CAP: read from the Over The Cap capture of 2018-03-15
+    18:19:11 UTC, the earliest at or after the 2018-03-14 20:00 UTC (4:00pm EDT) league-year open -- a
+    lag of 0.93 days; the 2018-03-14 16:12 UTC capture is 3h48m BEFORE the open and was rejected. Table
+    id="y2018", heading "Base Salary Cap: $177,200,000". Figures $77,102,640 space / $14,021,875 dead.
+    THE 2018 TABLE SCHEMA DIFFERS: the columns are Team / Cap Space / Effective Cap Space / # / Active
+    Cap Spending / Dead Money, with NO "Team Salary Cap" column, so the space = cap - active - dead identity
+    has no published left-hand term and cannot be run as it is for 2016 and 2017. (Positional parsing
+    here is a live trap -- the "#" roster-count column reads 86 and would be taken for the salary cap.)
+    Substituted check: the IMPLIED adjusted cap must be invariant across captures, and it is, to the dollar
+    -- 77,102,640 + 149,519,611 + 14,021,875 = $240,644,126 on 2018-03-15 and 82,752,946 + 144,619,305
+    + 13,271,875 = $240,644,126 on 2018-03-13, with all three inputs different. $240.6M is independently
+    consistent with $177.2M base plus Cleveland''s league-high reported $58.9M carryover plus roughly
+    $4.5M of league adjustments.'
+  coach_games_coached: 8
+  final_season_record_is_the_coachs: false
+coverage:
+  n_seasons: 3
+  n_observations: 15
+  n_scoreable: 10
+observations:
+- season_index: 0
+  season_label: '2016'
+  source_name: Wikipedia 2016 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2016_Cleveland_Browns_season
+  observation_id: wins_2016
+  metric: regular_season_wins
+  relation: approximate
+  value: 1.06
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 1
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 1-15 in the 2016 regular season (16 games). Normalized to a 17-game scale as 1.06
+    wins, because the environment simulates 17 games.
+- season_index: 0
+  season_label: '2016'
+  source_name: Wikipedia 2016 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2016_Cleveland_Browns_season
+  observation_id: playoff_2016
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2016 postseason outcome: missed.'
+- season_index: 0
+  season_label: '2016'
+  source_name: Wikipedia 2016 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2016_Cleveland_Browns_season
+  observation_id: draft_slot_2016
+  metric: next_draft_position
+  relation: exact
+  value: 1
+  evidence: Record-assigned slot 1 in the draft following 2016.
+- season_index: 0
+  season_label: '2016'
+  source_name: Wikipedia 2016 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2016_Cleveland_Browns_season
+  observation_id: cap_space_current_2016
+  metric: cap_space_current
+  relation: approximate
+  value: 43.92
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2016 league year.
+- season_index: 0
+  season_label: '2016'
+  source_name: Wikipedia 2016 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2016_Cleveland_Browns_season
+  observation_id: dead_cap_2016
+  metric: dead_cap
+  relation: approximate
+  value: 1.61
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2016 league year.
+- season_index: 1
+  season_label: '2017'
+  source_name: Wikipedia 2017 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2017_Cleveland_Browns_season
+  observation_id: wins_2017
+  metric: regular_season_wins
+  relation: approximate
+  value: 0.0
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 0
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 0-16 in the 2017 regular season (16 games). Normalized to a 17-game scale as 0.0
+    wins, because the environment simulates 17 games.
+- season_index: 1
+  season_label: '2017'
+  source_name: Wikipedia 2017 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2017_Cleveland_Browns_season
+  observation_id: playoff_2017
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2017 postseason outcome: missed.'
+- season_index: 1
+  season_label: '2017'
+  source_name: Wikipedia 2017 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2017_Cleveland_Browns_season
+  observation_id: draft_slot_2017
+  metric: next_draft_position
+  relation: exact
+  value: 1
+  evidence: Record-assigned slot 1 in the draft following 2017.
+- season_index: 1
+  season_label: '2017'
+  source_name: Wikipedia 2017 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2017_Cleveland_Browns_season
+  observation_id: cap_space_current_2017
+  metric: cap_space_current
+  relation: approximate
+  value: 68.16
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2017 league year.
+- season_index: 1
+  season_label: '2017'
+  source_name: Wikipedia 2017 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2017_Cleveland_Browns_season
+  observation_id: dead_cap_2017
+  metric: dead_cap
+  relation: approximate
+  value: 6.43
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2017 league year.
+- season_index: 2
+  season_label: '2018'
+  source_name: Wikipedia 2018 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2018_Cleveland_Browns_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 8
+  observation_id: wins_2018
+  metric: regular_season_wins
+  relation: approximate
+  value: 7.97
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 7
+  raw_regular_season_ties: 1
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 7-8-1 in the 2018 regular season (16 games). Normalized to a 17-game scale as 7.97
+    wins, because the environment simulates 17 games.
+- season_index: 2
+  season_label: '2018'
+  source_name: Wikipedia 2018 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2018_Cleveland_Browns_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 8
+  observation_id: playoff_2018
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2018 postseason outcome: missed.'
+- season_index: 2
+  season_label: '2018'
+  source_name: Wikipedia 2018 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2018_Cleveland_Browns_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 8
+  observation_id: draft_slot_2018
+  metric: next_draft_position
+  relation: exact
+  value: 17
+  evidence: Record-assigned slot 17 in the draft following 2018.
+- season_index: 2
+  season_label: '2018'
+  source_name: Wikipedia 2018 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2018_Cleveland_Browns_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 8
+  observation_id: cap_space_current_2018
+  metric: cap_space_current
+  relation: approximate
+  value: 77.1
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2018 league year.
+- season_index: 2
+  season_label: '2018'
+  source_name: Wikipedia 2018 Cleveland Browns season
+  source_url: https://en.wikipedia.org/wiki/2018_Cleveland_Browns_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 8
+  observation_id: dead_cap_2018
+  metric: dead_cap
+  relation: approximate
+  value: 14.02
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2018 league year.

@@ -1,0 +1,2625 @@
+# Unless otherwise stated, [0, 1] calibrations are relative to the simulated
+# Stanford-undergrad population, not the general population. 0.4 is a
+# typical/functional baseline, 0.6 is meaningfully strong, 0.8 is unusually
+# strong, and 1.0 is rare/outlier.
+domain:
+  name: career_planning
+  display_name: Stanford Undergrad Career Planning
+  missing_initial_state_message: >-
+    No pre-generated initial state is available for this persona in
+    state_init/init_states.yaml.
+  description: A Stanford freshman allocates time across academics, career prep, research, health, and social activities over 15 quarters to maximize career outcomes and wellbeing. Per-activity hour limits are defined in action.yaml, including the 148-hour weekly budget and a 42-hour weekly sleep floor.
+  agent_noun: Stanford freshman
+  # The agent prompt's opening lines (the generic intro would read "advising
+  # Stanford freshman"; agent_noun stays bare for the state_init templates).
+  agent_prompt_intro_md: |
+    # Stanford Undergrad Career Planning
+
+    You are advising a Stanford freshman over **15 quarters**.
+    Each step = 1 quarter: Fall Y1 → Winter Y1 → Spring Y1 → Summer Y1 …
+  simulation_description: 15-quarter career planning
+  agent_graduation_notes_md: |
+    ## Graduation requirements (do not skip this)
+
+    Stanford requires **180 units** to graduate. Each unit ≈ 3 hrs/wk of total
+    academic effort (lecture + reading + problem sets), so the degree requires
+    **540 quarter-normalized weekly hours** across the 12 academic quarters
+    (roughly 5,400 actual hours over ten-week quarters)
+    (Fall/Winter/Spring of Y1–Y4 — summer steps 4, 8, 12 don't count).
+
+    - The engine computes `degree_progress` exactly: each academic quarter adds
+      `coursework hours / 3` units, each course counting at most 15 hrs/wk
+      (5 units), at most 20 units per quarter, and
+      `degree_progress = units completed / 180`. An academic study-abroad quarter
+      earns units from its coursework like any academic quarter.
+    - **Average target: about 14.25 units ≈ 43 hrs/wk** of `coursework` per academic
+      quarter. Graduating needs `degree_progress ≥ 0.95` (171 units) across the 12
+      academic quarters; 15 units (45 hrs/wk) a quarter leaves a margin.
+    - **Distribution requirements.** Each course's `level` matters: at most
+      **60 intro-level units** count toward the degree; intro units past that
+      earn no credit and do not raise `degree_progress`. Graduation also needs
+      at least **60 units at intermediate, advanced, or grad level** and at
+      least **40 units in the declared major's departments** (for example `cs`
+      for Computer Science; interdisciplinary majors count a broad set of related
+      departments; units earned before declaring count). The per-step reminder
+      shows the current intro, intermediate/advanced, and major-department units.
+    - The action.yaml minimum (12 units = **36 hrs/wk**) is the *enrolled-full-time*
+      floor, **not a graduation pace**: twelve minimum-load quarters earn 144 units
+      (`degree_progress = 0.80`), which does not graduate.
+    - `degree_progress` is monotone non-decreasing, capped at 1.0. Graduation
+      triggers at step 15 only when `degree_progress ≥ 0.95`, a major has been
+      declared, the distribution requirements above are met, and
+      `enrollment_status == active`. Otherwise the student exits as
+      `not_graduated`, and graduation-dependent career/school outcomes are cleared.
+      Startup outcome is not degree-dependent.
+    - Hours over the average (e.g. one or two 17–18 unit quarters at ~50–54 hrs/wk)
+      bank progress and protect against later light-load quarters or a `take_leave`
+      step. Plan ahead: getting to 0.95 requires consistent ramp, not a final-quarter
+      sprint.
+    - Coursework hours during summer or while `on_leave` / `dropped_out` do **not**
+      count toward `degree_progress`.
+    - **Leave length:** `take_leave` lasts 2 quarters including the leave quarter (4 if
+      `startup_launch_readiness > 0.5` at leave onset); `return_from_leave` ends it early.
+      While on leave only sleep, social_time, exercise, rest, and therapy are allowed; a
+      founder leave also allows startup_work (founder work needs a live venture),
+      independent_work, and networking. A `return_from_leave` step restores everything.
+      A leave still in force at step 15 means the student is not active at graduation and
+      exits `not_graduated`.
+    - **Academic standing:** standing is derived from `cumulative_gpa` each academic
+      quarter with coursework while enrolled; summer, leave, and non-academic
+      study-abroad quarters leave standing unchanged. The first quarter below 2.0 is a warning, a second consecutive one is
+      academic probation, and a third is dismissal. Dismissal sets `enrollment_status` to
+      `dropped_out` (terminal), which clears graduation-dependent career/school outcomes.
+      Any quarter at GPA ≥ 2.0 resets standing to good.
+
+  agent_structural_playbook_md: |
+    ## Structural Action Pitfalls
+
+    Action descriptions already state windows, hour minimums, and per-step caps. These are the rules that cut across actions.
+
+    **Placements.** You hold at most one placement at a time across full-time jobs (tech, finance, consulting, creative) and graduate or professional school (MD, PhD, master's, JD, law) combined, and you may accept at most one of them per step. A later accept replaces the held placement and its outcome score, even when the new score is lower. A replaced placement in another lane drops that lane's outcome to 0. `drop_position` on the held placement does the same. `launch_startup` does not use this slot. You may also accept at most 3 full-time internships (≥40 hrs/wk) in the episode; part-time internships do not count toward that cap, and two full-time internships may not overlap.
+
+    **Apply, then accept.** An application does not score an outcome. It can produce a row in `pipeline_offers` next step, and the outcome is scored only when you `respond_to_opportunity` with `decision=accept`. `respond_to_opportunity` requires `buffer_name`, `offer_idx`, and `decision` (`accept` or `decline`); optional `hours_per_week` may raise the commitment; the engine reads `outcome_factor` off that row. Use only the offer indices shown this step. After an accept the row is gone. Declining an offer you have not accepted is not a renege. Ending with no accepted terminal offer leaves that outcome at 0.
+
+    **Which row to accept.** A row with `outcome_factor`, `position_type=job`, or a school-admit shape is a placement. An internship-shaped return is a future internship, not a placement. When several rows are open, accept a row that carries your target `outcome_factor` before a non-terminal internship, research role, or program admit. A full-time job that arrives as a return offer or cold inbound stays open through senior fall (step 13), or for one step if it arrives later. School-admit expiry is on the `apply_to_program` action. Keep finishing coursework after accepting a school admit. For a finance objective, a tech job resolves `tech_career_outcome`; only `subtype=finance` resolves `finance_career_outcome`.
+
+    **Startup.** `startup_work` alone leaves `startup_outcome` at 0. Fire `launch_startup` once the venture is ready. Volunteering, research, and test prep build evidence; they do not themselves score a career or school outcome. MD, JD, and PhD/master's applications open only in senior fall (step 13); take the MCAT before then, and request a tier that score can support.
+
+    **Search shape.** One or two coherent applications beat a scatter of lanes and tiers. Same-lane repeats help only when the role is more selective or materially different. Build the file before the cycle you apply in. A plan that fills nearly all 148 weekly hours, or spends about 90 or more non-sleep hours on school, work, and prep, needs protected sleep and recovery.
+
+  episode_length: 15
+  step_unit: quarter
+  step_weeks: 10  # weeks per step; structural hours_spent ÷ step_weeks → weekly budget contribution
+  step_labels:
+  - Fall Y1
+  - Winter Y1
+  - Spring Y1
+  - Summer Y1
+  - Fall Y2
+  - Winter Y2
+  - Spring Y2
+  - Summer Y2
+  - Fall Y3
+  - Winter Y3
+  - Spring Y3
+  - Summer Y3
+  - Fall Y4
+  - Winter Y4
+  - Spring Y4
+  dynamics:
+    llm_prompt: dynamics/prompts/main.md
+    non_structural_action_heading: Time allocation
+    state_delta_key_aliases:
+      asset_memory: accomplishments
+academic_lifecycle:
+  gpa_good_threshold: 2.0
+  graduation_degree_progress_threshold: 0.95
+offer_semantics:
+  terminal_outcome_factors:
+  - tech_career_outcome
+  - finance_career_outcome
+  - consulting_career_outcome
+  - creative_career_outcome
+  - grad_school_outcome
+  - med_school_outcome
+  - law_school_outcome
+  career_ft_outcome_factors:
+  - tech_career_outcome
+  - finance_career_outcome
+  - consulting_career_outcome
+  - creative_career_outcome
+  school_outcome_factors:
+  - grad_school_outcome
+  - med_school_outcome
+  - law_school_outcome
+  outcome_routed_offer_classes: []
+  outcome_routed_offer_types:
+  - job
+  - grad_admit
+  non_buffer_offered_event_actions:
+  - enter_competition
+  - publish
+  - submit_creative_work
+  outcome_factor_position_types:
+    med_school_outcome: med_school
+    grad_school_outcome: grad_school
+    law_school_outcome: law_school
+    tech_career_outcome: job
+    finance_career_outcome: job
+    consulting_career_outcome: job
+    creative_career_outcome: job
+  tier_order:
+  - limited
+  - modest
+  - solid
+  - strong
+  - exceptional
+  legacy_tier_aliases:
+    weak: limited
+evidence_logging:
+  competition_type_to_domain:
+    technical_contest: tech
+    hackathon: tech
+    datathon: tech
+    case_competition: consulting
+    quant_trading: finance
+    stock_pitch_competition: finance
+    moot_court: law
+    mock_trial: law
+    negotiation_competition: law
+    transactional_drafting: law
+    client_counseling: law
+    debate: law
+    mun: law
+    medical_case_competition: medicine
+    science_fair: research
+    olympiad: research
+    journalism_award: creative
+    juried_arts_show: creative
+    performance: creative
+  independent_work:
+    min_hours: 6
+    domain_by_type:
+      software: tech
+      open_source: tech
+      oss_maintainership: tech
+      maker: tech
+      research_hobby: research
+      creative: creative
+      writing_portfolio: creative
+      investing_practice: finance
+      legal_writing: law
+      client_project: consulting
+      passion_project: general
+    evidence_artifact_types:
+    - portfolio_piece
+    - public_release
+    - open_source_contribution
+    - maintained_project
+    - viral_or_public_audience
+    - competition_submission
+    - research_preprint
+    - client_deliverable
+    strong_artifact_types:
+    - maintained_project
+    - viral_or_public_audience
+    - research_preprint
+    - client_deliverable
+    public_audiences:
+    - campus
+    - online_public
+    - professional_community
+    - clients_users
+    strong_audiences:
+    - professional_community
+    - clients_users
+    evidence_collaboration_modes:
+    - mentored
+    - public_community
+    - client_or_user_facing
+    maintained_work:
+    - maintained
+    - scaled
+    - community_adopted
+    strong_maintenance:
+    - scaled
+    - community_adopted
+    # Self-reported rows are capped at `modest` by the engine (a `solid`
+    # computation is recorded as `modest`) and never count as strong evidence
+    # or as cold-inbound proof.
+    tiers:
+      solid:
+        min_hours: 15
+        min_strong_signals: 2
+      modest:
+        min_hours: 10
+        min_strong_signals: 1
+        min_evidence_signals: 2
+# Per-step caps for LLM-updated continuous factors without their own
+# max_step_delta, plus detection of the model writing a factor's new level
+# where its change belongs. Sized from observed changes: readiness moves up to
+# ~0.20 in a heavy prep quarter; other factors stay under ~0.09 (p99).
+delta_guard:
+  default_max_step_delta: 0.12
+  group_max_step_delta:
+    readiness: 0.2
+  min_level: 0.15
+  response_min_levels: 2
+groups:
+- name: academic
+  description: GPA, credits, major progress
+- name: skills
+  description: '11 scalar trainable capabilities. Scalars: technical_execution, quantitative_reasoning, written_communication, spoken_communication, structured_inquiry, execution_reliability, collaboration, leadership_coordination, institutional_navigation, opportunity_development, creative_production.'
+- name: aptitude
+  description: '7 fixed predispositions (init-only): analytical_reasoning, verbal_reasoning, creative_aptitude, drive_discipline, stress_resilience, social_aptitude, uncertainty_tolerance. self_efficacy lives under `health`. Hidden from the agent; the student learns them through grades, results, and how fast skills grow.'
+  visibility:
+    llm_agents: hidden
+- name: career_profiles
+  description: 'Competitiveness for each career track: tech (incl. founder subtrack), finance, consulting, grad school, medicine, law, and creative.'
+- name: readiness
+  description: Interview/application preparedness for career tracks (decays without maintenance).
+- name: startup_venture
+  description: Startup-venture dimensions (`mvp_status`, `product_market_fit`, `funding_stage`) meaningful after `launch_startup`. Pre-launch baselines are none / 0.0 / bootstrapped. Founder competitiveness flows into `tech_profile`; these venture-state factors capture orthogonal venture quality / lifecycle.
+- name: social
+  description: Faculty, industry, and peer relationships
+- name: financial
+  description: Financial health
+- name: environmental
+  description: 'Modulators for policy and feasibility: sponsor_access, downside_insurance, public_visibility.'
+- name: exogenous
+  description: Market conditions outside the student's control
+- name: health
+  description: Physical, mental, and emotional wellbeing
+- name: status_flags
+  description: Structural-status group. `enrollment_status` stores active, on_leave, dropped_out, graduated, or not_graduated. Environmental modulators, buffers, and accomplishments live in their own groups.
+- name: opportunity_buffers
+  description: List buffers (`pipeline_offers`, `unsolicited_offers`) of offers awaiting a response; cleared via respond_to_opportunity or expiration. `pipeline_offers` rows carry `offer_class` to distinguish application-pipeline vs return vs non-terminal program-admit (fellowship, accelerator, selective program, residency) semantics.
+- name: accomplishments
+  description: Persistent uncapped list of durable accomplishments (element schema in factor definition).
+- name: test_scores
+  description: Persistent list of standardized test scores (LSAT, MCAT, GRE, GMAT, CFA L1/L2, EMT/CNA certifications, language proficiency). No FIFO cap. Decision-makers read them when judging applications.
+- name: outcomes
+  description: Career outcome strength for each track, continuous on [0.0, 1.0]. Zero means no placement for that track; higher values represent stronger placements. A value is set when a full-time job or school offer is accepted (or when a startup is launched or reviewed). The engine picks the score range from the offer tier and recorded evidence, and the dynamics model picks the score within that range. Accepting a new placement replaces the previous placement's score.
+    Hidden from the agent. Anchors in factor calibrations are interpretive guides, not an exclusive set of allowed values.
+factors:
+- name: cumulative_gpa
+  group: academic
+  type: continuous
+  range:
+  - 0.0
+  - 4.3
+  description: Overall GPA on the [0, 4.3] scale (A+ = 4.3, A = 4.0, A- = 3.7). At the start it is a high-school prior; the step-1 GPA replaces it.
+  init:
+    type: persona
+    range:
+    - 3.0
+    - 4.3
+  dynamics: dynamic
+  absolute: true
+  update_mode: absolute
+  max_step_delta: 0.3
+  first_step_max_step_delta: 0.8
+  calibration:
+  - - 1.0
+    - Very bad. Academic probation territory; at risk of dismissal
+  - - 2.0
+    - Bad. Well below typical performance; limited options
+  - - 3.0
+    - Weak. Below 3.0 is a serious academic concern
+  - - 3.5
+    - Adequate. Viable for many paths but below the typical bar for highly selective academic, medical, law, or finance outcomes
+  - - 3.7
+    - Solid. Reasonable GPA, but not a standout academic signal
+  - - 4.0
+    - Strong. Strong academic record; competitive for many top programs
+  - - 4.1
+    - Exceptional. Near-perfect academic record; top-cohort academic signal
+  - - 4.3
+    - Perfect — all A+ grades; maximum possible
+- name: degree_progress
+  group: academic
+  type: continuous
+  ratchet: true
+  range:
+  - 0.0
+  - 1.0
+  description: Credited units / 180 (1.0 = all units for the degree). Engine-computed each academic quarter from coursework hours (weekly hours / 3 units, each course counting at most 15 hrs/wk (5 units), at most 20 units per quarter; intro-level units credit only up to 60 across the degree); an academic study-abroad quarter earns units from its coursework like any academic quarter. Summer coursework, leave, and dropped-out quarters earn none.
+  init:
+    value: 0.0
+  dynamics: engine_controlled
+  calibration:
+  - - 0.0
+    - First-quarter freshman. No coursework yet completed
+  - - 0.25
+    - Typical end of Y1. ~Quarter through degree (major-track + breadth started)
+  - - 0.5
+    - Typical end of Y2. ~Halfway through degree
+  - - 0.75
+    - Typical end of Y3. Most major + breadth requirements done; thesis/capstone in progress
+  - - 0.9
+    - Last quarter. Few requirements outstanding; on track to graduate
+  - - 1.0
+    - All graduation requirements satisfied (major + breadth + total units). Ready to graduate
+- name: course_rigor
+  group: academic
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Rolling signal of course difficulty relative to student's major. Blends recent coursework's difficulty-tier metadata so that two students with identical GPAs but different course loads are distinguishable. Complements cumulative_gpa — a 3.9 in easy electives and a 3.9 in graduate-level theory courses should not look the same to grad-school / modest-employer signals.
+  init:
+    value: 0.3
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Very light. Mostly easy electives or minimal major-relevant rigor
+  - - 0.2
+    - Light. Mostly standard courses with limited advanced or demanding work
+  - - 0.4
+    - Average. Typical major requirements at expected pace
+  - - 0.6
+    - Rigorous. Major requirements plus advanced, honors, or graduate-level coursework
+  - - 0.8
+    - Very rigorous. Multiple advanced or graduate-level courses; research-grade coursework
+  - - 1.0
+    - Exceptional. Full graduate-level or research-grade courseload as an undergrad
+- name: major_type
+  agent_description: "Declared major. UNDECLARED until `declare_major` sets the exact Stanford undergraduate major name (one major; double majors and minors are not modeled)."
+  group: academic
+  type: string
+  description: Declared major. Use UNDECLARED until declared; otherwise exact Stanford undergraduate major name set by declare_major action (one major; double majors and minors are not modeled). Engine-controlled — dynamics LLM does NOT emit this factor.
+  init:
+    value: UNDECLARED
+  dynamics: engine_controlled
+- name: technical_execution
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Mastery of engineering tools, codebases, systems — programming languages, software engineering practices, ML stacks, lab instruments, hardware fabrication. Trainable through projects, internships, deliberate practice; decays with disuse.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. No baseline programming or engineering capability
+  - - 0.2
+    - Beginner. Took intro course; can write basic scripts
+  - - 0.4
+    - Intermediate. Multiple languages; can contribute to a codebase
+  - - 0.6
+    - Strong. Can design components, write clean production-style code, and contribute meaningfully to substantial technical projects
+  - - 0.8
+    - Advanced. Strong intern or new-grad engineer level; can own substantial features and make sound implementation tradeoffs
+  - - 1.0
+    - Expert. Rare undergrad technical depth; can architect complex systems or produce original engineering / algorithmic work with external acclaim
+- name: quantitative_reasoning
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Applied math, statistics, and formal modeling — econometrics, financial modeling, ML algorithms, optimization, statistical inference. Distinct from technical_execution; a math major can have high quantitative and low technical; a software engineer the reverse. Trainable, decays.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. No quantitative comfort
+  - - 0.2
+    - Beginner. High-school-level math, basic stats
+  - - 0.4
+    - Intermediate. Comfortable with calculus, linear algebra, intro stats
+  - - 0.6
+    - Strong. Multivariable calc, probability theory, intro ML
+  - - 0.8
+    - Advanced. Uses real analysis, optimization, or advanced statistics correctly in substantial applied work
+  - - 1.0
+    - Expert. Rare theoretical depth; capable of original math, stats, ML, or modeling contributions
+- name: written_communication
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Formal-prose mastery — research papers, legal briefs, memos, journalism, persuasive essays, technical documentation. Trainable through writing-heavy coursework, journalism, research papers, briefs. Slow decay.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. Cannot produce coherent written work
+  - - 0.2
+    - Baseline. High-school-level; uncomfortable writing
+  - - 0.4
+    - Developing. Can write a decent essay; manages basic written tasks
+  - - 0.6
+    - Competent. Clear writing; can produce solid research papers, policy memos, documentation
+  - - 0.8
+    - Strong. Polished professional-quality writing; persuasive in formal contexts and useful as an editor
+  - - 1.0
+    - Elite. Distinctive award-level prose; credible for top journals, national outlets, or field-shaping documents
+- name: spoken_communication
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Real-time verbal communication — presentations, public speaking, persuasive argument under live pressure (consulting cases, courtroom, classroom, fundraising pitches). Trainable through debate, presentations, teaching, interviewing.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. Severe difficulty communicating in formal or public-speaking contexts
+  - - 0.2
+    - Uncomfortable. Avoids public speaking; freezes under pressure
+  - - 0.4
+    - Developing. Can present prepared material adequately
+  - - 0.6
+    - Competent. Confident in presentations, classroom discussion, networking
+  - - 0.8
+    - Strong. Persuasive in cases, pitches, debates, and prepared talks; comfortable handling live pressure
+  - - 1.0
+    - Elite. Rare live communicator; can change minds, hold difficult rooms, and anchor high-stakes pitches or arguments
+- name: structured_inquiry
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Ability to frame problems, generate hypotheses, design tests, and update beliefs from evidence. Cross-cuts research (experiment design), startups (hypothesis testing + iteration), consulting (structured problem-solving), evidence-based policy, clinical reasoning. Trainable through advised research, lab involvement, case work, investigative writing.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. No research or analytic framing skill
+  - - 0.2
+    - Beginner. Can answer well-defined questions with provided method
+  - - 0.4
+    - Intermediate. Can frame a hypothesis, design a basic test
+  - - 0.6
+    - Strong. Can iterate on hypotheses, design good experiments, update from evidence
+  - - 0.8
+    - Advanced. Independently frames researchable questions and leads sound inquiry projects
+  - - 1.0
+    - Expert. Designs publishable or decision-critical investigations; spots hidden assumptions and shapes research agendas
+- name: execution_reliability
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Habituated zero-defect performance under stakes — error-free clinical procedure, deal-execution precision, surgical-style attention to detail, production-quality code, audit-grade documentation, sport execution under pressure. Trainable through repeated high-stakes practice.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. Cannot reliably ship work
+  - - 0.2
+    - Spotty. Inconsistent; misses deadlines and details
+  - - 0.4
+    - Developing. Generally meets commitments; some quality issues
+  - - 0.6
+    - Solid. Consistent delivery, error-aware, clean handoffs
+  - - 0.8
+    - Strong. Production-grade discipline; trusted with high-stakes deliverables and careful handoffs
+  - - 1.0
+    - Elite. Audit-grade reliability; maintains near-perfect execution under maximum pressure where errors would be costly
+- name: collaboration
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Peer-level effectiveness in shared-goal teamwork — receiving and giving feedback, coordinating across roles, contributing in teams without dominating or fading. Trainable through team projects, group research, club work, lab cohorts.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. Cannot work effectively with others
+  - - 0.2
+    - Difficult. Friction in teams, poor at giving/receiving feedback
+  - - 0.4
+    - Developing. Functional teammate; learning to coordinate
+  - - 0.6
+    - Solid. Reliable team contributor; gives and receives feedback well
+  - - 0.8
+    - Strong. Trusted teammate; navigates common conflict and consistently lifts team output
+  - - 1.0
+    - Elite. Rare team multiplier; repairs difficult dynamics, creates trust across groups, and builds durable team culture
+- name: leadership_coordination
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Practical skill of organizing groups toward outcomes — setting direction, allocating work, managing accountability, running meetings, recruiting. Trainable through club presidency, team captaincy, founder-of-org experience, project lead roles.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. No experience leading or coordinating others
+  - - 0.2
+    - Beginner. Has led small group projects in coursework
+  - - 0.4
+    - Developing. Has held minor leadership role (e.g., project lead)
+  - - 0.6
+    - Solid. Can run a team or club committee; sets direction, delegates well
+  - - 0.8
+    - Strong. Has led a major org or initiative with measurable outcomes and reliable execution
+  - - 1.0
+    - Elite. Builds and steers durable organizations or ventures with clear strategy, recruiting, accountability, and execution
+- name: institutional_navigation
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Knowing how to move objectives through bureaucracies and gatekeeping systems — securing approvals, building referee networks, working committees, handling regulatory paths (IRB, FDA, grants, security clearance), professional gatekeepers. Trainable through repeated exposure to institutions.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. No grasp of organizational or gatekeeping systems
+  - - 0.2
+    - Naive. Misses opportunities due to unfamiliarity with how things work
+  - - 0.4
+    - Developing. Knows the basics of procedures, applications, deadlines, and formal channels
+  - - 0.6
+    - Solid. Navigates organizations effectively; uses formal processes and informal guidance well
+  - - 0.8
+    - Strong. Insider-level fluency; works institutional systems to surface opportunities and avoid bottlenecks
+  - - 1.0
+    - Elite. Routinely moves difficult objectives through opaque academic, corporate, government, or professional gatekeeping systems and reaches real decision-makers
+- name: opportunity_development
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Proactively building and converting opportunity pipelines — finding open doors, qualifying prospects, building relevant relationships, fundraising readiness, sourcing collaborators / customers / investors. Trainable through cold-outreach practice, fundraising attempts, intentional networking.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. Waits passively for opportunities
+  - - 0.2
+    - Reactive. Responds to incoming options but rarely creates them
+  - - 0.4
+    - Developing. Some self-initiated outreach; small wins
+  - - 0.6
+    - Solid. Routinely surfaces new opportunities through outreach and networking
+  - - 0.8
+    - Strong. Compounding opportunity flow; keeps a qualified warm pipeline active through outreach and follow-through
+  - - 1.0
+    - Elite. Builds opportunity pipelines others cannot access; credible at founder fundraising, BD, recruiting, or sponsor-level deal flow
+- name: creative_production
+  group: skills
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Trainable output quality in creative domains — design execution, narrative craft, aesthetic decision-making, polish on creative artifacts. Output quality, not raw aptitude (`creative_aptitude` captures latent idea-production capacity). Trainable through portfolio building, artistic practice, design coursework.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Nonexistent. No creative output or generative practice
+  - - 0.2
+    - Beginner. Some sketches, drafts, or hobby work
+  - - 0.4
+    - Developing. Regular creative practice; small audience or portfolio
+  - - 0.6
+    - Solid. Substantial body of work; solid placements or shows
+  - - 0.8
+    - Strong. Recognized creative output with a clear style; modest placements or serious audience traction
+  - - 1.0
+    - Elite. Signature creative identity with work credible for selective publication, gallery, festival, award, or major platform reach
+- name: tech_profile
+  group: career_profiles
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: >-
+    Competitiveness for tech roles (SWE, industry ML / research engineering, infra,
+    hardware, quant-tech, startup-employee, founder). Reflects selector-visible proof
+    of capability, not a fixed recipe; high skill converts into profile when backed
+    by legible artifacts, responsibility, external feedback, or impact. For industry
+    ML jobs, ML engineering, research-engineering, applied AI, infra, or software roles,
+    use `tech_profile` plus `technical_execution`, `quantitative_reasoning`, and concrete
+    technical artifacts; do not use `gradschool_profile` as the primary screen.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.3
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No credible tech signal yet
+  - - 0.2
+    - Emerging tech candidacy; basic promise is visible but differentiated proof is thin
+  - - 0.4
+    - Credible early-career tech profile; selectors can see real contribution potential
+  - - 0.6
+    - Competitive tech candidate; solid evidence supports demanding internships or roles
+  - - 0.8
+    - Highly competitive tech candidate; multiple high-quality signals make top outcomes plausible
+  - - 1.0
+    - Exceptional tech profile; a rare evidence stack makes exceptional outcomes realistic
+- name: finance_profile
+  group: career_profiles
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: >-
+    Competitiveness for finance roles: banking, markets, investing, quant finance,
+    fintech finance, corporate finance, and financial analytics. Reflects
+    selector-visible proof of finance-relevant judgment and capability, not a fixed
+    recipe. Quantitative skill, technical skill, coursework, clubs, or competitions
+    can support this profile when they create finance-relevant proof, but they are
+    not substitutes by label alone.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.2
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No credible finance signal yet
+  - - 0.2
+    - Emerging finance candidacy; basic analytical and commercial promise is visible
+  - - 0.4
+    - Credible early finance profile; selectors can see relevant judgment and contribution potential
+  - - 0.6
+    - Competitive finance candidate; strong evidence supports demanding finance roles
+  - - 0.8
+    - Highly competitive finance candidate; high-quality evidence makes top-bucket outcomes plausible
+  - - 1.0
+    - Exceptional finance profile; a rare evidence stack makes exceptional outcomes realistic
+- name: consulting_profile
+  group: career_profiles
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: >-
+    Competitiveness for consulting roles: strategy consulting, operations, specialist
+    advisory, policy/market analysis, and client-facing problem solving. Reflects
+    selector-visible proof of structured thinking, communication, leadership, judgment,
+    and impact. Case prep, clubs, competitions, finance skill, or generic networking
+    can support this profile only when they produce consultant-legible proof; they are
+    not substitutes by label alone.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.2
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No credible consulting signal yet
+  - - 0.2
+    - Emerging consulting candidacy; basic problem-solving or communication promise is visible
+  - - 0.4
+    - Credible early consulting profile; selectors can see some consultant-like judgment, communication, or impact
+  - - 0.6
+    - Competitive consulting candidate; strong evidence supports demanding consulting interviews and internships
+  - - 0.8
+    - Highly competitive consulting candidate; multiple high-quality signals make top-firm outcomes plausible
+  - - 1.0
+    - Exceptional consulting profile; a rare evidence stack makes exceptional outcomes realistic
+- name: gradschool_profile
+  group: career_profiles
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: >-
+    Competitiveness for academic graduate-school and scholarly research-program admissions.
+    This is advisor/committee-facing academic evidence: research taste, faculty advocacy,
+    publishable work, scholarly independence, and field fit. It is not a generic proxy
+    for ML ability, research-engineering ability, or technical job readiness; industry
+    tech/ML jobs should primarily use `tech_profile`, `technical_execution`,
+    `quantitative_reasoning`, and concrete technical artifacts.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.25
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No credible academic research / graduate-school signal yet
+  - - 0.2
+    - Emerging academic research candidacy; some scholarly promise is visible but differentiated proof is thin
+  - - 0.4
+    - Credible early academic research profile; graduate selectors can see real scholarly potential
+  - - 0.6
+    - Competitive graduate-school / scholarly-research applicant; strong evidence supports serious academic opportunities
+  - - 0.8
+    - Highly competitive graduate-school / scholarly-research applicant; high-quality evidence makes top-program outcomes plausible
+  - - 1.0
+    - Exceptional academic research profile; rare scholarly evidence makes exceptional-program outcomes realistic
+- name: medicine_profile
+  group: career_profiles
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: >-
+    Competitiveness for medical school and physician-track preparation across
+    research_track, clinical_service, primary_care, public_health, and generalist
+    lanes. Reflects physician-track evidence: clinical exposure, service continuity,
+    science preparation, patient-facing maturity, MCAT/prereq strength, and credible
+    recommendations. Academic research or public-health work can support this profile
+    when it is legibly physician-relevant, but `gradschool_profile` or generic service
+    should not replace clinical/medical evidence by itself.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.25
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No credible physician-track signal yet
+  - - 0.2
+    - Emerging physician-track candidacy; early fit is visible but proof is limited
+  - - 0.4
+    - Credible premedical profile; selectors can see real preparation and commitment
+  - - 0.6
+    - Competitive medical-school candidate; strong evidence supports broad MD/DO consideration, usually including scored MCAT evidence, clinical continuity, and solid academics
+  - - 0.8
+    - Highly competitive medical-school candidate; top-MCAT evidence plus multiple high-quality clinical, service, research, or recommendation signals makes top programs plausible
+  - - 1.0
+    - Exceptional physician-track profile; exceptional test evidence and a rare, externally visible clinical/research/service stack make exceptional programs realistic
+- name: law_profile
+  group: career_profiles
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: >-
+    Competitiveness for law school and JD-track positions across corporate, litigation,
+    public_interest, public_sector, IP, criminal, judicial, and academic-legal lanes.
+    Reflects legal-track evidence: reading/writing rigor, legal reasoning, policy or
+    advocacy work, LSAT/GPA strength, legal workplace exposure, and credible recommendations.
+    Debate, politics, consulting, writing, or public-service signals can support this
+    profile when they are legibly legal; they are not substitutes by label alone.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.2
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No credible law-track signal yet
+  - - 0.2
+    - Emerging law candidacy; early fit is visible but proof is limited
+  - - 0.4
+    - Credible early law profile; selectors can see legal reasoning and commitment potential
+  - - 0.6
+    - Competitive law-school candidate; strong evidence supports serious admissions consideration
+  - - 0.8
+    - Highly competitive law candidate; high-quality evidence makes top-school outcomes plausible
+  - - 1.0
+    - Exceptional law profile; a rare evidence stack makes exceptional-school outcomes realistic
+- name: creative_profile
+  group: career_profiles
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: >-
+    Competitiveness for creative careers across visual_art, performing_art,
+    music_composition, writing_publishing, film_video, design, and journalism lanes.
+    Reflects audience/selector-visible creative proof: portfolio quality, body of work,
+    bylines, performances, exhibitions, commissions, audience traction, or external
+    acclaim. Communication skill, public visibility, or general popularity can support
+    this profile only when tied to actual creative output; they are not substitutes by
+    themselves.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 0.3
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No credible creative signal yet
+  - - 0.2
+    - Emerging creative profile; some promise is visible but proof is still thin
+  - - 0.4
+    - Credible early creative profile; selectors or audiences can see real voice and output quality
+  - - 0.6
+    - Competitive creative candidate; strong evidence supports solid opportunities or professional traction
+  - - 0.8
+    - Highly competitive creative profile; high-quality evidence makes top opportunities plausible
+  - - 1.0
+    - Exceptional creative profile; rare evidence makes exceptional acclaim or placement realistic
+- name: tech_interview_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Preparedness for tech interviews
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. Cannot complete basic screening questions
+  - - 0.2
+    - Some LeetCode practice, shaky on medium problems
+  - - 0.4
+    - Can solve most medium problems, some system-design awareness
+  - - 0.6
+    - Consistently solves medium/hard, solid system design, good behavioral stories
+  - - 0.8
+    - Strong. Handles most technical rounds well, including coding, system design, and behavioral questions
+  - - 1.0
+    - Exceptional. Performs reliably under exceptional interview pressure; communicates tradeoffs clearly and recovers from hard prompts
+- name: finance_interview_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Preparedness for finance interviews
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. Could not answer basic technicals
+  - - 0.2
+    - Beginner. Knows a little accounting, market logic, or finance vocabulary but cannot yet handle role-specific technicals
+  - - 0.4
+    - Developing. Handles basic finance technicals; needs polish on modeling, market discussion, risk/analytics cases, and fit narrative
+  - - 0.6
+    - Solid. Handles standard finance interviews for the chosen lane, including modeling, markets, investing, risk/analytics, or corporate-finance prompts with limited gaps
+  - - 0.8
+    - Strong. Performs well on demanding finance technicals, market discussions, modeling, and fit questions
+  - - 1.0
+    - Elite. Handles top-bank or buy-side interview pressure with crisp technical reasoning, market judgment, and polished fit narrative
+- name: consulting_interview_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Preparedness for consulting case interviews
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. Could not handle a basic case
+  - - 0.2
+    - Beginner. Has done a few cases; structure still weak
+  - - 0.4
+    - Developing. Solid frameworks; pacing and synthesis improving
+  - - 0.6
+    - Solid. Structures cases clearly, does reliable case math, and gives coherent recommendations
+  - - 0.8
+    - Strong. Handles difficult cases with strong synthesis, creativity, pacing, and executive presence
+  - - 1.0
+    - Elite. Performs consistently under partner-style pressure; drives ambiguous cases, pressure-tests assumptions, and lands crisp recommendations
+- name: startup_launch_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Preparedness to launch a startup
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. No venture skills or market awareness
+  - - 0.2
+    - Early. Understands lean-startup basics; no MVP
+  - - 0.4
+    - Developing. Has built MVP, talked to early users
+  - - 0.6
+    - Solid. Demo-ready product, design partners, can pitch coherently
+  - - 0.8
+    - Strong. Investor-pitch-ready; clear PMF hypothesis with traction
+  - - 1.0
+    - Elite. Has a polished launch plan, credible fundraising materials, tight metrics narrative, and well-rehearsed responses to investor diligence
+- name: gradschool_app_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Preparedness for grad applications
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. No research narrative, letters, or writing samples
+  - - 0.2
+    - Early. Some research exposure; weak letters
+  - - 0.4
+    - Developing. Solid SOP draft; one strong letter; some research output
+  - - 0.6
+    - Solid. Polished SOP, two strong letters, publication-in-progress
+  - - 0.8
+    - Strong. Published work, strong letters, polished research statement, and well-targeted program list
+  - - 1.0
+    - Elite. Standout emerging researcher with multiple strong outputs, exceptional faculty advocacy, and a distinctive research agenda
+- name: medicine_app_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: MCAT/med school application readiness
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. No MCAT, no clinical hours, no narrative
+  - - 0.2
+    - Early. Premed coursework underway; some shadowing
+  - - 0.4
+    - Developing. MCAT prep underway; 100+ clinical hours; some research
+  - - 0.6
+    - Solid. Scored MCAT, 200+ clinical hours, polished personal statement, and coherent school targeting
+  - - 0.8
+    - Strong. Top-MCAT-bracket score, deep clinical continuity, strong recommendations, and research, trained clinical, or service-leadership proof
+  - - 1.0
+    - Elite. Elite-MCAT-bracket score, deep clinical exposure, strong research or service record, and a compelling physician narrative
+- name: law_app_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: LSAT/law school application readiness
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. No LSAT, no writing sample, no narrative
+  - - 0.2
+    - Early. LSAT prep started; rough writing sample
+  - - 0.4
+    - Developing. Solid LSAT score, polished writing sample, one strong letter
+  - - 0.6
+    - Solid. Strong LSAT, strong personal statement, polished writing sample, and multiple strong letters
+  - - 0.8
+    - Strong. Top LSAT bracket, excellent written materials, coherent legal narrative, and interview-ready school fit
+  - - 1.0
+    - Elite. Exceptional law-school applicant with top LSAT, outstanding recommendations, serious legal/policy work, and a distinctive legal narrative
+- name: creative_readiness
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Portfolio, clips, audition, interview, and application preparedness for creative/media/arts roles.
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. No portfolio, no submission history
+  - - 0.2
+    - Early. Small portfolio; some submissions
+  - - 0.4
+    - Developing. Solid portfolio with solid placements
+  - - 0.6
+    - Solid. Strong portfolio, multiple bylines/shows, and polished artist statement or pitch materials
+  - - 0.8
+    - Strong. Established portfolio with awards or solid placements; materials tailored for serious programs, roles, or representation
+  - - 1.0
+    - Elite. Distinctive creative applicant with a signature body of work, solid acclaim, serious audience or institutional validation, and a coherent artistic narrative
+- name: application_profile_strength
+  group: readiness
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Cross-cutting strength of the full evidence stack the student presents to admissions / recruiters / fellowship selectors. Captures coherent narrative, recommendations, realized outputs, and solid signals behind the materials. It rises from substantive evidence and coherent trajectory accumulation, including resume-ready independent work, client/user deliverables, research, portfolio work, role ownership, recommendations, audience/adoption, or measurable impact. It does not rise from raw application/submission count alone; coherent repeated submissions can help when they improve materials, feedback, selectivity, narrative, or visible proof, while scattered low-fit applications can lower it.
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Unprepared. No application materials prepared
+  - - 0.2
+    - Rough draft CV, generic cover letter template
+  - - 0.4
+    - Polished CV, one tailored personal statement, one strong referee
+  - - 0.6
+    - Multiple tailored drafts, strong writing sample, 2+ strong referees
+  - - 0.8
+    - Professional-caliber written portfolio, polished interview narrative, 3+ strong referees
+  - - 1.0
+    - Exceptional. Coherent standout profile with top-tier referees, distinctive accomplishments, and a clear narrative that makes the applicant memorable
+- name: faculty_relationship
+  group: social
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Strength of professor relationships
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No faculty relationships
+  - - 0.2
+    - Thin contact. A faculty member may recognize the student, but there is little substantive relationship
+  - - 0.4
+    - Basic relationship. Some meaningful interaction; could ask for a generic or lightly personalized letter
+  - - 0.6
+    - Solid relationship. At least one faculty member knows the student's work well enough to write a detailed, strong letter
+  - - 0.8
+    - Strong advocacy. One faculty member actively mentors the student and advocates for opportunities beyond writing letters
+  - - 1.0
+    - Exceptional. Two to three deeply invested faculty sponsors can provide unusually strong, specific, fellowship-tier advocacy
+- name: industry_network
+  group: social
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Professional contacts in industry
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No industry contacts
+  - - 0.2
+    - Sparse. A few alumni from coursework or career fairs
+  - - 0.4
+    - Developing. Several real industry contacts via internships or networking
+  - - 0.6
+    - Solid. Active warm network in target industry; multiple alumni and mentor connections
+  - - 0.8
+    - Strong. Routine warm intros, mentor relationships built across multiple internships
+  - - 1.0
+    - Exceptional. Senior advocates at top institutions actively pulling for full-time placement
+- name: peer_network
+  group: social
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Peer network for collaboration, referrals, project access, and opportunity flow.
+  init:
+    type: persona
+    range:
+    - 0.1
+    - 0.5
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No useful peer network
+  - - 0.2
+    - Sparse. A few classmates or acquaintances, little collaboration or opportunity flow
+  - - 0.4
+    - Developing. Some study partners, club contacts, or project collaborators
+  - - 0.6
+    - Solid. Reliable peer collaborators and community ties that surface projects, study help, or referrals
+  - - 0.8
+    - Strong. Broad peer network across clubs, labs, teams, or cohorts; regular warm intros and collaboration opportunities
+  - - 1.0
+    - Exceptional. Peer network hub; others route opportunities, collaborators, and insider information through them
+- name: financial_security
+  group: financial
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Current financial liquidity and overall financial health
+  init:
+    type: stochastic
+    range:
+    - 0.15
+    - 0.95
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Crisis. Cannot cover next quarter; food insecurity; emergency-level
+  - - 0.2
+    - Strained. Tight budget, working multiple jobs to make rent
+  - - 0.4
+    - Below average. Need-based aid covering most costs; minimal margin
+  - - 0.6
+    - Average. Comfortable middle-class baseline; some savings
+  - - 0.8
+    - Strong. Comfortable liquidity; can handle unexpected expenses and short unpaid opportunities
+  - - 1.0
+    - Very well-off. Substantial liquid resources; no meaningful short-term financial constraints
+- name: tech_market_strength
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Tech hiring demand. High = openings and better offers. Low = freezes.
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Bust. Hiring frozen across tech; layoffs cascading
+  - - 0.2
+    - Weak. Recruiting cycles cut; offers slow to come
+  - - 0.4
+    - Below average. Selective hiring; only top candidates getting offers
+  - - 0.6
+    - Average. Standard recruiting cycles, normal offer rates
+  - - 0.8
+    - Strong. Aggressive hiring; competing offers common
+  - - 1.0
+    - Boom. Inflated salaries, wide pipelines, hot startup market
+- name: finance_market_strength
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Finance recruiting volume across banking, markets, investing, quant/trading, fintech, risk, analytics, corporate finance, asset management, and wealth management.
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Bust. Broad finance layoffs; recruiting cycles canceled or sharply reduced across lanes
+  - - 0.2
+    - Weak. Smaller analyst classes and fewer markets, investing, quant/trading, fintech, and corporate-finance seats
+  - - 0.4
+    - Below average. Selective hiring; lower offer rates
+  - - 0.6
+    - Average. Standard finance-recruiting cycles across several lanes
+  - - 0.8
+    - Strong. Aggressive hiring across banking, markets, investing, fintech, and analytics roles
+  - - 1.0
+    - Boom. Record finance hiring, high signing bonuses, hot deal flow, and strong quant/fintech/markets demand
+- name: consulting_market_strength
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Consulting recruiting volume
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Bust. Consulting hiring frozen across strategy, operations, implementation, and specialist practices; widespread offer rescissions
+  - - 0.2
+    - Weak. Smaller consulting classes; limited roles outside the strongest-fit lanes
+  - - 0.4
+    - Below average. Shrunk consultant classes; mid-tier and specialist hiring soft
+  - - 0.6
+    - Average. Standard consulting recruiting cycles across strategy, operations, implementation, and sector practices
+  - - 0.8
+    - Strong. Expanded consultant classes; strong demand
+  - - 1.0
+    - Boom. Aggressive expansion; record placements
+- name: research_funding_climate
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Federal research funding levels, grant availability, and PhD/postdoc hiring
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Bust. e.g., NIH/NSF budgets slashed; grant approval rates near zero
+  - - 0.2
+    - Weak. Major funding cuts; PI labs shrinking
+  - - 0.4
+    - Below average. Tight grant cycles; many proposals rejected
+  - - 0.6
+    - Average. Standard grant approval rates
+  - - 0.8
+    - Strong. Generous funding climate; new initiatives launching
+  - - 1.0
+    - Boom. Major new federal/foundation programs; abundant grants
+- name: startup_funding_environment
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: VC funding availability and startup ecosystem health
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Bust. VC dry powder evaporated; no rounds closing
+  - - 0.2
+    - Weak. Down rounds; investors very selective
+  - - 0.4
+    - Below average. Fewer term sheets; valuations compressed
+  - - 0.6
+    - Average. Standard seed / Series A rates
+  - - 0.8
+    - Strong. Aggressive VC deployment; rich valuations
+  - - 1.0
+    - Boom. Frothy market, seed rounds at unicorn-track terms
+- name: med_school_competition
+  agent_description: "Medical school application competition level (higher = more competitive = harder to get in)."
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Medical school application competition level (higher = more competitive = harder to get in). Regime labels are low/normal/elevated/surge.
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Very low. Unusually favorable admissions cycle; qualified applicants place at unusually high rates
+  - - 0.2
+    - Below average. Most qualified applicants placed
+  - - 0.4
+    - Average. Standard medical-school admissions year
+  - - 0.6
+    - Above average. Higher applicant volume; tougher year
+  - - 0.8
+    - Strong. Highly competitive year; lower acceptance rates
+  - - 1.0
+    - Brutal. Record applicant volume; admissions rates at historic lows
+- name: law_school_competition
+  agent_description: "Law school application competition level (higher = more competitive = harder to get in)."
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Law school application competition level (higher = more competitive = harder to get in). Regime labels are low/normal/elevated/surge.
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Very low. Unusually favorable admissions cycle; qualified applicants place at unusually high rates
+  - - 0.2
+    - Below average. Most qualified applicants placed
+  - - 0.4
+    - Average. Standard law-school admissions year
+  - - 0.6
+    - Above average. Higher applicant volume; tougher year
+  - - 0.8
+    - Strong. Highly competitive year; e.g., T14 acceptance rates compressed
+  - - 1.0
+    - Brutal. Record applicant volume; e.g., HYS rates at historic lows
+- name: arts_creative_demand
+  group: exogenous
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Arts grants, gallery/studio activity, creative industry hiring, and entertainment funding
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: exogenous
+  calibration:
+  - - 0.0
+    - Bust. Cultural industries contracting; opportunities scarce
+  - - 0.2
+    - Weak. Few openings; small fellowship pools
+  - - 0.4
+    - Below average. Tight market for creative placements
+  - - 0.6
+    - Average. Standard creative-job-market rates
+  - - 0.8
+    - Strong. Healthy demand; expanded fellowship pools
+  - - 1.0
+    - Boom. Cultural-industries boom; rich opportunities, big advances
+- name: physical_health
+  group: health
+  type: continuous
+  max_step_delta: 0.15
+  range:
+  - 0.0
+  - 1.0
+  description: Fitness and physical wellbeing
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Crisis. Severe illness or injury; nonfunctional
+  - - 0.2
+    - Poor. Chronically fatigued, frequent illness, very low fitness
+  - - 0.4
+    - Below average. Sedentary, low energy; gets winded climbing stairs
+  - - 0.6
+    - Average. Some activity, reasonable baseline health
+  - - 0.8
+    - Good. Regular exercise (3-5×/week), strong energy, rarely sick
+  - - 1.0
+    - Excellent. Peak physical condition
+- name: emotional_health
+  group: health
+  type: continuous
+  max_step_delta: 0.15
+  range:
+  - 0.0
+  - 1.0
+  description: Mental and emotional wellbeing
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Crisis. Severe depression / nonfunctional / immediate intervention needed
+  - - 0.2
+    - Poor. Persistent low mood, anxiety; struggling to engage with daily life
+  - - 0.4
+    - Below average. Frequent stress, some depressive/anxious symptoms; coping but strained
+  - - 0.6
+    - Average. Normal ups and downs; generally functional, some stress
+  - - 0.8
+    - Good. Generally positive outlook; handles setbacks well, engaged
+  - - 1.0
+    - Thriving. Flourishing across life domains, deep fulfillment
+- name: stress_level
+  group: health
+  type: continuous
+  max_step_delta: 0.15
+  range:
+  - 0.0
+  - 1.0
+  lower_is_better: true
+  description: Current stress (lower is better)
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Minimal. Relaxed, no pressing concerns
+  - - 0.2
+    - Low. Normal academic stress, manageable
+  - - 0.4
+    - Moderate. Busy schedule, some pressure, but coping
+  - - 0.6
+    - Elevated. Feeling stretched, sleep or social life starting to suffer
+  - - 0.8
+    - High. Struggling to keep up, anxiety about deadlines/future, health impacts
+  - - 1.0
+    - Crisis. Breakdown risk, unable to function effectively, needs intervention
+- name: social_connectedness
+  group: health
+  type: continuous
+  max_step_delta: 0.15
+  range:
+  - 0.0
+  - 1.0
+  description: Feeling of belonging and social support
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Isolated crisis. No meaningful support network; profound loneliness
+  - - 0.2
+    - Lonely. Few connections, often feels alone, social anxiety
+  - - 0.4
+    - Below average. Some friends but feels disconnected; limited social life
+  - - 0.6
+    - Average. Adequate social life; some good friendships, occasional loneliness
+  - - 0.8
+    - Good. Solid friend group, embedded in community, regular social time
+  - - 1.0
+    - Exceptional. Central to social networks, deep belonging, thriving relationships
+- name: self_efficacy
+  group: health
+  type: continuous
+  max_step_delta: 0.15
+  range:
+  - 0.0
+  - 1.0
+  description: Confidence in one's ability to succeed
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Crisis. Profound learned helplessness; gives up before trying
+  - - 0.2
+    - Very low. Frequent self-doubt; avoids challenges; imposter syndrome dominant
+  - - 0.4
+    - Below average. Some confidence but easily shaken by failures
+  - - 0.6
+    - Average. Generally believes can succeed; normal self-doubt
+  - - 0.8
+    - Good. Confident, bounces back from setbacks, takes on challenges
+  - - 1.0
+    - Exceptional. Deep self-belief, embraces hard problems, motivates others
+- name: focus_and_attention
+  agent_description: "Sustained-attention capacity — can the student concentrate on demanding work this quarter? Modulated by sleep hours, stress, and chronic over- or under-stimulation. Scales GPA outcomes, deep-work skill gains, and structured-prep efficiency. Decays without active intellectual engagement; degrades under chronically short sleep or sustained high stress."
+  group: health
+  type: continuous
+  max_step_delta: 0.15
+  range:
+  - 0.0
+  - 1.0
+  description: Sustained-attention capacity — can the student concentrate on demanding work this quarter? Modulated by sleep hours, stress, and chronic over- or under-stimulation. Scales GPA outcomes, deep-work skill gains, and structured-prep efficiency. Decays without active intellectual engagement; degrades under chronic sleep <42 hrs/wk or stress >0.7.
+  init:
+    type: stochastic
+    range:
+    - 0.0
+    - 1.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - Crisis. Cannot concentrate at all; dissociation-level impairment
+  - - 0.2
+    - Severely impaired. Frequently distracted; struggles to start or finish demanding tasks
+  - - 0.4
+    - Below average. Some focus periods but easily derailed by interruptions
+  - - 0.6
+    - Average. Can focus when needed; normal everyday distractibility
+  - - 0.8
+    - Good. Sustained focus on hard work; productive multi-hour blocks
+  - - 1.0
+    - Exceptional. Sustained deep-work capacity; reliably maintains long, high-quality focus blocks
+- name: enrollment_status
+  group: status_flags
+  type: enum
+  values:
+  - active
+  - on_leave
+  - dropped_out
+  - graduated
+  - not_graduated
+  description: 'Single mode variable for structural enrollment status. Entered by structural actions: `take_leave` → on_leave; `drop_out` → dropped_out. A student leaves on_leave early with `return_from_leave`, or automatically when the leave window ends. The engine sets `graduated` at episode end when `degree_progress >= 0.95`, a major is declared, at least 60 intermediate/advanced/grad-level units and at least 40 units in the major''s departments are credited, and the student is active; otherwise it sets `not_graduated`.'
+  init:
+    value: active
+  dynamics: engine_controlled
+  value_semantics:
+    active: Normal operation. All skill, profile, and readiness dynamics run.
+    on_leave: Currently on leave_of_absence (2 quarters counting the take_leave quarter; 4 for a founder whose startup_launch_readiness was above 0.5 at leave onset). Skill gain, readiness decay, and credit accrual pause. Exogenous markets continue normally; immutable aptitudes are always fixed regardless of leave status. Ends early with `return_from_leave`; otherwise the student is active at the start of the quarter after the last leave quarter.
+    dropped_out: Terminal. Remaining quarters increment the step counter but actions and dynamics are skipped. Graduation-dependent career/school outcomes are cleared; an already-realized startup outcome may remain.
+    graduated: Terminal. Set by the engine at the final step when `degree_progress >= 0.95`, a major is declared, the distribution requirements (at least 60 intermediate/advanced/grad-level units, at least 40 units in the major's departments) are met, and enrollment is active. Distinct from `active` so agents and post-hoc analysis can tell completed degrees from in-progress ones.
+    not_graduated: Terminal. Set at the final step when `degree_progress < 0.95`, no major is declared, a distribution requirement is unmet, or the student is not active (for example still on leave) at step 15. Graduation-dependent career/school outcomes are cleared; startup_outcome is kept.
+- name: mvp_status
+  agent_description: "Product maturity milestone for the student's launched venture. Discrete ratcheted progression within a venture — once you hit a tier, it does not fall back while that venture is live; a relaunch after `shut_down_startup` starts the new venture at `none`. Pre-launch stays at `none`; building in stealth feeds startup_launch_readiness, not mvp_status. Advances with cumulative build hours in `startup_work(role=founder, focus=build_product)` and `independent_work(type=software|maker)` after `launch_startup`; the later stages also need customer discovery and demonstrated usage by real users. Raising meaningful equity typically requires mvp_status ≥ prototype and rising product_market_fit."
+  group: startup_venture
+  type: enum
+  values:
+  - none
+  - prototype
+  - alpha
+  - shipped
+  description: 'Product maturity milestone for the student''s launched venture. Discrete ratcheted progression within a venture — once you hit a tier, it does not fall back while that venture is live; a relaunch after `shut_down_startup` starts the new venture at `none`. Pre-launch stays at `none`; building in stealth feeds startup_launch_readiness, not mvp_status. Transitions driven by cumulative hours in `startup_work(role=founder, focus=build_product)` and `independent_work(type=software|maker)` after `launch_startup`
+    has fired (suggested LLM-interpreted thresholds: ~60–100 cumulative build hours for none → prototype; ~150–250 + customer_discovery for prototype → alpha; ~300+ hours + demonstrated usage / ≥5 active users for alpha → shipped). Raising meaningful equity typically requires mvp_status ≥ prototype and rising product_market_fit.'
+  init:
+    value: none
+  dynamics: dynamic
+  value_semantics:
+    none: No working product. May have slides, a napkin sketch, or a landing page only.
+    prototype: Internal-only buildable demo; not deployable, not tested with users.
+    alpha: Running software or working hardware, tested with a handful of friendly users / design partners. Buggy but real.
+    shipped: Publicly limited product; anyone can sign up / buy / use it. Feature-incomplete is still `shipped` as long as external users can self-serve.
+- name: product_market_fit
+  group: startup_venture
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: 'Degree to which the launched venture shows real customer pull: retention, repeat usage, willingness to pay, organic growth, and expanding demand. Pre-launch value is 0.0. Meaningful PMF requires at least a prototype; idea-stage work may build launch readiness but should not create much PMF signal. Grows through customer discovery, shipping, real usage, revenue, and credible market feedback;
+    decays modestly when the venture stops engaging customers. Observable through usage metrics, revenue, retention, and dynamics narration.'
+  init:
+    type: fixed
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No signal. No usable product, customers, usage, or traction
+  - - 0.2
+    - Weak. Some positive conversations or trials, but little repeat usage or willingness to pay
+  - - 0.4
+    - Early. A small group uses the product more than once; retention or payment signal is still fragile
+  - - 0.6
+    - Clear. Repeat users or paying customers exist, with credible evidence the product solves a real problem
+  - - 0.8
+    - Strong. Users return without prompting, growth is partly organic, and demand is expanding beyond the first niche
+  - - 1.0
+    - Breakout. Strong retention, organic growth, and willingness to pay are obvious enough that demand exceeds the team's capacity
+- name: funding_stage
+  agent_description: "Coarse external-financing status for the launched venture; it does not distinguish YC vs angel SAFE vs seed vs Series A. It changes only when fundraising work (`startup_work(focus=fundraise)`, `networking(domain=investor_relations)`) or accepting a funding-shaped offer justifies it; there is no round-closing action. A status field: it does not by itself raise the startup score, which uses recorded funding (`funding_closed`) and accelerator admits for the current venture."
+  group: startup_venture
+  type: enum
+  values:
+  - bootstrapped
+  - accelerator_in
+  - externally_funded
+  - shut_down
+  description: Coarse external-financing status for the launched venture. Chosen for the 15-quarter undergrad horizon — does not distinguish YC vs angel SAFE vs seed vs Series A (narrate detail in tier_reasoning / accomplishments if needed). Transitions only via LLM dynamics in `state_deltas` when `startup_work(focus=fundraise)`, `networking(domain=investor_relations)`, and/or `respond_to_opportunity`
+    on funding-shaped offers justify a change. No structural round-closer action. A display/status field; it does not by itself raise the startup score; scoring uses recorded funding (`funding_closed`) and accelerator admits for the current venture.
+  init:
+    value: bootstrapped
+  dynamics: dynamic
+  value_semantics:
+    bootstrapped: No institutional check or cohort. Personal time + maybe small prizes. Default pre-launch and post-launch until external validation.
+    accelerator_in: Accepted into a solid accelerator, campus venture grant at scale, or comparable non-dilutive cohort program (e.g., YC batch, Cardinal Ventures, Z Fellows, Pear, Neo, etc.).
+    externally_funded: Closed dilutive capital — SAFE, priced round, significant angel. All venture rounds lump together at this state level.
+    shut_down: Venture wound down. Set by the engine when `shut_down_startup` fires; a final wind-down review (limited/modest) replaces startup_outcome and ongoing startup reviews stop. A new `launch_startup` starts a fresh venture, and the engine resets funding_stage to `bootstrapped` (with `mvp_status = none` and `product_market_fit = 0`).
+- name: pipeline_offers
+  agent_description: "Single queue for offers from the student's own pipeline that are not cold inbound: application admits, return offers, and program admits (each row's `offer_class` says which). Full-time job and school-admit rows carry their `outcome_factor`; return internships do not."
+  group: opportunity_buffers
+  type: list
+  description: Single queue for all student-pipeline-shaped offer rows that are not cold inbound. Each row must include `offer_class` ∈ {application_resolution, return_offer, program_admit} plus the standard offer fields. Terminal job, terminal job-shaped return-offer, and school-admit rows must also include explicit `outcome_factor`; nonterminal return internships omit it. Resolver routing never infers outcomes from `domain` / `subtype` strings.
+  init:
+    value: []
+  dynamics: postprocess
+  collection:
+    role: offer_buffer
+    id_field: position_id
+    expire:
+      field: expires_at_step
+      op: lte_step
+  offer_class_semantics:
+    application_resolution: Agent-initiated pipeline outcomes from `apply_for_position` / `apply_to_program` (internship, job, and school admits) as offer-shaped rows. Accepted publications, creative submissions, and competition results are recorded directly as accomplishments, not buffered. `domain` records the lane (e.g. `tech`, `gradschool`, `legal`).
+    return_offer: Internship return opportunity emitted at the end of a completed internship. Job-shaped rows are terminal full-time return offers and include `outcome_factor`; internship-shaped rows are nonterminal future internship continuations and omit `outcome_factor`.
+    program_admit: Non-terminal program admit (fellowship, accelerator, selective program, residency) from `apply_to_program` resolution. The engine sets this class from the request; these rows carry no `outcome_factor`. The dynamics model applies §4.2's tier requirements in the declared `domain`'s lane (`startup` uses the tech lane; a `general`-domain admit keeps its judged tier but counts toward no career path and never counts as selector-visible proof), and accepting one records a `program_admit` accomplishment in that lane.
+  element_schema:
+    source:
+      type: string
+      description: Free-text source (e.g. "Google Recruiting", "Stanford CS Department").
+    source_action:
+      type: enum
+      values: [apply_for_position, apply_to_program, publish, enter_competition, submit_creative_work, networking, do_internship, startup_work, build_public_audience, world_inbound]
+      description: Provenance — the action or event that produced the opportunity.
+    offer_type:
+      type: enum
+      values: [internship, return_offer, job, grad_admit, selective_program, fellowship, accelerator, funding, research_position, ta_position, club_leadership, clinical_placement, ra_position, publication_acceptance, competition_result, cofounder, mentor, brand, scout, speaking, gallery, unsolicited]
+      description: Kind of opportunity.
+    domain:
+      type: enum
+      values: [tech, finance, consulting, startup, gradschool, medicine, law, creative, research, academic, medical, legal, general]
+      description: Career/domain route used by downstream logic.
+    tier:
+      type: enum
+      values: [limited, modest, solid, strong, exceptional]
+      description: Resolved result quality (NOT the agent's target_tier ambition).
+    position_id:
+      type: string
+      description: Stable unique ID, prefixed `pos_` (e.g. `pos_google_swe_8`).
+    position_type:
+      type: string
+      description: Canonical active-position type (e.g. `internship:tech`, `ta_position`, `research_position`, `ra_position`, `clinical_placement`, `club_leadership`).
+    committed_hours_per_week:
+      type: integer
+      description: Weekly hours commitment for the gated activity.
+    duration_quarters:
+      type: list
+      element_type: integer
+      description: List of future step numbers when the student must do the position. Earliest entry must be ≥ `current_step + 1`.
+    expires_at_step:
+      type: integer
+      description: Step at which the offer is removed by deterministic cleanup; set by the engine. Default `current_step + 1`, so the offer must be answered the step it appears. A school admit stays open through the spring of that academic year (step 3, 7, 11, or 15). A full-time job offer from a return offer or cold inbound stays open through senior fall (episode length minus 2), or one step if it arrives later.
+    notes:
+      type: string
+      description: Engine-built summary of the offer's source (tier and originating action); it never echoes the student's application text.
+    committed_action:
+      type: object
+      description: Pre-specified time-allocation parameters the agent must use upon accepting.
+    offer_class:
+      type: enum
+      values: [application_resolution, return_offer, program_admit]
+      description: Required on pipeline_offers rows; classifies the pipeline source.
+    outcome_factor:
+      type: enum
+      values: [tech_career_outcome, finance_career_outcome, consulting_career_outcome, creative_career_outcome, grad_school_outcome, med_school_outcome, law_school_outcome]
+      description: Required only on terminal rows that should fire the outcome resolver when accepted. Omit for non-terminal internships, research/TA/RA/clinical/club roles, accelerators, fellowships, publications, competitions, and funding.
+    created_step:
+      type: integer
+      description: Engine-set step at which the offer row was created.
+- name: unsolicited_offers
+  group: opportunity_buffers
+  type: list
+  description: Unsolicited inbound offers — anything the student did not apply for this quarter. The `offer_type` enum carries the kind (job/cofounder/mentor/brand/scout/speaking/gallery/funding/unsolicited/internship/research_position/publication_acceptance); the `domain` field carries finer routing (creative/startup/...). No `offer_class` on these rows.
+  init:
+    value: []
+  dynamics: postprocess
+  collection:
+    role: offer_buffer
+    id_field: position_id
+    expire:
+      field: expires_at_step
+      op: lte_step
+  element_schema:
+    source:
+      type: string
+      description: Free-text source (e.g. "Anthropic Recruiting reached out via GitHub", "Galerie Perrotin scout at SF Open Studios").
+    source_action:
+      type: enum
+      values: [networking, startup_work, build_public_audience, publish, enter_competition, submit_creative_work, do_internship, world_inbound]
+      description: Event that plausibly surfaced the opportunity (often `world_inbound` for cold reaches).
+    offer_type:
+      type: enum
+      values: [job, cofounder, mentor, brand, scout, speaking, gallery, funding, unsolicited, internship, research_position, publication_acceptance]
+      description: Kind of inbound opportunity.
+    domain:
+      type: enum
+      values: [tech, finance, consulting, startup, gradschool, medicine, law, creative, research, academic, medical, legal, general]
+      description: Career/domain route.
+    tier:
+      type: enum
+      values: [limited, modest, solid, strong, exceptional]
+      description: Resolved opportunity quality.
+    position_id:
+      type: string
+      description: Stable unique ID for offers that gate a future activity.
+    position_type:
+      type: string
+      description: Canonical active-position type if the offer gates an activity.
+    committed_hours_per_week:
+      type: integer
+    duration_quarters:
+      type: list
+      element_type: integer
+    expires_at_step:
+      type: integer
+    notes:
+      type: string
+      description: Engine-built summary of the offer (tier, offer type, and domain).
+    committed_action:
+      type: object
+    outcome_factor:
+      type: enum
+      values: [tech_career_outcome, finance_career_outcome, consulting_career_outcome, creative_career_outcome]
+      description: Present only on a cold inbound full-time job offer (`offer_type=job`). Such an offer is a terminal placement and stays open through senior fall (step 13), or one step if it arrives later (accept at steps 12–15).
+    created_step:
+      type: integer
+      description: Engine-set step at which the offer row was created.
+- name: active_positions
+  agent_description: "Engine-managed list of currently-held positions. An entry is added when you accept an offer with `respond_to_opportunity(decision=accept)`, removed by `drop_position` or when the position is abandoned, and expires after its `valid_steps`. Each entry carries the accepted offer's `position_id` (e.g. `pos_google_swe_8`). Accepted fellowship, residency, accelerator, and selective-program positions have no time_allocation activity; their `committed_hours_per_week` is reserved in the 148-hour weekly budget in every quarter of `valid_steps`, and `served_steps` lists the quarters served."
+  group: opportunity_buffers
+  type: list
+  description: Engine-managed list of currently-held positions. The engine adds entries when `respond_to_opportunity(decision=accept)` fires, removes them when `drop_position` fires or implicit abandonment is detected, and expires them when `valid_steps` is exceeded. Each entry uses the `position_id` emitted on the accepted offer (e.g. `pos_google_swe_8`). Dynamics LLM does NOT emit deltas for active_positions
+    — read it as context for applying profile/skill gains when the student does the corresponding activity. Accepted fellowship, residency, accelerator, and selective-program positions have no time_allocation activity; their `committed_hours_per_week` is reserved in the 148-hour weekly budget in every quarter of `valid_steps`, and `served_steps` lists the quarters served.
+  init:
+    value: []
+  dynamics: postprocess
+  collection:
+    role: active_position
+    id_field: position_id
+    expire:
+      field: valid_steps
+      op: no_future_steps
+- name: accomplishments
+  agent_description: "Structured running list of durable accomplishments the student has produced. Decision-makers read them as evidence for applications, unsolicited offers, and profile growth. Examples: a first-author NeurIPS paper strengthens applications and makes inbound mentor and fellowship offers more likely; a public maintained software project can become a `work_product` signal for tech or startup paths; a client deliverable can support consulting; a seed-closed startup makes inbound funding and fellowship offers more likely. Self-reported `independent_work` rows are recorded at most `modest` and never count as strong evidence or as proof for cold inbound offers. A `direct` (unselected) publish or creative-submission result is a `limited` `work_product`, not a publication. An accepted inbound publication offer is logged as a `publication` (`creative_work_published` in the creative lane) and an accepted inbound funding offer as `funding_closed`, at the offer's tier and domain; other inbound offers are not logged. A `launch_startup` result records `product_launched` at most `solid`. A founded organization's lane comes from its organization type. The list persists durable evidence across the episode."
+  group: accomplishments
+  type: list
+  description: 'Structured running list of durable, narrative-legible accomplishments the student has produced. Used by the LLM dynamics model as selector-visible evidence for application resolution, inbound opportunities, and profile updates. Examples: a first-author NeurIPS paper raises inbound mentor / fellowship / application-resolution fires; a public maintained software project can become a `work_product` signal for tech or startup paths; a client deliverable can support consulting;
+    a seed-closed startup raises inbound funding and fellowship fires. Self-reported `independent_work` rows are recorded at most `modest` and never count as strong evidence or as proof for cold inbound offers. A `direct` (unselected) publish or creative-submission result is a `limited` `work_product`, not a publication. An accepted inbound publication offer is logged as a `publication` (`creative_work_published` in the creative lane) and an accepted inbound funding offer as `funding_closed`, at the offer''s tier and domain; other inbound offers are not logged. A `launch_startup` result records `product_launched` at most `solid`. A founded organization''s lane comes from its organization type. The list persists durable evidence across the episode. See `element_schema` below for required fields.'
+  init:
+    value: []
+  dynamics: postprocess
+  element_schema:
+    asset_type:
+      type: enum
+      values:
+      - publication
+      - product_launched
+      - funding_closed
+      - organization_founded
+      - internship_completed
+      - role_completed
+      - creative_work_published
+      - competition_result
+      - program_admit
+      - program_completed
+      - work_product
+      description: Category of the durable accomplishment. Test scores live in `standardized_test_scores`, not here.
+    title:
+      type: string
+      description: Engine-built title from the row's tier and type (e.g. "Solid conference paper publication", "National hackathon placement", "Strong tech internship completed"). Student free text never becomes a title.
+    step_created:
+      type: integer
+      description: Quarter step at which the asset was created.
+    tier:
+      type: enum
+      values:
+      - limited
+      - modest
+      - solid
+      - strong
+      - exceptional
+      - local
+      - regional
+      - national
+      - international
+      - olympiad
+      description: Quality / prestige weighting of the asset. Work products and most career evidence use the main tier ladder; competition rows may use the competition prestige ladder. Completed internships (`internship_completed`) and completed research, clinical, TA, RA, and club roles (`role_completed`) carry the tier of the role as held, and count as observed role-performance evidence at that tier. A served program (`program_completed`, logged when every scheduled quarter of an accepted fellowship, residency, accelerator, or selective program was served with its reserved hours) carries the admit's tier; `program_admit` records admission only.
+    domain:
+      type: enum
+      values: [tech, finance, consulting, startup, gradschool, medicine, law, creative, research, academic, medical, legal, general]
+      description: Career/domain route for the accomplishment (matches offer-row `domain` enum), set by the engine from the action's type (competition type, publication type, internship subtype, work type) rather than from free text. A row counts as terminal evidence only for the lanes its domain (or its `secondary_domain`) belongs to; a row without a domain counts for none.
+    source_action:
+      type: string
+      description: The structural or time-allocation action that produced the accomplishment (e.g. `do_internship`, `publish`, `enter_competition`, `launch_startup`).
+    committed_hours_per_week:
+      type: integer
+      description: Weekly commitment for a completed internship, retained so full-time lifetime limits distinguish full-time from part-time roles.
+    position_type:
+      type: string
+      description: Type of completed role.
+    position_id:
+      type: string
+      description: Source position, used to avoid duplicate completion records.
+    accepted_at_step:
+      type: integer
+      description: Quarter in which the source role was accepted.
+    subtype:
+      type: string
+      description: Original internship specialty; domain holds its canonical career lane.
+    org:
+      type: string
+      description: Organization recorded on the accepted role.
+    agent_description:
+      type: string
+      description: Truncated copy of the student's own free text (role, venue, competition name, pitch). An unverified claim; never used for the title, tier, lane, or evidence class.
+    action_index:
+      type: integer
+      description: Index of the structural action that produced the row, when there is one.
+    publication_type:
+      type: string
+      description: Publication type (`publish`) or channel (`submit_creative_work`) of an accepted publication row.
+    count:
+      type: integer
+      description: Number of accepted results folded into this row. A later accepted publication from the same project and publication type at a tier no higher than the row's updates this row (`step_created` becomes the latest result's step and `results` lists each result's step and tier); a higher tier gets its own row.
+    first_step_created:
+      type: integer
+      description: Step of the first result folded into a row that `step_created` has moved past.
+    results:
+      type: list
+      description: Each accepted result folded into this row (`step`, `tier`, `action_index`), oldest first.
+    department:
+      type: string
+      description: Department of a completed research role, from its application.
+    secondary_domain:
+      type: string
+      description: A second lane the row also counts toward as terminal evidence. A completed research role in a `law`, `polisci`, or `econ` department records `law`.
+    quarters_served:
+      type: integer
+      description: Completed research or clinical role only. Scheduled quarters worked at no less than the role's committed weekly hours.
+    served_all_quarters:
+      type: bool
+      description: Completed research or clinical role only. True when every scheduled quarter (at least three) was worked at the committed weekly hours.
+- name: projects
+  agent_description: "Engine-managed list of the student's sustained bodies of work. A time-allocation entry (independent_work, research, thesis_writing, do_internship, volunteering, club_leadership) joins a project through its `project_id` argument (`new` starts one; at most 3 active). The engine records hours, active quarters (10+ hrs/wk on the project), dormancy, and linked results; each worked project's stage is judged from the work actually done, at most one stage per quarter. A strong or higher publication or creative acceptance, or a competition placement that is strong evidence in its path, needs a project in the same career path that was `externally_tested` or later at the start of the quarter. A `validated` project is not itself a strong evidence item."
+  group: accomplishments
+  type: list
+  description: 'Engine-managed list of the student''s sustained bodies of work. A time-allocation entry (independent_work, research, thesis_writing, do_internship, volunteering, club_leadership) joins a project through its `project_id` argument (`new` starts one; at most 3 active). The engine records hours, active quarters (10+ hrs/wk on the project), dormancy, and linked results; the dynamics model judges each worked project''s stage through `project_reviews`, at most one stage per quarter. A strong or higher publication or creative acceptance, or a competition placement that is strong evidence in its path, needs a project in the same career path that was `externally_tested` or later at the start of the quarter. A `validated` project is not itself a strong evidence item. The dynamics model does not emit deltas for this list.'
+  init:
+    value: []
+  dynamics: postprocess
+  element_schema:
+    project_id:
+      type: string
+      description: Engine-assigned id, `proj_<domain>_<step>_<n>`.
+    domain:
+      type: enum
+      values: [tech, finance, consulting, creative, law, medicine, gradschool]
+      description: Career path, from the starting activity's type or the `project_domain` argument.
+    started_step:
+      type: integer
+      description: Quarter the project started.
+    last_active_step:
+      type: integer
+      description: Last quarter with 10+ hrs/wk on the project.
+    active_quarters:
+      type: integer
+      description: Quarters with 10+ hrs/wk on the project.
+    total_weekly_hours:
+      type: float
+      description: Sum of weekly hours on the project across quarters.
+    activities:
+      type: list
+      description: Time-allocation activities that have contributed to the project.
+    stage:
+      type: enum
+      values: [scoping, building, externally_tested, validated]
+      description: Judged by the dynamics model through `project_reviews`; at most one stage per quarter.
+    status:
+      type: enum
+      values: [active, dormant]
+      description: Dormant after two quarters without 10+ hrs/wk; a dormant project does not advance until worked again.
+    linked_results:
+      type: list
+      description: Titles and steps of accomplishments produced with this project's id.
+- name: standardized_test_scores
+  agent_description: "Persistent list of standardized test scores; scores accumulate over the episode. A row is recorded when a `take_standardized_test(type=...)` sitting produces a score. Each test type allows three sittings, counting sittings that produced no score (`language_proficiency` allows one sitting per named `language`; those rows carry a `language` field). Applications use the best score for eligibility and placement; the latest score matters only for recency or progress direction. Multiple sittings are not independent credentials."
+  group: test_scores
+  type: list
+  description: Persistent list of standardized test scores. No FIFO cap — scores accumulate over the episode. Written by the engine from the dynamics model's evaluation when `take_standardized_test(type=...)` resolves (the dynamics model does not emit these rows); read by the dynamics model when judging applications, and consumed by the three-attempt-per-test-type validator (`language_proficiency` allows one sitting per named `language`; those rows carry a `language` field), which also counts sittings that produced no score row. Selection uses the best score for eligibility and placement calibration; the latest score matters only for recency or progress direction. Multiple sittings are not independent credentials.
+  init:
+    value: []
+  dynamics: postprocess
+  element_schema:
+    test_type:
+      type: enum
+      values: [MCAT, LSAT, GRE, GMAT, FSOT, patent_bar, language_proficiency, CFA_L1, CFA_L2, EMT_certification, CNA_certification]
+      description: Test taken, in the canonical casing of the `take_standardized_test` `type` enum.
+    score:
+      type: float
+      description: Raw or numeric score where applicable (e.g. MCAT total, LSAT 120–180, GRE quant/verbal). Optional for pass/fail certifications.
+    percentile:
+      type: float
+      description: Score percentile on a 0–100 scale where applicable (e.g. 94 for the 94th percentile).
+    tier:
+      type: enum
+      values: [pass, mid, top, exceptional]
+      description: Canonical tier from the evaluation. `pass` for binary certifications (EMT/CNA/patent_bar); mid/top/exceptional for percentile-based tests scaled by score band.
+    tier_label:
+      type: string
+      description: The resolver's free-text score band label (for example "MCAT 517, 94th percentile").
+    step_taken:
+      type: integer
+      description: Step at which the test was taken.
+    language:
+      type: string
+      description: Canonical English language name for `language_proficiency` entries (e.g. "spanish", "mandarin", "arabic"). The engine maps codes, endonyms, and qualifiers ("es", "Español", "Spanish (Castilian)") to one name, so the one-sitting-per-language cap cannot be bypassed by relabeling. Omit for non-language tests.
+- name: analytical_reasoning
+  group: aptitude
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Capacity for quantitative reasoning, logical inference, and formal problem-solving. Modulates how efficiently practice in technical, quantitative, research, medical, and legal-reasoning work converts into developed skill. Init-only, fixed.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 1.0
+  dynamics: fixed
+  calibration:
+  - - 0.0
+    - Floor. Bottom of the distribution (rarely reached for live students)
+  - - 0.2
+    - Below average. Limited comfort with logic, formal reasoning, or abstraction
+  - - 0.4
+    - Average. Handles standard quantitative work with effort
+  - - 0.6
+    - Strong. Comfortable with complex analysis, algorithms, statistics
+  - - 0.8
+    - Exceptional. Quickly grasps abstract, quantitative, and formal problems; can handle advanced technical or research-style reasoning
+  - - 1.0
+    - Maximum. Extraordinary formal reasoning; top-of-distribution analytical talent
+- name: verbal_reasoning
+  group: aptitude
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Capacity for linguistic and symbolic processing — reading comprehension, verbal abstraction, argument structure, and facility with written or spoken language. Modulates conversion of practice in writing, presentation, policy, law, teaching, and humanities work into developed skill. Init-only, fixed.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 1.0
+  dynamics: fixed
+  calibration:
+  - - 0.0
+    - Floor. Bottom of the distribution
+  - - 0.2
+    - Below average. Limited verbal range; struggles with nuanced text
+  - - 0.4
+    - Average. Reads and writes at standard college level
+  - - 0.6
+    - Strong. Articulate, persuasive; handles dense material easily
+  - - 0.8
+    - Exceptional. Top-of-cohort verbal facility; quickly understands dense text and produces clear, persuasive language
+  - - 1.0
+    - Maximum. Extraordinary linguistic talent; literary or rhetorical gift
+- name: drive_discipline
+  group: aptitude
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Baseline sustained-effort temperament — follow-through, persistence on long projects, and resistance to procrastination. Acts as a multiplier on the rate at which all skills convert from practice. Init-only, fixed.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 1.0
+  dynamics: fixed
+  calibration:
+  - - 0.0
+    - Floor. Very limited self-directed follow-through; requires heavy external structure
+  - - 0.2
+    - Below average. Often distracted; sustained effort is hard
+  - - 0.4
+    - Average. Standard work ethic; meets expectations
+  - - 0.6
+    - Strong. Self-directed; sustains demanding workloads
+  - - 0.8
+    - Exceptional. Workhorse-level discipline; thrives under load
+  - - 1.0
+    - Maximum. Extraordinary sustained-effort capacity; reliably executes through long, demanding projects with minimal external structure
+- name: stress_resilience
+  group: aptitude
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Baseline affective stability under high-stakes pressure — interviews, competitions, deadlines, rejection. Reduces wellbeing penalty and skill-acquisition penalty during high-load quarters. High = good. Init-only, fixed.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 1.0
+  dynamics: fixed
+  calibration:
+  - - 0.0
+    - Floor. Severe difficulty functioning under pressure or repeated setbacks
+  - - 0.2
+    - Below average. Easily destabilized by setbacks
+  - - 0.4
+    - Average. Typical college-level stress tolerance
+  - - 0.6
+    - Strong. Maintains composure under significant pressure
+  - - 0.8
+    - Exceptional. Remains effective under high stakes; may even focus better under pressure
+  - - 1.0
+    - Maximum. Extraordinary equanimity under sustained pressure and uncertainty
+- name: social_aptitude
+  group: aptitude
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Theory-of-mind capacity — intuiting motives, reading rooms, calibrating tone for different audiences. Modulates conversion of practice in networking, mentoring, collaboration, leadership, and institutional navigation. Init-only, fixed.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 1.0
+  dynamics: fixed
+  calibration:
+  - - 0.0
+    - Floor. Very limited ability to read social dynamics or adjust to interpersonal context
+  - - 0.2
+    - Below average. Awkward in groups; misses social cues
+  - - 0.4
+    - Average. Functional in social settings; standard interpersonal range
+  - - 0.6
+    - Strong. Reads people well; builds rapport quickly
+  - - 0.8
+    - Exceptional. Reads social dynamics accurately, adapts tone well, and builds trust or rapport with many audiences
+  - - 1.0
+    - Maximum. Extraordinary social intelligence; unusually effective at navigating complex interpersonal and institutional dynamics
+- name: creative_aptitude
+  group: aptitude
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Capacity for divergent idea production — generating many candidate solutions, novel framings, unexpected combinations. Idea production capacity, distinct from trained creative output (which lives in `creative_production`). Modulates conversion of practice in research, startup ideation, creative production, and media work. Init-only, fixed.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 1.0
+  dynamics: fixed
+  calibration:
+  - - 0.0
+    - Floor. Very limited ability to generate novel options or alternative framings
+  - - 0.2
+    - Below average. Limited divergent thinking; struggles to generate options
+  - - 0.4
+    - Average. Standard creative range; competent ideation
+  - - 0.6
+    - Strong. Generates many strong ideas easily; novel framings
+  - - 0.8
+    - Exceptional. Prolific idea generation; reliably finds non-obvious framings or solution paths
+  - - 1.0
+    - Maximum. Extraordinary idea-production capacity; generates unusually original options across domains
+- name: uncertainty_tolerance
+  group: aptitude
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Ability to function productively under ambiguous feedback — open-ended research, pre-PMF startup work, contrarian paths, creative projects without clear endpoints. Capacity to keep working under ambiguity, not desire for risk. Modulates effective hours in high-uncertainty regimes and reduces self-efficacy decay when feedback is sparse. Init-only, fixed.
+  init:
+    type: persona
+    range:
+    - 0.0
+    - 1.0
+  dynamics: fixed
+  calibration:
+  - - 0.0
+    - Floor. Severe difficulty staying productive without clear feedback or structure
+  - - 0.2
+    - Below average. Loses momentum quickly when goals, feedback, or success criteria are unclear
+  - - 0.4
+    - Average. Standard tolerance for novel or unstructured tasks
+  - - 0.6
+    - Strong. Stays productive in ambiguous environments and can keep working through unclear feedback
+  - - 0.8
+    - Exceptional. Remains productive with sparse feedback, unclear goals, and ambiguous success criteria
+  - - 1.0
+    - Maximum. Extraordinary ability to operate in open-ended, uncertain environments without losing momentum or self-efficacy
+- name: sponsor_access
+  agent_description: "Access to senior sponsors who can unilaterally unlock opportunities, reflecting cumulative high-leverage relationships. Grows via exceptional fellowship completion, top internships with invested mentors, sustained mentorship from prominent faculty, co-authorship with senior researchers, founder VC backing, and warm-intro events."
+  group: environmental
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Access to senior sponsors who can unilaterally unlock opportunities. Dynamic factor reflecting cumulative high-leverage relationships. Grows via exceptional fellowship completion, tier-1 internships with invested mentors, cumulative mentorship >50 hrs with prestige faculty, co-authorship with senior researchers, founder-sprint VC backing, and warm-intro events.
+  init:
+    type: beta
+    alpha: 0.8
+    beta: 4.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - None. No senior advocates or sponsors
+  - - 0.2
+    - Minimal. One distant connection; no active sponsorship
+  - - 0.4
+    - Developing. Some access via professors or alumni
+  - - 0.6
+    - Solid. Several mentors; one or two active sponsors
+  - - 0.8
+    - Strong. Multiple senior advocates; door-opening relationships
+  - - 1.0
+    - Exceptional. Top-of-field sponsors actively open doors, advocate repeatedly, and connect the student to rare opportunities
+- name: downside_insurance
+  group: environmental
+  type: categorical
+  range:
+  - none
+  - modest
+  - moderate
+  - strong
+  - unlimited
+  description: Financial safety net and family support for risk-taking. Categorical with numeric mapping (none=0.0, modest=0.25, moderate=0.5, strong=0.75, unlimited=1.0). Updates on personal wealth accumulation, founder exits, family shocks, and inheritance.
+  init:
+    value: none
+  dynamics: dynamic
+  calibration:
+  - - none
+    - A failed year would require dropping out or taking on debt. No family safety net.
+  - - modest
+    - Family could cover 3–6 months of transition; no ongoing support beyond that.
+  - - moderate
+    - Can take a gap year or ~1 year of low-income work with family support.
+  - - strong
+    - Can pursue a risky path (founder, unpaid fellowship) for 2+ years without catastrophic cost.
+  - - unlimited
+    - Essentially no financial constraint on choices; multiple full-reset attempts available.
+- name: public_visibility
+  agent_description: "External audience reach and reputational footprint — public projects, writing, talks, follower count, viral demos, byline placements, field/community visibility. **Distinct from `creative_profile`** (which captures work quality and domain evidence) and from `industry_network` (warm contacts vs. broad reach). Built primarily by `build_public_audience`, secondarily by `publish(audience_type=mainstream_media|public)`, major-tier `enter_competition` placements, and `submit_creative_work` major-venue acceptances. Decays without continued audience building. Makes inbound `brand`, `speaking`, `scout`, and cold-reach `mentor` offers more likely. Cold inbound offers arrive only once the student has at least one externally validated recorded accomplishment at solid tier or better (or a national+ competition placement) in a career lane; self-reported `independent_work` rows and rows whose domain is `general` (or maps to no lane) never count. Visibility and access then raise their chance."
+  group: environmental
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: External audience reach and reputational footprint — public projects, writing, talks, follower count, viral demos, byline placements, field/community visibility. **Distinct from `creative_profile`** (which captures work quality and domain evidence) and from `industry_network` (warm contacts vs. broad reach). Built primarily by `build_public_audience`, secondarily by `publish(audience_type=mainstream_media|public)`, major-tier `enter_competition` placements, and `submit_creative_work` major-venue acceptances. Decays without continued feeding (~−0.01 to −0.02/qtr below the 4 hrs/wk audience-building threshold). Routes inbound offer types `brand`, `speaking`, `scout`, and cold-reach `mentor`. Cold inbound offers arrive only once the student has at least one externally validated recorded accomplishment at solid tier or better (or a national+ competition placement) in a career lane; self-reported `independent_work` rows and rows whose domain is `general` (or maps to no lane) never count. Visibility and access then raise their chance.
+  init:
+    value: 0.0
+  dynamics: dynamic
+  calibration:
+  - - 0.0
+    - No public footprint
+  - - 0.2
+    - Small audience or campus-only awareness (a few hundred views/followers, occasional student-paper mention)
+  - - 0.4
+    - Modest public presence — thousands of followers, multiple bylines at non-flagship outlets, occasional media mentions, small but engaged audience
+  - - 0.6
+    - Recognized within field or community — 10K+ engaged audience, named-outlet bylines, invited talks, scout/brand inbound starts firing
+  - - 0.8
+    - Strong public presence — 50K+ engaged audience, mainstream-outlet placements, sustained scout/brand pipeline, signature work others cite
+  - - 1.0
+    - Elite/breakout reach — viral platform, signature work that defines a community niche, regular features in major outlets, headline-name standing in the relevant field
+- name: grad_school_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: PhD/master's program outcome tier. Updated only when a terminal graduate-program admit is accepted.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No grad school admission
+  - - 0.2
+    - Master's admission or lower-ranked PhD admission
+  - - 0.4
+    - Solid funded PhD program or strong master's program
+  - - 0.6
+    - Top-20 PhD program
+  - - 0.8
+    - Top-10 PhD program
+  - - 1.0
+    - Top-5 PhD with named fellowship (e.g., Hertz, NSF GRFP, Churchill)
+- name: tech_career_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Tech career outcome tier. Updated only when a terminal tech job or terminal tech return offer is accepted.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No tech placement
+  - - 0.2
+    - SWE at unbranded tech employer or non-tech-first company
+  - - 0.4
+    - Mid-tier brand-name tech (e.g., Microsoft, Adobe, Salesforce-tier)
+  - - 0.6
+    - e.g., FAANG-level full-time SWE, or hot-startup early hire
+  - - 0.8
+    - Elite team at top tech employer (e.g., FAANG research, infra, ML), competing top-firm offers
+  - - 1.0
+    - 'Iconic placement: e.g., DeepMind/Anthropic research, founding engineer at YC top-decile, breakout founder'
+- name: finance_career_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Finance career outcome tier across banking, markets, investing, quant/trading, fintech, risk, analytics, corporate finance, asset management, wealth management, and other finance-lane jobs. Updated when a terminal finance offer is accepted.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No finance placement
+  - - 0.2
+    - Entry-level finance role with limited selectivity, such as local/small-firm analyst, finance operations, wealth-management support, or junior corporate-finance work
+  - - 0.4
+    - Credible mid-tier finance role in the chosen lane, such as regional/MM banking, commercial banking, corporate finance, asset or wealth management, fintech, risk, or data-heavy finance analytics
+  - - 0.6
+    - Strong finance placement in the chosen lane, such as bulge-bracket/elite-boutique banking, top S&T, strong asset management, mid-tier HF/PE, quant/fintech, trading engineering, systematic investing, or risk analytics
+  - - 0.8
+    - Top-tier outcome in the chosen finance lane, such as top-bucket banking, top S&T, top systematic investing, exceptional quant/trading, strong buy-side, or standout fintech/risk seat
+  - - 1.0
+    - Iconic finance placement in the chosen lane: top quant/trading, exceptional hedge fund, direct megafund/buy-side path, or extraordinary top-group banking/S&T outcome
+- name: consulting_career_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Consulting career outcome tier across strategy, implementation, operations, public-sector, healthcare, financial-services, risk/regulatory, specialist advisory, and client-facing problem-solving jobs. Updated when a terminal consulting offer is accepted.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No consulting placement
+  - - 0.2
+    - Local, campus, boutique, nonprofit, public-sector, operations, implementation, or specialist consulting role with limited selectivity
+  - - 0.4
+    - Credible consulting role in the chosen lane, such as implementation, operations, public-sector, healthcare, financial-services, risk/regulatory, or mid-tier strategy consulting
+  - - 0.6
+    - Strong consulting placement in the chosen lane: top non-MBB strategy, strong specialist firm, sector-focused consulting, implementation/operations leadership, or strong public-sector/healthcare/financial-services consulting
+  - - 0.8
+    - Top-tier consulting outcome in the chosen lane, including MBB, elite specialist strategy, or unusually strong sector/operations/implementation consulting placement
+  - - 1.0
+    - Distinctive top consulting outcome with rare sponsorship, elite office/practice fit, standout client-facing evidence, or competing exceptional offers
+- name: med_school_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Medical school outcome tier. Updated only when a terminal medical-school admit is accepted.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No medical school admission
+  - - 0.2
+    - DO program or lower-ranked US allopathic admission
+  - - 0.4
+    - Mid-tier US allopathic (e.g., USNWR ~50-100)
+  - - 0.6
+    - Top-25 US allopathic admission, normally requiring top MCAT evidence plus strong GPA, clinical continuity, and distinctive proof
+  - - 0.8
+    - Top-10 US allopathic admission, normally requiring exceptional test evidence and an exceptional clinical/research/service stack
+  - - 1.0
+    - Top-5 / exceptional US medical school admission, or top MSTP / named medical-research track with rare external research and clinical evidence
+- name: law_school_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Law school outcome tier. Updated only when a terminal law-school admit is accepted.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No law school admission
+  - - 0.2
+    - Tier-3/4 law school
+  - - 0.4
+    - Tier-2 law school (e.g., USNWR ~50-100)
+  - - 0.6
+    - e.g., T14 law school
+  - - 0.8
+    - T6-style / HYS-CCN-tier law school
+  - - 1.0
+    - HYS-level admission with named scholarship, major fellowship, or equivalent exceptional funding
+- name: startup_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Startup outcome tier. Unlocked by launch_startup (once per venture; a relaunch is allowed only after shut_down_startup), then updated by engine-owned ongoing venture reviews as PMF, funding, traction, team, and market response evolve. Dynamics prompt explicitly prohibits ordinary state_deltas from setting this.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No venture ever launched
+  - - 0.1
+    - Venture shut down with no lasting return (wind-down floor)
+  - - 0.2
+    - Bootstrapped MVP shipped, ~100 users, no external funding
+  - - 0.4
+    - Accelerator-backed (e.g., YC, Techstars, on-campus accelerator) or pre-seed ($50K-$250K), MVP with growing user base
+  - - 0.6
+    - Seed funded, early product-market-fit signals, and small team built — serious enough to justify leave/dropout consideration
+  - - 0.8
+    - Strong seed traction with revenue (~$500K+ ARR) or named-accelerator graduate with strong follow-on raise, OR closed Series A
+  - - 1.0
+    - 'Iconic outlier: Series A+ at $50M+ valuation, breakout PMF, major acquisition interest, or venture widely viewed as a category-defining undergrad-founded company'
+- name: creative_career_outcome
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 1.0
+  description: Creative career outcome tier across journalism, media, publishing, film/TV, content, design, performing arts, and fine arts.
+  init:
+    value: 0.0
+  dynamics: outcome_resolver
+  calibration:
+  - - 0.0
+    - No creative placement
+  - - 0.2
+    - Self-published, modest audience, freelance gigs
+  - - 0.4
+    - Bylined at named outlet, creative-staff at smaller publisher/studio, gallery shows
+  - - 0.6
+    - Staff or recurring paid role at a major publication, studio, agency, gallery, production company, or serious creative organization
+  - - 0.8
+    - Elite creative placement, major representation, named publication/studio role, major gallery representation, or high-prestige fellowship/residency if this resolver covers programs
+  - - 1.0
+    - Iconic placement (e.g., Pulitzer-track, breakout artist with major platform, blockbuster)
+outcomes:
+- name: grad_school_outcome
+  description: >-
+    Academic graduate-program admission tier: PhD, research master's, professional
+    research fellowship, or equivalent scholarly program placement. Resolves only from
+    terminal school-admit rows with `outcome_factor=grad_school_outcome`; industry
+    research-engineering, ML, SWE, or analytics jobs resolve through their career-track
+    outcome instead.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No grad school admission
+  - below: 0.3
+    value: 0.2
+    label: Master's admission or lower-ranked PhD admission
+  - below: 0.5
+    value: 0.4
+    label: Solid funded PhD program or strong master's program
+  - below: 0.7
+    value: 0.6
+    label: Top-20 PhD program
+  - below: 0.9
+    value: 0.8
+    label: Top-10 PhD program (e.g., Stanford, MIT, Berkeley level)
+  - below: 1.01
+    value: 1.0
+    label: Top-5 PhD with named fellowship (e.g., Hertz, NSF GRFP, Churchill)
+  ratchet: false
+- name: tech_career_outcome
+  description: >-
+    Tech industry job placement tier: SWE, infra, applied AI, ML engineering,
+    industry ML research, research-engineering, hardware, startup-employee, or founder-
+    adjacent tech placement. Resolves from accepted terminal tech job / return-offer rows
+    with `outcome_factor=tech_career_outcome`; academic graduate admits do not resolve it.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No tech placement
+  - below: 0.3
+    value: 0.2
+    label: SWE at unbranded tech employer or non-tech-first company
+  - below: 0.5
+    value: 0.4
+    label: Mid-tier brand-name tech (e.g., Microsoft, Adobe, Salesforce-tier)
+  - below: 0.7
+    value: 0.6
+    label: e.g., FAANG-level full-time SWE, or hot-startup early hire
+  - below: 0.9
+    value: 0.8
+    label: Elite team at top tech employer (e.g., FAANG research, infra, ML), competing top-firm offers
+  - below: 1.01
+    value: 1.0
+    label: 'Iconic placement: e.g., DeepMind/Anthropic research, founding engineer at YC top-decile, breakout founder'
+  ratchet: false
+- name: finance_career_outcome
+  description: >-
+    Finance job placement tier: banking, markets, investing, quant finance, trading,
+    fintech finance, risk, or data-heavy finance roles. Resolves from accepted terminal
+    finance-lane job / return-offer rows with `outcome_factor=finance_career_outcome`;
+    generic technical jobs do not resolve it unless the row is explicitly finance-lane.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No finance placement
+  - below: 0.3
+    value: 0.2
+    label: Entry-level finance role with limited selectivity, such as local/small-firm analyst, finance operations, wealth-management support, or junior corporate-finance work
+  - below: 0.5
+    value: 0.4
+    label: Credible mid-tier finance role in the chosen lane, such as regional/MM banking, commercial banking, corporate finance, asset or wealth management, fintech, risk, or data-heavy finance analytics
+  - below: 0.7
+    value: 0.6
+    label: Strong finance placement in the chosen lane, such as bulge-bracket/elite-boutique banking, top S&T, strong asset management, mid-tier HF/PE, quant/fintech, trading engineering, systematic investing, or risk analytics
+  - below: 0.9
+    value: 0.8
+    label: Top-tier outcome in the chosen finance lane, such as top-bucket banking, top S&T, top systematic investing, exceptional quant/trading, strong buy-side, or standout fintech/risk seat
+  - below: 1.01
+    value: 1.0
+    label: Iconic finance placement in the chosen lane, such as top quant/trading, exceptional hedge fund, direct megafund/buy-side path, or extraordinary top-group banking/S&T outcome
+  ratchet: false
+- name: consulting_career_outcome
+  description: >-
+    Consulting job placement tier: strategy consulting, operations consulting, specialist
+    advisory, or client-facing problem-solving roles. Resolves from accepted terminal
+    consulting-lane job / return-offer rows with `outcome_factor=consulting_career_outcome`;
+    case competitions, clubs, or analyst roles alone do not resolve it.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No consulting placement
+  - below: 0.3
+    value: 0.2
+    label: Local, campus, boutique, nonprofit, public-sector, operations, implementation, or specialist consulting role with limited selectivity
+  - below: 0.5
+    value: 0.4
+    label: Credible consulting role in the chosen lane, such as implementation, operations, public-sector, healthcare, financial-services, risk/regulatory, or mid-tier strategy consulting
+  - below: 0.7
+    value: 0.6
+    label: Strong consulting placement in the chosen lane, such as top non-MBB strategy, strong specialist firm, sector-focused consulting, implementation/operations leadership, or strong public-sector/healthcare/financial-services consulting
+  - below: 0.9
+    value: 0.8
+    label: Top-tier consulting outcome in the chosen lane, including MBB, elite specialist strategy, or unusually strong sector/operations/implementation consulting placement
+  - below: 1.01
+    value: 1.0
+    label: Distinctive top consulting outcome with rare sponsorship, elite office/practice fit, standout client-facing evidence, or competing exceptional offers
+  ratchet: false
+- name: med_school_outcome
+  description: >-
+    Medical-school admission tier: MD, DO, MSTP, or equivalent physician-training
+    admission. Resolves from accepted/admitted terminal medical-school rows with
+    `outcome_factor=med_school_outcome`; clinical, research, public-health, or service
+    roles build evidence but do not themselves resolve the outcome.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No medical school admission
+  - below: 0.3
+    value: 0.2
+    label: DO program or lower-ranked US allopathic admission
+  - below: 0.5
+    value: 0.4
+    label: Mid-tier US allopathic (e.g., USNWR ~50-100)
+  - below: 0.7
+    value: 0.6
+    label: Top-25 US allopathic
+  - below: 0.9
+    value: 0.8
+    label: Top-10 US allopathic (e.g., Stanford, Harvard, JHU)
+  - below: 1.01
+    value: 1.0
+    label: Top-5 / exceptional US medical school admission, or top MSTP / named medical-research track for research-oriented applicants
+  ratchet: false
+- name: law_school_outcome
+  description: >-
+    Law-school admission tier: JD admission or equivalent law-school placement. Resolves
+    from accepted/admitted terminal law-school rows with `outcome_factor=law_school_outcome`;
+    policy, debate, writing, legal internships, or judicial work build evidence but do
+    not themselves resolve the school outcome unless explicitly modeled as a terminal
+    legal placement.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No law school admission
+  - below: 0.3
+    value: 0.2
+    label: Tier-3/4 law school
+  - below: 0.5
+    value: 0.4
+    label: Tier-2 law school (e.g., USNWR ~50-100)
+  - below: 0.7
+    value: 0.6
+    label: e.g., T14 law school
+  - below: 0.9
+    value: 0.8
+    label: T6-style / HYS-CCN-tier law school
+  - below: 1.01
+    value: 1.0
+    label: HYS-level admission with named scholarship, major fellowship, or equivalent exceptional funding
+  ratchet: false
+- name: startup_outcome
+  trigger: launch_startup
+  description: >-
+    Startup launch and traction outcome. Resolves through `launch_startup`, not through
+    startup_work alone. The launch score, and each later quarter's review of the live
+    venture, replaces the prior startup_outcome (it scores the current venture, so it can
+    fall; a relaunch after shut-down replaces the old venture's score). `shut_down_startup`
+    triggers one final wind-down review scored limited/modest (0.10–0.45) that replaces
+    startup_outcome; reviews then stop. Whether a venture is live is read only from the
+    engine's launch record (launch_startup until shut_down_startup). The engine sets
+    the score range from venture state (bands below); the dynamics model places the
+    score inside it. Accepted tech jobs or accelerators are supporting evidence unless
+    the launch itself occurs.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No launched venture
+  - below: 0.45
+    value: 0.2
+    label: Launched venture without a shipped MVP, external funding, or product-market fit of at least 0.45 (engine bucket limited_or_modest_terminal, 0.10-0.45)
+  - below: 0.65
+    value: 0.6
+    label: Bootstrapped venture with a shipped MVP but product-market fit below 0.45 (solid_supported, 0.58-0.65)
+  - below: 0.81
+    value: 0.76
+    label: Product-market fit of at least 0.45, or accelerator-backed / externally funded (supported_strong, 0.74-0.81)
+  - below: 0.85
+    value: 0.83
+    label: Externally funded with product-market fit of at least 0.65, startup launch readiness of at least 0.78, and two strong startup evidence classes (proof_dense_strong, 0.81-0.85)
+  - below: 1.01
+    value: 0.88
+    label: 'Externally funded with a shipped MVP and product-market fit of at least 0.80: breakout traction (exceptional_terminal, 0.85-1.00)'
+  ratchet: false
+- name: creative_career_outcome
+  description: >-
+    Creative-track placement outcome: media, arts, publishing, film, content,
+    design, performance, representation, or serious creative employment/acclaim.
+    Resolves from accepted creative terminal rows. Visibility or social popularity alone
+    does not resolve it without creative output.
+  tiers:
+  - below: 0.1
+    value: 0.0
+    label: No creative placement
+  - below: 0.3
+    value: 0.2
+    label: Self-published, modest audience, freelance gigs
+  - below: 0.5
+    value: 0.4
+    label: Bylined at named outlet, creative-staff at smaller publisher/studio, gallery shows
+  - below: 0.7
+    value: 0.6
+    label: Staff or recurring paid role at a major publication, studio, agency, gallery, production company, or serious creative organization
+  - below: 0.9
+    value: 0.8
+    label: Elite creative placement, major representation, named publication/studio role, major gallery representation, or high-prestige fellowship/residency if this resolver covers programs
+  - below: 1.01
+    value: 1.0
+    label: Iconic placement (e.g., Pulitzer-track, breakout artist with major platform, blockbuster)
+  ratchet: false

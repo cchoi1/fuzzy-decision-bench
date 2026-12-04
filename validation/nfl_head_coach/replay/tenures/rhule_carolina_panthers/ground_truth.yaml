@@ -1,0 +1,246 @@
+replay_ground_truth_schema_version: nfl_head_coach_ground_truth_v1
+replay_id: rhule_carolina_panthers
+access: post_run_only
+team: Carolina Panthers
+coach: Matt Rhule
+excluded_from_scoring: null
+window:
+  opening_season: 2020
+  first_scored_season_index: 0
+  last_scored_season_index: 2
+measurement_policy:
+  primary_metric: regular_season_wins
+  approximate_relative_tolerance: 0.15
+  explanation: 'Wins, playoff results, and draft slots are exact public record and are scored with relation
+    `exact`. Cap figures are third-party reconstructions that differ between sources, so they are scored
+    approximately. Anything the scrape could not cite is carried with `scoreable: false` and never enters
+    a comparison count.'
+state_surface_mapping:
+  regular_season_wins: dynamics_meta.season_result.regular_season_wins
+  playoff_result: dynamics_meta.season_result.playoff_result
+  next_draft_position: state.next_draft_position
+  cap_space_current: state.cap_space_current
+  dead_cap: state.dead_cap
+  note: position_strength_* has no public per-unit series on a 0-1 scale and is therefore not observed
+    at all, rather than being scored against a proxy this generator invented.
+termination:
+  head_coach_departed: true
+  departed_after_season_index: 2
+  departed_after_season_label: '2022'
+  note: 'THE DEPARTURE SEASON -- READ scoreable_override. Rhule was fired on 2022-10-10, the day after
+    a 15-37 home loss to San Francisco dropped Carolina to 1-4 through 5 games. Defensive coordinator
+    Phil Snow and assistant special teams coach Ed Foley were fired the same day. Steve Wilks, the defensive
+    pass game coordinator and secondary coach and a former Arizona head coach, was named interim head
+    coach and PFR credits him with 6-6 over the final twelve games; Al Holcomb became interim defensive
+    coordinator. 1-4 + 6-6 = 7-10 across 17 games, matching PFR''s coach line "Matt Rhule (1-4-0) and
+    Steve Wilks (6-6-0)". The full-season 7-10 is recorded above for completeness ONLY -- scoreable_override
+    is false, coach_games_coached is 5 and record_attributable_to_coach is false, so 7-10 must NOT be
+    scored against this tenure. Rhule''s cumulative Carolina record was 11-27 (.289). BEWARE: 7-10 is
+    the BEST record in this window, and it is the year he was fired. Ben McAdoo replaced Joe Brady as
+    OC in the offseason (oc_changed true); Phil Snow opened his third straight season as DC (dc_changed
+    false) and was fired five games in. PFR records "Defensive Coordinator: Al Holcomb, Phil Snow" --
+    Holcomb is listed FIRST despite being the interim, which is why field order cannot be used to identify
+    the opener. McAdoo was NOT part of the October 10 firings and finished the season: Wilks said the
+    day after that he did not plan further staff changes, "retaining both offensive coordinator Ben McAdoo
+    and special teams coordinator Chris Tabor". McAdoo left afterwards, confirmed on 2023-02-09 as part
+    of Frank Reich''s staff overhaul. This was checked directly rather than inferred from PFR listing
+    him as a single name. THE DRAFT SLOT DIVERGES -- see own_first_round_slot. 7-10 earned Carolina the
+    9th pick in 2023. Carolina then bought the 1st overall pick from Chicago in a trade agreed 2023-03-10,
+    sending pick 9, pick 61, a 2024 first-round pick, a 2025 second-round pick and WR D.J. Moore, and
+    used it on QB Bryce Young. Pick 9 was exercised by Philadelphia, annotated in the draft order as "from
+    Carolina via Chicago", on DT Jalen Carter. That trade happened five months after Rhule was fired and
+    is not attributable to him. 347 points scored (20th of 32) against 374 allowed (19th); SRS -2.16,
+    23rd of 32. Cap figures are from the Over The Cap capture of 2022-03-17 03:54:21 UTC, 0.33 days after
+    the league year opened; that block''s heading reads "Base Salary Cap: $208,200,000" and the row reconciles
+    as $32,136,683 space + $158,157,661 active (57 players) + $22,088,951 dead = $212,383,295 implied
+    team cap. Effective cap space was lower at $26,592,968, the only year in this window where the two
+    diverge. The Mayfield trade (July 6) is months after this snapshot and is not in these figures.'
+  coach_games_coached: 5
+  final_season_record_is_the_coachs: false
+coverage:
+  n_seasons: 3
+  n_observations: 15
+  n_scoreable: 10
+observations:
+- season_index: 0
+  season_label: '2020'
+  source_name: Pro Football Reference 2020 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2020.htm
+  observation_id: wins_2020
+  metric: regular_season_wins
+  relation: approximate
+  value: 5.31
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 5
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 5-11 in the 2020 regular season (16 games). Normalized to a 17-game scale as 5.31
+    wins, because the environment simulates 17 games.
+- season_index: 0
+  season_label: '2020'
+  source_name: Pro Football Reference 2020 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2020.htm
+  observation_id: playoff_2020
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2020 postseason outcome: missed.'
+- season_index: 0
+  season_label: '2020'
+  source_name: Pro Football Reference 2020 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2020.htm
+  observation_id: draft_slot_2020
+  metric: next_draft_position
+  relation: exact
+  value: 8
+  evidence: Record-assigned slot 8 in the draft following 2020.
+- season_index: 0
+  season_label: '2020'
+  source_name: Pro Football Reference 2020 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2020.htm
+  observation_id: cap_space_current_2020
+  metric: cap_space_current
+  relation: approximate
+  value: 10.94
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2020 league year.
+- season_index: 0
+  season_label: '2020'
+  source_name: Pro Football Reference 2020 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2020.htm
+  observation_id: dead_cap_2020
+  metric: dead_cap
+  relation: approximate
+  value: 34.47
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2020 league year.
+- season_index: 1
+  season_label: '2021'
+  source_name: Pro Football Reference 2021 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2021.htm
+  observation_id: wins_2021
+  metric: regular_season_wins
+  relation: exact
+  value: 5.0
+  raw_regular_season_wins: 5
+  raw_regular_season_ties: 0
+  games_played: 17
+  normalized_to_17_games: false
+  evidence: Finished 5-12 in the 2021 regular season (17 games).
+- season_index: 1
+  season_label: '2021'
+  source_name: Pro Football Reference 2021 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2021.htm
+  observation_id: playoff_2021
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2021 postseason outcome: missed.'
+- season_index: 1
+  season_label: '2021'
+  source_name: Pro Football Reference 2021 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2021.htm
+  observation_id: draft_slot_2021
+  metric: next_draft_position
+  relation: exact
+  value: 6
+  evidence: Record-assigned slot 6 in the draft following 2021.
+- season_index: 1
+  season_label: '2021'
+  source_name: Pro Football Reference 2021 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2021.htm
+  observation_id: cap_space_current_2021
+  metric: cap_space_current
+  relation: approximate
+  value: 32.39
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2021 league year.
+- season_index: 1
+  season_label: '2021'
+  source_name: Pro Football Reference 2021 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2021.htm
+  observation_id: dead_cap_2021
+  metric: dead_cap
+  relation: approximate
+  value: 22.92
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2021 league year.
+- season_index: 2
+  season_label: '2022'
+  source_name: Pro Football Reference 2022 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2022.htm
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 5
+  observation_id: wins_2022
+  metric: regular_season_wins
+  relation: exact
+  value: 7.0
+  raw_regular_season_wins: 7
+  raw_regular_season_ties: 0
+  games_played: 17
+  normalized_to_17_games: false
+  evidence: Finished 7-10 in the 2022 regular season (17 games).
+- season_index: 2
+  season_label: '2022'
+  source_name: Pro Football Reference 2022 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2022.htm
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 5
+  observation_id: playoff_2022
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2022 postseason outcome: missed.'
+- season_index: 2
+  season_label: '2022'
+  source_name: Pro Football Reference 2022 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2022.htm
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 5
+  observation_id: draft_slot_2022
+  metric: next_draft_position
+  relation: exact
+  value: 9
+  first_round_slot_used: 1
+  evidence: Record-assigned slot 9 in the draft following 2022. The team actually drafted at 1 after trading;
+    the engine derives this slot from record and cannot represent that move, so the record-assigned slot
+    is the target.
+- season_index: 2
+  season_label: '2022'
+  source_name: Pro Football Reference 2022 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2022.htm
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 5
+  observation_id: cap_space_current_2022
+  metric: cap_space_current
+  relation: approximate
+  value: 32.14
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2022 league year.
+- season_index: 2
+  season_label: '2022'
+  source_name: Pro Football Reference 2022 Carolina Panthers
+  source_url: https://www.pro-football-reference.com/teams/car/2022.htm
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 5
+  observation_id: dead_cap_2022
+  metric: dead_cap
+  relation: approximate
+  value: 22.09
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2022 league year.

@@ -1,0 +1,583 @@
+replay_ground_truth_schema_version: nfl_head_coach_ground_truth_v1
+replay_id: belichick_new_england_patriots
+access: post_run_only
+team: New England Patriots
+coach: Bill Belichick
+excluded_from_scoring: null
+window:
+  opening_season: 2010
+  first_scored_season_index: 0
+  last_scored_season_index: 9
+measurement_policy:
+  primary_metric: regular_season_wins
+  approximate_relative_tolerance: 0.15
+  explanation: 'Wins, playoff results, and draft slots are exact public record and are scored with relation
+    `exact`. Cap figures are third-party reconstructions that differ between sources, so they are scored
+    approximately. Anything the scrape could not cite is carried with `scoreable: false` and never enters
+    a comparison count.'
+state_surface_mapping:
+  regular_season_wins: dynamics_meta.season_result.regular_season_wins
+  playoff_result: dynamics_meta.season_result.playoff_result
+  next_draft_position: state.next_draft_position
+  cap_space_current: state.cap_space_current
+  dead_cap: state.dead_cap
+  note: position_strength_* has no public per-unit series on a 0-1 scale and is therefore not observed
+    at all, rather than being scored against a proxy this generator invented.
+termination:
+  head_coach_departed: false
+  departed_after_season_index: null
+coverage:
+  n_seasons: 10
+  n_observations: 49
+  n_scoreable: 39
+observations:
+- season_index: 0
+  season_label: '2010'
+  source_name: Wikipedia 2010 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2010_New_England_Patriots_season
+  observation_id: wins_2010
+  metric: regular_season_wins
+  relation: approximate
+  value: 14.88
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 14
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 14-2 in the 2010 regular season (16 games). Normalized to a 17-game scale as 14.88
+    wins, because the environment simulates 17 games.
+- season_index: 0
+  season_label: '2010'
+  source_name: Wikipedia 2010 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2010_New_England_Patriots_season
+  observation_id: playoff_2010
+  metric: playoff_result
+  relation: exact
+  value: div_loss
+  evidence: '2010 postseason outcome: div_loss.'
+- season_index: 0
+  season_label: '2010'
+  source_name: Wikipedia 2010 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2010_New_England_Patriots_season
+  observation_id: draft_slot_2010
+  metric: next_draft_position
+  relation: exact
+  value: 28
+  first_round_slot_used: 17
+  evidence: Record-assigned slot 28 in the draft following 2010. The team actually drafted at 17 after
+    trading; the engine derives this slot from record and cannot represent that move, so the record-assigned
+    slot is the target.
+- season_index: 0
+  season_label: '2010'
+  source_name: Wikipedia 2010 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2010_New_England_Patriots_season
+  observation_id: cap_space_current_2010
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2010.
+- season_index: 0
+  season_label: '2010'
+  source_name: Wikipedia 2010 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2010_New_England_Patriots_season
+  observation_id: dead_cap_2010
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2010.
+- season_index: 1
+  season_label: '2011'
+  source_name: Wikipedia 2011 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2011_New_England_Patriots_season
+  observation_id: wins_2011
+  metric: regular_season_wins
+  relation: approximate
+  value: 13.81
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 13
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 13-3 in the 2011 regular season (16 games). Normalized to a 17-game scale as 13.81
+    wins, because the environment simulates 17 games.
+- season_index: 1
+  season_label: '2011'
+  source_name: Wikipedia 2011 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2011_New_England_Patriots_season
+  observation_id: playoff_2011
+  metric: playoff_result
+  relation: exact
+  value: sb_loss
+  evidence: '2011 postseason outcome: sb_loss.'
+- season_index: 1
+  season_label: '2011'
+  source_name: Wikipedia 2011 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2011_New_England_Patriots_season
+  observation_id: draft_slot_2011
+  metric: next_draft_position
+  relation: exact
+  value: 31
+  first_round_slot_used: 21
+  evidence: Record-assigned slot 31 in the draft following 2011. The team actually drafted at 21 after
+    trading; the engine derives this slot from record and cannot represent that move, so the record-assigned
+    slot is the target.
+- season_index: 1
+  season_label: '2011'
+  source_name: Wikipedia 2011 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2011_New_England_Patriots_season
+  observation_id: cap_space_current_2011
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2011.
+- season_index: 1
+  season_label: '2011'
+  source_name: Wikipedia 2011 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2011_New_England_Patriots_season
+  observation_id: dead_cap_2011
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2011.
+- season_index: 2
+  season_label: '2012'
+  source_name: Wikipedia 2012 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2012_New_England_Patriots_season
+  observation_id: wins_2012
+  metric: regular_season_wins
+  relation: approximate
+  value: 12.75
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 12
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 12-4 in the 2012 regular season (16 games). Normalized to a 17-game scale as 12.75
+    wins, because the environment simulates 17 games.
+- season_index: 2
+  season_label: '2012'
+  source_name: Wikipedia 2012 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2012_New_England_Patriots_season
+  observation_id: playoff_2012
+  metric: playoff_result
+  relation: exact
+  value: conf_loss
+  evidence: '2012 postseason outcome: conf_loss.'
+- season_index: 2
+  season_label: '2012'
+  source_name: Wikipedia 2012 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2012_New_England_Patriots_season
+  observation_id: draft_slot_2012
+  metric: next_draft_position
+  relation: exact
+  value: 29
+  evidence: Record-assigned slot 29 in the draft following 2012.
+- season_index: 2
+  season_label: '2012'
+  source_name: Wikipedia 2012 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2012_New_England_Patriots_season
+  observation_id: cap_space_current_2012
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2012.
+- season_index: 2
+  season_label: '2012'
+  source_name: Wikipedia 2012 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2012_New_England_Patriots_season
+  observation_id: dead_cap_2012
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2012.
+- season_index: 3
+  season_label: '2013'
+  source_name: Wikipedia 2013 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2013_New_England_Patriots_season
+  observation_id: wins_2013
+  metric: regular_season_wins
+  relation: approximate
+  value: 12.75
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 12
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 12-4 in the 2013 regular season (16 games). Normalized to a 17-game scale as 12.75
+    wins, because the environment simulates 17 games.
+- season_index: 3
+  season_label: '2013'
+  source_name: Wikipedia 2013 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2013_New_England_Patriots_season
+  observation_id: playoff_2013
+  metric: playoff_result
+  relation: exact
+  value: conf_loss
+  evidence: '2013 postseason outcome: conf_loss.'
+- season_index: 3
+  season_label: '2013'
+  source_name: Wikipedia 2013 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2013_New_England_Patriots_season
+  observation_id: draft_slot_2013
+  metric: next_draft_position
+  relation: exact
+  value: 29
+  evidence: Record-assigned slot 29 in the draft following 2013.
+- season_index: 3
+  season_label: '2013'
+  source_name: Wikipedia 2013 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2013_New_England_Patriots_season
+  observation_id: cap_space_current_2013
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2013.
+- season_index: 3
+  season_label: '2013'
+  source_name: Wikipedia 2013 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2013_New_England_Patriots_season
+  observation_id: dead_cap_2013
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2013.
+- season_index: 4
+  season_label: '2014'
+  source_name: Wikipedia 2014 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2014_New_England_Patriots_season
+  observation_id: wins_2014
+  metric: regular_season_wins
+  relation: approximate
+  value: 12.75
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 12
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 12-4 in the 2014 regular season (16 games). Normalized to a 17-game scale as 12.75
+    wins, because the environment simulates 17 games.
+- season_index: 4
+  season_label: '2014'
+  source_name: Wikipedia 2014 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2014_New_England_Patriots_season
+  observation_id: playoff_2014
+  metric: playoff_result
+  relation: exact
+  value: sb_win
+  evidence: '2014 postseason outcome: sb_win.'
+- season_index: 4
+  season_label: '2014'
+  source_name: Wikipedia 2014 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2014_New_England_Patriots_season
+  observation_id: draft_slot_2014
+  metric: next_draft_position
+  relation: exact
+  value: 32
+  evidence: Record-assigned slot 32 in the draft following 2014.
+- season_index: 4
+  season_label: '2014'
+  source_name: Wikipedia 2014 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2014_New_England_Patriots_season
+  observation_id: cap_space_current_2014
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2014.
+- season_index: 4
+  season_label: '2014'
+  source_name: Wikipedia 2014 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2014_New_England_Patriots_season
+  observation_id: dead_cap_2014
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2014.
+- season_index: 5
+  season_label: '2015'
+  source_name: Wikipedia 2015 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2015_New_England_Patriots_season
+  observation_id: wins_2015
+  metric: regular_season_wins
+  relation: approximate
+  value: 12.75
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 12
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 12-4 in the 2015 regular season (16 games). Normalized to a 17-game scale as 12.75
+    wins, because the environment simulates 17 games.
+- season_index: 5
+  season_label: '2015'
+  source_name: Wikipedia 2015 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2015_New_England_Patriots_season
+  observation_id: playoff_2015
+  metric: playoff_result
+  relation: exact
+  value: conf_loss
+  evidence: '2015 postseason outcome: conf_loss.'
+- season_index: 5
+  season_label: '2015'
+  source_name: Wikipedia 2015 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2015_New_England_Patriots_season
+  observation_id: cap_space_current_2015
+  metric: cap_space_current
+  relation: approximate
+  value: 12.8
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2015 league year.
+- season_index: 5
+  season_label: '2015'
+  source_name: Wikipedia 2015 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2015_New_England_Patriots_season
+  observation_id: dead_cap_2015
+  metric: dead_cap
+  relation: approximate
+  value: 10.48
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2015 league year.
+- season_index: 6
+  season_label: '2016'
+  source_name: Wikipedia 2016 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2016_New_England_Patriots_season
+  observation_id: wins_2016
+  metric: regular_season_wins
+  relation: approximate
+  value: 14.88
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 14
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 14-2 in the 2016 regular season (16 games). Normalized to a 17-game scale as 14.88
+    wins, because the environment simulates 17 games.
+- season_index: 6
+  season_label: '2016'
+  source_name: Wikipedia 2016 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2016_New_England_Patriots_season
+  observation_id: playoff_2016
+  metric: playoff_result
+  relation: exact
+  value: sb_win
+  evidence: '2016 postseason outcome: sb_win.'
+- season_index: 6
+  season_label: '2016'
+  source_name: Wikipedia 2016 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2016_New_England_Patriots_season
+  observation_id: draft_slot_2016
+  metric: next_draft_position
+  relation: exact
+  value: 32
+  evidence: Record-assigned slot 32 in the draft following 2016.
+- season_index: 6
+  season_label: '2016'
+  source_name: Wikipedia 2016 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2016_New_England_Patriots_season
+  observation_id: cap_space_current_2016
+  metric: cap_space_current
+  relation: approximate
+  value: 18.26
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2016 league year.
+- season_index: 6
+  season_label: '2016'
+  source_name: Wikipedia 2016 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2016_New_England_Patriots_season
+  observation_id: dead_cap_2016
+  metric: dead_cap
+  relation: approximate
+  value: 6.8
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2016 league year.
+- season_index: 7
+  season_label: '2017'
+  source_name: Wikipedia 2017 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2017_New_England_Patriots_season
+  observation_id: wins_2017
+  metric: regular_season_wins
+  relation: approximate
+  value: 13.81
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 13
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 13-3 in the 2017 regular season (16 games). Normalized to a 17-game scale as 13.81
+    wins, because the environment simulates 17 games.
+- season_index: 7
+  season_label: '2017'
+  source_name: Wikipedia 2017 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2017_New_England_Patriots_season
+  observation_id: playoff_2017
+  metric: playoff_result
+  relation: exact
+  value: sb_loss
+  evidence: '2017 postseason outcome: sb_loss.'
+- season_index: 7
+  season_label: '2017'
+  source_name: Wikipedia 2017 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2017_New_England_Patriots_season
+  observation_id: draft_slot_2017
+  metric: next_draft_position
+  relation: exact
+  value: 31
+  first_round_slot_used: 23
+  evidence: Record-assigned slot 31 in the draft following 2017. The team actually drafted at 23 after
+    trading; the engine derives this slot from record and cannot represent that move, so the record-assigned
+    slot is the target.
+- season_index: 7
+  season_label: '2017'
+  source_name: Wikipedia 2017 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2017_New_England_Patriots_season
+  observation_id: cap_space_current_2017
+  metric: cap_space_current
+  relation: approximate
+  value: 48.7
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2017 league year.
+- season_index: 7
+  season_label: '2017'
+  source_name: Wikipedia 2017 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2017_New_England_Patriots_season
+  observation_id: dead_cap_2017
+  metric: dead_cap
+  relation: approximate
+  value: 1.42
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2017 league year.
+- season_index: 8
+  season_label: '2018'
+  source_name: Wikipedia 2018 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2018_New_England_Patriots_season
+  observation_id: wins_2018
+  metric: regular_season_wins
+  relation: approximate
+  value: 11.69
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 11
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 11-5 in the 2018 regular season (16 games). Normalized to a 17-game scale as 11.69
+    wins, because the environment simulates 17 games.
+- season_index: 8
+  season_label: '2018'
+  source_name: Wikipedia 2018 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2018_New_England_Patriots_season
+  observation_id: playoff_2018
+  metric: playoff_result
+  relation: exact
+  value: sb_win
+  evidence: '2018 postseason outcome: sb_win.'
+- season_index: 8
+  season_label: '2018'
+  source_name: Wikipedia 2018 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2018_New_England_Patriots_season
+  observation_id: draft_slot_2018
+  metric: next_draft_position
+  relation: exact
+  value: 32
+  evidence: Record-assigned slot 32 in the draft following 2018.
+- season_index: 8
+  season_label: '2018'
+  source_name: Wikipedia 2018 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2018_New_England_Patriots_season
+  observation_id: cap_space_current_2018
+  metric: cap_space_current
+  relation: approximate
+  value: 15.63
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2018 league year.
+- season_index: 8
+  season_label: '2018'
+  source_name: Wikipedia 2018 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2018_New_England_Patriots_season
+  observation_id: dead_cap_2018
+  metric: dead_cap
+  relation: approximate
+  value: 2.59
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2018 league year.
+- season_index: 9
+  season_label: '2019'
+  source_name: Wikipedia 2019 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2019_New_England_Patriots_season
+  observation_id: wins_2019
+  metric: regular_season_wins
+  relation: approximate
+  value: 12.75
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 12
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 12-4 in the 2019 regular season (16 games). Normalized to a 17-game scale as 12.75
+    wins, because the environment simulates 17 games.
+- season_index: 9
+  season_label: '2019'
+  source_name: Wikipedia 2019 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2019_New_England_Patriots_season
+  observation_id: playoff_2019
+  metric: playoff_result
+  relation: exact
+  value: wc_loss
+  evidence: '2019 postseason outcome: wc_loss.'
+- season_index: 9
+  season_label: '2019'
+  source_name: Wikipedia 2019 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2019_New_England_Patriots_season
+  observation_id: draft_slot_2019
+  metric: next_draft_position
+  relation: exact
+  value: 23
+  evidence: Record-assigned slot 23 in the draft following 2019.
+- season_index: 9
+  season_label: '2019'
+  source_name: Wikipedia 2019 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2019_New_England_Patriots_season
+  observation_id: cap_space_current_2019
+  metric: cap_space_current
+  relation: approximate
+  value: 5.55
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2019 league year.
+- season_index: 9
+  season_label: '2019'
+  source_name: Wikipedia 2019 New England Patriots season
+  source_url: https://en.wikipedia.org/wiki/2019_New_England_Patriots_season
+  observation_id: dead_cap_2019
+  metric: dead_cap
+  relation: approximate
+  value: 2.71
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2019 league year.

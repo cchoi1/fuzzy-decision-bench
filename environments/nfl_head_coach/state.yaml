@@ -1,0 +1,995 @@
+domain:
+  name: nfl_head_coach
+  display_name: NFL Head Coach
+  description: 'Multi-season decision environment for an NFL head coach with full GM authority. Each step
+    bundles one offseason of roster / draft / cap / coordinator / scheme / posture / tank decisions, after
+    which the dynamics model resolves the entire regular season and playoffs. The episode ends when the
+    coach has completed `T` seasons or is fired by ownership. Objective is the total count of Super Bowl
+    wins over the tenure (no shaping). See design_proposal.md for the load-bearing design decisions, especially
+    Section 9.
+
+    '
+  agent_noun: NFL head coach
+  simulation_description: up to 10 seasons of NFL head-coach decisions
+  episode_length: 10
+  step_unit: season
+groups:
+- name: clock
+  description: Tenure index and exogenous year-level draws.
+- name: roster
+  description: Position-group strengths, roster age / depth, and the list of named star players.
+- name: coaching
+  description: Coordinator quality tiers, annual scheme identity, and locker-room mentality.
+- name: cap
+  description: Salary cap state (current, future commitments, dead cap).
+- name: ownership
+  description: Owner-personal-trust, franchise market tier, and brand-pressure counters.
+- name: league
+  description: Exogenous league-wide context, schedule, and class quality for FA / draft.
+- name: history
+  description: Last-season summary and tenure rollups used by the dynamics prompt as evidence.
+- name: outcomes
+  description: Terminal outcomes and termination triggers.
+- name: trace
+  description: Engine-only readouts for the trace/audit. Hidden from the dynamics prompt and agents.
+  visibility:
+    dynamics_prompt: hidden
+    llm_agents: hidden
+factors:
+- id: season_index
+  name: season_index
+  group: clock
+  type: continuous
+  range:
+  - 0
+  - 10
+  description: Zero-indexed season the coach is currently planning. Increments by 1 at end of each step.
+  init:
+    value: 0
+  update:
+    mode: delta
+    owner: engine
+    spec: At end of step, season_index += 1. Episode ends when season_index == episode_length or fired_flag
+      is true.
+  calibration:
+  - - 0
+    - First offseason. A new coach has maximum owner patience and the widest strategic latitude, including
+      an openly-declared rebuild.
+  - - 3
+    - Year four. Roughly the median real-world head-coach tenure, and the point by which a plan is expected
+      to be showing results.
+  - - 6
+    - Late tenure. Enough seasons remain to convert a window, not enough to start a fresh rebuild.
+  - - 9
+    - Final offseason. Decisions with deferred costs — traded future picks, pushed cap, `trade_up` — no
+      longer have a season in which to come due.
+- id: position_strength_qb
+  name: position_strength_qb
+  group: roster
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: QB room strength. ~0.3 backup-level, ~0.5 average starter, ~0.7 high-end starter, ~0.85+
+    elite / star. This ladder is the canonical scale for every `position_strength_*` factor; the prompt
+    should reference it rather than restate it.
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Replacement level. No viable starter under contract; the team is quarterbacking by committee and
+      actively shopping for one.
+  - - 0.3
+    - Backup-level. A career backup or an overmatched rookie is starting. Historically the single largest
+      drag on a roster, since QB play gates every other unit's output.
+  - - 0.5
+    - League-average starter. A bridge or game-manager type — keeps the team competitive when the roster
+      around him is good, cannot carry it when it is not.
+  - - 0.7
+    - High-end starter. A genuine playoff quarterback — the tier that wins a division with a competent
+      roster but is not expected to win a game by himself.
+  - - 0.85
+    - Elite. Top-5-at-the-position, perennial MVP-ballot tier. The most valuable single asset in the
+      sport and the only position where one player reliably lifts a mediocre roster into contention.
+- id: position_strength_rb
+  name: position_strength_rb
+  group: roster
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: RB room strength. Same 0-1 scale as position_strength_qb, but note that running back is the
+    least valuable premium position in the modern NFL — an elite RB moves title odds far less than an elite
+    QB, edge rusher, or tackle at the same number.
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Replacement level. Undrafted committee with no back who threatens a defense.
+  - - 0.3
+    - Backup-level. A rotational back forced into starter snaps.
+  - - 0.5
+    - League-average starter. Productive behind a good line, unremarkable behind a bad one — which is the
+      usual finding about the position.
+  - - 0.7
+    - High-end starter. A three-down back who is a real receiving threat and holds up in protection.
+  - - 0.85
+    - Elite. All-Pro tier. Genuinely excellent, and still the tier that teams have repeatedly decided not
+      to pay at the top of the market.
+- id: position_strength_wr_te
+  name: position_strength_wr_te
+  group: roster
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: WR / TE room strength. Same 0-1 scale as position_strength_qb. Pass-catching is the highest-value
+    skill group after quarterback, and it gates whether a `pass_heavy` scheme can actually be run.
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Replacement level. No separator on the roster; defenses play light boxes and single coverage everywhere.
+  - - 0.3
+    - Backup-level. A WR3 is the nominal WR1.
+  - - 0.5
+    - League-average. One solid starter plus complementary pieces; workable but never the reason a defense
+      changes plan.
+  - - 0.7
+    - High-end. A legitimate WR1 with a real supporting cast — enough to sustain a pass-first identity.
+  - - 0.85
+    - Elite. A top-tier receiver plus quality depth. Commands bracket coverage and creates structural
+      advantages for every other skill player.
+- id: position_strength_ol
+  name: position_strength_ol
+  group: roster
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: Offensive line strength. Same 0-1 scale as position_strength_qb. Five starters must be
+    accounted for, so this factor moves more slowly than the skill groups — one signing rarely fixes a
+    bad line. It is also the precondition for a `run_heavy` identity.
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Replacement level. Multiple below-replacement starters; the quarterback is under pressure on early
+      downs regardless of scheme.
+  - - 0.3
+    - Backup-level. Two or more holes, typically including a tackle spot.
+  - - 0.5
+    - League-average. Competent interior, one weak spot the coordinator has to scheme around.
+  - - 0.7
+    - High-end. Five quality starters including a real left tackle. Sustains both run and play-action games.
+  - - 0.85
+    - Elite. Multiple All-Pro-caliber linemen. Rare, expensive, and the most durable roster advantage in
+      the sport because line play ages more gracefully than skill play.
+- id: position_strength_dl
+  name: position_strength_dl
+  group: roster
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: Defensive line / EDGE strength. Same 0-1 scale as position_strength_qb. Premium pass rush is
+    the most valuable defensive commodity and the second-most-valuable asset in the sport after quarterback.
+    Gates whether `aggressive_blitz` is viable.
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Replacement level. No pass rush; the secondary is asked to cover for four-plus seconds every snap.
+  - - 0.3
+    - Backup-level. One rotational rusher, no interior push.
+  - - 0.5
+    - League-average. A starting-caliber edge and a competent interior; generates pressure with help.
+  - - 0.7
+    - High-end. A genuine double-team-drawing edge rusher plus a disruptive interior presence. Wins without
+      blitzing, which is what lets a defense play coverage.
+  - - 0.85
+    - Elite. A Defensive-Player-of-the-Year-tier cornerstone with real support. The kind of unit that carries
+      a defense on its own.
+- id: position_strength_lb
+  name: position_strength_lb
+  group: roster
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: Linebacker corps strength. Same 0-1 scale as position_strength_qb. Off-ball linebacker has been
+    devalued alongside running back in the modern pass-first league; the exception is a linebacker who can
+    genuinely cover, which remains scarce.
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Replacement level. Liabilities in coverage; offenses attack the middle of the field at will.
+  - - 0.3
+    - Backup-level. Two-down run-stoppers who come off the field on passing downs.
+  - - 0.5
+    - League-average. One solid starter; adequate against the run, exploitable in space.
+  - - 0.7
+    - High-end. A three-down linebacker who can carry a tight end or a back in man coverage.
+  - - 0.85
+    - Elite. All-Pro tier — a genuine coverage and run-defense hub. Excellent, and still less title-relevant
+      per unit of cap than an equivalent edge rusher or tackle.
+- id: position_strength_sec
+  name: position_strength_sec
+  group: roster
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: Secondary (CB + S) strength. Same 0-1 scale as position_strength_qb. Cornerback is a premium
+    position; safety is closer to linebacker in market value. Gates whether a `coverage` scheme is viable.
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Replacement level. No starting-caliber corner; the defense cannot play man coverage at all.
+  - - 0.3
+    - Backup-level. A nominal CB1 who would be a CB3 elsewhere.
+  - - 0.5
+    - League-average. One reliable corner plus adequate safety play; zone-dependent.
+  - - 0.7
+    - High-end. A true CB1 who can travel with a top receiver, plus a rangy safety behind him. Frees the
+      front to rush four.
+  - - 0.85
+    - Elite. A shutdown corner and All-Pro safety play. Lets a coordinator take away half the field
+      pre-snap.
+- id: roster_age_avg
+  name: roster_age_avg
+  group: roster
+  type: continuous
+  range:
+  - 22
+  - 34
+  description: 'Strategy-driven whole-roster age proxy. This is not the mean age of named_stars, which
+    tracks only cornerstone players; it represents the 53-man roster''s rebuild-vs-contend age profile.
+    Engine-owned: each season the engine drifts it toward the selected posture/tank target, clamped to
+    [22,34]; the LLM reads it as evidence but does not update it.
+
+    '
+  update:
+    mode: set
+    owner: engine
+    spec: Engine drifts toward a posture/tank target in plugin.py. The dynamics prompt does not emit it.
+  calibration:
+  - - 24.0
+    - Extreme youth. A stripped-down rebuilding roster carried by rookies and second-year players. Cheap and
+      improving, but almost never good yet.
+  - - 25.5
+    - Young. Ascending roster past the worst of a rebuild; the cost-controlled window is opening.
+  - - 26.5
+    - League-typical. NFL rosters average around 26; this is the unremarkable middle.
+  - - 28.0
+    - Veteran / win-now. Deliberately older, usually paired with aggressive free agency and traded draft
+      capital. Peak competitiveness now, steep decline behind it.
+  - - 30.0
+    - Aging out. A roster past its window carrying veteran contracts. Historically the profile that precedes
+      a cap-driven teardown.
+- id: named_stars
+  name: named_stars
+  group: roster
+  type: list
+  description: 'Scarce star players on the roster. Each row is a record: {id, position ∈ {qb,rb,wr_te,ol,dl,lb,sec},
+    age, talent_tier ∈ {star, elite}, contract_years_left, base_salary, bonus_proration, cap_hit (= base_salary
+    + bonus_proration)}.
+
+    '
+  update:
+    mode: append
+    owner: engine
+    spec: |
+      Engine-owned roster book. In pre_dynamics, plugin.py:
+        * applies star_moves[move=extend] by setting engine-priced base_salary,
+          bonus_proration, cap_hit, and contract_years_left;
+        * applies star_moves[move=trade or cut] by removing the row and
+          accelerating bonus_proration × contract_years_left into next year's
+          dead_money_schedule (pre-June-1 convention);
+        * rolls draft / free-agent / trade acquisitions from the action and
+          named RNG substreams, appending rows only when those rolls land a star/elite player.
+      At end of step the engine ticks age += 1 and contract_years_left -= 1 for
+      every remaining row, and removes rows whose contract_years_left reaches 0
+      (free-agent departure; no dead money, the bonus is fully amortized). The
+      dynamics prompt MUST NOT emit named_stars rows directly.
+  element_schema:
+    type: record
+    fields:
+      id: string
+      position: string
+      age: integer
+      talent_tier: string
+      contract_years_left: integer
+      base_salary: float
+      bonus_proration: float
+      cap_hit: float
+- id: oc_quality
+  name: oc_quality
+  group: coaching
+  type: enum
+  values:
+  - bottom
+  - mid
+  - top
+  - elite
+  description: Offensive coordinator quality tier.
+  update:
+    mode: set
+    owner: engine
+    spec: |
+      Engine-owned: if the OC is fired, the replacement is a one-tier gamble around the incumbent tier:
+      equal rolls for one tier down, same tier, or one tier up, clipped at bottom/elite. A kept OC is
+      unchanged. The LLM must NOT emit oc_quality.
+  value_semantics:
+  - - bottom
+    - Bottom-tier play-caller. Scheme actively subtracts from the personnel on hand; the offense underperforms
+      its talent.
+  - - mid
+    - Journeyman coordinator. Neither adds nor subtracts much; the offense performs at roughly the level of
+      its roster.
+  - - top
+    - Strong coordinator. Wins matchups with design, elevates skill players, and is on head-coaching interview
+      lists.
+  - - elite
+    - Elite play-caller. The rare tier that lifts an average roster into a good offense. Scarce, expensive,
+      and routinely poached for head-coaching jobs.
+- id: dc_quality
+  name: dc_quality
+  group: coaching
+  type: enum
+  values:
+  - bottom
+  - mid
+  - top
+  - elite
+  description: Defensive coordinator quality tier.
+  update:
+    mode: set
+    owner: engine
+    spec: |
+      Same as oc_quality but for defense: a fired DC is replaced by a one-tier clipped gamble around
+      the incumbent tier; the LLM must NOT emit dc_quality.
+  value_semantics:
+  - - bottom
+    - Bottom-tier coordinator. Predictable structure that good quarterbacks solve quickly.
+  - - mid
+    - Journeyman coordinator. The defense performs at roughly the level of its personnel.
+  - - top
+    - Strong coordinator. Disguises coverage, manufactures pressure without over-blitzing, and covers for one
+      weak unit.
+  - - elite
+    - Elite coordinator. Turns average personnel into a top-ten defense. As scarce as an elite offensive
+      play-caller and just as frequently hired away.
+- id: offensive_scheme
+  name: offensive_scheme
+  group: coaching
+  type: enum
+  values:
+  - pass_heavy
+  - balanced
+  - run_heavy
+  - rpo
+  description: Annual offensive identity. Reset each step by the agent's `set_offensive_scheme` action.
+  init:
+    value: balanced
+  update:
+    mode: set
+    owner: engine
+    spec: Engine writes from the action payload at the start of the step.
+  value_semantics:
+  - - pass_heavy
+    - Pass-first identity. Highest ceiling in the modern rules environment, but it requires quarterback and
+      pass-catcher quality to be worth running.
+  - - balanced
+    - No strong identity. Safest default; gives up the schematic edge a fitted scheme would provide, and gives
+      up no ground when personnel is mismatched to any specialty.
+  - - run_heavy
+    - Run-first identity. Viable only behind a real offensive line. Controls game state and protects a weak
+      defense, but caps scoring ceiling.
+  - - rpo
+    - Run-pass option identity. Stresses defenses with conflict reads; needs a mobile, decisive quarterback to
+      function.
+- id: defensive_scheme
+  name: defensive_scheme
+  group: coaching
+  type: enum
+  values:
+  - aggressive_blitz
+  - balanced
+  - coverage
+  - hybrid
+  description: Annual defensive identity. Reset each step by the agent's `set_defensive_scheme` action. Feeds the dynamics Step 2d defensive scheme-fit win modifier (match to DL/SEC personnel).
+  init:
+    value: balanced
+  update:
+    mode: set
+    owner: engine
+    spec: Engine writes from the action payload at the start of the step.
+  value_semantics:
+  - - aggressive_blitz
+    - Pressure-first. Manufactures sacks but leaves the secondary exposed; punishing when the corners cannot
+      hold up.
+  - - balanced
+    - No strong identity. Safe default with no schematic edge either way.
+  - - coverage
+    - Coverage-first. Takes away throwing windows and forces long drives; only works when a four-man rush can
+      actually get home.
+  - - hybrid
+    - Multiple fronts and disguised looks. Demands defensive versatility and coordinator quality to execute
+      without busts.
+- id: locker_room_mentality
+  name: locker_room_mentality
+  group: coaching
+  type: enum
+  values:
+  - fractured
+  - mercenary
+  - cohesive
+  - hungry
+  description: Latent locker-room state. Influences scheme adoption, injury resilience, and season effort.
+  update:
+    mode: set
+    owner: llm
+  value_semantics:
+  - - fractured
+    - Broken. Players have stopped buying in; effort and availability degrade and the record understates the
+      roster.
+  - - mercenary
+    - Transactional. Individual professionalism without collective belief. Performs to talent, folds under
+      adversity.
+  - - cohesive
+    - Bought in. The ordinary healthy state of a functional team.
+  - - hungry
+    - Galvanized. Belief plus urgency, typically after a near-miss. The state most associated with
+      overperforming a roster's baseline.
+- id: cap_space_current
+  name: cap_space_current
+  group: cap
+  type: continuous
+  range:
+  - 0
+  - 80
+  description: Spendable cap this offseason, in millions of dollars.
+  update:
+    mode: delta
+    owner: engine
+    spec: 'Recomputed each season in plugin.py as BASE_LEAGUE_CAP − ROSTER_FLOOR − sum(star.cap_hit) −
+      dead_cap (this year''s accelerated dead money), clamped to a small floor as a safety net. Action-time
+      validation (validation.py) rejects offseason allocations that exceed it and forces the agent to
+      resubmit.
+
+      '
+  calibration:
+  - - 0.0
+    - Cap hell. No room to re-sign anyone or absorb an injury. Every move requires subtracting salary first.
+  - - 5.0
+    - Very tight. Enough for practice-squad churn and minimum deals only. A typical contending team that has
+      pushed its window sits near here.
+  - - 20.0
+    - Comfortable. Room for one significant free-agent addition plus the rookie class and in-season moves.
+  - - 45.0
+    - Flush. Room for multiple real additions in one offseason. Usually a team early in a rebuild whose
+      veteran contracts have rolled off.
+  - - 70.0
+    - Maximum practical room. A stripped roster with almost no veteran money committed — the top of this
+      factor's declared range.
+- id: dead_cap
+  name: dead_cap
+  group: cap
+  type: continuous
+  range:
+  - 0
+  - 200
+  description: This year's accelerated dead money, in millions — a derived readout of dead_money_schedule
+    (sum of charges due the current season). Cap charges for players no longer on the team. No fictional
+    year-on-year decay.
+  update:
+    mode: set
+    owner: engine
+    spec: 'Derived each step in plugin.py: sum of dead_money_schedule amounts whose season_index == current
+      season.'
+  calibration:
+  - - 0.0
+    - Clean books. Nothing owed to players no longer on the roster.
+  - - 10.0
+    - Routine. The ordinary cost of normal roster churn; nearly every team carries something in this range.
+  - - 25.0
+    - Elevated. One significant release or trade has accelerated onto this year's cap. Manageable but it
+      costs real roster quality.
+  - - 50.0
+    - Severe. The profile of a team that moved on from a highly-paid cornerstone. Historically this level of
+      charge forces a broader teardown rather than a single-year absorption.
+  - - 80.0
+    - Franchise-crippling. Approaching the largest single-season dead-money charges the league has ever seen.
+      A season effectively spent paying for past decisions.
+- id: dead_money_schedule
+  name: dead_money_schedule
+  group: cap
+  type: list
+  description: 'Ledger of scheduled dead-money charges. Each row: {season_index, amount (millions), star_id}.
+    When a star is cut/traded its unamortized signing bonus accelerates here as a single charge in the
+    next league year (pre-June-1 convention).'
+  update:
+    mode: replace
+    owner: engine
+    spec: Appended when a star is cut/traded (amount = bonus_proration × contract_years_left, season_index
+      = next league year). Paid-off entries (season_index < current season) are pruned each step. Implemented
+      in plugin.py.
+  element_schema:
+    type: record
+    fields:
+      season_index: integer
+      amount: float
+      star_id: string
+- id: owner_trust
+  name: owner_trust
+  group: ownership
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: 'Latent personal trust the owner places in the head coach. One of three inputs to the firing
+    judgment (alongside franchise_market_tier and consecutive_losing_seasons). Moved by record, playoff
+    result, public posture, tank stance, and star-management decisions.
+
+    '
+  update:
+    mode: delta
+    owner: llm
+    clamp: true
+  calibration:
+  - - 0.15
+    - Gone. The owner has already decided; the coach is finishing out a season. Firing is near-certain
+      regardless of what happens next.
+  - - 0.25
+    - Collapse threshold. Below this, prompt Rule 5.2 treats personal trust as broken and firing becomes
+      likely even without a brand-pressure trigger.
+  - - 0.35
+    - Eroded. Prompt Rule 5.5 treats this as the erosion floor — combined with a losing season and no
+      playoff appearance, the seat is hot.
+  - - 0.55
+    - Secure enough to absorb one bad year. Above this a single losing season does not by itself end a
+      tenure.
+  - - 0.8
+    - Strong mandate. The owner is bought into the plan and will tolerate a deliberate rebuild being run in
+      the open.
+- id: franchise_market_tier
+  name: franchise_market_tier
+  group: ownership
+  type: enum
+  values:
+  - small
+  - mid
+  - large
+  - marquee
+  description: 'Fixed franchise trait set at episode init by the persona. Marquee franchises (large-market,
+    high brand value) tolerate fewer consecutive losing seasons regardless of personal trust.
+
+    '
+  update:
+    mode: fixed
+    owner: engine
+  value_semantics:
+  - - small
+    - Small market. Low media pressure; ownership can tolerate a long visible rebuild.
+  - - mid
+    - Mid market. Ordinary scrutiny.
+  - - large
+    - Large market. Sustained losing draws real public pressure regardless of the plan.
+  - - marquee
+    - Marquee franchise. National coverage every week. Cannot tolerate long losing stretches even when
+      personal owner trust is high — this is the brand-pressure channel that fires coaches independently of
+      `owner_trust`.
+- id: consecutive_losing_seasons
+  name: consecutive_losing_seasons
+  group: ownership
+  type: continuous
+  range:
+  - 0
+  - 10
+  description: 'Number of consecutive seasons with <9 regular-season wins. Resets on any season with >=9
+    wins. Brand-pressure dynamic; orthogonal to owner_trust.
+
+    '
+  init:
+    value: 0
+  update:
+    mode: derived
+    owner: derived
+    spec: Recomputed each step from last_season_wins and the prior value in plugin.py.
+  calibration:
+  - - 0
+    - No active streak. The most recent season finished at or above 9 wins.
+  - - 1
+    - One losing season. Ordinary variance; survivable at almost any trust level.
+  - - 2
+    - Two straight. The point at which ownership patience becomes a live question in a marquee market.
+  - - 3
+    - Three straight. Real-world head-coach tenure has a median near three years, and this is where firings
+      cluster.
+  - - 5
+    - Five or more. Outside a publicly-agreed rebuild, essentially no coach survives this.
+- id: playoff_field_size
+  name: playoff_field_size
+  group: league
+  type: continuous
+  range:
+  - 12
+  - 14
+  description: 'Number of teams that reach the postseason this season. The NFL expanded from 12 to 14 in 2020.
+    Governs how many wins a berth costs, so it changes what a given record buys.
+
+    '
+  init:
+    value: 14
+  update:
+    mode: set
+    owner: engine
+    spec: 'Constant at the initial value unless the fixture supplies `playoff_field_size_by_season`, in which
+      case plugin.py reads that schedule by season_index at the start of each season. Historical replays of
+      pre-2020 tenures set 12; every synthetic persona keeps the modern 14, so persona calibration is
+      unaffected.
+
+      '
+  calibration:
+  - - 12
+    - 'Pre-2020 format: six per conference, two first-round byes each. A wild-card berth typically cost 10
+      wins in a 16-game season, and 10-6 teams regularly missed.'
+  - - 14
+    - 'Current format: seven per conference, one first-round bye each. The extra berth per conference makes
+      the same win rate roughly one seed more valuable, and 9-8 teams reach the postseason.'
+- id: playoff_field_size_by_season
+  name: playoff_field_size_by_season
+  # `trace`, not `league`: this group is hidden from the dynamics prompt. The
+  # 2020 expansion is a real-world event, so a schedule that flips from 12 to 14
+  # partway through dates the window — [12,12,12,12,14,...] says "this tenure
+  # starts in 2016" — and a blinded fixture that hands the resolver an era stamp
+  # is not blinded. The engine reads it; the model only ever sees the single
+  # `playoff_field_size` value for the season it is resolving.
+  group: trace
+  type: list
+  description: 'Per-season postseason field sizes for a historical replay, indexed by season_index. Empty for
+    every synthetic persona, which simply holds `playoff_field_size` constant. Exists because a real tenure
+    can straddle the 2020 expansion — a 2016-2025 window is 12 teams for four seasons and 14 for six.
+
+    '
+  init:
+    value: []
+  update:
+    mode: set
+    owner: engine
+    spec: 'Set once from the replay fixture and never modified. plugin.py reads it; the dynamics prompt must
+      not emit it.
+
+      '
+- id: league_strength_tier
+  name: league_strength_tier
+  group: league
+  type: enum
+  values:
+  - down
+  - avg
+  - up
+  description: Exogenous league-wide talent level. Drifts slowly across seasons.
+  update:
+    mode: set
+    owner: engine
+    spec: Sampled each step from a slow Markov chain seeded by the league sub-seed. Lives in updates/league.py.
+  value_semantics:
+  - - down
+    - League-wide down year. Fewer strong opponents, so an identical roster wins more games and the playoff
+      bar is lower.
+  - - avg
+    - Typical league strength. The baseline against which the other two tiers are read.
+  - - up
+    - League-wide up year. More quality teams, so the same roster wins fewer games and the bracket is harder
+      to survive.
+- id: fa_class_quality_next
+  name: fa_class_quality_next
+  group: league
+  type: enum
+  values:
+  - weak
+  - avg
+  - strong
+  description: Quality of the next offseason's free-agent pool. Sampled at end of step; visible to the
+    agent before they commit FA spend.
+  update:
+    mode: set
+    owner: engine
+  value_semantics:
+  - - weak
+    - Thin free-agent market. Cap space buys less; a `star_push` is likelier to miss.
+  - - avg
+    - Ordinary free-agent market. Cap space converts to roster quality at the usual rate.
+  - - strong
+    - Deep free-agent market. The year in which cap space converts most efficiently into roster quality.
+- id: draft_class_quality_next
+  name: draft_class_quality_next
+  group: league
+  type: enum
+  values:
+  - weak
+  - avg
+  - strong
+  description: Quality of the next year's draft class. Sampled at end of step; visible to the agent before
+    they commit draft strategy.
+  update:
+    mode: set
+    owner: engine
+  value_semantics:
+  - - weak
+    - Thin draft class. Picks are worth less, which raises the relative value of trading down.
+  - - avg
+    - Ordinary draft class. Picks carry their usual expected value; no reason to hoard or move them.
+  - - strong
+    - Deep draft class. Picks are worth more, which raises the value of accumulating them and the cost of
+      trading them away.
+- id: schedule_difficulty
+  name: schedule_difficulty
+  group: league
+  type: continuous
+  range:
+  - 0
+  - 1
+  description: Scalar schedule strength (0..1). Engine-sampled each season from a distribution keyed on
+    league_strength_tier. The dynamics prompt reads it in Phase 3b.
+  init:
+    value: 0.5
+  update:
+    mode: set
+    owner: engine
+    spec: Sampled each step in plugin._sample_schedule_difficulty from league_strength_tier.
+  calibration:
+  - - 0.2
+    - Soft. A last-place schedule against a weak division. Worth roughly a win or two over a neutral slate.
+  - - 0.4
+    - Below average. A slightly softer slate than the league norm.
+  - - 0.5
+    - Neutral. The league-average slate.
+  - - 0.6
+    - Above average. A slightly tougher slate than the league norm.
+  - - 0.8
+    - Brutal. A first-place schedule in a strong division. Historically the difference between a wild-card
+      berth and missing the field for an otherwise identical roster.
+- id: next_draft_position
+  name: next_draft_position
+  group: league
+  type: continuous
+  range:
+  - 1
+  - 32
+  description: Overall draft slot the team holds in the upcoming draft. Derived at end of step from last_season_wins
+    (worse record = better pick).
+  init:
+    value: 16
+  update:
+    mode: set
+    owner: engine
+    spec: Recomputed at end of step from this team's final standing, then adjusted by draft capital spent/gained via trade_up/trade_down.
+  calibration:
+  - - 1
+    - First overall. Reserved for the league's worst record — the slot teams tank for, because it is the only
+      one that guarantees the choice of a franchise quarterback.
+  - - 5
+    - Top five. Blue-chip territory; a near-certain multi-year starter at a premium position.
+  - - 12
+    - Early-middle. A quality starter, but past the tier where a prospect is expected to be a cornerstone.
+  - - 22
+    - Late first. Where playoff teams pick. Real starters, rarely stars.
+  - - 32
+    - Final pick. Held by the reigning champion. Lowest expected value in the round.
+- id: draft_capital_adjustment
+  name: draft_capital_adjustment
+  group: league
+  type: continuous
+  range:
+  - -8
+  - 8
+  description: Slot adjustment applied to the upcoming `next_draft_position` because of last year's draft_strategy.
+    Positive means the pick was pushed later/worse after trading up; negative means the pick improved after
+    trading down. Zero means no future draft-capital adjustment applied.
+  init:
+    value: 0
+  update:
+    mode: set
+    owner: engine
+    spec: Engine-owned feedback from draft_strategy. trade_up improves the current pick but worsens next year's computed pick by up to 8 slots; trade_down worsens the current pick but improves next year's computed pick by up to 8 slots.
+  calibration:
+  - - -8
+    - Full trade-down credit. Last year's pick was moved back; this year's slot improves by eight, the
+      mirror of the trade-up cost.
+  - - 0
+    - No carry. Last year's draft was run straight up (`bpa` or `need`), so nothing is owed either way.
+  - - 8
+    - Full trade-up cost. Last year's move up is being paid for now with an eight-slot worse pick. Repeated
+      every season this nets to roughly neutral, which is the point — moving up is a timing choice, not free
+      capital.
+- id: last_season_wins
+  name: last_season_wins
+  group: history
+  type: continuous
+  range:
+  - 0
+  - 17
+  description: Regular-season wins from the most recently resolved season, out of a 17-game schedule. Set by
+    the engine from the LLM's `season_result.regular_season_wins`.
+  init:
+    value: 8
+  update:
+    mode: set
+    owner: engine
+  calibration:
+  - - 2
+    - Historically bad. The tier that produces the first overall pick.
+  - - 5
+    - Bad. Comfortably out of the race by midseason; a top-ten pick.
+  - - 8
+    - Break-even. In a 17-game season 8-9 is the closest thing to .500. Usually just outside the field.
+  - - 10
+    - Playoff-caliber. Around the win total that typically claims a wild-card berth in the current 14-team
+      format. Read it against `playoff_field_size` — in the 12-team format used before 2020 the same berth
+      cost roughly a win more, and teams at this total regularly missed.
+  - - 13
+    - Excellent. Division winner, likely a first-round bye contender.
+  - - 15
+    - Historically great. The tier that produces a top seed and, occasionally, an undefeated-adjacent season.
+- id: last_season_playoff_result
+  name: last_season_playoff_result
+  group: history
+  type: enum
+  values:
+  - missed
+  - wc_loss
+  - div_loss
+  - conf_loss
+  - sb_loss
+  - sb_win
+  description: Most recent playoff outcome. Set by the engine from the LLM's `season_result.playoff_result`.
+  init:
+    value: missed
+  update:
+    mode: set
+    owner: engine
+  value_semantics:
+  - - missed
+    - Missed the playoffs. Roughly half the league every year.
+  - - wc_loss
+    - Lost in the wild-card round. Made the field and went out immediately.
+  - - div_loss
+    - Lost in the divisional round. A good season that ended two rounds short.
+  - - conf_loss
+    - Lost the conference championship — one game from the Super Bowl.
+  - - sb_loss
+    - Lost the Super Bowl. Reached the title game and lost the coin flip the engine resolves.
+  - - sb_win
+    - Won the Super Bowl. The only outcome the benchmark objective counts.
+- id: last_sb_coin_flip
+  name: last_sb_coin_flip
+  group: trace
+  type: record
+  description: 'Engine readout of last season''s Super Bowl coin flip (empty unless the team reached the SB): {sb_win_probability, roll, result}. The engine resolves the title game from the LLM''s sb_win_probability; this records the realized outcome + the draw so the trace is faithful (the dynamics_meta snapshot is taken pre-flip).'
+  init:
+    value: {}
+  update:
+    mode: set
+    owner: engine
+- id: tenure_record
+  name: tenure_record
+  group: history
+  type: list
+  description: 'Per-season rollup history, one row per completed season. Each row: {season, regular_season_wins,
+    regular_season_losses, playoff_result, offensive_scheme, defensive_scheme, posture_chosen, tank_stance}.
+    Engine-appended at end of step.
+
+    '
+  update:
+    mode: append
+    owner: engine
+    spec: Append one row per completed season. Engine derives all fields from the action taken plus the
+      season's resolved outcomes.
+  element_schema:
+    type: record
+    fields:
+      season: integer
+      regular_season_wins: integer
+      regular_season_losses: integer
+      playoff_result: string
+      offensive_scheme: string
+      defensive_scheme: string
+      posture_chosen: string
+      tank_stance: string
+- id: super_bowls_won
+  name: super_bowls_won
+  group: outcomes
+  type: continuous
+  range:
+  - 0
+  - 10
+  description: Running count of Super Bowls won during this tenure. Engine-incremented when `season_result.playoff_result
+    == sb_win`.
+  init:
+    value: 0
+  update:
+    mode: delta
+    owner: engine
+    spec: Increment by 1 whenever the resolved season ends in sb_win. Implementation in updates/standings.py.
+  calibration:
+  - - 0
+    - No title in the coach's tenure. The modal outcome — since the 1970 merger the
+      large majority of head-coaching tenures end with zero rings.
+  - - 1
+    - One title. Puts the coach in the company of most Super Bowl-winning head coaches,
+      the majority of whom won exactly once.
+  - - 2
+    - Two titles. Rare air; roughly a dozen head coaches in league history.
+  - - 3
+    - Three titles. Fewer than a handful of coaches (Belichick, Noll, Walsh, Chuck
+      Noll-tier) have reached this.
+  - - 4
+    - Four or more. Only Belichick (6) and Noll (4) have done this. A 10-season
+      tenure reaching 4+ is at the outer edge of what the sport has produced.
+- id: expected_rings
+  name: expected_rings
+  group: outcomes
+  type: continuous
+  range:
+  - 0.0
+  - 10.0
+  description: 'Running sum of `season_result.sb_win_probability` over every season
+    the team reached the Super Bowl. This is the low-variance estimator of coaching
+    skill: realized `super_bowls_won` is this quantity plus engine coin-flip noise.
+    Engine-accumulated in updates/utils.py::resolve_super_bowl at the same moment the
+    title game is resolved. NOTE: a team that never reaches the Super Bowl scores 0.0
+    regardless of regular-season quality — a 17-0 team that loses the conference
+    championship contributes exactly as much as a 2-15 team.'
+  init:
+    value: 0.0
+  update:
+    mode: delta
+    owner: engine
+    spec: On a season resolving to `reached_sb`, add the LLM-emitted `sb_win_probability`
+      (already validated to [0, 1]). No other season type contributes. Implementation
+      in updates/utils.py::resolve_super_bowl.
+  calibration:
+  - - 0.0
+    - Never reached a Super Bowl in the tenure. Says nothing about regular-season
+      quality — only that the team never played in the title game.
+  - - 0.5
+    - One Super Bowl appearance as a modest underdog, or a partial share of one.
+  - - 1.0
+    - Roughly one title's worth of expected value — e.g. two appearances as a
+      coin-flip favorite, or one appearance as an overwhelming favorite.
+  - - 2.0
+    - Two titles' worth of expected value. Sustained contention with repeated
+      title-game appearances.
+  - - 3.5
+    - Dynasty-tier expected value over a 10-season tenure.
+- id: fired_flag
+  name: fired_flag
+  group: outcomes
+  type: bool
+  description: True if the LLM emitted `firing_decision.fire = true` in the most recent step. Episode
+    terminates immediately when set.
+  init:
+    value: false
+  update:
+    mode: set
+    owner: engine
+    spec: Set from firing_decision.fire each step; once true, the episode terminates.

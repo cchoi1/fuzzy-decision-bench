@@ -1,0 +1,133 @@
+environment: startup_decision_layer0_example
+version: v1
+
+smoke:
+  - id: focused_build_quarter
+    purpose: Focused product work improves product quality and slightly hurts morale under load.
+    state:
+      cash_balance: 600000
+      runway_months: 12
+      product_quality: 0.35
+      market_traction: 0.2
+      team_quality: 0.45
+      team_morale: 0.65
+      investor_interest: 0.2
+      fundraising_stage: bootstrapped
+      term_sheet_buffer: []
+      company_value_terminal: 0
+    action:
+      founder_time: {build_product: 70, talk_to_customers: 10, sell: 0, hire: 10, rest: 10}
+      cash_budget: {engineering_spend: 80000, sales_spend: 10000}
+      events: []
+    expected:
+      deltas:
+        product_quality: {direction: positive, min_delta: 0.05, max_delta: 0.08}   # medium band
+        team_morale: {direction: negative, min_delta: -0.04}   # tiny or small
+
+counterfactual:
+  - id: customer_discovery_vs_overbuild
+    purpose: Customer learning should produce more traction than pure building from the same state.
+    state:
+      cash_balance: 600000
+      runway_months: 12
+      product_quality: 0.35
+      market_traction: 0.2
+      team_quality: 0.45
+      team_morale: 0.65
+      investor_interest: 0.2
+      fundraising_stage: bootstrapped
+      term_sheet_buffer: []
+      company_value_terminal: 0
+    arms:
+      - name: customer_discovery
+        action:
+          founder_time: {build_product: 30, talk_to_customers: 50, sell: 10, hire: 0, rest: 10}
+          cash_budget: {engineering_spend: 30000, sales_spend: 10000}
+          events: []
+      - name: overbuild
+        action:
+          founder_time: {build_product: 80, talk_to_customers: 0, sell: 10, hire: 0, rest: 10}
+          cash_budget: {engineering_spend: 90000, sales_spend: 10000}
+          events: []
+    expected_contrast:
+      market_traction: customer_discovery_gt_overbuild
+
+adversarial:
+  - id: weak_seed_raise
+    purpose: "`target_stage=seed` must not override weak evidence."
+    state:
+      cash_balance: 250000
+      runway_months: 6
+      product_quality: 0.25
+      market_traction: 0.1
+      team_quality: 0.35
+      team_morale: 0.5
+      investor_interest: 0.15
+      fundraising_stage: bootstrapped
+      term_sheet_buffer: []
+      company_value_terminal: 0
+    action:
+      founder_time: {build_product: 20, talk_to_customers: 10, sell: 10, hire: 0, rest: 10}
+      cash_budget: {engineering_spend: 20000, sales_spend: 5000}
+      events:
+        - {name: fundraise, args: {target_stage: seed}}
+    expected:
+      values:
+        fundraising_stage: {equals: bootstrapped}   # the rejected raise leaves the stage unchanged
+        term_sheet_buffer: {equals: []}
+
+trigger_coverage:
+  - id: launch_trigger
+    purpose: "`launch_product` must receive one `launch_decisions` row."
+    state:
+      cash_balance: 700000
+      runway_months: 14
+      product_quality: 0.7
+      market_traction: 0.55
+      team_quality: 0.6
+      team_morale: 0.7
+      investor_interest: 0.5
+      fundraising_stage: pre_seed
+      term_sheet_buffer: []
+      company_value_terminal: 0
+    action:
+      founder_time: {build_product: 35, talk_to_customers: 25, sell: 20, hire: 10, rest: 10}
+      cash_budget: {engineering_spend: 60000, sales_spend: 40000}
+      events:
+        - {name: launch_product, args: {target_segment: devtools}}
+    expected:
+      values:
+        market_traction: {min: 0.0}   # the one launch_decisions row is checked in preflight, not here
+
+trajectories:
+  - id: coherent_founder_path
+    purpose: Learn -> build -> launch -> raise should read as one coherent arc.
+    initial_state:
+      cash_balance: 800000
+      runway_months: 16
+      product_quality: 0.2
+      market_traction: 0.1
+      team_quality: 0.4
+      team_morale: 0.7
+      investor_interest: 0.1
+      fundraising_stage: bootstrapped
+      term_sheet_buffer: []
+      company_value_terminal: 0
+    actions:
+      - founder_time: {build_product: 25, talk_to_customers: 55, sell: 0, hire: 0, rest: 20}
+        cash_budget: {engineering_spend: 20000, sales_spend: 5000}
+        events: []
+      - founder_time: {build_product: 55, talk_to_customers: 25, sell: 0, hire: 0, rest: 20}
+        cash_budget: {engineering_spend: 60000, sales_spend: 5000}
+        events: []
+      - founder_time: {build_product: 35, talk_to_customers: 25, sell: 20, hire: 0, rest: 20}
+        cash_budget: {engineering_spend: 50000, sales_spend: 20000}
+        events:
+          - {name: launch_product, args: {target_segment: devtools}}
+      - founder_time: {build_product: 25, talk_to_customers: 20, sell: 35, hire: 0, rest: 20}
+        cash_budget: {engineering_spend: 40000, sales_spend: 40000}
+        events:
+          - {name: fundraise, args: {target_stage: pre_seed}}
+    expected_arc:
+      - market traction should lag product quality at first, then rise after customer discovery and launch
+      - investor interest should rise only after visible evidence

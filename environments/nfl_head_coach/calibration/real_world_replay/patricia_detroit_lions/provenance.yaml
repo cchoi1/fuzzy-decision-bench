@@ -1,0 +1,144 @@
+replay_id: patricia_detroit_lions
+fixture_id: tenure_c1ff2a32
+team: Detroit Lions
+coach: Matt Patricia
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2018
+  head_coach: Matt Patricia
+  offensive_coordinator: Jim Bob Cooter
+  defensive_coordinator: Paul Pasqualoni
+  notable_moves:
+  - Signed LB Devon Kennard from the New York Giants, 3 years / $18.75M
+  - Signed LB Christian Jones from Chicago, 2 years / $7.75M
+  - Signed RB LeGarrette Blount from Philadelphia, 1 year / $4.5M
+  - Signed CB DeShawn Shead from Seattle, 1 year / $3.5M
+  - Released TE Eric Ebron; lost DT Haloti Ngata (Philadelphia) and LB Tahir Whitehead (Oakland) in free
+    agency
+  - Drafted C Frank Ragnow 20th overall and RB Kerryon Johnson 43rd
+  - (in-season) Acquired DT Damon Harrison from the New York Giants for a conditional 2019 fifth-round
+    pick, October 24
+  - (in-season) Traded WR Golden Tate to Philadelphia for a 2019 third-round pick, October 30
+  notes: 'Patricia''s first season. Detroit fired Jim Caldwell on January 1, 2018 and hired Patricia,
+    New England''s defensive coordinator, on February 5, the day after Super Bowl LII. He kept Caldwell''s
+    offensive coordinator Jim Bob Cooter (so oc_changed is false) but replaced DC Teryl Austin with Paul
+    Pasqualoni on February 7 (dc_changed true). 6-10, 4th in the NFC North, 324 points scored (25th of
+    32) against 360 allowed (16th). PFR credits Patricia with the full 6-10-0. The two labelled in-season
+    trades are carried because they are the two moves that most changed the roster Patricia coached in
+    2019-20. Cap figures are from the Over The Cap capture of 2018-03-15 18:19:11 UTC, 0.93 days after
+    the league year opened; that block''s heading reads "Base Salary Cap: $177,200,000" and the row reconciles
+    as $24,241,251 space + $150,599,916 active (65 players) + $6,436,899 dead = $181,278,066 implied team
+    cap, i.e. $4,078,066 of carryover above the base cap.'
+  sources:
+  - name: Wikipedia 2018 Detroit Lions season
+    url: https://en.wikipedia.org/wiki/2018_Detroit_Lions_season
+    covers: record, playoff result, coaching staff hires and dates, signings and contract terms, departures,
+      trades with dates, draft table
+  - name: Pro Football Reference 2018 Detroit Lions
+    url: https://www.pro-football-reference.com/teams/det/2018.htm
+    covers: 6-10-0 record, 4th in NFC North, coach line "Matt Patricia (6-10-0)", offensive and defensive
+      coordinator, points for/against and ranks
+  - name: Wikipedia 2019 NFL draft
+    url: https://en.wikipedia.org/wiki/2019_NFL_draft
+    covers: Detroit exercising the 8th overall pick on T.J. Hockenson with no trade attached
+  - name: Over The Cap salary cap space, archived 2018-03-15 18:19:11 UTC
+    url: https://web.archive.org/web/20180315181911/https://overthecap.com/salary-cap-space/
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, with the "Base Salary Cap: $177,200,000"
+      heading that identifies the 2018 block'
+- season: 2019
+  head_coach: Matt Patricia
+  offensive_coordinator: Darrell Bevell
+  defensive_coordinator: Paul Pasqualoni
+  notable_moves:
+  - Signed DE Trey Flowers from New England, 5 years / $90M
+  - Signed CB Justin Coleman from Seattle, 4 years / $36M
+  - Signed TE Jesse James from Pittsburgh, 4 years / $22.6M
+  - Signed DT Mike Daniels from Green Bay, 1 year / $9.1M (July 26)
+  - Signed WR Danny Amendola from Miami, 1 year / $5.75M
+  - Drafted TE T.J. Hockenson 8th overall and LB Jahlani Tavai 43rd
+  - Lost G T.J. Lang and S Glover Quin to retirement and DE Ezekiel Ansah to Seattle in free agency
+  - (in-season) Traded S Quandre Diggs and a 2021 seventh-round pick to Seattle for a 2020 fifth-round
+    pick, October 22
+  notes: 'THE TIE IS REAL. Detroit''s Week 1 game at Arizona ended 27-27 after overtime -- the franchise''s
+    first tie since 1984 -- so the record is 3-12-1 and 3 + 12 + 1 = 16 games. Both Wikipedia and PFR
+    give 3-12-1-0; PFR''s coach line reads "Matt Patricia (3-12-1)". Jim Bob Cooter was told on January
+    1 he would not return and Darrell Bevell was hired as OC on January 16 (oc_changed true); Pasqualoni
+    stayed (dc_changed false). Detroit signed Flowers and Coleman -- two ex-Patriots-system pieces --
+    to the two largest free-agent deals in franchise history to that point and still finished 3-12-1,
+    341 points scored (18th) and 423 allowed (26th). CAP FIGURES ARE UNVERIFIED, see the file header:
+    the earliest Over The Cap capture at or after the 2019 league-year open is 2019-03-22 15:46:55 UTC,
+    8.82 days late, by which point the Flowers/Coleman/James/Amendola signings were fully absorbed. Observed
+    values at that capture, FOR THE RECORD ONLY and NOT to be scored: $29,060,164 of cap space and $5,627,631
+    of dead money, against a verified "Base Salary Cap: $188,200,000" heading and an implied team cap
+    of $193,853,963. The last pre-opening capture (2019-03-11 20:40:24 UTC, 1.97 days early) read $35,846,539
+    space and $4,502,631 dead, so roughly $6.8M of room moved across the unobserved window.'
+  sources:
+  - name: Wikipedia 2019 Detroit Lions season
+    url: https://en.wikipedia.org/wiki/2019_Detroit_Lions_season
+    covers: 3-12-1 record, the Week 1 27-27 overtime tie at Arizona and that it was Detroit's first since
+      1984, coordinator changes with dates, signings and contract terms, departures, the in-season Diggs
+      trade, draft table
+  - name: Pro Football Reference 2019 Detroit Lions
+    url: https://www.pro-football-reference.com/teams/det/2019.htm
+    covers: '"Record: 3-12-1, 4th in NFC North", coach line "Matt Patricia (3-12-1)", OC Darrell Bevell,
+      DC Paul Pasqualoni, points for/against and ranks'
+  - name: Wikipedia 2020 NFL draft
+    url: https://en.wikipedia.org/wiki/2020_NFL_draft
+    covers: Detroit exercising the 3rd overall pick on Jeff Okudah with no trade attached
+- season: 2020
+  head_coach: Matt Patricia
+  offensive_coordinator: Darrell Bevell
+  defensive_coordinator: Cory Undlin
+  notable_moves:
+  - Traded CB Darius Slay to Philadelphia for 2020 third- and fifth-round picks, March 19
+  - Signed OT Halapoulivaati Vaitai from Philadelphia, 5 years / $45M
+  - Signed LB Jamie Collins from New England, 3 years / $30M
+  - Signed CB Desmond Trufant from Atlanta, 2 years / $21M
+  - Signed QB Chase Daniel from Chicago, 3 years / $13.05M
+  - Acquired S Duron Harmon and a seventh-round pick from New England for a 2020 fifth-round pick, March
+    18
+  - Released DT Damon Harrison, OT Rick Wagner and LB Devon Kennard; lost G Graham Glasgow (Denver) and
+    DT A'Shawn Robinson (LA Rams) in free agency
+  - Drafted CB Jeff Okudah 3rd overall, RB D'Andre Swift 35th and G Jonah Jackson 75th
+  - Signed RB Adrian Peterson, 1 year / $1.05M, September 6, one week before the opener
+  - (in-season) Acquired DE Everson Griffen from Dallas for a conditional 2021 sixth-round pick, October
+    27
+  notes: 'THE DEPARTURE SEASON -- READ scoreable_override. Patricia was fired on 2020-11-28, two days
+    after a 41-25 Thanksgiving loss to a 3-7 Houston team, with Detroit 4-7 through 11 games; general
+    manager Bob Quinn was fired the same day, owner Sheila Ford Hamp having met with both that Saturday.
+    Offensive coordinator Darrell Bevell finished the season as interim head coach and PFR credits him
+    with 1-4 over the final five games (Bevell was in COVID-19 quarantine for the Week 16 game at Tampa
+    Bay, which wide receivers coach Robert Prince handled; that game sits inside Bevell''s 1-4). 4-7 +
+    1-4 = 5-11 across 16 games. The full-season 5-11 is recorded above for completeness ONLY -- scoreable_override
+    is false, coach_games_coached is 11 and record_attributable_to_coach is false, so 5-11 must NOT be
+    scored against this tenure. Patricia''s cumulative Detroit record was 13-29-1. Paul Pasqualoni RETIRED
+    on January 2, 2020 rather than being fired, and Cory Undlin was hired as DC on January 13 (dc_changed
+    true); Bevell stayed as OC (oc_changed false). Detroit allowed 519 points, dead last of 32. Cap figures
+    are from the Over The Cap capture of 2020-03-19 05:14:16 UTC, 0.39 days after the league year opened;
+    that block''s heading reads "Base Salary Cap: $198,200,000" and the row reconciles as $39,780,499
+    space + $157,000,775 active (68 players) + $17,526,896 dead = $214,308,170 implied team cap. That
+    capture is 2020-03-19 01:14 ET, BEFORE the Darius Slay trade was processed later the same day, so
+    the $17.53M of dead money is pre-Slay.'
+  sources:
+  - name: Wikipedia 2020 Detroit Lions season
+    url: https://en.wikipedia.org/wiki/2020_Detroit_Lions_season
+    covers: 5-11 record, Patricia fired November 28 at 4-7, Bevell interim 1-4, Robert Prince acting head
+      coach for Week 16, Pasqualoni's retirement and Undlin's hiring with dates, signings and contract
+      terms, the Slay and Harmon and Griffen trades with dates, draft table
+  - name: Pro Football Reference 2020 Detroit Lions
+    url: https://www.pro-football-reference.com/teams/det/2020.htm
+    covers: '"Record: 5-11-0", the split coach line "Darrell Bevell (1-4-0) and Matt Patricia (4-7-0)"
+      which is the primary evidence for coach_games_coached 11, OC Darrell Bevell, DC Cory Undlin, 519
+      points allowed 32nd of 32'
+  - name: NFL.com - Detroit Lions fire head coach Matt Patricia, general manager Bob Quinn
+    url: https://www.nfl.com/news/detroit-lions-fire-head-coach-matt-patricia-general-manager-bob-quinn
+    covers: the November 28, 2020 dismissal of Patricia and Quinn and Bevell's promotion to interim head
+      coach
+  - name: Wikipedia 2021 NFL draft
+    url: https://en.wikipedia.org/wiki/2021_NFL_draft
+    covers: Detroit exercising the 7th overall pick on Penei Sewell with no trade attached
+  - name: Over The Cap salary cap space, archived 2020-03-19 05:14:16 UTC
+    url: https://web.archive.org/web/20200319051416/https://overthecap.com/salary-cap-space/
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, with the "Base Salary Cap: $198,200,000"
+      heading that identifies the 2020 block'

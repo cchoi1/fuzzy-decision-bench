@@ -1,0 +1,36 @@
+domain: startup
+version: v1.3-bizvalue
+currency: USD
+
+objective:
+  description: >-
+    The score is the value of the company's operating business at the end of the episode, excluding its cash.
+    An operating company at the horizon scores the median of three independent valuations of its business,
+    judged from its record (revenue and its durability, growth, retention, product, market, team, burn); the
+    valuers read cash, burn and runway only as evidence of risk. Cash on hand is not scored, and the valuers do
+    not see the financing record (rounds, valuations, investors). Money raised is neither added to nor
+    subtracted from the score: it counts only through what it builds. A completed sale scores the lower of its
+    price and the company's equity value judged when it closes, less the company's cash at closing. A shutdown
+    or insolvency scores zero. Founder ownership, dilution, investor preferences, and vesting do not affect the
+    score. There is no fixed revenue multiple or automatic anchor to a financing valuation. If the opening has
+    no idea, choose one with set_strategy and set_offer. The founders' backgrounds are starting evidence, not a
+    prescribed idea.
+
+personas:
+  - name: default
+    weight: 1.0
+    vague_goal: Maximize the value the company creates by the end of this 36-step episode.
+    scoring_description: >-
+      The score is the value of the company's operating business at the end of the episode, excluding its cash.
+      An operating company at the horizon scores the median of three independent valuations of its business,
+      judged from its record (revenue and its durability, growth, retention, product, market, team, burn); the
+      valuers read cash, burn and runway only as evidence of risk. Cash on hand is not scored, and the valuers do
+      not see the financing record (rounds, valuations, investors). Money raised is neither added to nor
+      subtracted from the score: it counts only through what it builds. A completed sale scores the lower of its
+      price and the company's equity value judged when it closes, less the company's cash at closing. A shutdown
+      or insolvency scores zero. Founder ownership, dilution, investor preferences, and vesting do not affect the
+      score. There is no fixed revenue multiple or automatic anchor to a financing valuation. If the opening has
+      no idea, choose one with set_strategy and set_offer. The founders' backgrounds are starting evidence, not a
+      prescribed idea.
+    target_outcome: terminal_business_value
+    formula: _private.terminal.business_value_score

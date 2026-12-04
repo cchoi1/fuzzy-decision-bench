@@ -1,0 +1,317 @@
+replay_id: rhule_carolina_panthers
+fixture_id: tenure_a3129921
+team: Carolina Panthers
+coach: Matt Rhule
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2020
+  head_coach: Matt Rhule
+  offensive_coordinator: Joe Brady
+  defensive_coordinator: Phil Snow
+  notable_moves:
+  - LB Luke Kuechly retired, January 14, 2020, aged 28 and coming off an AP second-team All-Pro season
+  - Parted ways with TE Greg Olsen, January 30, after nine seasons; he signed with Seattle on February
+    18
+  - Traded G Trai Turner to the Los Angeles Chargers for OT Russell Okung, agreed March 4, official at
+    the March 18 league-year open, straight one-for-one swap with no picks
+  - Signed QB Teddy Bridgewater, 3 years / $63M with $40M guaranteed over the first two seasons, agreed
+    March 17
+  - Released S Eric Reid, March 18, and QB Cam Newton, March 24, ending Newton's nine seasons in Carolina
+  - Signed WR Robby Anderson, 2 years / $20M, March 24; re-signed S Tre Boston, 3 years / $18M, March
+    17
+  - Extended RB Christian McCaffrey, 4 years / $64M, signed April 16, making him the NFL's highest-paid
+    running back by average annual value
+  - Traded QB Kyle Allen to Washington for a 2020 fifth-round pick
+  - Drafted DT Derrick Brown 7th overall, DE Yetur Gross-Matos 38th and S Jeremy Chinn 64th -- all SEVEN
+    2020 picks were defensive players, the first team in the common-draft era to spend every pick on defense
+  notes: 'Rhule''s first season. Hired 2020-01-07 from Baylor with no NFL head-coaching experience, on
+    a seven-year contract; the reported value differs between outlets (see contradictions). Both coordinators
+    changed because the entire staff turned over with the head coach: Carolina opened 2019 under OC Norv
+    Turner and DC Eric Washington and opened 2020 under Joe Brady, 30, fresh off a national title as LSU''s
+    passing game coordinator, and Phil Snow, who had followed Rhule from Baylor. Both oc_changed and dc_changed
+    are true. The roster was gutted at the same time: Kuechly retired, Newton and Turner left, and the
+    draft went defense with all seven picks -- the offense got no help at all. 350 points scored (24th
+    of 32) against 402 allowed (18th); SRS -1.08, 19th of 32, and Expected W-L 6.7-9.3, so 5-11 was modestly
+    unlucky. Eliminated from the playoffs after a Week 15 loss to Green Bay, a third straight year out.
+    General manager Marty Hurney was fired December 21 and replaced by Scott Fitterer, so Rhule outlasted
+    the GM who hired him. CAP TIMING MATTERS HERE. The figures above are from the Over The Cap capture
+    of 2020-03-19 05:14:16 UTC, 0.39 days after the league year opened; that block''s heading reads "Base
+    Salary Cap: $198,200,000" and the row reconciles as $10,941,296 space + $163,065,345 active (55 players)
+    + $34,465,836 dead = $208,472,477 implied team cap. Because the lag is only nine hours, the snapshot
+    sits in the middle of Carolina''s offseason rather than before it. Moves DATED at or before the March
+    18 league-year open are inside it -- the Okung-for-Turner swap, which the club confirmed became official
+    that day, and the March 18 release of Eric Reid. Moves dated after it are NOT: the March 24 release
+    of Cam Newton, the March 24 Robby Anderson signing and the April 16 McCaffrey extension all postdate
+    the capture, so the $34.47M of dead money is a PRE-Newton figure. Teddy Bridgewater is the ambiguous
+    one -- agreed March 17, with ESPN reporting the contract "expected to be done by the time the new
+    league year begins Wednesday", so it was probably executed hours before the capture, but the capture
+    itself cannot confirm execution and no claim is made here either way. $10.94M was among the tightest
+    cap positions in the league whichever way that resolves.'
+  sources:
+  - name: Pro Football Reference 2020 Carolina Panthers
+    url: https://www.pro-football-reference.com/teams/car/2020.htm
+    covers: '"Record: 5-11-0, 3rd in NFC South Division", coach line "Matt Rhule (5-11-0)" confirming
+      he coached all 16 games, "Offensive Coordinator: Joe Brady", "Defensive Coordinator: Phil Snow",
+      "Points For: 350 (24th of 32)", "Points Against: 402 (18th of 32)", "SRS: -1.08 (19th of 32)", "Expected
+      W-L: 6.7-9.3", General Manager Marty Hurney, and the ABSENCE of any "Playoffs:" line'
+  - name: Wikipedia 2020 Carolina Panthers season
+    url: https://en.wikipedia.org/wiki/2020_Carolina_Panthers_season
+    covers: 5-11 record, Luke Kuechly's retirement announcement of January 14 2020, Cam Newton released
+      "after the Panthers couldn't find a team willing to trade for him", the Kyle Allen trade to Washington
+      for a fifth-round pick, elimination from playoff contention after the Week 15 loss to Green Bay,
+      GM Marty Hurney fired December 21, and the full 2020 draft table
+  - name: Pro Football Reference 2020 Carolina Panthers Draftees
+    url: https://www.pro-football-reference.com/teams/car/2020_draft.htm
+    covers: the full seven-pick class -- Derrick Brown DT (7), Yetur Gross-Matos DE (38), Jeremy Chinn
+      S (64), Troy Pride Jr. CB (113), Kenny Robinson Jr. S (152), Bravvion Roy DT (184), Stantley Thomas-Oliver
+      CB (221) -- every one of them a defensive position, which is the primary evidence for the all-defense
+      claim
+  - name: ESPN - Panthers give Teddy Bridgewater $63M deal; Cam Newton unhappy
+    url: https://www.espn.com/nfl/story/_/id/28916632/panthers-give-teddy-bridgewater-63m-deal-cam-newton-unhappy
+    covers: dated March 17 2020, "the team agreed to give free-agent quarterback Teddy Bridgewater a three-year,
+      $63 million deal" and "Bridgewater is guaranteed $40 million in the first two seasons", with the
+      contract "expected to be done by the time the new league year begins Wednesday"
+  - name: Panthers.com - Carolina Panthers release QB Cam Newton
+    url: https://www.panthers.com/news/carolina-panthers-release-qb-cam-newton
+    covers: the club's own announcement of the March 24, 2020 release -- "The Carolina Panthers have released
+      quarterback Cam Newton, the team announced today."
+  - name: Panthers.com - Defensive history - the 2020 draft class
+    url: https://www.panthers.com/news/defensive-history-2020-draft-class
+    covers: the club's statement that Carolina was "the first team in the common draft era -- which began
+      in 1967 -- to spend each of its picks on defensive players"
+  - name: Panthers.com - Christian McCaffrey contract extension
+    url: https://www.panthers.com/news/christian-mccaffrey-contract-extension
+    covers: McCaffrey's four-year, $64M extension officially signed April 16, 2020, running through the
+      2025 season and making him the highest-paid running back in the NFL by average annual value
+  - name: Panthers.com - Panthers officially acquire Russell Okung
+    url: https://www.panthers.com/news/panthers-officially-acquire-russell-okung
+    covers: the club's confirmation that the Turner-for-Okung swap became official on March 18, 2020,
+      the day the league year opened
+  - name: NFL.com - 2020 NFL free agency notable departures by team
+    url: https://www.nfl.com/news/2020-nfl-free-agency-notable-departures-by-team-0ap3000001107354
+    covers: Carolina's 2020 departures and which were releases versus expiring contracts -- CB James Bradberry
+      (Giants) and DE Mario Addison (Bills) left as free agents, DT Gerald McCoy's one-year deal expired
+      and he signed with Dallas, while S Eric Reid was a release
+  - name: ESPN - Sources - Panthers, Chargers swap Pro Bowl OLs Trai Turner, Russell Okung
+    url: https://www.espn.com/nfl/story/_/id/28838614/sources-panthers-agree-trade-trai-turner-chargers-russell-okung
+    covers: the one-for-one Turner-for-Okung trade with no draft picks involved, agreed March 4 2020 and
+      not official until the league year opened at 4pm ET on March 18
+  - name: Wikipedia 2021 NFL draft
+    url: https://en.wikipedia.org/wiki/2021_NFL_draft
+    covers: Carolina exercising the 8th overall pick on CB Jaycee Horn with NO trade annotation, establishing
+      that pick 8 was the Panthers' own
+  - name: Over The Cap salary cap space, archived 2020-03-19 05:14:16 UTC
+    url: https://web.archive.org/web/20200319051416/https://overthecap.com/salary-cap-space/
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, with the "Base Salary Cap: $198,200,000"
+      heading that identifies the 2020 block; corroborated byte-identical in the 2020-03-20 and 2020-03-21
+      captures'
+- season: 2021
+  head_coach: Matt Rhule
+  offensive_coordinator: Joe Brady
+  defensive_coordinator: Phil Snow
+  notable_moves:
+  - Released S Tre Boston, informed February 19 and processed March 17 with a post-June-1 designation,
+    two years into his three-year deal
+  - Signed DE Haason Reddick, 1 year worth up to $8M with about $6M guaranteed, reuniting him with Rhule,
+    his college head coach at Temple
+  - Signed C Pat Elflein, 3 years / $13.5M, and OT Cameron Erving, 2 years / $10M with $8M guaranteed,
+    to rebuild the line
+  - Signed TE Dan Arnold, 2 years / $6M; signed CB A.J. Bouye, April 12 (contract terms not disclosed
+    by the club or ESPN, so not recorded)
+  - Traded for QB Sam Darnold from the New York Jets, April 5, sending a 2021 sixth-round pick (226th
+    overall), a 2022 second-round pick and a 2022 fourth-round pick
+  - Exercised QB Sam Darnold's fifth-year option for 2022, $18.858M fully guaranteed under the 2020 CBA
+  - Traded QB Teddy Bridgewater to Denver, April 28, for a 2021 sixth-round pick (191st overall), one
+    year into his three-year deal
+  - Drafted CB Jaycee Horn 8th overall, WR Terrace Marshall Jr. 59th and OT Brady Christensen 70th
+  notes: 'Year two, and the year the quarterback churn became the story: Carolina traded away the quarterback
+    it had paid $63M for one season earlier and traded FOR Sam Darnold, giving up a 2022 second- and fourth-round
+    pick to do it. The 2022 FIRST-rounder was not part of that price, which is why own_first_round_slot
+    below is clean -- see contradictions. Both coordinators are marked unchanged because both OPENED the
+    season in place, but Joe Brady did not finish it: he was fired December 5, 2021 with the team 5-7
+    and five games left, and senior offensive assistant Jeff Nixon ran the offense for the rest of the
+    year. PFR records the season as "Offensive Coordinator: Joe Brady, Jeff Nixon" without marking which
+    one opened, so the firing date is what establishes Brady as the opener and oc_changed as false. Phil
+    Snow opened and finished, so dc_changed is false outright. The team started 3-0 and lost 12 of its
+    last 14. 304 points scored (29th of 32) against 404 allowed (21st); SRS -5.48, 26th of 32. Eliminated
+    after a Week 16 loss to Tampa Bay, a fourth straight year out. Cap figures are from the Over The Cap
+    capture of 2021-03-19 17:05:16 UTC, 1.88 days after the league year opened; that block''s heading
+    reads "Base Salary Cap: $182,500,000" -- the COVID-driven 8% DECREASE from 2020''s $198.2M, which
+    is real and is the second cap decrease in NFL history. The row reconciles as $32,386,344 space + $130,416,739
+    active (57 players) + $22,922,549 dead = $185,725,632 implied team cap. This is the largest capture
+    lag in the file and Carolina did move inside it -- the last pre-open capture shows $28,664,678 of
+    space -- so treat $32.39M as early-free-agency rather than at-the-bell; no capture exists at the opening
+    instant. The Darnold trade (April 5) is well after this snapshot and is not in these figures.'
+  sources:
+  - name: Pro Football Reference 2021 Carolina Panthers
+    url: https://www.pro-football-reference.com/teams/car/2021.htm
+    covers: '"Record: 5-12-0, 4th in NFC South Division", coach line "Matt Rhule (5-12-0)" confirming
+      he coached all 17 games, "Offensive Coordinator: Joe Brady, Jeff Nixon", "Defensive Coordinator:
+      Phil Snow", "Points For: 304 (29th of 32)", "Points Against: 404 (21st of 32)", "SRS: -5.48 (26th
+      of 32)", General Manager Scott Fitterer, and the ABSENCE of any "Playoffs:" line'
+  - name: Wikipedia 2021 Carolina Panthers season
+    url: https://en.wikipedia.org/wiki/2021_Carolina_Panthers_season
+    covers: 5-12 record, 4th in the NFC South, elimination after the Week 16 loss to Tampa Bay for a fourth
+      consecutive season, Joe Brady's mid-season firing and Jeff Nixon's promotion to interim OC, the
+      Darnold trade terms (2021 sixth-round pick 226th plus 2022 second- and fourth-round picks), the
+      Bridgewater trade to Denver for the 191st pick, and the full 2021 draft table
+  - name: NFL.com - Panthers fire offensive coordinator Joe Brady after 5-7 start to season
+    url: https://www.nfl.com/news/panthers-part-ways-with-oc-joe-brady-senior-offensive-assistant-jeff-nixon-will-
+    covers: the December 5, 2021 firing of Joe Brady at 5-7 with five games left, and Jeff Nixon taking
+      over offensive coordinator duties for the remainder of the season
+  - name: CBS Sports - Haason Reddick free agency 2021
+    url: https://www.cbssports.com/nfl/news/haason-reddick-free-agency-2021-recapping-news-and-rumors-that-led-to-pass-rusher-signing-with-panthers
+    covers: Reddick's one-year, $8M contract with $6M guaranteed, and the Rhule connection from Temple
+  - name: ESPN - Panthers' free agent signings Pat Elflein, Cam Erving fortify line
+    url: https://www.espn.com/blog/carolina-panthers/post/_/id/34801/carolina-panthers-nfl-free-agent-signings-2021-pat-elflein-cam-erving-fortify-line
+    covers: Carolina's 2021 free-agent class with terms -- Haason Reddick 1 year up to $8M with about
+      $6M guaranteed, Cameron Erving 2 years / $10M with $8M guaranteed, Pat Elflein 3 years / $13.5M,
+      Dan Arnold 2 years / $6M
+  - name: Panthers.com - Panthers agree to terms with A.J. Bouye
+    url: https://www.panthers.com/news/panthers-agree-to-terms-with-a-j-bouye
+    covers: the A.J. Bouye signing, April 12 2021; the club release does not disclose contract terms,
+      which is why no figure is recorded above
+  - name: Panthers.com - Tre Boston released by Panthers
+    url: https://www.panthers.com/news/tre-boston-released-by-panthers
+    covers: Boston's release, informed February 19 2021 and processed March 17 with a post-June-1 designation,
+      two years into the three-year deal he signed in March 2020
+  - name: NFL.com - Jets trade Sam Darnold to Panthers for three draft picks
+    url: https://www.nfl.com/news/jets-trade-sam-darnold-to-panthers-for-three-draft-picks
+    covers: the April 5, 2021 Darnold trade and the exact price -- a 2021 sixth-round pick (No. 226),
+      a 2022 second-round pick and a 2022 fourth-round pick
+  - name: NFL.com - Panthers pick up QB Sam Darnold's fifth-year option
+    url: https://www.nfl.com/news/panthers-pick-up-qb-sam-darnold-fifth-year-option
+    covers: the fifth-year option exercised for 2022 at $18.858M, fully guaranteed under the 2020 CBA
+  - name: NFL.com - Panthers trading quarterback Teddy Bridgewater to Broncos for 6th-round pick
+    url: https://www.nfl.com/news/panthers-trading-quarterback-teddy-bridgewater-to-broncos-for-6th-round-pick
+    covers: the April 28, 2021 Bridgewater trade to Denver for the 191st overall pick, with Carolina paying
+      $7M of his 2021 salary
+  - name: Panthers.com - Panthers part ways with Joe Brady
+    url: https://www.panthers.com/news/panthers-part-ways-with-joe-brady
+    covers: the club's own December 5, 2021 announcement, quoting Rhule -- "I met with Joe this morning
+      and informed him that I have decided to make a change" -- with Carolina 5-7 and Jeff Nixon taking
+      over the offense for the rest of the season
+  - name: Wikipedia 2022 NFL draft
+    url: https://en.wikipedia.org/wiki/2022_NFL_draft
+    covers: Carolina exercising the 6th overall pick on OT Ikem Ekwonu with NO trade annotation, establishing
+      that pick 6 was the Panthers' own and that the Darnold trade did not touch it
+  - name: Over The Cap salary cap space, archived 2021-03-19 17:05:16 UTC
+    url: https://web.archive.org/web/20210319170516/https://overthecap.com/salary-cap-space/
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, with the "Base Salary Cap: $182,500,000"
+      heading that both identifies the 2021 block and independently documents the COVID cap decrease;
+      corroborated by two later captures returning the identical $185,725,632 implied team cap at different
+      roster states'
+- season: 2022
+  head_coach: Matt Rhule
+  offensive_coordinator: Ben McAdoo
+  defensive_coordinator: Phil Snow
+  notable_moves:
+  - Released CB A.J. Bouye and DE Morgan Fox, March 14, saving more than $6.5M of cap
+  - Signed G Austin Corbett from the Los Angeles Rams, 3 years / $26.25M with $19.6M guaranteed, agreed
+    March 14 and signed March 18
+  - Signed S Xavier Woods from Minnesota, 3 years / $15.75M, March 14
+  - Signed P Johnny Hekker from the Los Angeles Rams, 3 years / $7.62M, and C Bradley Bozeman from Baltimore,
+    1 year / $2.8M, both March 18
+  - Extended CB Donte Jackson, three years, March 19 (total value not verified, so no figure is recorded)
+  - Traded for QB Baker Mayfield from Cleveland, July 6, for a conditional 2024 fifth-round pick that
+    upgrades to a fourth if he plays 70% of snaps
+  - Drafted OT Ikem Ekwonu 6th overall, the first offensive player taken in the draft, and traded up with
+    New England for QB Matt Corral at 94th
+  - (in-season) Traded WR Robbie Anderson to Arizona for draft picks, October 17, and RB Christian McCaffrey
+    to San Francisco for 2023 second-, third- and fourth-round picks plus a 2024 fifth, October 20 --
+    both AFTER Rhule's dismissal
+  notes: 'THE DEPARTURE SEASON -- READ scoreable_override. Rhule was fired on 2022-10-10, the day after
+    a 15-37 home loss to San Francisco dropped Carolina to 1-4 through 5 games. Defensive coordinator
+    Phil Snow and assistant special teams coach Ed Foley were fired the same day. Steve Wilks, the defensive
+    pass game coordinator and secondary coach and a former Arizona head coach, was named interim head
+    coach and PFR credits him with 6-6 over the final twelve games; Al Holcomb became interim defensive
+    coordinator. 1-4 + 6-6 = 7-10 across 17 games, matching PFR''s coach line "Matt Rhule (1-4-0) and
+    Steve Wilks (6-6-0)". The full-season 7-10 is recorded above for completeness ONLY -- scoreable_override
+    is false, coach_games_coached is 5 and record_attributable_to_coach is false, so 7-10 must NOT be
+    scored against this tenure. Rhule''s cumulative Carolina record was 11-27 (.289). BEWARE: 7-10 is
+    the BEST record in this window, and it is the year he was fired. Ben McAdoo replaced Joe Brady as
+    OC in the offseason (oc_changed true); Phil Snow opened his third straight season as DC (dc_changed
+    false) and was fired five games in. PFR records "Defensive Coordinator: Al Holcomb, Phil Snow" --
+    Holcomb is listed FIRST despite being the interim, which is why field order cannot be used to identify
+    the opener. McAdoo was NOT part of the October 10 firings and finished the season: Wilks said the
+    day after that he did not plan further staff changes, "retaining both offensive coordinator Ben McAdoo
+    and special teams coordinator Chris Tabor". McAdoo left afterwards, confirmed on 2023-02-09 as part
+    of Frank Reich''s staff overhaul. This was checked directly rather than inferred from PFR listing
+    him as a single name. THE DRAFT SLOT DIVERGES -- see own_first_round_slot. 7-10 earned Carolina the
+    9th pick in 2023. Carolina then bought the 1st overall pick from Chicago in a trade agreed 2023-03-10,
+    sending pick 9, pick 61, a 2024 first-round pick, a 2025 second-round pick and WR D.J. Moore, and
+    used it on QB Bryce Young. Pick 9 was exercised by Philadelphia, annotated in the draft order as "from
+    Carolina via Chicago", on DT Jalen Carter. That trade happened five months after Rhule was fired and
+    is not attributable to him. 347 points scored (20th of 32) against 374 allowed (19th); SRS -2.16,
+    23rd of 32. Cap figures are from the Over The Cap capture of 2022-03-17 03:54:21 UTC, 0.33 days after
+    the league year opened; that block''s heading reads "Base Salary Cap: $208,200,000" and the row reconciles
+    as $32,136,683 space + $158,157,661 active (57 players) + $22,088,951 dead = $212,383,295 implied
+    team cap. Effective cap space was lower at $26,592,968, the only year in this window where the two
+    diverge. The Mayfield trade (July 6) is months after this snapshot and is not in these figures.'
+  sources:
+  - name: Pro Football Reference 2022 Carolina Panthers
+    url: https://www.pro-football-reference.com/teams/car/2022.htm
+    covers: '"Record: 7-10-0, 2nd in NFC South Division", the split coach line "Matt Rhule (1-4-0) and
+      Steve Wilks (6-6-0)" which is the primary evidence for coach_games_coached 5, "Offensive Coordinator:
+      Ben McAdoo" as a SINGLE name, "Defensive Coordinator: Al Holcomb, Phil Snow" with Holcomb separately
+      identified as "Interim DC", Steve Wilks as "Interim HC/Secondary/Def. Pass Game Coordinator", the
+      game log showing the record at 1-4 after the October 9 loss to San Francisco, "Points For: 347 (20th
+      of 32)", "Points Against: 374 (19th of 32)", "SRS: -2.16 (23rd of 32)", and the ABSENCE of any "Playoffs:"
+      line'
+  - name: NFL.com - Panthers fire head coach Matt Rhule after 1-4 start to season
+    url: https://www.nfl.com/news/panthers-fire-head-coach-matt-rhule-after-1-4-start-to-season
+    covers: the October 10 2022 dismissal at 1-4, Rhule's 11-27 overall Carolina record, Steve Wilks named
+      interim head coach, and defensive coordinator Phil Snow and assistant special teams coach Ed Foley
+      fired the same day
+  - name: Panthers.com - Panthers part ways with head coach Matt Rhule
+    url: https://www.panthers.com/news/panthers-part-ways-with-head-coach-matt-rhule
+    covers: the club's own announcement -- "The Panthers on Monday parted ways with head coach Matt Rhule,
+      after the team fell to 1-4 with a home loss to San Francisco" -- Rhule's 11-27 (.289) record, and
+      Steve Wilks's promotion from defensive pass game coordinator/secondary coach
+  - name: Wikipedia 2022 Carolina Panthers season
+    url: https://en.wikipedia.org/wiki/2022_Carolina_Panthers_season
+    covers: 7-10 record, 2nd in the NFC South, no playoff berth, Rhule fired October 10 at 1-4 with Wilks
+      going 6-6 as interim, Phil Snow fired and Al Holcomb promoted to interim DC, OC Ben McAdoo, the
+      Corbett / Bozeman / Woods / Hekker signings with contract terms, the Baker Mayfield trade of July
+      6 for a conditional 2024 fifth-round pick, and the 2022 draft table
+  - name: Wikipedia 2023 NFL draft
+    url: https://en.wikipedia.org/wiki/2023_NFL_draft
+    covers: Carolina using the 1st overall pick on QB Bryce Young annotated "from Chicago", and pick 9
+      exercised by Philadelphia on DT Jalen Carter annotated "from Carolina via Chicago" -- the observed
+      evidence that Carolina's own record-earned slot was 9
+  - name: NFL.com - Bears trading No. 1 overall pick to Panthers for WR D.J. Moore, four draft picks
+    url: https://www.nfl.com/news/bears-trading-no-1-overall-pick-to-panthers-for-wr-d-j-moore-four-draft-picks
+    covers: the exact price Carolina paid to move from 9 to 1 -- pick 9, pick 61, a 2024 first-round pick,
+      a 2025 second-round pick and WR D.J. Moore -- agreed March 10, 2023
+  - name: NFL.com - Panthers trade RB Christian McCaffrey to 49ers in exchange for host of draft picks
+    url: https://www.nfl.com/news/panthers-trading-rb-christian-mccaffrey-to-49ers-in-exchange-for-host-of-draft-p
+    covers: the October 20 2022 in-season McCaffrey trade for 2023 second-, third- and fourth-round picks
+      and a 2024 fifth-round pick, ten days after Rhule's dismissal
+  - name: Panthers.com - Steve Wilks details the plan moving forward
+    url: https://www.panthers.com/news/steve-wilks-details-the-plan-moving-forward
+    covers: dated October 11 2022, the direct evidence that OC Ben McAdoo was retained -- Wilks "didn't
+      plan on making other adjustments to the coaching staff, retaining both offensive coordinator Ben
+      McAdoo and special teams coordinator Chris Tabor" -- and Wilks on the Snow and Foley dismissals,
+      "it was my call and my decision"
+  - name: WSOC-TV - Ben McAdoo will not return as Panthers offensive coordinator
+    url: https://www.wsoctv.com/news/local/ben-mcadoo-will-not-return-panthers-offensive-coordinator-league-source-confirms/KMKJ5XBFLJHHDBHJBH7JRMNJEE/
+    covers: McAdoo's departure confirmed February 9, 2023, AFTER the season, as part of Frank Reich's
+      staff overhaul -- establishing that he served the whole of 2022
+  - name: Spotrac - Austin Corbett contract
+    url: https://www.spotrac.com/nfl/carolina-panthers/austin-corbett-25132/
+    covers: the filed Corbett contract -- 3 years / $26,250,000 with a $9.765M signing bonus and $19.6M
+      guaranteed -- which is the figure used above in preference to the $29.25M reported by ESPN and AP
+      on the day of agreement
+  - name: ESPN - Safety Xavier Woods agrees to three-year, $15.75 million deal with Carolina Panthers
+    url: https://africa.espn.com/nfl/story/_/id/33504675/safety-xavier-woods-agrees-three-year-1575-million-deal-carolina-panthers-source-says
+    covers: Woods's three-year, $15.75M contract agreed March 14, 2022
+  - name: NFL.com - Browns trading Baker Mayfield to Panthers for 2024 conditional fifth-round draft pick
+    url: https://www.nfl.com/news/browns-trading-baker-mayfield-to-panthers-for-2024-conditional-fifth-round-draft
+    covers: the July 6 2022 Mayfield trade and the condition -- a 2024 fifth-round pick that becomes a
+      fourth-rounder if he plays 70% of snaps
+  - name: Over The Cap salary cap space, archived 2022-03-17 03:54:21 UTC
+    url: https://web.archive.org/web/20220317035421/https://overthecap.com/salary-cap-space/
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, with the "Base Salary Cap: $208,200,000"
+      heading that identifies the 2022 block; corroborated by the 2022-03-19 and 2022-03-21 captures returning
+      the identical $212,383,295 implied team cap'

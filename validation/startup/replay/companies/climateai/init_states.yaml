@@ -1,0 +1,459 @@
+default:
+- clock:
+    company_age_months: 90
+  company_status:
+    status: operating
+  strategy:
+    business_strategy: 'Long-range climate and weather risk forecasting, from about six months ahead out to 10-20 years,
+      sold as software to food, beverage and agriculture companies: growers, seed and agrochemical companies and food
+      and beverage brands use it for sourcing, growing-location, yield and quality decisions. The plan is to grow to
+      about 200 partners, reach profitability in the third or fourth quarter of 2025, raise a Series C after proving
+      value at that scale, and extend into government food- and water-security and transport and supply-chain risk.'
+    product_strategy: ''
+    last_change_kind: none
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Spent about a decade in climate-change policy in India, the UK and the United States, including work
+      with a prominent US climate-advocacy effort, before a Stanford MS/MBA; first-time founder.
+    status: active
+    annual_salary: 180000.0
+    equity_fraction: 0.2
+    joined_month: 0
+    skills:
+      engineering: 0.1
+      research: 0.3
+      product_design: 0.5
+      sales: 0.7
+      marketing: 0.5
+      fundraising: 0.7
+      recruiting_leadership: 0.6
+      operations: 0.5
+  - person_id: founder_cofounder
+    kind: founder
+    role: Co-founder
+    function: operations_and_admin
+    background: Studied applied mathematics at Harvard and did graduate work at Stanford on machine learning for climate
+      science (Stanford MS/MBA); company COO in 2021; first-time founder.
+    status: active
+    annual_salary: 180000.0
+    equity_fraction: 0.2
+    joined_month: 0
+    skills:
+      engineering: 0.3
+      research: 0.5
+      product_design: 0.5
+      sales: 0.3
+      marketing: 0.3
+      fundraising: 0.5
+      recruiting_leadership: 0.55
+      operations: 0.7
+  team:
+    headcount:
+      engineering_and_product: 22
+      go_to_market: 11
+      operations_and_admin: 5
+    average_salary:
+      engineering_and_product: 165000.0
+      go_to_market: 140000.0
+      operations_and_admin: 105000.0
+    strength:
+      engineering_and_product: 0.7
+      go_to_market: 0.5
+      operations_and_admin: 0.6
+    morale: 0.7
+    founder_reputation: 0.35
+    build_hours: 5383.8
+    seller_ftes: 11.8
+  products:
+  - product_id: climate_risk_platform
+    description: Software that combines satellite, radar, weather-station, private-station and ocean-buoy data with public
+      forecast-model output to forecast weather and climate risk for specific crops and locations, from about six months
+      ahead to 10-20 years; it includes yield-and-quality forecasts for regions with enough data and risk outlooks for
+      individual crops.
+    difficulty_hours: 50000.0
+    effective_hours: 42500.0
+    readiness: 0.85
+    quality: 1.5
+  customer_groups:
+  - group_id: enterprise
+    description: Food, beverage and agriculture companies - growers, seed and agrochemical companies, and food and beverage
+      brands and their sourcing and supply-chain teams - in the US, Europe, Japan, Australia and India
+    customer_unit: company
+    tam_annual_usd: 500000000.0
+    sales_cycle_months: 7.0
+    decisions_per_seller: 4.0
+  offers:
+  - offer_id: offer_climate_risk_platform_enterprise
+    product_id: climate_risk_platform
+    group_id: enterprise
+    price: 7000.0
+    price_basis: recurring
+    pricing_structure: flat
+    motion: sold
+    retired: false
+    lead_rate: 10.2
+    referral_rate: 0.01
+    win_rate: 0.2
+    churn_rate: 0.01
+    pipeline: 16
+    paying_customers: 56
+    new_customers: 2
+    churned_customers: 0
+    starting_revenue_per_customer: 7000.0
+    expansion_rate: 0.01
+    monthly_revenue: 392000.0
+    gross_margin: 0.7
+    top_blockers: []
+  customer_deals: []
+  fundraising:
+    process: null
+    offers: []
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.4
+      raise: 0.05
+      recruit: 0.1
+    build_focus:
+    - product_id: climate_risk_platform
+      share: 0.4
+      target: Buyers growing or sourcing crops beyond coffee and cocoa need crop-specific risk outlooks, and more growing
+        regions need yield-and-quality forecasts
+    - product_id: climate_risk_platform
+      share: 0.3
+      target: 'Adapt the forecasts for new buyers named in the plan: government food- and water-security agencies and
+        transport and supply-chain risk (river levels, port hurricanes)'
+    - product_id: climate_risk_platform
+      share: 0.3
+      target: Keep forecasts, data pipelines and customer deliveries reliable across crops and regions
+    headcount_target:
+      engineering_and_product: 22
+      go_to_market: 11
+      operations_and_admin: 5
+    salary_offer:
+      engineering_and_product: 165000.0
+      go_to_market: 140000.0
+      operations_and_admin: 105000.0
+    marketing_spend: 40000.0
+    product_spend: 160000.0
+  financials:
+    cash: 13250000.0
+    monthly_revenue: 392000.0
+    arr: 4704000.0
+    monthly_net_burn: 588100.0
+    runway_months: 22.5
+    revenue_growth_3m: 0.0284
+    revenue_growth_annualized: 1.4
+  cap_table:
+    stage: series_b
+    founders_fraction: 0.4
+    employees_fraction: 0.15
+    investors_fraction: 0.45
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 38000000.0
+    last_post_money: null
+    rounds:
+    - stage: seed
+      instrument: priced
+      closed_month: 24
+      amount: 4000000.0
+      valuation: null
+    - stage: series_a
+      instrument: priced
+      closed_month: 49
+      amount: 12000000.0
+      valuation: null
+    - stage: series_b
+      instrument: priced
+      closed_month: 70
+      amount: 22000000.0
+      valuation: null
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.4
+    competitor_summary: Free public weather forecasts and multi-month seasonal outlooks (NOAA, ECMWF); established
+      agricultural weather, market-data and decision-support providers; venture-backed weather-intelligence, sub-seasonal
+      forecasting and physical climate-risk analytics startups; consultants, grower calls and multi-year field trials
+      run by in-house agronomy teams.
+    events:
+    - On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one dissent (Hammack)
+      in favor of holding.
+  financial_history:
+  - company_age_months: 78
+    monthly_revenue: 280000.0
+    arr: 3360000.0
+    monthly_net_burn: 666500.0
+    cash: 20764546.59
+    total_headcount: 40
+    paying_customers: 40
+  - company_age_months: 79
+    monthly_revenue: 287962.12
+    arr: 3455545.48
+    monthly_net_burn: 660926.51
+    cash: 20103620.08
+    total_headcount: 40
+    paying_customers: 41
+  - company_age_months: 80
+    monthly_revenue: 296150.66
+    arr: 3553807.91
+    monthly_net_burn: 655194.54
+    cash: 19448425.54
+    total_headcount: 40
+    paying_customers: 42
+  - company_age_months: 81
+    monthly_revenue: 304572.05
+    arr: 3654864.55
+    monthly_net_burn: 649299.57
+    cash: 18799125.97
+    total_headcount: 40
+    paying_customers: 44
+  - company_age_months: 82
+    monthly_revenue: 313232.9
+    arr: 3758794.85
+    monthly_net_burn: 643236.97
+    cash: 18155889.0
+    total_headcount: 40
+    paying_customers: 45
+  - company_age_months: 83
+    monthly_revenue: 322140.04
+    arr: 3865680.52
+    monthly_net_burn: 637001.97
+    cash: 17518887.03
+    total_headcount: 40
+    paying_customers: 46
+  - company_age_months: 84
+    monthly_revenue: 331300.47
+    arr: 3975605.61
+    monthly_net_burn: 630589.67
+    cash: 16888297.36
+    total_headcount: 40
+    paying_customers: 47
+  - company_age_months: 85
+    monthly_revenue: 340721.38
+    arr: 4088656.55
+    monthly_net_burn: 623995.03
+    cash: 16264302.33
+    total_headcount: 40
+    paying_customers: 49
+  - company_age_months: 86
+    monthly_revenue: 350410.19
+    arr: 4204922.23
+    monthly_net_burn: 617212.87
+    cash: 15647089.46
+    total_headcount: 40
+    paying_customers: 50
+  - company_age_months: 87
+    monthly_revenue: 360374.5
+    arr: 4324494.05
+    monthly_net_burn: 610237.85
+    cash: 15036851.61
+    total_headcount: 40
+    paying_customers: 51
+  - company_age_months: 88
+    monthly_revenue: 370622.17
+    arr: 4447466.04
+    monthly_net_burn: 603064.48
+    cash: 14433787.13
+    total_headcount: 40
+    paying_customers: 53
+  - company_age_months: 89
+    monthly_revenue: 381161.24
+    arr: 4573934.88
+    monthly_net_burn: 595687.13
+    cash: 13838100.0
+    total_headcount: 40
+    paying_customers: 54
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.2
+      founder_cofounder: 0.2
+    pool_fraction: 0.15
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '90':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one
+            dissent (Hammack) in favor of holding.
+          active_through: 90
+      '94':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 94
+        - event_type: macro_or_capital_markets
+          description: On April 9, 2025 President Trump paused the higher country-specific reciprocal tariffs for 90
+            days, leaving a 10% baseline, while raising tariffs on Chinese goods further. The S&P 500 rose 9.5% and the
+            Nasdaq Composite 12.2% that day.
+          active_through: 94
+      '95':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from
+            145% to 30%, and China cut its tariffs on US goods from 125% to 10%.
+          active_through: 95
+      '97':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 97
+      '98':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays.
+            On August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption
+            ended globally.
+          active_through: 98
+      '99':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 99
+      '100':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+            furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 100
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+            would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+            for no change.
+          active_through: 100
+      '101':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when
+            a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS
+            and Census releases began to resume.
+          active_through: 101
+      '102':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third
+            straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would
+            begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 102
+      '104':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 104
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does
+            not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs
+            under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect
+            on February 24.
+          active_through: 104
+      '105':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 105
+      '106':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 106
+      '107':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 107
+      '108':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 108
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 108
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 108
+      '109':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 109
+    next_id: 1
+    release_mode: forced
+    active_events:
+    - description: On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one dissent
+        (Hammack) in favor of holding.
+      through: 90
+    market_changed_month: 90
+    tape_applied_through: 90
+    build_hours: 5383.8
+    build_allocation:
+    - product_id: climate_risk_platform
+      target: Buyers growing or sourcing crops beyond coffee and cocoa need crop-specific risk outlooks, and more growing
+        regions need yield-and-quality forecasts
+      share: 0.4
+    - product_id: climate_risk_platform
+      target: 'Adapt the forecasts for new buyers named in the plan: government food- and water-security agencies and
+        transport and supply-chain risk (river levels, port hurricanes)'
+      share: 0.3
+    - product_id: climate_risk_platform
+      target: Keep forecasts, data pipelines and customer deliveries reliable across crops and regions
+      share: 0.3
+    products_at_start:
+      climate_risk_platform:
+        readiness: 0.85
+        quality: 1.5
+    blocker_catalog:
+      climate_risk_platform: []
+    changed_products: []
+    group_accounts:
+      enterprise: 5000.0

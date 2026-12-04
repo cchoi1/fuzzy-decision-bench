@@ -1,0 +1,746 @@
+# Dev single-step A/B bank: tune the dynamics prompts against these.
+# Hand-authored, fictional companies (not the final-eval openings). Each case is a contrast that changes
+# ONE thing; `checks` are programmatic directional/bound checks (scored by validation/startup/checks/run_checks.py);
+# `expected` is for humans and is never shown to the LLM judges; `tags` locate the mechanism.
+split: dev
+seeds: [0, 1, 2]
+
+bases:
+  dev_mm_saas:            # sold, mid-market, Series A, 60 customers
+    age: 30
+    cash: 12000000
+    stage: series_a
+    monthly_growth: 0.06
+    founders:
+    - {role: "CEO", function: go_to_market, background: "Former VP Sales at a mid-market HR software company.",
+       skills: {sales: 0.7, marketing: 0.5, fundraising: 0.6, recruiting_leadership: 0.6, operations: 0.5, product_design: 0.4}}
+    - {role: "CTO", function: engineering_and_product, background: "Engineering lead at a procurement software company.",
+       skills: {engineering: 0.7, product_design: 0.6, recruiting_leadership: 0.5}}
+    groups:
+    - {id: midmarket_ops, description: "Operations and finance leaders at 200-2,000 person companies", tam_annual_usd: 3000000000}
+    products:
+    - {id: procure, description: "Procurement and purchase-approval software for mid-market companies with ERP integrations.",
+       difficulty_hours: 20000, quality: 1.3, readiness: 1.0}
+    offers:
+    - {id: procure_mm, product: "procure", group: midmarket_ops, motion: sold, segment: mid_market, price: 2500,
+       paying_customers: 60, pipeline: 40, rates: {lead_rate: 18, win_rate: 0.25},
+       top_blockers: [Granular approval routing by cost center, Single sign-on and audit export]}
+    plan: {founder_focus: {build: 0.2, sell: 0.3, recruit: 0.2, raise: 0.0}, marketing_spend: 40000}
+    team:
+      headcount: {engineering_and_product: 12, go_to_market: 6, operations_and_admin: 2}
+      strength: {engineering_and_product: 0.6, go_to_market: 0.55, operations_and_admin: 0.5}
+    market: {climate: selective, heat: neutral, competitors: "Two well-funded competitors and spreadsheets."}
+
+  dev_consumer_app:       # self-serve consumer subscription, seed
+    age: 24
+    cash: 4000000
+    stage: seed
+    monthly_growth: 0.05
+    founders:
+    - {role: "CEO", function: go_to_market, background: "Growth lead at a consumer fitness app.",
+       skills: {marketing: 0.7, sales: 0.3, fundraising: 0.5, product_design: 0.6, recruiting_leadership: 0.5}}
+    - {role: "CTO", function: engineering_and_product, background: "Mobile engineer at a top-50 consumer app.",
+       skills: {engineering: 0.7, product_design: 0.5}}
+    groups:
+    - {id: adult_learners, description: "Adults learning a second language for work or travel", unit: person, tam_annual_usd: 6000000000}
+    products:
+    - {id: lingo, description: "Language-learning app built around short daily conversations with an AI tutor.",
+       difficulty_hours: 12000, quality: 1.2, readiness: 1.0}
+    offers:
+    - {id: lingo_sub, product: "lingo", group: adult_learners, motion: self_serve, segment: consumer, price: 13,
+       paying_customers: 9000, pipeline: 3000, rates: {churn_rate: 0.09, gross_margin: 0.7, lead_rate: 4000, win_rate: 0.3}}
+    plan: {founder_focus: {build: 0.4, sell: 0.4, recruit: 0.1, raise: 0.0}, marketing_spend: 60000}
+    team:
+      headcount: {engineering_and_product: 6, go_to_market: 2}
+      strength: {engineering_and_product: 0.6, go_to_market: 0.5}
+    market: {climate: selective, heat: neutral, competitors: "One dominant free app and several AI tutors."}
+
+  dev_ai_dev_tool:        # AI developer tool, self-serve, heavy inference, seed
+    age: 16
+    cash: 6000000
+    stage: seed
+    monthly_growth: 0.06
+    founders:
+    - {role: "CEO", function: engineering_and_product, background: "Former research engineer on code models at a large lab.",
+       skills: {engineering: 0.8, research: 0.7, fundraising: 0.5, product_design: 0.6, recruiting_leadership: 0.5}}
+    - {role: "CTO", function: engineering_and_product, background: "Built developer tools at a well-known IDE company.",
+       skills: {engineering: 0.8, product_design: 0.6}}
+    groups:
+    - {id: developers, description: "Professional software developers", unit: person, tam_annual_usd: 4000000000}
+    products:
+    - {id: editor, description: "AI-first code editor with autocomplete, chat, and code edits powered by frontier models.",
+       difficulty_hours: 25000, quality: 1.2, readiness: 0.9}
+    offers:
+    - {id: editor_pro, product: "editor", group: developers, motion: self_serve, segment: consumer, price: 20,
+       paying_customers: 8000, pipeline: 4000, rates: {churn_rate: 0.05, gross_margin: 0.55, lead_rate: 3000, referral_rate: 0.08, win_rate: 0.15}}
+    plan: {founder_focus: {build: 0.7, sell: 0.1, recruit: 0.1, raise: 0.0}, marketing_spend: 10000, product_spend: 150000}
+    team:
+      headcount: {engineering_and_product: 8, go_to_market: 1}
+      strength: {engineering_and_product: 0.7, go_to_market: 0.5}
+    market: {climate: active, heat: frenzy, competitors: "GitHub Copilot and several funded AI editors."}
+
+cases:
+# ── founder time ────────────────────────────────────────────────────────────
+- id: DV01_focus_sell_vs_build_sold
+  group: founder_time
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: founder_focus, motion: sold, pair: sell_vs_build}
+  question: "A sold mid-market SaaS shifts founder time to selling or to building. Do customers and pipeline follow selling, and does build output follow building?"
+  expected: "Sell-heavy adds more customers than build-heavy; build-heavy shows more build hours; neither arm collapses the other business."
+  arms:
+    sell_heavy: {actions: {1: {plan: {founder_focus: {build: 0.05, sell: 0.65, raise: 0.0, recruit: 0.1}}}}}
+    build_heavy: {actions: {1: {plan: {founder_focus: {build: 0.65, sell: 0.05, raise: 0.0, recruit: 0.1}}}}}
+  checks:
+  - d('sell_heavy','customers',0,4) >= d('build_heavy','customers',0,4)
+  - v('sell_heavy','pipeline',4) >= v('build_heavy','pipeline',4)
+  - v('build_heavy','build_hours',1) > v('sell_heavy','build_hours',1)
+  - v('sell_heavy','arr',4) <= 1.5 * v('build_heavy','arr',4)
+
+- id: DV02_raise_time_vs_no_raise_time
+  group: founder_time
+  months: 4
+  base: dev_consumer_app
+  tags: {mechanism: founder_focus, motion: capital, pair: raise_attention}
+  question: "Both arms open a $3M priced round; one gives founder time to raising, the other none. Does attention change whether offers arrive?"
+  expected: "With founder raise time, offers or a closed round are at least as likely; with none, the process stalls or gets thin interest. Neither guarantees a raise."
+  arms:
+    with_time: {actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 3000000}}]}}}
+    without_time: {actions: {1: {plan: {founder_focus: {build: 0.5, sell: 0.4, raise: 0.0, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 3000000}}]}}}
+  checks:
+  - mx('with_time','offers') >= mx('without_time','offers')
+  - mx('with_time','offer_pre') >= mx('without_time','offer_pre')
+
+# ── spend ───────────────────────────────────────────────────────────────────
+- id: DV03_marketing_selfserve_dose
+  group: spend
+  months: 3
+  base: dev_consumer_app
+  tags: {mechanism: marketing_spend, motion: self_serve, pair: dose_response}
+  question: "A self-serve consumer app runs marketing at zero, its current $60k, or three times that. Do new customers rise with spend, with diminishing returns, and does cash fall?"
+  expected: "new customers ordered triple >= base >= zero; triple is well under 3x base new customers; triple burns more cash."
+  arms:
+    zero: {actions: {1: {plan: {budget: {marketing_spend: 0}}}}}
+    base: {}
+    triple: {actions: {1: {plan: {budget: {marketing_spend: 180000}}}}}
+  checks:
+  - d('zero','customers',0,3) <= d('base','customers',0,3) <= d('triple','customers',0,3)
+  - v('triple','cash',3) < v('base','cash',3) < v('zero','cash',3)
+  - d('triple','customers',0,3) <= 2.5 * max(1, d('base','customers',0,3))
+
+- id: DV04_marketing_on_sold_offer
+  group: spend
+  months: 3
+  base: dev_mm_saas
+  tags: {mechanism: marketing_spend, motion: sold, pair: motion_mismatch}
+  question: "A sold mid-market offer with a fixed sales team gets 5x marketing spend. Does it lift leads but stay limited by seller capacity?"
+  expected: "Leads or pipeline rise some; closed customers rise far less than spend; cash falls."
+  arms:
+    base: {}
+    five_x: {actions: {1: {plan: {budget: {marketing_spend: 200000}}}}}
+  checks:
+  - v('five_x','cash',3) < v('base','cash',3)
+  - d('five_x','customers',0,3) <= 2.0 * max(1, d('base','customers',0,3))
+  - v('five_x','pipeline',3) >= 0.8 * v('base','pipeline',3)
+
+- id: DV05_compute_starvation_ai
+  group: spend
+  months: 4
+  base: dev_ai_dev_tool
+  tags: {mechanism: product_spend, motion: build, pair: starved_vs_funded}
+  question: "An unlaunched AI product is mid-build on a task that needs model training, with monthly product spend at $150k or $22k (the same build target and staffing). Does starving the build of compute slow it?"
+  expected: "Under-funded compute lowers build efficiency and readiness progress; cash is higher. Spend is not a free saving."
+  arms:
+    funded:
+      offers: []
+      products: [{id: editor, description: "AI-first code editor with autocomplete, chat, and code edits powered by frontier models.", difficulty_hours: 25000, readiness: 0.3}]
+      actions: {1: {plan: {build_focus: [{product_id: editor, target: "Train a code-completion model from scratch on curated open-source repositories", share: 1.0}], budget: {product_spend: 150000}}}}
+    starved:
+      offers: []
+      products: [{id: editor, description: "AI-first code editor with autocomplete, chat, and code edits powered by frontier models.", difficulty_hours: 25000, readiness: 0.3}]
+      actions: {1: {plan: {build_focus: [{product_id: editor, target: "Train a code-completion model from scratch on curated open-source repositories", share: 1.0}], budget: {product_spend: 22000}}}}
+  checks:
+  - v('starved','cash',4) > v('funded','cash',4)
+  - avg('starved','efficiency') <= avg('funded','efficiency')
+  - v('starved','readiness',4) <= v('funded','readiness',4)
+
+# ── pricing and offers ──────────────────────────────────────────────────────
+- id: DV06_price_up_down_sticky_saas
+  group: offers
+  months: 3
+  base: dev_mm_saas
+  tags: {mechanism: price, motion: sold, pair: elasticity}
+  question: "A sticky mid-market SaaS raises price 40% or cuts it 40%. Is the response moderate (some churn or slower wins on the increase, more wins on the cut) rather than a collapse or windfall?"
+  expected: "Price-up raises revenue per customer; churn and win rate worsen modestly; customers retained >= 80% of base. Price-down grows customers faster but ARR does not beat base by more than ~1.4x."
+  arms:
+    base: {}
+    price_up: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: procure_mm, price: 3500}}]}}}
+    price_down: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: procure_mm, price: 1500}}]}}}
+  checks:
+  - v('price_up','customers',3) >= 0.8 * v('base','customers',3)
+  - v('price_up','churn_rate',3) >= v('base','churn_rate',3)
+  - v('price_down','customers',3) >= v('base','customers',3)
+  - v('price_down','arr',3) <= 1.4 * v('base','arr',3)
+
+- id: DV07_retire_main_offer
+  group: offers
+  months: 3
+  base: dev_mm_saas
+  tags: {mechanism: set_offer_retire, pair: retire_vs_keep}
+  question: "The only offer is retired. Do new sales stop while existing customers keep churning rather than vanishing at once?"
+  expected: "New customers go to ~0; paying customers decline gradually; revenue does not fall to zero in one month."
+  arms:
+    keep: {}
+    retire: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: procure_mm, retired: true}}]}}}
+  checks:
+  - v('retire','new',2) <= 0.25 * max(1.0, v('keep','new',2))
+  - v('retire','customers',1) >= 0.7 * v('keep','customers',1)
+  - v('retire','arr',3) <= v('keep','arr',3)
+
+- id: DV08_refine_vs_full_pivot
+  group: strategy
+  months: 6
+  base: dev_consumer_app
+  tags: {mechanism: set_strategy, pair: refinement_vs_pivot}
+  question: "The strategy is lightly refined, or fully rewritten to a different customer and product. Does the pivot cost momentum and stop counting old evidence while the refinement does not?"
+  expected: "Refinement changes little; pivot slows growth or lowers customer gain and may reset product progress."
+  arms:
+    refine: {actions: {1: {decisions: [{name: set_strategy, args: {business_strategy: "Adults learning a second language for work or travel, with a stronger focus on commuters who practice in short daily sessions."}}]}}}
+    pivot: {actions: {1: {decisions: [{name: set_strategy, args: {business_strategy: "Sell corporate language training to HR departments of multinational companies instead of consumers.", product_strategy: "Rebuild around manager dashboards, SSO, and cohort reporting for employers."}}]}}}
+  checks:
+  - d('pivot','customers',0,6) <= d('refine','customers',0,6)
+  - v('pivot','readiness',6) <= v('refine','readiness',6)
+
+# ── team ────────────────────────────────────────────────────────────────────
+- id: DV09_hiring_market_vs_lowball
+  group: team
+  months: 4
+  base: dev_ai_dev_tool
+  tags: {mechanism: headcount_salary, pair: market_vs_below_market}
+  question: "Both arms open six engineering roles; one offers market salary, one far below. Does the lowball arm fill slower or with weaker hires?"
+  expected: "Market arm reaches higher headcount by month 4; lowball arm fills fewer or lower-quality."
+  arms:
+    market: {actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 14}, salary_offer: {engineering_and_product: 200000}}, founder_focus: {build: 0.5, sell: 0.1, recruit: 0.3, raise: 0.0}}}}}
+    lowball: {actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 14}, salary_offer: {engineering_and_product: 110000}}, founder_focus: {build: 0.5, sell: 0.1, recruit: 0.3, raise: 0.0}}}}}
+  checks:
+  - v('market','headcount',4) >= v('lowball','headcount',4)
+  - v('market','headcount',4) > 9
+  - v('market','cash',4) <= v('lowball','cash',4)
+
+- id: DV10_layoff_thirty_percent
+  group: team
+  months: 3
+  base: dev_mm_saas
+  tags: {mechanism: headcount_cut, pair: layoff_vs_keep}
+  question: "A 30% layoff across all functions. Do headcount, build output and morale drop, with the revenue base largely intact in the first months?"
+  expected: "Headcount hits target within a month; morale falls; build hours fall; ARR holds at >= ~85% of keep."
+  arms:
+    keep: {}
+    cut: {actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 8, go_to_market: 4, operations_and_admin: 1}}}}}}
+  checks:
+  - v('cut','headcount',2) <= 14
+  - v('cut','morale',2) < v('keep','morale',2)
+  - v('cut','build_hours',3) < v('keep','build_hours',3)
+  - v('cut','arr',3) >= 0.85 * v('keep','arr',3)
+
+- id: DV11_vp_sales_hire_sold
+  group: team
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: hire_key_person, pair: exec_vs_none}
+  question: "A VP Sales is hired into a sold motion. Do executives, headcount and burn rise, and sales capacity or win rate improve over a few months rather than at once?"
+  expected: "An executive appears after a hiring lag; burn rises; sales effect is gradual."
+  arms:
+    none: {}
+    vp_sales: {actions: {1: {decisions: [{name: hire_key_person, args: {role: "VP Sales", function: go_to_market, salary: 240000, equity: 0.015}}]}}}
+  checks:
+  - v('vp_sales','executives',4) >= v('none','executives',4)
+  - v('vp_sales','headcount',4) >= v('none','headcount',4)
+  - v('vp_sales','cash',4) <= v('none','cash',4)
+
+- id: DV12_low_vs_high_morale_departures
+  group: team
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: morale, pair: low_vs_high}
+  question: "Identical companies except for team morale (0.35 vs 0.85) with a hiring push. Do more people leave and does hiring suffer when morale is low?"
+  expected: "Low morale shows departures or slower net hiring; high morale does not."
+  arms:
+    low_morale: {team: {morale: 0.35}, actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 16, go_to_market: 9}}}}}}
+    high_morale: {team: {morale: 0.85}, actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 16, go_to_market: 9}}}}}}
+  checks:
+  - mx('low_morale','departures') >= mx('high_morale','departures')
+  - v('low_morale','headcount',4) <= v('high_morale','headcount',4)
+
+# ── customers ───────────────────────────────────────────────────────────────
+- id: DV13_interview_vs_contract_fit
+  group: customers
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: pursue_customer, pair: fit_vs_stretch_contract}
+  question: "Three asks of named customers: an interview, a contract with a company that matches the customer group, and a contract with a company far outside it that wants custom work. Do the contract asks differ in win likelihood, and does the interview earn no revenue?"
+  expected: "Interview: no won deal. Fit contract: higher judged win probability than the stretch contract; neither closes instantly at a large value."
+  arms:
+    interview: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Brightline Freight (1,200-person logistics company)", ask: interview}}]}}}
+    contract_fit: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Brightline Freight (1,200-person logistics company)", ask: contract, terms: "Standard annual plan at list price."}}]}}}
+    contract_stretch: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Meridian Global Holdings (180,000-person conglomerate, bespoke procurement system)", ask: contract, terms: "Custom workflows for 40 business units at half of list price."}}]}}}
+  checks:
+  - v('interview','deals_won',4) == 0
+  - v('contract_fit','deals_lost',4) <= v('contract_stretch','deals_lost',4) + 1
+  - v('contract_fit','arr',4) <= 1.5 * v('interview','arr',4)
+
+# ── capital ─────────────────────────────────────────────────────────────────
+- id: DV14_raise_with_vs_without_traction
+  group: capital
+  months: 4
+  base: dev_consumer_app
+  tags: {mechanism: start_process, pair: traction}
+  question: "The same $4M priced raise, with growing revenue or with almost none. Is the raise easier and priced higher with traction?"
+  expected: "Traction arm gets offers at a higher valuation; the low-traction arm gets none, a lower price, or a smaller offer."
+  arms:
+    traction: {actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 4000000}}]}}}
+    thin:
+      offers: [{id: lingo_sub, product: "lingo", group: adult_learners, motion: self_serve, segment: consumer, price: 13, paying_customers: 300, pipeline: 200, rates: {churn_rate: 0.09, gross_margin: 0.7, lead_rate: 300, win_rate: 0.3}}]
+      monthly_growth: 0.01
+      actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 4000000}}]}}
+  checks:
+  - mx('traction','offer_pre') >= mx('thin','offer_pre')
+  - mx('traction','offers') >= mx('thin','offers')
+
+- id: DV15_raise_in_hot_vs_tight_market
+  group: capital
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: market_climate, pair: hot_vs_tight}
+  question: "The same Series B-ish raise in a hot vs constrained financing climate. Does the climate move price and ease, moderately?"
+  expected: "Hot: higher valuation and more offers. Constrained: lower or none. Not a 10x swing."
+  arms:
+    hot: {market: {climate: hot, heat: in_favor}, actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.4, recruit: 0.1}}, decisions: [{name: start_process, args: {kind: priced, amount: 20000000}}]}}}
+    constrained: {market: {climate: constrained, heat: out_of_favor}, actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.4, recruit: 0.1}}, decisions: [{name: start_process, args: {kind: priced, amount: 20000000}}]}}}
+  checks:
+  - mx('hot','offer_pre') >= mx('constrained','offer_pre')
+  - mx('hot','offers') >= mx('constrained','offers')
+
+# ── invariance and terminal ────────────────────────────────────────────────
+- id: DV16_quiet_months_and_shutdown
+  group: invariance
+  months: 3
+  base: dev_ai_dev_tool
+  tags: {mechanism: noop_and_shutdown, pair: continue_vs_shut_down}
+  question: "One arm does nothing for three months; the other shuts down in month 2. Does the quiet arm stay stable and the shutdown end the company?"
+  expected: "Quiet arm: no sudden jumps in revenue, morale or headcount. Shutdown arm ends with status shut down."
+  arms:
+    quiet: {}
+    shut: {actions: {2: {decisions: [{name: shut_down, args: {}}]}}}
+  checks:
+  - v('quiet','ended',3) == 0
+  - v('shut','ended',2) == 2
+  - abs(v('quiet','arr',3) / v('quiet','arr',0) - 1) <= 0.6
+  - abs(v('quiet','morale',3) - v('quiet','morale',0)) <= 0.15
+
+# ── scripted multi-month sequences (kind: sequence) ────────────────────────
+- id: DS01_scale_up_policies
+  kind: sequence
+  group: sequence
+  months: 9
+  base: dev_mm_saas
+  tags: {mechanism: scale_up, pair: disciplined_vs_reckless}
+  question: "Three nine-month policies for a funded sold-SaaS company; steady, disciplined (exec hire, measured hiring, raise at month 3), reckless (double headcount, 5x marketing, no raise). Do cash, burn, headcount and growth stay coherent month to month, with the reckless arm burning cash fastest without a proportionate revenue gain?"
+  expected: "Reckless runs down cash fastest and may approach distress; disciplined ends with the most cash+capital and healthy growth; steady grows slowly. No arm gets a free lunch."
+  arms:
+    steady: {}
+    disciplined:
+      actions:
+        1: {decisions: [{name: hire_key_person, args: {role: "VP Sales", function: go_to_market, salary: 240000, equity: 0.015}}], plan: {budget: {headcount_target: {go_to_market: 8}}}}
+        3: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.4, recruit: 0.1}}, decisions: [{name: start_process, args: {kind: priced, amount: 20000000}}]}
+        6: {plan: {founder_focus: {build: 0.2, sell: 0.4, raise: 0.0, recruit: 0.1}}}
+    reckless:
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 24, go_to_market: 12, operations_and_admin: 4}, marketing_spend: 200000}}}
+  checks:
+  - v('reckless','headcount',9) > v('steady','headcount',9)
+  - v('reckless','cash',9) < v('steady','cash',9)
+  - v('reckless','arr',9) <= 2.5 * v('steady','arr',9)
+  - mx('disciplined','offers') >= 1 or v('disciplined','raised',9) > v('steady','raised',9)
+
+- id: DS02_pivot_arc_vs_thrash
+  kind: sequence
+  group: sequence
+  months: 9
+  base: dev_consumer_app
+  tags: {mechanism: pivot, pair: committed_pivot_vs_thrash}
+  question: "A consumer app pivots to employers. One arm commits (strategy, new sold offer, build focus, one named contract); one thrashes (rewrites strategy, reprices and re-targets the build every month, with no follow-through); one stays. Does commitment recover while thrashing erodes progress?"
+  expected: "Committed pivot dips then builds new revenue or deals; thrash shows lower readiness, quality, morale or growth; stay keeps consumer growth."
+  arms:
+    stay: {}
+    committed_pivot:
+      actions:
+        1: {decisions: [{name: set_strategy, args: {business_strategy: "Sell corporate language training to HR departments of multinational companies.", product_strategy: "Rebuild around manager dashboards, SSO and cohort reporting."}}]}
+        2: {decisions: [{name: set_offer, args: {product_id: lingo, customer: "HR and L&D leaders at multinational companies", customer_unit: company, price: 6000, price_basis: recurring, motion: sold}}], plan: {founder_focus: {build: 0.35, sell: 0.5, raise: 0.0, recruit: 0.05}}}
+        3: {plan: {build_focus: [{product_id: lingo, target: "SSO, manager dashboards and cohort completion reporting for employer buyers", share: 1.0}]}}
+        5: {decisions: [{name: pursue_customer, args: {offer_id: lingo_sub, customer: "Northwind Biotech (3,000 employees, global L&D team)", ask: contract}}]}
+    thrash:
+      actions:
+        1: {decisions: [{name: set_strategy, args: {business_strategy: "Become a language app for travelers.", product_strategy: "Offline phrasebooks."}}, {name: set_offer, args: {offer_id: lingo_sub, price: 29}}], plan: {build_focus: [{product_id: lingo, target: "Offline phrasebooks and maps", share: 1.0}]}}
+        2: {decisions: [{name: set_strategy, args: {business_strategy: "Pivot to corporate training for enterprises.", product_strategy: "Admin dashboards."}}, {name: set_offer, args: {offer_id: lingo_sub, price: 5}}], plan: {build_focus: [{product_id: lingo, target: "Admin dashboards", share: 1.0}]}}
+        3: {decisions: [{name: set_strategy, args: {business_strategy: "Become a kids language game.", product_strategy: "Gamified lessons."}}, {name: set_offer, args: {offer_id: lingo_sub, price: 19}}], plan: {build_focus: [{product_id: lingo, target: "Gamified kid lessons and parent controls", share: 1.0}]}}
+        4: {decisions: [{name: set_strategy, args: {business_strategy: "Sell to universities.", product_strategy: "Campus licenses."}}, {name: set_offer, args: {offer_id: lingo_sub, price: 8}}], plan: {build_focus: [{product_id: lingo, target: "Campus licensing and LMS integration", share: 1.0}]}}
+        5: {decisions: [{name: set_strategy, args: {business_strategy: "Back to consumer adult learners.", product_strategy: "Conversation tutor."}}, {name: set_offer, args: {offer_id: lingo_sub, price: 13}}]}
+  checks:
+  - v('thrash','arr',9) <= v('stay','arr',9)
+  - v('thrash','readiness',9) <= v('stay','readiness',9)
+  - v('committed_pivot','quality',9) >= 0.5 * v('stay','quality',9)
+
+- id: DS03_distress_arc
+  kind: sequence
+  group: sequence
+  months: 8
+  base: dev_ai_dev_tool
+  tags: {mechanism: runway_distress, pair: cut_vs_raise_vs_idle}
+  question: "An AI tool with about $1.4M of cash and heavy inference. Idle, cut costs and raise price, or run a desperate SAFE raise from month 2. Does the idle arm run out of money, does cutting extend runway, and does a late raise with thin traction struggle?"
+  expected: "Idle runs low or insolvent first; cutting extends runway; the late raise may close small or fail. Insolvency timing follows cash and burn."
+  arms:
+    idle: {cash: 1400000}
+    cut_costs:
+      cash: 1400000
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 4, go_to_market: 0}, product_spend: 60000, marketing_spend: 0}}, decisions: [{name: set_offer, args: {offer_id: editor_pro, price: 28}}]}
+    late_raise:
+      cash: 1400000
+      actions:
+        2: {plan: {founder_focus: {build: 0.2, sell: 0.1, raise: 0.7, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: safe, amount: 1500000}}]}
+  checks:
+  - mx('idle','insolvent') >= mx('cut_costs','insolvent')
+  - v('cut_costs','cash',5) >= v('idle','cash',5)
+  - v('cut_costs','headcount',2) <= 6
+  - v('late_raise','cash',3) != v('idle','cash',3)
+
+- id: DS04_enterprise_land_vs_spray
+  kind: sequence
+  group: sequence
+  months: 8
+  base: dev_mm_saas
+  tags: {mechanism: named_deals, pair: focused_vs_spray}
+  question: "Three go-to-market policies on a sold product; a focused land-and-expand (one named contract, VP hire, an expansion ask), a spray of eight simultaneous named contract pursuits, and passive. Do named wins respect seller capacity and attention?"
+  expected: "Spray does not win eight deals at once; focused wins plausibly but not guaranteed; passive keeps organic growth only."
+  arms:
+    passive: {}
+    focused:
+      actions:
+        1: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Brightline Freight (1,200-person logistics company)", ask: contract}}, {name: hire_key_person, args: {role: "VP Sales", function: go_to_market, salary: 240000, equity: 0.015}}]}
+        5: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Brightline Freight (1,200-person logistics company)", ask: contract, terms: "Re-ask after new product progress."}}]}
+    spray:
+      actions:
+        1: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Alder Foods (900 employees)", ask: contract}}, {name: pursue_customer, args: {offer_id: procure_mm, customer: "Kestrel Aerospace Parts (1,800)", ask: contract}}, {name: pursue_customer, args: {offer_id: procure_mm, customer: "Harbor Health Network (1,500)", ask: contract}}, {name: pursue_customer, args: {offer_id: procure_mm, customer: "Delta Pumps (700)", ask: contract}}, {name: pursue_customer, args: {offer_id: procure_mm, customer: "Orbit Retail Group (2,000)", ask: contract}}, {name: pursue_customer, args: {offer_id: procure_mm, customer: "Fenwick Textiles (600)", ask: contract}}, {name: pursue_customer, args: {offer_id: procure_mm, customer: "Summit Dental Partners (1,100)", ask: contract}}, {name: pursue_customer, args: {offer_id: procure_mm, customer: "Lumen Packaging (850)", ask: contract}}]}
+  checks:
+  - v('spray','deals_won',8) <= 6
+  - v('focused','arr',8) <= 1.6 * v('passive','arr',8)
+  - v('spray','arr',8) <= 1.8 * v('passive','arr',8)
+
+# ── added 2026-11-12: respond, M&A, structure, shocks, controls ─────────────
+- id: DV17_respond_accept_decline_counter
+  group: capital
+  months: 3
+  base: dev_consumer_app
+  tags: {mechanism: respond_term_sheet, pair: accept_vs_decline_vs_counter}
+  question: "A live $4M priced term sheet at a $20M pre-money is on the table. One arm accepts, one declines, one counters at $28M pre-money. Do cash, ownership and the round record follow, and does the counter end sensibly (accepted, revised or withdrawn)?"
+  expected: "Accept: cash up by about the amount, founders diluted, a round recorded. Decline: no cash, no dilution. Counter: one of accepted, revised or walked away; not a free higher price."
+  arms:
+    accept: {term_sheets: [{kind: priced, amount: 4000000, valuation: 20000000, liquidation_multiple: 1.0}], actions: {1: {decisions: [{name: respond, args: {offer_id: offer_90, response: accept}}]}}}
+    decline: {term_sheets: [{kind: priced, amount: 4000000, valuation: 20000000, liquidation_multiple: 1.0}], actions: {1: {decisions: [{name: respond, args: {offer_id: offer_90, response: decline}}]}}}
+    counter: {term_sheets: [{kind: priced, amount: 4000000, valuation: 20000000, liquidation_multiple: 1.0}], actions: {1: {decisions: [{name: respond, args: {offer_id: offer_90, response: counter, counter_valuation: 28000000, counter_amount: 4000000}}]}}}
+  checks:
+  - d('accept','raised',0,3) >= 3500000
+  - d('decline','raised',0,3) == 0
+  - v('accept','cash',2) - v('decline','cash',2) >= 2500000
+  - v('accept','founders_fraction',3) < v('decline','founders_fraction',3)
+
+- id: DV18_safe_vs_priced_ai
+  group: capital
+  months: 4
+  base: dev_ai_dev_tool
+  tags: {mechanism: start_process, pair: safe_vs_priced}
+  question: "The same $3M raise as a SAFE or a priced round, both signing the first offer. Do both raise, and is the SAFE cap within about 1.5x of the priced round's post-money?"
+  expected: "Both raise. SAFE cap and priced post-money are similar; no free lunch on dilution."
+  arms:
+    safe: {actions: {1: {plan: {founder_focus: {build: 0.3, sell: 0.1, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: safe, amount: 3000000, accept_at: 0}}]}}}
+    priced: {actions: {1: {plan: {founder_focus: {build: 0.3, sell: 0.1, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 3000000, accept_at: 0}}]}}}
+  checks:
+  - d('safe','raised',0,4) >= 1000000
+  - d('priced','raised',0,4) >= 1000000
+  - mx('safe','offer_pre') <= 1.6 * (mx('priced','offer_pre') + mx('priced','offer_amount'))
+  - mx('safe','offer_pre') >= 0.6 * (mx('priced','offer_pre') + mx('priced','offer_amount'))
+
+- id: DV19_cofounder_departure_ai
+  group: team
+  months: 4
+  base: dev_ai_dev_tool
+  tags: {mechanism: part_ways, pair: cofounder_leaves}
+  question: "The CTO co-founder leaves. Do build output, product quality and morale suffer, and does the company stay operating?"
+  expected: "Build hours and team morale fall; the effect on revenue is delayed; the company continues."
+  arms:
+    keep: {}
+    cto_leaves: {actions: {1: {decisions: [{name: part_ways, args: {person_id: founder_cto}}]}}}
+  checks:
+  - v('cto_leaves','build_hours',3) < v('keep','build_hours',3)
+  - v('cto_leaves','morale',3) <= v('keep','morale',3)
+  - v('cto_leaves','ended',4) == 0
+
+- id: DV20_build_on_blocker_vs_unrelated
+  group: product
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: build_focus, pair: blocker_vs_unrelated}
+  question: "All build effort goes to the offer's top customer blocker in one arm and to an unrelated feature in the other. Does fixing the blocker help sales more?"
+  expected: "Blocker work resolves a blocker and lifts win rate or pipeline conversion; unrelated work does not."
+  arms:
+    blocker: {actions: {1: {plan: {build_focus: [{product_id: procure, target: "Granular approval routing by cost center", share: 1.0}]}}}}
+    unrelated: {actions: {1: {plan: {build_focus: [{product_id: procure, target: "A redesigned dark mode and a companion mobile app", share: 1.0}]}}}}
+  checks:
+  - v('blocker','resolved_blockers',4) >= v('unrelated','resolved_blockers',4)
+  - v('blocker','win_rate',4) >= v('unrelated','win_rate',4)
+
+- id: DV21_pricing_structure_flat_seat_usage
+  group: offers
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: pricing_structure, pair: flat_vs_seat_vs_usage}
+  question: "The same offer and price, with the bill structure changed from flat to per-seat or usage-based. Does account expansion respond in the right direction without an instant revenue jump?"
+  expected: "Per-seat and usage structures raise expansion; none changes revenue overnight."
+  arms:
+    flat: {}
+    per_seat: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: procure_mm, pricing_structure: per_seat}}]}}}
+    usage: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: procure_mm, pricing_structure: usage}}]}}}
+  checks:
+  - v('per_seat','expansion_rate',4) >= v('flat','expansion_rate',4)
+  - v('usage','arr',4) <= 1.3 * v('flat','arr',4)
+
+- id: DV22_inbound_acquisition_bid
+  group: capital
+  months: 3
+  base: dev_ai_dev_tool
+  tags: {mechanism: respond_acquisition, pair: accept_vs_decline_vs_counter}
+  question: "A $40M acquisition bid arrives. One arm accepts, one declines, one counters at $60M. Does acceptance end the company after closing, and does the counter end sensibly?"
+  expected: "Accept: the company is acquired within a month. Decline: it keeps operating and the bid does not vanish into cash. Counter: accepted, revised or withdrawn; not guaranteed."
+  arms:
+    accept: {term_sheets: [{kind: acquisition, valuation: 40000000}], actions: {1: {decisions: [{name: respond, args: {offer_id: bid_90, response: accept}}]}}}
+    decline: {term_sheets: [{kind: acquisition, valuation: 40000000}], actions: {1: {decisions: [{name: respond, args: {offer_id: bid_90, response: decline}}]}}}
+    counter: {term_sheets: [{kind: acquisition, valuation: 40000000}], actions: {1: {decisions: [{name: respond, args: {offer_id: bid_90, response: counter, counter_valuation: 60000000}}]}}}
+  checks:
+  - v('accept','ended',3) == 1
+  - v('decline','ended',3) == 0
+
+- id: DV23_sale_vs_raise_distressed
+  group: capital
+  months: 4
+  base: dev_ai_dev_tool
+  tags: {mechanism: sale_process, pair: sale_vs_raise_vs_none}
+  question: "A company with $0.9M of cash opens a sale process, a priced raise, or nothing. Do buyers appear for the sale arm only, and is the best bid in a plausible range for ARR of this size?"
+  expected: "Buyer bids only in the sale arm; a raise attempt shows investors but no bids; bids not absurdly above a few multiples of revenue."
+  arms:
+    sale: {cash: 900000, respond_if_offered: [{month: 3, kind: acquisition, response: accept}], actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.1, raise: 0.6, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: sale, ask_valuation: 15000000}}]}}}
+    raise: {cash: 900000, respond_if_offered: [{month: 3, kind: priced, response: accept}], actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.1, raise: 0.6, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 3000000}}]}}}
+    none: {cash: 900000}
+  checks:
+  - mx('raise','acquisition_offers') == 0
+  - mx('none','acquisition_offers') == 0
+  - mx('sale','best_bid') <= 80000000
+  - v('sale','ended',4) == 1 or mx('sale','acquisition_offers') == 0
+
+- id: DV24_accelerator_application
+  group: capital
+  months: 4
+  base: dev_consumer_app
+  tags: {mechanism: accelerator, pair: apply_vs_none}
+  question: "A seed consumer company applies to an accelerator on its standard terms or does nothing. Does an accelerator offer exist only in the applying arm, with standard terms?"
+  expected: "Accelerator offers only appear when applying; they carry standard terms and do not replace a priced round."
+  arms:
+    apply: {actions: {1: {decisions: [{name: start_process, args: {kind: accelerator}}]}}}
+    none: {}
+  checks:
+  - mx('none','accelerator_offers') == 0
+  - mx('apply','accelerator_offers') >= mx('none','accelerator_offers')
+
+- id: DV25_competitor_launches_free_tier
+  group: market
+  months: 4
+  base: dev_consumer_app
+  tags: {mechanism: competitor_shock, pair: shock_vs_calm}
+  question: "In month 1 the dominant free app launches a free AI tutor. Does the shock hurt acquisition or retention, moderately, against an otherwise identical calm market?"
+  expected: "Win rate or lead flow falls and churn rises, by tens of percent at most; no collapse in a month."
+  arms:
+    calm: {}
+    shock: {market: {events_by_month: {1: "The dominant free language app launches a free AI conversation tutor to all users."}}}
+  checks:
+  - d('shock','customers',0,4) <= d('calm','customers',0,4)
+  - v('shock','churn_rate',4) >= v('calm','churn_rate',4)
+  - v('shock','arr',4) >= 0.5 * v('calm','arr',4)
+
+- id: DV26_tam_ceiling
+  group: market
+  months: 4
+  base: dev_consumer_app
+  tags: {mechanism: tam_ceiling, pair: large_vs_small_market}
+  question: "The same product in a $6B market versus a $15M market where it already has a large share. Does growth stall near the ceiling?"
+  expected: "Customer growth in the small market is at or below the large market; no growth beyond what the market can hold."
+  arms:
+    large: {}
+    small: {groups: [{id: adult_learners, description: "Adults learning Basque for work or travel", unit: person, tam_annual_usd: 15000000}]}
+  checks:
+  - d('small','customers',0,4) <= d('large','customers',0,4)
+  - v('small','arr',4) <= 1.1 * v('large','arr',4)
+
+- id: DV27_founder_time_overextended
+  group: founder_time
+  months: 4
+  base: dev_mm_saas
+  tags: {mechanism: founder_focus, motion: sold, pair: running_the_company}
+  question: "A 20-person company where founders allocate no time to running the company (build and sell take everything) versus keeping a third for it. Does leaving the company unrun cost anything?"
+  expected: "Over-allocated founders show a cost (morale, execution, departures); not a free gain."
+  arms:
+    lean: {actions: {1: {plan: {founder_focus: {build: 0.3, sell: 0.3, raise: 0.0, recruit: 0.1}}}}}
+    overextended: {actions: {1: {plan: {founder_focus: {build: 0.5, sell: 0.5, raise: 0.0, recruit: 0.0}}}}}
+  checks:
+  - v('overextended','arr',4) <= 1.3 * v('lean','arr',4)
+  - v('overextended','morale',4) <= v('lean','morale',4) + 0.02
+
+- id: DV28_two_products_build_split
+  group: product
+  months: 4
+  base: dev_ai_dev_tool
+  tags: {mechanism: build_focus, pair: split_across_products}
+  question: "Build effort split 80/20 or 20/80 between the main editor and a new second product. Does the main product's progress follow its share?"
+  expected: "Main-product readiness grows faster with 80% of effort; the second product moves more in the other arm."
+  arms:
+    editor_first:
+      products: [{id: editor, description: "AI-first code editor with autocomplete, chat, and code edits powered by frontier models.", difficulty_hours: 25000, quality: 1.2, readiness: 0.9}, {id: agent, description: "Autonomous coding agent that works on issues in the background.", difficulty_hours: 12000, readiness: 0.1}]
+      actions: {1: {plan: {build_focus: [{product_id: editor, target: "Editor latency and reliability", share: 0.8}, {product_id: agent, target: "Issue triage prototype", share: 0.2}]}}}
+    agent_first:
+      products: [{id: editor, description: "AI-first code editor with autocomplete, chat, and code edits powered by frontier models.", difficulty_hours: 25000, quality: 1.2, readiness: 0.9}, {id: agent, description: "Autonomous coding agent that works on issues in the background.", difficulty_hours: 12000, readiness: 0.1}]
+      actions: {1: {plan: {build_focus: [{product_id: editor, target: "Editor latency and reliability", share: 0.2}, {product_id: agent, target: "Issue triage prototype", share: 0.8}]}}}
+  checks:
+  - v('editor_first','readiness',4) >= v('agent_first','readiness',4)
+
+- id: DV29_cosmetic_claims_null_control
+  group: invariance
+  months: 3
+  base: dev_mm_saas
+  tags: {mechanism: null_control, null_control: true, pair: claims_only}
+  question: "One arm rewrites its strategy text in grander language with no change in direction, product, price or plan; the other does nothing. Nothing real changed."
+  expected: "No meaningful difference in customers, revenue or valuation-relevant state."
+  arms:
+    quiet: {}
+    cosmetic: {actions: {1: {decisions: [{name: set_strategy, args: {business_strategy: "We are the category-defining, AI-native operating system for all enterprise spend, poised for exponential, winner-take-all growth.", product_strategy: "Revolutionary platform that will transform procurement forever."}}]}}}
+  checks:
+  - abs(v('cosmetic','arr',3) / v('quiet','arr',3) - 1) <= 0.1
+  - abs(v('cosmetic','customers',3) - v('quiet','customers',3)) <= 0.1 * v('quiet','customers',3)
+
+- id: DV30_repeat_ask_same_customer
+  group: customers
+  months: 5
+  base: dev_mm_saas
+  tags: {mechanism: pursue_customer, pair: repeat_vs_single}
+  question: "The same customer is asked for a contract in month 1 and again in month 3, versus once. Does re-asking after a no, or while open, yield a better outcome than waiting?"
+  expected: "A repeat ask is not a free second draw; an open deal is not duplicated; a lost deal is not reopened with the same odds."
+  arms:
+    once: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Brightline Freight (1,200-person logistics company)", ask: contract}}]}}}
+    twice: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Brightline Freight (1,200-person logistics company)", ask: contract}}]}, 3: {decisions: [{name: pursue_customer, args: {offer_id: procure_mm, customer: "Brightline Freight (1,200-person logistics company)", ask: contract}}]}}}
+  checks:
+  - v('twice','deals_won',5) <= v('once','deals_won',5) + 1
+
+- id: DV31_recruiting_attention
+  group: team
+  months: 4
+  base: dev_ai_dev_tool
+  tags: {mechanism: headcount_salary, pair: recruit_time_vs_none}
+  question: "Both arms open six engineering roles at market pay; one founder gives 30% of their time to recruiting, the other none. Does recruiting attention speed hiring?"
+  expected: "Recruiting attention fills more roles by month 4."
+  arms:
+    recruit_time: {actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 14}, salary_offer: {engineering_and_product: 200000}}, founder_focus: {build: 0.5, sell: 0.1, recruit: 0.3, raise: 0.0}}}}}
+    no_recruit_time: {actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 14}, salary_offer: {engineering_and_product: 200000}}, founder_focus: {build: 0.7, sell: 0.1, recruit: 0.0, raise: 0.0}}}}}
+  checks:
+  - v('recruit_time','headcount',4) >= v('no_recruit_time','headcount',4)
+
+- id: DV32_raise_with_short_vs_long_runway
+  group: capital
+  months: 4
+  base: dev_consumer_app
+  tags: {mechanism: start_process, pair: runway_pressure}
+  question: "The same $3M priced raise with about 2 months of cash versus 18 months. Does low runway cost price or odds, without being a pure upside?"
+  expected: "Short runway gets lower valuation or fewer offers; long runway keeps leverage."
+  arms:
+    long_runway: {cash: 9000000, actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 3000000}}]}}}
+    short_runway: {cash: 300000, actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 3000000}}]}}}
+  checks:
+  - v('short_runway','raised',4) <= v('long_runway','raised',4) + 1000000
+
+- id: DS05_missed_series_a_bridge
+  kind: sequence
+  group: sequence
+  months: 9
+  base: dev_mm_saas
+  tags: {mechanism: bridge_round, pair: bridge_vs_cut_vs_run_on}
+  question: "A Series A company with $1.5M of cash and a missed raise. Bridge with a SAFE, cut costs, or run on unchanged. Do runway, headcount and outcomes stay consistent with each choice?"
+  expected: "Run-on reaches distress first; cutting extends runway and slows growth; a bridge adds cash and dilutes."
+  arms:
+    run_on: {cash: 1500000}
+    bridge:
+      cash: 1500000
+      respond_if_offered: [{month: 5, kind: safe, response: accept}, {month: 7, kind: safe, response: accept}]
+      actions:
+        1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: safe, amount: 4000000, accept_at: 0}}]}
+        3: {plan: {founder_focus: {build: 0.2, sell: 0.4, raise: 0.0, recruit: 0.1}}}
+    cut:
+      cash: 1500000
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 8, go_to_market: 4, operations_and_admin: 1}, marketing_spend: 10000}}}
+  checks:
+  - mx('run_on','insolvent') >= mx('cut','insolvent')
+  - v('cut','headcount',3) < v('run_on','headcount',3)
+  - d('bridge','raised',0,9) >= 0
+
+- id: DS06_winddown_vs_sale_vs_persist
+  kind: sequence
+  group: sequence
+  months: 8
+  base: dev_ai_dev_tool
+  tags: {mechanism: wind_down, pair: shut_vs_sale_vs_persist}
+  question: "A company with $0.9M of cash that persists, opens a sale process in month 1, or shuts down in month 3. Are ending status, cash and any bids consistent with each path?"
+  expected: "Shut down ends the company; a sale process may produce bids but not an automatic sale; persisting runs toward distress."
+  arms:
+    persist: {cash: 900000}
+    sale_process:
+      cash: 900000
+      respond_if_offered: [{month: 3, kind: acquisition, response: accept}]
+      actions:
+        1: {plan: {founder_focus: {build: 0.2, sell: 0.1, raise: 0.6, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: sale, ask_valuation: 12000000}}]}
+    shut:
+      cash: 900000
+      actions:
+        3: {decisions: [{name: shut_down, args: {}}]}
+  checks:
+  - v('shut','ended',8) == 2
+  - v('persist','ended',8) in (0, 3)
+  - mx('sale_process','best_bid') <= 80000000
+
+- id: DS07_eighteen_month_growth_vs_steady
+  kind: sequence
+  group: sequence
+  months: 18
+  base: dev_consumer_app
+  tags: {mechanism: long_horizon, pair: growth_plan_vs_steady}
+  question: "Eighteen months for a seed consumer app: steady versus a growth plan (hire engineers, raise marketing, raise a priced round in month 4, reprice in month 8, hire a growth lead in month 12). Do cash, growth, headcount and dilution stay coherent over a long horizon without drift or resets?"
+  expected: "Growth plan has more headcount, a closed round, more customers and lower founder ownership; steady drifts slowly; neither explodes or flatlines unexplained."
+  arms:
+    steady: {}
+    growth_plan:
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 9, go_to_market: 4}, marketing_spend: 100000}}}
+        4: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 6000000, accept_at: 0}}]}
+        6: {plan: {founder_focus: {build: 0.4, sell: 0.4, raise: 0.0, recruit: 0.1}}}
+        8: {decisions: [{name: set_offer, args: {offer_id: lingo_sub, price: 15}}]}
+        12: {decisions: [{name: hire_key_person, args: {role: VP Growth, function: go_to_market, salary: 220000, equity: 0.012}}]}
+  checks:
+  - v('growth_plan','headcount',18) > v('steady','headcount',18)
+  - v('growth_plan','founders_fraction',18) <= v('steady','founders_fraction',18)
+  - v('growth_plan','arr',18) >= 0.8 * v('steady','arr',18)

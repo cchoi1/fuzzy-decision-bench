@@ -1,0 +1,155 @@
+schema_version: startup_replay_tape_v1
+company: Humans&
+opening_month: 2025-09
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: An internal model trained with multi-agent and long-horizon reinforcement learning holds user memory
+        across sessions and asks clarifying questions in multi-person conversations.
+      share: 1.0
+    budget:
+      product_spend: 25000000.0
+      marketing_spend: 50000.0
+  decisions:
+  - name: set_offer
+    args:
+      product: Models trained to collaborate with people and other AI systems on multistep work, to remember individual
+        preferences, and to proactively ask people for the information a task needs; delivered through collaboration
+        software.
+    bind:
+      product: m1
+  - name: start_process
+    args:
+      kind: priced
+      amount: 1000000000.0
+      ask_valuation: 4000000000.0
+- month: 2
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: An internal model trained with multi-agent and long-horizon reinforcement learning holds user memory
+        across sessions and asks clarifying questions in multi-person conversations.
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Publish a launch post describing a human-centric frontier lab and its research agenda in long-horizon
+        and multi-agent reinforcement learning, memory and user understanding; no product access yet.
+      share: 1.0
+  decisions: []
+- month: 5
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Research, train and evaluate collaboration models using long-horizon and multi-agent reinforcement learning,
+        memory and user understanding.
+      share: 1.0
+    founder_focus:
+      build: 0.6
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.2
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  decisions: []
+- month: 10
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Publish research on the stability and performance of reinforcement learning in the 4-bit NVFP4 number
+        format.
+      share: 1.0
+  decisions:
+  - name: part_ways
+    args:
+      person_id: founder_post_training
+- month: 11
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Train the collaboration model so it can track several people's goals in one conversation and work as an
+        agent through a developer API.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product: A user-simulation model that plays realistic people in multi-turn and multi-user conversations, with
+        new evaluations of how faithfully models capture human behavior.
+    bind:
+      product: m12
+- month: 12
+  plan:
+    build_focus:
+    - product_id: <product:m12>
+      target: Open an application-gated research preview of the user-simulation model with playground and API access,
+        and offer API credit grants to academic researchers.
+      share: 0.5
+    - product_id: <product:m1>
+      target: Train the collaboration model so it can track several people's goals in one conversation and work as an
+        agent through a developer API.
+      share: 0.5
+  decisions:
+  - name: set_offer
+    args:
+      product: A social assistant that people text one-on-one or add to group chats over iMessage, SMS and the web,
+        built on the collaboration model and meant to understand each person's goals and their group.
+    bind:
+      product: m13
+- month: 13
+  plan:
+    founder_focus:
+      build: 0.65
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.15
+    build_focus:
+    - product_id: <product:m1>
+      target: Build and harden paid, waitlist-free developer access to the collaboration model through an OpenAI Agents
+        API-compatible interface.
+      share: 0.6
+    - product_id: <product:m13>
+      target: Develop one-on-one and group-chat use over iMessage, SMS and the web for users in the US, Canada and
+        Australia.
+      share: 0.4
+  decisions:
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Developers and companies building agents and assistants that work with several people at once, through
+        a usage-priced API.
+      customer_unit: team
+      price: 250.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: self_serve
+    bind:
+      offer: m1_api
+      group: api_developers
+- month: 14
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Improve the collaboration model's tracking of several people's goals and its reliability as an agent for
+        API developers.
+      share: 0.6
+    - product_id: <product:m13>
+      target: Improve how the social assistant remembers each person and their group across one-on-one and group chats.
+      share: 0.4
+  decisions: []

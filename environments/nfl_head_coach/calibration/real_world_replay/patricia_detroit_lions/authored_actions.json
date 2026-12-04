@@ -1,0 +1,99 @@
+{
+  "actions": [
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "dc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "lb",
+        "set_offensive_scheme": "run_heavy",
+        "set_defensive_scheme": "hybrid",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": [
+            "dl"
+          ]
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "oc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "dl",
+        "set_offensive_scheme": "run_heavy",
+        "set_defensive_scheme": "hybrid",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": []
+        }
+      }
+    },
+    {
+      "star_moves": [],
+      "coordinator_moves": [
+        {
+          "name": "coordinator_decision",
+          "args": {
+            "role": "dc",
+            "action": "fire"
+          }
+        }
+      ],
+      "cap_budget": {
+        "fa_push": "star_push",
+        "extension_spend": 0.0,
+        "trade_push": "none"
+      },
+      "offseason_settings": {
+        "draft_strategy": "bpa",
+        "fa_target_position": "sec",
+        "set_offensive_scheme": "run_heavy",
+        "set_defensive_scheme": "hybrid",
+        "set_posture": "build_trust",
+        "set_tank_stance": "compete"
+      },
+      "trade_priorities": {
+        "trade_target_positions": {
+          "priorities": [
+            "sec",
+            "dl"
+          ]
+        }
+      }
+    }
+  ]
+}

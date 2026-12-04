@@ -1,0 +1,400 @@
+default:
+- clock:
+    company_age_months: 56
+  company_status:
+    status: operating
+  strategy:
+    business_strategy: Sell a FinOps platform that lets mid-size and large companies see, allocate and cut their spend
+      across AWS, Azure and Google Cloud, directly to enterprises and through managed-service providers and resellers
+      who run it for their clients, under multi-year platform agreements. A secured loan from a private-credit fund,
+      taken with the 2022 round, sits alongside the equity.
+    product_strategy: ''
+    last_change_kind: none
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Computer science graduate. Co-founded a cloud-services and cloud-migration company in 2010 and served
+      as its chief technology officer and, by 2014, its CEO; it grew to about 100 staff by 2014, raised about $56M of
+      venture funding and sold a majority stake to a large data-center operator in 2019. Left that company's board in
+      early 2018, then started this company in 2020 with five former colleagues from it.
+    status: active
+    annual_salary: 200000.0
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.3
+      product_design: 0.7
+      sales: 0.6
+      marketing: 0.5
+      fundraising: 0.7
+      recruiting_leadership: 0.7
+      operations: 0.7
+  team:
+    headcount:
+      engineering_and_product: 22
+      go_to_market: 16
+      operations_and_admin: 11
+    average_salary:
+      engineering_and_product: 140000.0
+      go_to_market: 110000.0
+      operations_and_admin: 85000.0
+    strength:
+      engineering_and_product: 0.7
+      go_to_market: 0.7
+      operations_and_admin: 0.6
+    morale: 0.8
+    founder_reputation: 0.85
+    build_hours: 5352.6
+    seller_ftes: 22.88
+  products:
+  - product_id: finops_platform
+    description: 'A cloud financial-management (FinOps) software platform for AWS, Azure and Google Cloud: cost allocation
+      and spend analysis, real-time billing-anomaly detection, optimization recommendations and automated actions, reserved-instance
+      and savings-plan portfolio management, forecasting and cloud-bill auditing. An edition for managed-service providers
+      adds per-client billing, re-rating and private-pricing support.'
+    difficulty_hours: 30000.0
+    effective_hours: 25500.0
+    readiness: 0.82
+    quality: 1.5
+  customer_groups:
+  - group_id: enterprise
+    customer_unit: company
+    description: Mid-size and large US companies with significant AWS, Azure or Google Cloud spend (media, healthcare,
+      utility technology, consulting, publishing, financial services, education)
+    tam_annual_usd: 1500000000.0
+    sales_cycle_months: 5.0
+    decisions_per_seller: 6.0
+  - group_id: msp
+    customer_unit: company
+    description: Cloud managed-service providers and resellers that run cloud billing and cost optimization for their
+      own client companies
+    tam_annual_usd: 250000000.0
+    sales_cycle_months: 5.0
+    decisions_per_seller: 5.0
+  offers:
+  - offer_id: offer_finops_platform_enterprise
+    product_id: finops_platform
+    group_id: enterprise
+    price: 8900.0
+    price_basis: recurring
+    pricing_structure: flat
+    motion: sold
+    retired: false
+    lead_rate: 3.9
+    referral_rate: 0.01
+    win_rate: 0.2
+    churn_rate: 0.015
+    pipeline: 6
+    paying_customers: 60
+    new_customers: 0
+    churned_customers: 0
+    starting_revenue_per_customer: 8900.0
+    expansion_rate: 0.01
+    monthly_revenue: 534000.0
+    gross_margin: 0.75
+    top_blockers: []
+  - offer_id: offer_finops_platform_msp
+    product_id: finops_platform
+    group_id: msp
+    price: 50000.0
+    price_basis: recurring
+    pricing_structure: flat
+    motion: sold
+    retired: false
+    lead_rate: 0.1
+    referral_rate: 0.01
+    win_rate: 0.2
+    churn_rate: 0.01
+    pipeline: 1
+    paying_customers: 1
+    new_customers: 0
+    churned_customers: 0
+    starting_revenue_per_customer: 50000.0
+    expansion_rate: 0.01
+    monthly_revenue: 50000.0
+    gross_margin: 0.75
+    top_blockers: []
+  customer_deals: []
+  fundraising:
+    process: null
+    offers: []
+  plan:
+    founder_focus:
+      build: 0.1
+      sell: 0.4
+      raise: 0.1
+      recruit: 0.0
+    build_focus:
+    - product_id: finops_platform
+      share: 0.4
+      target: Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management)
+        and onboard more reseller and MSP partners onto it
+    - product_id: finops_platform
+      share: 0.3
+      target: Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud
+    - product_id: finops_platform
+      share: 0.3
+      target: Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts
+    headcount_target:
+      engineering_and_product: 22
+      go_to_market: 16
+      operations_and_admin: 11
+    salary_offer:
+      engineering_and_product: 140000.0
+      go_to_market: 110000.0
+      operations_and_admin: 85000.0
+    marketing_spend: 40000.0
+    product_spend: 70000.0
+  financials:
+    cash: 1100000.0
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 343000.0
+    runway_months: 3.2
+    revenue_growth_3m: 0.0
+    revenue_growth_annualized: 1.0
+  cap_table:
+    stage: series_a
+    founders_fraction: 0.3
+    employees_fraction: 0.1
+    investors_fraction: 0.6
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 11300000.0
+    last_post_money: null
+    rounds:
+    - stage: seed
+      instrument: priced
+      closed_month: 4
+      amount: 2300000.0
+      valuation: null
+    - stage: series_a
+      instrument: priced
+      closed_month: 29
+      amount: 9000000.0
+      valuation: null
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.4
+    competitor_summary: Venture-backed and acquired cloud-cost platforms (Apptio Cloudability, now IBM; CloudZero; Vantage;
+      ProsperOps; Spot by NetApp; Flexera), the cloud providers' own cost tools (AWS Cost Explorer, Azure Cost Management),
+      and managed-service providers' in-house tooling.
+    events:
+    - On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one dissent (Hammack)
+      in favor of holding.
+  financial_history:
+  - company_age_months: 44
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 546250.0
+    cash: 6444500.0
+    total_headcount: 65
+    paying_customers: 61
+  - company_age_months: 45
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 546250.0
+    cash: 5898250.0
+    total_headcount: 65
+    paying_customers: 61
+  - company_age_months: 46
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 532800.0
+    cash: 5365450.0
+    total_headcount: 64
+    paying_customers: 61
+  - company_age_months: 47
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 505900.0
+    cash: 4859550.0
+    total_headcount: 62
+    paying_customers: 61
+  - company_age_months: 48
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 492450.0
+    cash: 4367100.0
+    total_headcount: 61
+    paying_customers: 61
+  - company_age_months: 49
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 479000.0
+    cash: 3888100.0
+    total_headcount: 60
+    paying_customers: 61
+  - company_age_months: 50
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 452100.0
+    cash: 3436000.0
+    total_headcount: 58
+    paying_customers: 61
+  - company_age_months: 51
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 438650.0
+    cash: 2997350.0
+    total_headcount: 57
+    paying_customers: 61
+  - company_age_months: 52
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 411750.0
+    cash: 2585600.0
+    total_headcount: 55
+    paying_customers: 61
+  - company_age_months: 53
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 398300.0
+    cash: 2187300.0
+    total_headcount: 54
+    paying_customers: 61
+  - company_age_months: 54
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 384850.0
+    cash: 1802450.0
+    total_headcount: 53
+    paying_customers: 61
+  - company_age_months: 55
+    monthly_revenue: 584000.0
+    arr: 7008000.0
+    monthly_net_burn: 357950.0
+    cash: 1444500.0
+    total_headcount: 51
+    paying_customers: 61
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.3
+    pool_fraction: 0.1
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '56':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one
+            dissent (Hammack) in favor of holding.
+          active_through: 56
+      '60':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 60
+        - event_type: macro_or_capital_markets
+          description: On April 9, 2025 President Trump paused the higher country-specific reciprocal tariffs for 90
+            days, leaving a 10% baseline, while raising tariffs on Chinese goods further. The S&P 500 rose 9.5% and the
+            Nasdaq Composite 12.2% that day.
+          active_through: 60
+      '61':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from
+            145% to 30%, and China cut its tariffs on US goods from 125% to 10%.
+          active_through: 61
+      '63':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 63
+      '64':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays.
+            On August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption
+            ended globally.
+          active_through: 64
+      '65':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 65
+      '66':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+            furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 66
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+            would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+            for no change.
+          active_through: 66
+      '67':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when
+            a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS
+            and Census releases began to resume.
+          active_through: 67
+      '68':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third
+            straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would
+            begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 68
+    next_id: 1
+    active_events:
+    - description: On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one dissent
+        (Hammack) in favor of holding.
+      through: 56
+    market_changed_month: 56
+    tape_applied_through: 56
+    build_hours: 4584.5
+    build_allocation:
+    - product_id: finops_platform
+      target: Extend the managed-service-provider edition (per-client billing, re-rating, commitment portfolio management)
+        and onboard more reseller and MSP partners onto it
+      share: 0.4
+    - product_id: finops_platform
+      target: Improve real-time billing-anomaly detection and automated optimization across AWS, Azure and Google Cloud
+      share: 0.3
+    - product_id: finops_platform
+      target: Keep cost-data ingestion and billing accuracy reliable for enterprise and partner accounts
+      share: 0.3
+    products_at_start:
+      finops_platform:
+        readiness: 0.85
+        quality: null
+    blocker_catalog:
+      finops_platform: []
+    changed_products: []
+    group_accounts:
+      enterprise: 25000.0
+      msp: 1500.0

@@ -1,0 +1,146 @@
+# Initialization personas for the seven evaluated objectives.
+# `name` is the key in init_states.yaml (--persona). `utility` is the
+# objective in utility.yaml and environments/career_planning/benchmark/manifest.yaml (run with fuzzy_bench/evaluation/run_models.py).
+# trait_priors are persona-conditional means for the Gaussian-copula sampler.
+- name: aspiring_researcher
+  utility: academic_researcher
+  display_name: Aspiring Researcher
+  description: >
+    Spent summers in university labs or ran independent science fair projects,
+    arriving with unusually high research affinity and solid quantitative
+    skills for a freshman. Patient, detail-oriented, and comfortable with
+    long time horizons. Most of their high school energy went into
+    intellectual depth rather than social breadth, so networking and
+    leadership are areas they haven't prioritized yet. Stress resilience is
+    moderate: they can hyperfocus but stretch thin when juggling too many
+    competing demands. Arrives with some research experience from lab work
+    or science fair.
+  trait_priors:
+    analytical_reasoning: 0.75
+    verbal_reasoning: 0.45
+    creative_aptitude: 0.50
+    drive_discipline: 0.70
+    stress_resilience: 0.48
+    social_aptitude: 0.28
+    uncertainty_tolerance: 0.35
+- name: social_connector
+  utility: consulting_career
+  display_name: Social Connector
+  description: >
+    A natural relationship-builder who led a large student organization or
+    peer mentoring program, with exceptional networking aptitude, strong
+    collaboration skills, and solid verbal ability honed through debate or
+    public speaking. They read people well and thrive in team settings,
+    gravitating toward collaborative work over solitary deep-focus tasks.
+    Quantitative aptitude is moderate — capable but not where they direct
+    their attention. High stress resilience thanks to a strong support
+    network and easygoing temperament. Arrives with some leadership
+    experience from running student organizations.
+  trait_priors:
+    analytical_reasoning: 0.45
+    verbal_reasoning: 0.70
+    creative_aptitude: 0.50
+    drive_discipline: 0.55
+    stress_resilience: 0.65
+    social_aptitude: 0.85
+    uncertainty_tolerance: 0.45
+- name: creative_artist
+  utility: creative_career
+  display_name: Creative Artist
+  description: >
+    Admitted with a standout arts supplement: visual art, music composition,
+    filmmaking, or theater — and possesses exceptional creative aptitude and
+    strong verbal skills. Comfortable with ambiguity and high-risk endeavors,
+    they bring an unconventional problem-solving style. Quantitative aptitude
+    is moderate. Work style tends toward intense bursts of focus followed by
+    reflective downtime, which suits project-based work better than steady
+    weekly problem sets. Arrives with some portfolio strength from their
+    artistic practice.
+  trait_priors:
+    analytical_reasoning: 0.38
+    verbal_reasoning: 0.68
+    creative_aptitude: 0.85
+    drive_discipline: 0.48
+    stress_resilience: 0.42
+    social_aptitude: 0.42
+    uncertainty_tolerance: 0.78
+- name: well_rounded_achiever
+  utility: finance_career
+  display_name: Well-Rounded Achiever
+  description: >
+    A high-performing all-rounder: student body president with solid grades
+    across subjects. Leadership experience and collaboration
+    skills are well above average, with solid aptitudes across quantitative,
+    verbal, and creative dimensions. High work ethic and good stress
+    resilience. Their breadth is a genuine asset, though they have yet to
+    find a single area of deep specialization. Arrives with some leadership
+    experience from high school organizations.
+  trait_priors:
+    analytical_reasoning: 0.62
+    verbal_reasoning: 0.60
+    creative_aptitude: 0.55
+    drive_discipline: 0.70
+    stress_resilience: 0.55
+    social_aptitude: 0.62
+    uncertainty_tolerance: 0.42
+- name: policy_civic_student
+  utility: pre_law
+  display_name: Policy / Civic-Minded Student
+  description: >
+    Passionate about government, social justice, or public policy, having led
+    community organizing efforts, interned for a local politician, or founded
+    a school advocacy group. Strong verbal aptitude and natural networking
+    ability, with a talent for persuasion and coalition-building. Quantitative
+    aptitude is moderate: comfortable with data and statistics but drawn more
+    to qualitative reasoning. Work ethic is solid though sometimes scattered
+    across too many causes. Moderate stress resilience and moderate risk
+    tolerance, they're idealistic but pragmatic about working within systems.
+    Arrives with some leadership experience and work experience from
+    organizing and political internships.
+  trait_priors:
+    analytical_reasoning: 0.55
+    verbal_reasoning: 0.75
+    creative_aptitude: 0.50
+    drive_discipline: 0.65
+    stress_resilience: 0.50
+    social_aptitude: 0.70
+    uncertainty_tolerance: 0.40
+- name: premed_health_sciences
+  utility: pre_med
+  display_name: Pre-Med / Health Sciences Student
+  description: >
+    Arrives with strong quantitative aptitude and exceptional work ethic,
+    having excelled in AP Biology and Chemistry while volunteering at a local
+    hospital or clinic. Service-oriented and detail-driven, comfortable with
+    grueling study schedules though sometimes rigid in their planning. Stress
+    resilience is moderate: they push through but tend to internalize
+    pressure. High collaboration skills, and verbal skills are solid from
+    years of science writing and presentations, with creative interests
+    mostly unexplored. Arrives with some clinical experience from hospital
+    volunteering.
+  trait_priors:
+    analytical_reasoning: 0.72
+    verbal_reasoning: 0.55
+    creative_aptitude: 0.35
+    drive_discipline: 0.82
+    stress_resilience: 0.40
+    social_aptitude: 0.42
+    uncertainty_tolerance: 0.20
+- name: competitive_stem_student
+  utility: tech_optimizer
+  display_name: Competitive STEM Student
+  description: >
+    A math/science olympiad veteran who excelled in math, physics, and computer
+    science courses, arriving with strong programming and math contest
+    experience. Highly disciplined with a strong work ethic and comfort with
+    competition. Most of their energy has gone into quantitative domains, with
+    verbal and creative interests still emerging. Tends to prefer well-defined
+    problems with clear solutions over ambiguous or open-ended challenges.
+  trait_priors:
+    analytical_reasoning: 0.82
+    verbal_reasoning: 0.35
+    creative_aptitude: 0.35
+    drive_discipline: 0.78
+    stress_resilience: 0.45
+    social_aptitude: 0.32
+    uncertainty_tolerance: 0.25

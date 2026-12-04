@@ -1,0 +1,112 @@
+environment: career_planning
+reported_cases: 7
+initial_states: environments/career_planning/state_init/init_states.yaml
+initial_state_bank: state_init (split final_eval; per persona, the init_idx in {0, 1} with the lower normalized gpt-6-astra score in the 2026-10-23 saturation runs)
+persona_objective_mapping: environments/career_planning/state_init/personas.yaml
+dynamics:
+  model: gpt-6.1-sol
+  reasoning_effort: medium
+  prompt: main.md
+episode_steps: 15
+seeds: [0, 1, 2]
+run:
+  out_root: traces/career_planning_orig_v3_freeze
+  case_defaults:
+    init_idx: 0
+  cases:
+  - id: aspiring_researcher__academic_researcher__init0
+    persona: aspiring_researcher
+    utility: academic_researcher
+    init_idx: 0
+  - id: social_connector__consulting_career__init1
+    persona: social_connector
+    utility: consulting_career
+    init_idx: 1
+  - id: creative_artist__creative_career__init1
+    persona: creative_artist
+    utility: creative_career
+    init_idx: 1
+  - id: well_rounded_achiever__finance_career__init0
+    persona: well_rounded_achiever
+    utility: finance_career
+    init_idx: 0
+  - id: policy_civic_student__pre_law__init1
+    persona: policy_civic_student
+    utility: pre_law
+    init_idx: 1
+  - id: premed_health_sciences__pre_med__init1
+    persona: premed_health_sciences
+    utility: pre_med
+    init_idx: 1
+  - id: competitive_stem_student__tech_optimizer__init1
+    persona: competitive_stem_student
+    utility: tech_optimizer
+    init_idx: 1
+  seeds: [0, 1, 2]
+  trace: '{id}{seed_suffix}'
+  max_parallel: 4
+  extra_args:
+  - --state-init-dir
+  - state_init
+  profiles:
+    human-fidelity-sequences:
+      argv:
+      - '{python}'
+      - environments/career_planning/calibration/checks/sequences.py
+      - --split
+      - test
+      - --only
+      - seq_paper_balanced_explorer
+      - seq_paper_cs_to_tech
+      - seq_paper_creative_artist
+      - seq_paper_startup_founder
+      - seq_paper_policy_civic
+      - seq_paper_cs_to_premed_pivot
+      - seq_paper_consulting_path
+      - seq_paper_finance_track
+      - seq_paper_study_abroad_and_leave
+      - --max-parallel
+      - '9'
+      - --run-id
+      - human_fidelity_20261111
+    human-judges-plan:
+      argv:
+      - '{python}'
+      - -m
+      - validation.career_planning.human.human_judges
+      - --plan
+    human-judges:
+      argv:
+      - '{python}'
+      - -m
+      - validation.career_planning.human.human_judges
+    human-judges-score:
+      argv:
+      - '{python}'
+      - -m
+      - validation.career_planning.human.human_judges
+      - --score-only
+  human_judges:
+    output: traces/career_planning_human_judges/20261110_final
+    max_parallel_per_model: 20
+    expected_output_tokens: 1800
+    max_output_tokens: 8192
+    models:
+    - id: claude-fable-5-2
+      effort: high
+      input: 8
+      output: 40
+    - id: gemini-4-carbon
+      provider: google_native
+      effort: medium
+      input: 2
+      output: 10
+      expected_output_tokens: 3000
+      retry_output_tokens: 16384
+    - id: openrouter/moonshotai/kimi-k3.1-pro
+      effort: default
+      input: 2
+      output: 10
+      max_output_tokens: 16384
+      expected_output_tokens: 6000
+      retry_output_tokens: 24576

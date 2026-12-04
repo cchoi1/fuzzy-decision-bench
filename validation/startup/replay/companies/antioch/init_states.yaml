@@ -1,0 +1,402 @@
+default:
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_tech_lead: 0.18
+      founder_commercial: 0.18
+      founder_operations: 0.18
+      founder_validation: 0.18
+      founder_simulation: 0.18
+    pool_fraction: 0.1
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '0':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from
+            145% to 30%, and China cut its tariffs on US goods from 125% to 10%.
+          active_through: 0
+      '2':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 2
+      '3':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays.
+            On August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption
+            ended globally.
+          active_through: 3
+      '4':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 4
+        - event_type: competitive
+          description: Figure raised more than $1B in committed capital in a Series C at a $39B post-money valuation,
+            led by Parkway Venture Capital. Per Crunchbase it was the largest robotics financing of 2025.
+          active_through: 5
+        - event_type: technology_shift
+          description: Google DeepMind released Gemini Robotics 1.5 (a VLA model, available to select partners) and Gemini
+            Robotics-ER 1.5, an embodied-reasoning model available to all developers through the Gemini API in Google
+            AI Studio.
+          active_through: 6
+        - event_type: regulatory_decision
+          description: The Commerce Department's Bureau of Industry and Security published notice of a Section 232 national-security
+            investigation into imports of robotics and industrial machinery, opened September 2, 2025, with public comments
+            due October 17, 2025. Section 232 findings can lead to tariffs.
+          active_through: 6
+      '5':
+        financing_climate: active
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+            furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 5
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+            would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+            for no change.
+          active_through: 5
+      '6':
+        financing_climate: active
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when
+            a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS
+            and Census releases began to resume.
+          active_through: 6
+        - event_type: macro_or_capital_markets
+          description: Robotics foundation-model startup Physical Intelligence raised $600M at a $5.6B valuation (including
+            the new money), led by CapitalG with Lux, Thrive, Jeff Bezos, Index and T. Rowe Price.
+          active_through: 8
+      '7':
+        financing_climate: active
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third
+            straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would
+            begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 7
+      '8':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Skild AI raised $1.4B led by SoftBank, with Nvidia's NVentures participating, at a valuation above
+            $14B. That is roughly triple the $4.5B of its $135M Series B about seven months earlier.
+          active_through: 9
+      '9':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 9
+        - event_type: competitive
+          description: Apptronik raised a $520M Series A extension at a 3x multiple of its Series A valuation, bringing
+            the round to more than $935M. New investors were AT&T Ventures and John Deere, with B Capital, Google, Mercedes-Benz
+            and Peak6 returning.
+          active_through: 10
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does
+            not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs
+            under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect
+            on February 24.
+          active_through: 9
+      '10':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 10
+      '11':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 11
+        - event_type: technology_shift
+          description: Physical Intelligence published research on its pi0.7 robot foundation model. It reported compositional
+            generalization to tasks absent from training and parity with its own specialist models on coffee-making,
+            laundry folding and box assembly, but not yet multi-step tasks from a single high-level command.
+          active_through: 13
+      '12':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Meta acquired Assured Robot Intelligence (ARI), a seed-stage startup building foundation models
+            for humanoid robots doing household labor, for an undisclosed price. Its team joined Meta Superintelligence
+            Labs. Amazon had acquired co-founder Lerrel Pinto's earlier company Fauna Robotics the previous month.
+          active_through: 13
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 12
+      '13':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 13
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 13
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 13
+      '14':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 14
+      '15':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Hangzhou humanoid robot maker Unitree Robotics listed on the Shanghai Stock Exchange, raising
+            $905M at a valuation of about $9B. Its shares rose 460% on the first trading day.
+          active_through: 16
+      '16':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%,
+            its first change since December 2025, saying inflation "remains elevated."
+          active_through: 16
+    next_id: 1
+    build_hours: 412.6
+    build_allocation:
+    - product_id: simulation_platform
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      simulation_platform:
+        readiness: 0.05
+        quality: 0.75
+    active_events:
+    - description: On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from 145%
+        to 30%, and China cut its tariffs on US goods from 125% to 10%.
+      through: 0
+    market_changed_month: 0
+    tape_applied_through: 0
+    changed_products: []
+  people:
+  - person_id: founder_tech_lead
+    kind: founder
+    role: Co-founder, technical lead
+    function: engineering_and_product
+    background: Worked on the Autopilot vision team at Tesla; technical co-founder of the founders' previous startup,
+      a New York blockchain-data API company that raised a $3M venture seed in 2022 and was acquired by a larger blockchain-analytics
+      company in 2023; Stanford graduate.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.18
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.5
+      product_design: 0.5
+      sales: 0.3
+      marketing: 0.3
+      fundraising: 0.4
+      recruiting_leadership: 0.5
+      operations: 0.3
+  - person_id: founder_commercial
+    kind: founder
+    role: Co-founder, commercial lead
+    function: go_to_market
+    background: Co-founder and CEO of the founders' previous startup, a New York blockchain-data API company that raised
+      a $3M venture seed in 2022 and was acquired by a larger blockchain-analytics company in 2023; earlier head of product
+      at a research firm; Stanford graduate.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.18
+    joined_month: 0
+    skills:
+      engineering: 0.3
+      research: 0.2
+      product_design: 0.6
+      sales: 0.5
+      marketing: 0.45
+      fundraising: 0.5
+      recruiting_leadership: 0.5
+      operations: 0.5
+  - person_id: founder_operations
+    kind: founder
+    role: Co-founder, operations
+    function: operations_and_admin
+    background: Co-founder and COO of the founders' previous startup, a New York blockchain-data API company that raised
+      a $3M venture seed in 2022 and was acquired by a larger blockchain-analytics company in 2023.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.18
+    joined_month: 0
+    skills:
+      engineering: 0.25
+      research: 0.1
+      product_design: 0.3
+      sales: 0.35
+      marketing: 0.3
+      fundraising: 0.35
+      recruiting_leadership: 0.5
+      operations: 0.6
+  - person_id: founder_validation
+    kind: founder
+    role: Co-founder, validation infrastructure
+    function: engineering_and_product
+    background: Led large-scale model-validation infrastructure projects at Google DeepMind; Stanford graduate; first
+      company.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.18
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.5
+      product_design: 0.4
+      sales: 0.1
+      marketing: 0.1
+      fundraising: 0.1
+      recruiting_leadership: 0.5
+      operations: 0.3
+  - person_id: founder_simulation
+    kind: founder
+    role: Co-founder, simulation research
+    function: engineering_and_product
+    background: Worked on foundational research programs at Meta Reality Labs, including a neural wristband input device,
+      across simulation, machine learning and hardware; Stanford graduate; first company.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.18
+    joined_month: 0
+    skills:
+      engineering: 0.6
+      research: 0.7
+      product_design: 0.4
+      sales: 0.1
+      marketing: 0.1
+      fundraising: 0.1
+      recruiting_leadership: 0.3
+      operations: 0.2
+  strategy:
+    business_strategy: 'A cloud simulation platform for robotics and autonomy teams: build, test and validate robots,
+      drones and other autonomous systems entirely in software, with high-fidelity digital twins run in parallel in the
+      cloud and wired into the team''s CI/CD, so most testing moves off physical hardware.'
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: simulation_platform
+    description: Software that turns a team's robot - hardware, sensors, software and models - into a digital twin and
+      runs many simulated test scenarios in parallel in the cloud, integrated with the team's development and CI/CD workflows.
+    difficulty_hours: 52500.0
+    effective_hours: 2625.0
+    readiness: 0.05
+    quality: 0.75
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.7
+      go_to_market: 0.5
+      operations_and_admin: 0.5
+    founder_reputation: 0.6
+    morale: 0.8
+    build_hours: 412.6
+    seller_ftes: 0.68
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.45
+      sell: 0.25
+      raise: 0.1
+      recruit: 0.1
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 7000.0
+  financials:
+    cash: 250000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 23666.67
+    runway_months: 10.6
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 0.9
+    employees_fraction: 0.1
+    investors_fraction: -0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'Applied Intuition: Simulation, validation and autonomy software for vehicle makers and defense
+      customers, sold on enterprise contracts. Nvidia Isaac Sim and Omniverse: Free, extensible robotics simulation framework
+      and 3D platform that robotics teams build their own simulation pipelines on. Duality Robotics: Digital-twin simulation
+      software for robotics and autonomy teams, used for testing and synthetic data. In-house simulation teams: Large
+      robotics and autonomy companies build and maintain their own simulation and hardware-in-the-loop test rigs.'
+    events:
+    - On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from 145% to 30%, and
+      China cut its tariffs on US goods from 125% to 10%.

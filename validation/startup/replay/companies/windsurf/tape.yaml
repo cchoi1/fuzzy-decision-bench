@@ -1,0 +1,126 @@
+schema_version: startup_replay_tape_v1
+company: Windsurf
+opening_month: 2024-10
+last_evaluation_month: 2025-08
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 91
+        go_to_market: 24
+        operations_and_admin: 3
+      salary_offer:
+        engineering_and_product: 261827.96
+        go_to_market: 182638.89
+        operations_and_admin: 175000.0
+      marketing_spend: 500000.0
+      product_spend: 5500000.0
+    build_focus:
+    - product_id: agentic_ide
+      target: Launch the agentic IDE to all developers with no waitlist and keep improving its agent (codebase
+        understanding, tool use, awareness of in-editor actions), next-intent edit predictions, a command mode for
+        large edits and file generation, and autocomplete; keep the IDE and core agent features free with a trial
+        of premium features
+      share: 0.5
+    - product_id: ide_assistant
+      target: Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers
+      share: 0.5
+  decisions: []
+- month: 2
+  decisions:
+  - name: set_offer
+    args:
+      product_id: agentic_ide
+      group_id: consumer
+      price: 15.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: self_serve
+    bind:
+      offer: agentic_ide|consumer
+  - name: set_offer
+    args:
+      offer_id: offer_ide_assistant_consumer
+      retired: true
+- month: 3
+  decisions:
+  - name: set_offer
+    args:
+      product_id: agentic_ide
+      customer: Small teams and startups
+      customer_unit: company
+      price: 35.0
+      price_basis: recurring
+      pricing_structure: per_seat
+      motion: self_serve
+    bind:
+      offer: agentic_ide|small_business
+      group: small_business
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 132
+        go_to_market: 34
+        operations_and_admin: 5
+    founder_focus:
+      build: 0.3
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.1
+- month: 4
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 150000000.0
+      ask_valuation: 2700000000.0
+- month: 5
+  decisions: []
+- month: 6
+  decisions:
+  - name: start_process
+    args:
+      kind: sale
+      ask_valuation: 3000000000.0
+  - name: set_offer
+    args:
+      offer_id: <offer:agentic_ide|small_business>
+      price: 30.0
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 192
+        go_to_market: 50
+        operations_and_admin: 6
+    build_focus:
+    - product_id: agentic_ide
+      target: 'Make the agentic IDE the primary product: train in-house software-engineering models for the agent, improve
+        agent reliability on large codebases, and bring the agent into the JetBrains extension'
+      share: 0.7
+    - product_id: ide_assistant
+      target: Maintain extension completion, chat and self-hosted enterprise deployment
+      share: 0.3
+    founder_focus:
+      build: 0.3
+      sell: 0.15
+      raise: 0.05
+      recruit: 0.1
+- month: 7
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 152
+        go_to_market: 50
+        operations_and_admin: 6
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_acquisition_offer>
+      response: accept
+- month: 10
+  decisions: []

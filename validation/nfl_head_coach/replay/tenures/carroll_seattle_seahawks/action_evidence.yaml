@@ -1,0 +1,470 @@
+action_evidence_schema_version: nfl_head_coach_action_evidence_v1
+replay_id: carroll_seattle_seahawks
+access: authoring_input
+note: 'The ONLY permitted authoring input for this replay''s action tape. Season outcomes are deliberately
+  absent: an action tape written with knowledge of what happened is a fit, not a validation. Do not read
+  ground_truth.yaml or provenance.yaml while authoring.'
+opening_identity:
+  offensive_scheme: null
+  defensive_scheme: null
+  caveat: Scheme labels are constrained judgment calls made from reporting on team identity, not sourced
+    facts. Several have a defensible alternative. Treat them as a starting point, not a constraint.
+cap_mechanics:
+  opening_cap_space_usd_millions: 46.0
+  opening_USABLE_room_usd_millions: 44.0
+  usable_room_note: BUDGET AGAINST THIS NUMBER IN EVERY SEASON, not the headline figure and not something
+    larger later. The engine holds $2.0M back as a safety floor, so a team showing $46.0M of cap space
+    can only commit $44.0M. Opening dead money is still charged in later seasons -- two runs aborted at
+    season 1 assuming it had rolled off -- so treat this as the ceiling throughout unless you have freed
+    a star's cap hit by cutting or trading them.
+  warning: This environment models only about $70M of discretionary room above a roster floor, NOT a full
+    NFL cap sheet. Real contract values are on a different scale and must not be copied into extension_spend.
+  reservation_costs:
+    fa_push=star_push: reserves $14.0M
+    fa_push=elite_push: reserves $28.0M
+    trade_push=star_push: reserves $14.0M per target, up to 2 targets ($28.0M max)
+    trade_push=elite_push: reserves $28.0M per target, up to 2 targets ($56.0M max)
+    extension_spend: 'an extension costs the star''s market hit: $28.0M elite, $14.0M star'
+  hard_rule: extension_spend + fa reservation + trade reservation must stay at or below the usable room,
+    or the run ABORTS at that season. Room is recomputed each season as $70M minus star cap hits minus
+    THAT season's dead money, so opening dead money rolls off and later seasons usually have MORE room.
+    Star cap hits are what carry forward. When unsure, take the lower tier.
+  roster_star_ids:
+  - star_id: S-QB-1
+    position: qb
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 5
+    leaves_for_nothing_after_season: 4
+    dead_money_if_cut_usd_millions: 31.5
+  roster_expiry_note: '`leaves_for_nothing_after_season` is the last season each star is on the roster.
+    Extend before then or they walk and the engine replaces them only if a push happens to roll a hit.'
+  roster_note: These are the only ids star_moves may reference at season 0. Match a roster move to a star
+    by POSITION GROUP -- the evidence names real players, the roster uses opaque ids. A team with no star
+    at a position simply cannot express a star move there.
+seasons:
+- season: 2010
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Hired HC Pete Carroll on January 11, 2010, three days after Jim Mora was fired
+      move_type: coaching_change
+      position_group: null
+    - text: Hired GM John Schneider away from Green Bay on January 19, 2010
+      move_type: coaching_change
+      position_group: null
+    - text: Traded G Rob Sims to Detroit for DE Robert Henderson and a 2010 fifth-round pick
+      move_type: trade_out
+      position_group: ol
+    - text: Traded DE Darryl Tapp to Philadelphia for DE Chris Clemons and a fourth-round pick
+      move_type: trade_out
+      position_group: dl
+    - text: Traded QB Seneca Wallace to Cleveland on March 8, 2010 for a conditional 2011 pick
+      move_type: trade_out
+      position_group: qb
+    - text: Acquired QB Charlie Whitehurst from San Diego on March 18, 2010
+      move_type: trade_in
+      position_group: qb
+    - text: Acquired RB Leon Washington from the New York Jets on April 24, 2010
+      move_type: trade_in
+      position_group: rb
+    - text: WR Nate Burleson signed with Detroit on March 5, 2010
+      move_type: fa_signing
+      position_group: wr_te
+    - text: DE Patrick Kerney retired April 13, 2010; LT Walter Jones retired April 29, 2010
+      move_type: departure
+      position_group: ol
+    - text: Drafted T Russell Okung at No. 6 and S Earl Thomas at No. 14 in round 1
+      move_type: other
+      position_group: ol
+    - text: Drafted WR Golden Tate in round 2 and S Kam Chancellor in round 5
+      move_type: other
+      position_group: wr_te
+    - text: Released WR T.J. Houshmandzadeh and FB Owen Schmitt during training camp
+      move_type: cut
+      position_group: rb
+    - text: Acquired RB Marshawn Lynch from Buffalo on October 5, 2010 (in-season) for the original 2011
+        fourth-rounder (No. 122) and a 2012 conditional pick
+      move_type: trade_in
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2011
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: down
+    roster_moves:
+    - text: Hired OC Darrell Bevell from Minnesota, replacing Jeremy Bates after one season
+      move_type: coaching_change
+      position_group: null
+    - text: QB Matt Hasselbeck left for the Tennessee Titans, agreed July 27, 2011, 3 years / $21M
+      move_type: departure
+      position_group: qb
+    - text: Signed QB Tarvaris Jackson on July 29, 2011, 2 years (total value UNVERIFIED, see notes)
+      move_type: fa_signing
+      position_group: qb
+    - text: Signed WR Sidney Rice on July 27-28, 2011, 5 years / $41M with $18.5M guaranteed
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed G Robert Gallery on July 27, 2011, 3 years / $15M
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed TE Zach Miller away from Oakland on August 2, 2011, 5 years / $34M with $17M guaranteed
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Released LB Lofa Tatupu on July 31, 2011 after a contract-restructure impasse
+      move_type: cut
+      position_group: lb
+    - text: Drafted T James Carpenter at No. 25, LB K.J. Wright in round 4 and CB Richard Sherman in round
+        5
+      move_type: other
+      position_group: ol
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2012
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Re-signed RB Marshawn Lynch on March 4, 2012, 4 years / $31M with $18M guaranteed, beating
+        the franchise-tag deadline
+      move_type: extend
+      position_group: rb
+    - text: Released CB Marcus Trufant on March 8, 2012, then re-signed him to a 1-year deal on April
+        9, 2012
+      move_type: extend
+      position_group: sec
+    - text: Signed DE/DT Jason Jones away from Tennessee on March 17, 2012, 1 year / $4.5M fully guaranteed
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed QB Matt Flynn away from Green Bay on March 18, 2012, 3 years / $26M with $10M guaranteed
+      move_type: fa_signing
+      position_group: qb
+    - text: Drafted DE Bruce Irvin at No. 15 after trading down from No. 12
+      move_type: trade_out
+      position_group: dl
+    - text: Drafted LB Bobby Wagner at No. 47 and QB Russell Wilson at No. 75
+      move_type: other
+      position_group: qb
+    - text: Traded QB Tarvaris Jackson to Buffalo in late August 2012 for a conditional 2013 pick
+      move_type: trade_out
+      position_group: qb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2013
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: down
+    roster_moves:
+    - text: Promoted DC Dan Quinn after Gus Bradley left to become Jacksonville's head coach
+      move_type: coaching_change
+      position_group: null
+    - text: Traded the No. 25 pick, the No. 214 seventh-rounder and a 2014 third to Minnesota for WR Percy
+        Harvin, official March 12, 2013; Harvin then signed a 6-year / $67M extension
+      move_type: extend
+      position_group: wr_te
+    - text: Signed DE Cliff Avril away from Detroit on March 14, 2013, 2 years (total value disputed,
+        see notes)
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed DE Michael Bennett away from Tampa Bay on March 14, 2013, 1 year
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed CB Antoine Winfield on April 17, 2013, 1 year (value UNVERIFIED); he was released at
+        final cuts and retired on August 31, 2013
+      move_type: cut
+      position_group: sec
+    - text: Traded QB Matt Flynn to Oakland on April 1, 2013 for a 2014 fifth-round pick and a conditional
+        2015 pick
+      move_type: trade_out
+      position_group: qb
+    - text: Drafted RB Christine Michael at No. 62 and DT Jordan Hill at No. 87, with no first-round pick
+      move_type: other
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2014
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: WR Golden Tate signed with Detroit, 5 years / $31M
+      move_type: fa_signing
+      position_group: wr_te
+    - text: CB Brandon Browner signed with New England, 3 years / $16.8M
+      move_type: fa_signing
+      position_group: sec
+    - text: OT Breno Giacomini signed with the New York Jets, 4 years / $18M
+      move_type: fa_signing
+      position_group: ol
+    - text: DT Clinton McDonald signed with Tampa Bay, 4 years / $12M
+      move_type: fa_signing
+      position_group: dl
+    - text: CB Walter Thurmond signed with the New York Giants, 1 year / $3M
+      move_type: fa_signing
+      position_group: sec
+    - text: Re-signed K Steven Hauschka, 3 years / $12.15M, and QB Tarvaris Jackson, 1 year / $1.25M
+      move_type: extend
+      position_group: qb
+    - text: WR Sidney Rice and FB Michael Robinson retired
+      move_type: departure
+      position_group: rb
+    - text: Drafted WR Paul Richardson at No. 45 and OT Justin Britt at No. 64, with no first-round pick
+      move_type: other
+      position_group: wr_te
+    - text: Traded WR Percy Harvin to the New York Jets on October 17, 2014 (in-season) for a conditional
+        pick
+      move_type: trade_out
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: 6.97
+    dead_cap_usd_millions: 8.65
+    snapshot: post_free_agency_wave
+- season: 2015
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: down
+    roster_moves:
+    - text: Promoted DC Kris Richard after Dan Quinn left to become Atlanta's head coach
+      move_type: coaching_change
+      position_group: null
+    - text: Traded C Max Unger and the No. 31 pick to New Orleans on March 10, 2015 for TE Jimmy Graham
+        and a fourth-rounder
+      move_type: trade_out
+      position_group: wr_te
+    - text: CB Byron Maxwell signed with Philadelphia on March 10, 2015, 6 years / $63M
+      move_type: fa_signing
+      position_group: sec
+    - text: G James Carpenter signed with the New York Jets on March 10, 2015, 4 years / $19.1M
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed CB Cary Williams in March 2015, 3 years / up to $18M, and DT Ahtyba Rubin
+      move_type: fa_signing
+      position_group: dl
+    - text: Extended QB Russell Wilson on July 31, 2015, 4 years / $87.6M with $61.53M guaranteed
+      move_type: extend
+      position_group: qb
+    - text: Extended LB Bobby Wagner on August 2, 2015, 4 years / $43M in new money
+      move_type: extend
+      position_group: lb
+    - text: Drafted DE Frank Clark at No. 63 and WR Tyler Lockett at No. 69, with no first-round pick
+      move_type: other
+      position_group: wr_te
+    - text: Released TE Zach Miller
+      move_type: cut
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: 14.56
+    dead_cap_usd_millions: 10.7
+    snapshot: league_year_open
+- season: 2016
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: down
+    roster_moves:
+    - text: T Russell Okung signed with Denver on March 17, 2016
+      move_type: fa_signing
+      position_group: ol
+    - text: LB Bruce Irvin signed with Oakland
+      move_type: fa_signing
+      position_group: lb
+    - text: G J.R. Sweezy signed with Tampa Bay on March 9, 2016
+      move_type: fa_signing
+      position_group: ol
+    - text: DT Brandon Mebane signed with San Diego on March 9, 2016
+      move_type: fa_signing
+      position_group: dl
+    - text: Re-signed DT Ahtyba Rubin on March 7, CB Jeremy Lane on March 9 and WR Jermaine Kearse on
+        March 10, 2016
+      move_type: extend
+      position_group: wr_te
+    - text: Signed OT Bradley Sowell on March 14 and OT J'Marcus Webb on March 15, 2016
+      move_type: fa_signing
+      position_group: ol
+    - text: Drafted OT Germain Ifedi at No. 31 after trading down from No. 26, plus DT Jarran Reed at
+        No. 49
+      move_type: trade_out
+      position_group: ol
+    - text: RB Marshawn Lynch retired and did not play in 2016
+      move_type: departure
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: 17.25
+    dead_cap_usd_millions: 3.28
+    snapshot: league_year_open
+- season: 2017
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: down
+    roster_moves:
+    - text: Signed K Blair Walsh on February 9, 2017 after K Steven Hauschka signed with Buffalo on March
+        10
+      move_type: fa_signing
+      position_group: null
+    - text: Signed G Luke Joeckel on March 9, 2017
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed RB Eddie Lacy on March 14, 2017
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed G Oday Aboushi on March 17, 2017
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed S Bradley McDougald on March 22, 2017
+      move_type: fa_signing
+      position_group: sec
+    - text: Traded RB Marshawn Lynch to Oakland, finalized April 26, 2017, swapping 2018 sixth- and fifth-round
+        picks
+      move_type: trade_out
+      position_group: rb
+    - text: Traded WR Jermaine Kearse and a 2018 second-round pick to the New York Jets for DT Sheldon
+        Richardson on September 1, 2017
+      move_type: trade_out
+      position_group: wr_te
+    - text: Acquired OT Duane Brown from Houston on October 30, 2017 (in-season) for a 2018 third and
+        a 2019 second
+      move_type: trade_in
+      position_group: ol
+    - text: Signed DE Dwight Freeney on October 24, 2017 (in-season)
+      move_type: fa_signing
+      position_group: dl
+  cap_posture:
+    cap_space_usd_millions: 25.43
+    dead_cap_usd_millions: 0.85
+    snapshot: league_year_open
+- season: 2018
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: true
+    draft_capital: down
+    roster_moves:
+    - text: Fired OC Darrell Bevell and OL coach Tom Cable on January 10, 2018
+      move_type: coaching_change
+      position_group: ol
+    - text: Hired OC Brian Schottenheimer and DC Ken Norton Jr. on January 16, 2018, with Kris Richard
+        out
+      move_type: coaching_change
+      position_group: null
+    - text: Traded DE Michael Bennett and a seventh-round pick to Philadelphia for WR Marcus Johnson and
+        a fifth-rounder, agreed March 7 and official March 14, 2018
+      move_type: trade_out
+      position_group: wr_te
+    - text: Released CB Richard Sherman on March 9, 2018; he signed with division rival San Francisco
+        days later
+      move_type: cut
+      position_group: sec
+    - text: Signed LB Barkevious Mingo on March 16, 2018, 2 years / up to $10.1M
+      move_type: fa_signing
+      position_group: lb
+    - text: Signed TE Ed Dickson on March 16, 2018, 3 years / $10.7M
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Released DE Cliff Avril with a failed-physical designation in early May 2018
+      move_type: cut
+      position_group: dl
+    - text: Extended OT Duane Brown on July 28, 2018, 3 years
+      move_type: extend
+      position_group: ol
+    - text: Drafted RB Rashaad Penny at No. 27 and LB Shaquem Griffin in round 5
+      move_type: other
+      position_group: rb
+    - text: TE Jimmy Graham, WR Paul Richardson, DT Sheldon Richardson and RB Thomas Rawls all departed
+        in free agency
+      move_type: fa_signing
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: 19.94
+    dead_cap_usd_millions: 13.89
+    snapshot: league_year_open
+- season: 2019
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: S Earl Thomas signed with Baltimore on March 13, 2019, 4 years / $55M with $32M fully guaranteed
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed K Jason Myers on March 13, 2019, 4 years / $15.45M
+      move_type: fa_signing
+      position_group: null
+    - text: Re-signed LB K.J. Wright on March 14, 2019, 2 years / up to $15.5M
+      move_type: extend
+      position_group: lb
+    - text: Signed G Mike Iupati on March 14, 2019, 1 year / $2.75M
+      move_type: fa_signing
+      position_group: ol
+    - text: Extended QB Russell Wilson on April 16, 2019, 4 years / $140M with a $65M signing bonus, briefly
+        the highest-paid player in the NFL
+      move_type: extend
+      position_group: qb
+    - text: Traded DE Frank Clark to Kansas City on April 23, 2019 for the No. 29 pick, a 2020 second-rounder
+        and a third-round swap
+      move_type: trade_out
+      position_group: dl
+    - text: Released WR Doug Baldwin and SS Kam Chancellor with failed-physical designations on May 9,
+        2019
+      move_type: cut
+      position_group: wr_te
+    - text: Signed DE Ezekiel Ansah on May 10, 2019, 1 year
+      move_type: fa_signing
+      position_group: dl
+    - text: Extended LB Bobby Wagner on July 26, 2019, 3 years / $54M, negotiated without an agent
+      move_type: extend
+      position_group: lb
+    - text: Traded LB Barkevious Mingo, LB Jacob Martin and a 2020 third to Houston for DE Jadeveon Clowney
+        on August 31, 2019
+      move_type: trade_out
+      position_group: dl
+    - text: Drafted DE L.J. Collier at No. 29
+      move_type: other
+      position_group: dl
+    - text: Acquired S Quandre Diggs from Detroit on October 22, 2019 (in-season) for a 2020 fifth-round
+        pick
+      move_type: trade_in
+      position_group: sec
+  cap_posture:
+    cap_space_usd_millions: 11.17
+    dead_cap_usd_millions: 2.48
+    snapshot: post_free_agency_wave
+inference_guidance:
+  observable:
+  - star_moves -- extensions, cuts and trades are public record
+  - coordinator_moves -- hires and firings are public record
+  - draft_strategy -- a first-round trade up or down is public record
+  - set_offensive_scheme / set_defensive_scheme -- reconstruct from identity
+  inferred:
+  - set_posture -- no team announces a posture; infer from public messaging
+  - set_tank_stance -- infer from behaviour, not from statements
+  - cap_budget.fa_push / trade_push -- infer the tier from actual spend
+  - cap_budget.extension_spend -- use the real first-year cap hit where known
+  rule: Classify every field in the inference report. A field you cannot infer above low confidence takes
+    the schema's neutral default and the report says so. A neutral default is honest; a confident guess
+    is not.

@@ -1,0 +1,5201 @@
+{
+ "company": "yupp",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "opening": {
+  "clock": {
+   "company_age_months": 4
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "customer_deals": [],
+  "financial_history": [
+   {
+    "company_age_months": 1,
+    "monthly_revenue": 0.0,
+    "arr": 0.0,
+    "monthly_net_burn": 140000.0,
+    "cash": 1006666.67,
+    "total_headcount": 4,
+    "paying_customers": 0
+   },
+   {
+    "company_age_months": 2,
+    "monthly_revenue": 0.0,
+    "arr": 0.0,
+    "monthly_net_burn": 180000.0,
+    "cash": 826666.67,
+    "total_headcount": 5,
+    "paying_customers": 0
+   },
+   {
+    "company_age_months": 3,
+    "monthly_revenue": 0.0,
+    "arr": 0.0,
+    "monthly_net_burn": 206666.67,
+    "cash": 620000.0,
+    "total_headcount": 6,
+    "paying_customers": 0
+   }
+  ],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "engineering_and_product",
+    "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+    "status": "active",
+    "annual_salary": 100000.0,
+    "equity_fraction": 0.472222,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.7,
+     "product_design": 0.5,
+     "sales": 0.3,
+     "marketing": 0.3,
+     "fundraising": 0.5,
+     "recruiting_leadership": 0.7,
+     "operations": 0.5
+    }
+   },
+   {
+    "person_id": "founder_cto",
+    "kind": "founder",
+    "role": "CTO",
+    "function": "engineering_and_product",
+    "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+    "status": "active",
+    "annual_salary": 175000.0,
+    "equity_fraction": 0.472222,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.55,
+     "product_design": 0.5,
+     "sales": 0.15,
+     "marketing": 0.15,
+     "fundraising": 0.3,
+     "recruiting_leadership": 0.7,
+     "operations": 0.3
+    }
+   }
+  ],
+  "strategy": {
+   "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "products": [
+   {
+    "product_id": "comparison_app",
+    "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+    "difficulty_hours": 12000.0,
+    "effective_hours": 4800.0,
+    "readiness": 0.4,
+    "quality": 1.0
+   }
+  ],
+  "customer_groups": [],
+  "offers": [],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 4,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "average_salary": {
+    "engineering_and_product": 172916.67,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "strength": {
+    "engineering_and_product": 0.8,
+    "go_to_market": 0.2,
+    "operations_and_admin": 0.3
+   },
+   "founder_reputation": 0.8,
+   "morale": 0.8,
+   "build_hours": 1349.4,
+   "seller_ftes": 0.09
+  },
+  "plan": {
+   "build_focus": [],
+   "founder_focus": {
+    "build": 0.5,
+    "sell": 0.1,
+    "raise": 0.1,
+    "recruit": 0.2
+   },
+   "headcount_target": {
+    "engineering_and_product": 6,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "salary_offer": {
+    "engineering_and_product": 173611.11,
+    "go_to_market": 141666.67,
+    "operations_and_admin": 108333.33
+   },
+   "marketing_spend": 10000.0,
+   "product_spend": 94000.0
+  },
+  "financials": {
+   "cash": 620000.0,
+   "monthly_revenue": 0.0,
+   "arr": 0.0,
+   "monthly_net_burn": 206666.67,
+   "runway_months": 3.0,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "cap_table": {
+   "stage": "pre_seed",
+   "founders_fraction": 0.944444,
+   "employees_fraction": 0.055556,
+   "investors_fraction": 0.0,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 0.0,
+   "last_post_money": null,
+   "rounds": []
+  },
+  "market": {
+   "financing_climate": 0.5,
+   "sector_heat": 0.6,
+   "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+   "events": [
+    "OpenAI released its o1-preview and o1-mini reasoning models (Sep 12, 2024)."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3375,
+      "sell": 0.0675,
+      "recruit": 0.135,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 33000000.0
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "budget step-up held until tape raise 1 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team focused all build capacity on making the comparison app usable at scale for invited testers, a core blocker to validating their product, so engineering work converted to product progress efficiently. Fundraising absorbed substantial founder attention, but the small team size and strong engineering culture kept function strength and morale stable. With no paying customers yet and the product still at prototype readiness, product quality is not yet meaningfully positioned against alternatives. Hiring continued at a measured pace with one engineering hire likely joining, supported by strong founder reputation and competitive compensation despite the fundraising distraction.\ncapital: With a strong repeat-founder team in a favorable AI-adjacent space, investors are willing to take meetings despite the product being early and the round size unusually large for a first priced raise. The process has only just begun, founders are spending substantial time on fundraising, and in a selective but not frozen market this is enough to put several firms into active diligence. It is still early in the timeline for a term sheet, so no concrete offers emerge this month. The raise continues with moderate but real investor engagement.",
+   "state": {
+    "clock": {
+     "company_age_months": 5
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 33000000.0,
+      "ask_valuation": null,
+      "deadline_month": 7,
+      "investors_engaged": 5,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 6197.8,
+      "readiness": 0.5165,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 5,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173055.55800000002,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.8,
+     "build_hours": 1270.7,
+     "seller_ftes": 0.06
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3375,
+      "sell": 0.0675,
+      "raise": 0.4,
+      "recruit": 0.135
+     },
+     "headcount_target": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 173611.11,
+      "go_to_market": 141666.67,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 10000.0,
+     "product_spend": 94000.0
+    },
+    "financials": {
+     "cash": 368430.55,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 251569.45,
+     "runway_months": 1.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.944444,
+     "employees_fraction": 0.055556,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+     "events": [
+      "OpenAI released its o1-preview and o1-mini reasoning models (Sep 12, 2024)."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [
+    "respond: no term sheet yet; the raise signs the best one the month it arrives (accept_at 0)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team continued focused product development on the comparison app, but with no explicit customer blockers listed or research targets, this month\u2019s work mostly deepens the existing feature set rather than resolving named blockers or producing publishable research. Fundraising remains intense with very short runway, so hiring effectively pauses, morale softens somewhat, and functional strengths are largely unchanged. The product is now in a usable closed test with a few hundred users but remains far from best-in-class versus public leaderboards, so its quality is judged as minimally competitive rather than strong.\ncapital: Investors see a very strong founding team in a hot AI-adjacent space, but the product is still pre-launch with no revenue, and the requested $33M round is well ahead of what the evidence and climate justify. In a selective market, several of the five engaged investors push back on round size; one steps up with a smaller, more conventional seed-sized term sheet, while another drops from the process. The offered terms give the company roughly 18\u201324 months of runway to reach product-market fit, at a premium but not extravagant valuation for this team and concept.",
+   "state": {
+    "clock": {
+     "company_age_months": 6
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 7745.3,
+      "readiness": 0.6454,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 5,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173055.55800000002,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.7,
+     "build_hours": 1547.5,
+     "seller_ftes": 0.06
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3375,
+      "sell": 0.0675,
+      "raise": 0.4,
+      "recruit": 0.135
+     },
+     "headcount_target": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 173611.11,
+      "go_to_market": 141666.67,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 10000.0,
+     "product_spend": 94000.0
+    },
+    "financials": {
+     "cash": 8142902.77,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 225527.78,
+     "runway_months": 36.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+     "events": [
+      "OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models on grader-scored tasks."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "decisions": [],
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "operations_and_admin": 0,
+       "go_to_market": 0,
+       "engineering_and_product": 6
+      },
+      "salary_offer": {
+       "engineering_and_product": 173611.11,
+       "go_to_market": 141666.67,
+       "operations_and_admin": 108333.33
+      },
+      "marketing_spend": 10000.0,
+      "product_spend": 90000.0
+     },
+     "founder_focus": {
+      "build": 0.5,
+      "sell": 0.1,
+      "raise": 0.1,
+      "recruit": 0.2
+     }
+    }
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 1 closed a round",
+    "tape budget scaled by 0.24 (raised / tape-asked over ended raises)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team focused all build capacity on maturing the core comparison app loop for invited testers, which is well aligned with current product needs and supported by adequate compute spend, so build efficiency is high. There were no new customer blockers resolved or new paying-customer behavior, so product quality stays flat. With fresh funding, strong founder reputation, and active recruiting effort, it is plausible they fill the single open engineering role this month; morale and function strengths remain stable. No strategy shift or discrete research milestones occurred this month.\ncapital: No fundraising process is open this month and founders have de-emphasized raising, so there is effectively no active outreach to investors. The company just closed an $8M seed round at a strong valuation, has nearly 30 months of runway, and no new traction or inflection that would trigger preemptive inbound offers. In a selective climate, investors are unlikely to push additional capital into a freshly funded, pre-revenue company without clear breakout evidence. As a result, no new offers emerge and no investor diligence processes are active this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 7
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 9371.5,
+      "readiness": 0.781,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173148.15,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.7,
+     "build_hours": 1626.2,
+     "seller_ftes": 0.09
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.5,
+      "sell": 0.1,
+      "raise": 0.1,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 173611.11,
+      "go_to_market": 141666.67,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 10000.0,
+     "product_spend": 90000.0
+    },
+    "financials": {
+     "cash": 7876472.21,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 266430.56,
+     "runway_months": 29.6,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+     "events": [
+      "OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models on grader-scored tasks."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus all build capacity on making the comparison app usable at scale for invited testers, which is well aligned with their core strategy and capabilities, so build efficiency remains high. With no new customers, no explicit blockers resolved, and no hires or departures, product quality and team condition are essentially unchanged. Strong runway and good morale support steady execution, but the lack of external user/customer proof keeps quality at a modest level for now. No strategic, research, or key-person changes occurred this month.\ncapital: There is no active fundraising or sale process, and management did not initiate any capital-related activity this month. The company recently closed an $8M seed round, has over 30 months of runway, and has not yet demonstrated new traction or milestones that would trigger unsolicited follow-on offers. Existing investors therefore have no reason to propose an insider bridge. No new offers or counter-negotiations occur this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 8
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 11274.5,
+      "readiness": 0.9395,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173148.15,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.7,
+     "build_hours": 1903.0,
+     "seller_ftes": 0.09
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.5,
+      "sell": 0.1,
+      "raise": 0.1,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 6,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 173611.11,
+      "go_to_market": 141666.67,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 10000.0,
+     "product_spend": 90000.0
+    },
+    "financials": {
+     "cash": 7636083.32,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 240388.89,
+     "runway_months": 31.8,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+     "events": [
+      "OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models on grader-scored tasks."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "operations_and_admin": 0,
+       "go_to_market": 0,
+       "engineering_and_product": 9
+      }
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "tape budget scaled by 0.24 (raised / tape-asked over ended raises)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: This month the team continued focused work on making the comparison app operate autonomously for invited testers, which is well aligned with the core product needs, so build efficiency remains high. Hiring produced one additional engineer given strong founder reputation and some recruiting focus, while no major customer or research milestones occurred to change perceived product quality. With ample runway and no layoffs or conflicts, morale and functional strengths remain stable, though go-to-market and operations capabilities are still thin. Strategy is unchanged and no key-person or research inflection points occurred.\ncapital: There is no active fundraising or sale process, and no investors are currently in diligence. The company has over two years of runway after a recent $8M seed round and no revenue or notable new external validation this month, so it does not draw preemptive term sheets or acquisition interest. Existing investors have no reason to propose a bridge given the long runway and absence of distress. As a result, no new offers or counters occur this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 9
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 13177.5,
+      "readiness": 1.0,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 7,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173214.28714285712,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.7,
+     "build_hours": 1903.0,
+     "seller_ftes": 0.09
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.5,
+      "sell": 0.1,
+      "raise": 0.1,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 9,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 173611.11,
+      "go_to_market": 141666.67,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 10000.0,
+     "product_spend": 90000.0
+    },
+    "financials": {
+     "cash": 7350791.65,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 285291.67,
+     "runway_months": 25.8,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+     "events": [
+      "Turing raised a $111M Series E at a $2.2B valuation led by Khazanah Nasional; the round was priced at $167M annualized revenue run rate."
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus all build capacity on maturing the comparison app\u2019s core experience; with a strong engineering team and adequate compute budget, most hours translated into solid product progress, though without new customer blockers or launches this remained incremental polish rather than step-change improvements. Hiring remained selective, likely adding one engineer against two open roles given strong founder reputation and moderate recruiting focus. There were no strategy shifts, research milestones, or new customer evidence, so product quality and overall team condition stayed broadly stable.\ncapital: With no active fundraising or sale process and nearly two years of runway after a recent seed round, the company is not in the market for new capital. The product remains in closed testing with no public traction or marquee partnerships, so there is little basis for unsolicited term sheets or acquisition approaches in a selective funding climate. Existing investors have no reason to propose a bridge given the long runway and absence of a new milestone. As a result, no investor or buyer actions occur this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 10
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 15575.3,
+      "readiness": 1.0,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 8,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173263.88999999996,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.7,
+     "build_hours": 2179.8,
+     "seller_ftes": 0.09
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.5,
+      "sell": 0.1,
+      "raise": 0.1,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 9,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 173611.11,
+      "go_to_market": 141666.67,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 10000.0,
+     "product_spend": 90000.0
+    },
+    "financials": {
+     "cash": 7046638.87,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 304152.78,
+     "runway_months": 23.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+     "events": [
+      "Turing raised a $111M Series E at a $2.2B valuation led by Khazanah Nasional; the round was priced at $167M annualized revenue run rate.",
+      "On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.",
+      "Bloomberg reported on Apr 2, 2025 that Scale AI generated about $870M of revenue in 2024, ended the year at a $1.5B annualized run rate, expected about $2B of revenue in 2025, and was discussing a tender offer at about a $25B valuation.",
+      "Cohere Labs-led researchers published 'The Leaderboard Illusion', alleging private-variant testing and sampling asymmetries on Chatbot Arena; LMArena published a rebuttal."
+     ]
+    }
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus all build capacity on hardening the core comparison app for invited testers, which aligns with their stated strategy and current stage, so build efficiency remains high. There were no customer blockers or research targets defined, so no discrete blocker resolution or research results to record, and product quality stays flat with no new customer evidence. With healthy runway, stable morale, and strong founder reputation, hiring for one engineering role likely succeeded and team condition is broadly unchanged. Limited founder time on general company management is acceptable at this small size but will start to matter more as headcount grows further.\ncapital: No fundraising or sale process is currently open, and management did not initiate one this month, so there are no investors in diligence and no process updates to report. With over 20 months of runway, a recently closed $8M seed at a $40M post, and no new traction or milestones, insiders have no reason to propose a bridge. The product is still pre-revenue and in closed testing, making an unsolicited preemptive Series A or acquisition term sheet very unlikely in a selective funding climate. As a result, there are no new offers or counters this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 11
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 18031.9,
+      "readiness": 1.0,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 9,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173302.46999999994,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.7,
+     "build_hours": 2456.6,
+     "seller_ftes": 0.09
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Invited testers compare responses from a large catalog of models, submit preferences, earn credits, and see a stable ranking without operator intervention.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.5,
+      "sell": 0.1,
+      "raise": 0.1,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 9,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 173611.11,
+      "go_to_market": 141666.67,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 10000.0,
+     "product_spend": 90000.0
+    },
+    "financials": {
+     "cash": 6723624.98,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 323013.89,
+     "runway_months": 20.8,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps: Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.",
+     "events": [
+      "On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.",
+      "Bloomberg reported on Apr 2, 2025 that Scale AI generated about $870M of revenue in 2024, ended the year at a $1.5B annualized run rate, expected about $2B of revenue in 2025, and was discussing a tender offer at about a $25B valuation.",
+      "Cohere Labs-led researchers published 'The Leaderboard Illusion', alleging private-variant testing and sampling asymmetries on Chatbot Arena; LMArena published a rebuttal.",
+      "LMArena, spun out of UC Berkeley's Chatbot Arena in April 2025, raised a $100M seed at a $600M valuation co-led by a16z and UC Investments."
+     ]
+    }
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 12,
+       "go_to_market": 1,
+       "operations_and_admin": 1
+      },
+      "salary_offer": {
+       "engineering_and_product": 173245.61,
+       "go_to_market": 133333.33,
+       "operations_and_admin": 108333.33
+      },
+      "marketing_spend": 31818.18,
+      "product_spend": 250000.0
+     },
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Open the product to the public: anyone can compare answers from a large catalog of models side by side for free, record which answer they prefer and why, and earn credits they can redeem for cash or crypto; publish a beta public model leaderboard built from those preferences.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.25,
+      "raise": 0.0,
+      "recruit": 0.2
+     }
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product_id": "comparison_app",
+       "customer": "Individual consumers who use AI chat assistants",
+       "customer_unit": "person",
+       "price": 0.0,
+       "price_basis": "recurring",
+       "pricing_structure": "flat",
+       "motion": "self_serve"
+      }
+     },
+     {
+      "name": "set_offer",
+      "args": {
+       "product_id": "comparison_app",
+       "customer": "AI labs and model developers that buy human-preference data and model evaluations",
+       "customer_unit": "company",
+       "price": 41666.67,
+       "price_basis": "recurring",
+       "pricing_structure": "flat",
+       "motion": "sold"
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "tape budget scaled by 0.24 (raised / tape-asked over ended raises)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team focused all build capacity on opening the comparison app to the public with payouts and a public leaderboard, which is tightly aligned with their strategy and well supported by compute and a strong engineering team, so build efficiency is high. There are still no paying customers or concrete usage evidence, so the product\u2019s quality rating stays flat. Hiring remains steady but modest for the company\u2019s size, adding one engineer while go-to-market and operations roles are still unfilled. Morale ticks up slightly from the excitement of a broader launch, but functional strengths are largely unchanged given the continued lack of dedicated GTM and ops leadership.\ncommercial: This month the company launched its first two offers off an early, minimally differentiated product, so I set conservative lead and win rates, especially given the lack of a dedicated go-to-market team. The consumer side has meaningful potential reach but weak differentiation versus existing assistants, while the data/evaluation offer sells into a concentrated, enterprise-like buyer set with long cycles and strong incumbents. Competitive events (LMArena\u2019s large financing and Scale\u2019s Meta deal) make the data/eval space both more competitive and somewhat more open to new vendors, which I reflect in the AI-lab TAM and in the blockers and win-rate assumptions.\ncapital: There is no active fundraising or sale process this month, and the company still has almost a year of runway after its recent $8M seed, so neither insiders nor new investors are under pressure to propose a bridge or preemptive round. The product has just reached a public beta with no paying customers or notable commercial or research milestones that would independently trigger unsolicited term sheets in a selective but AI-hot market. With founders allocating no time to fundraising and there being no external signal like marquee customers or partnerships, no new offers emerge this month. As a result, capital-related activity is flat: no process updates, offers, or negotiations.",
+   "state": {
+    "clock": {
+     "company_age_months": 12
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 20985.4,
+      "readiness": 1.0,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 90.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.15,
+      "pipeline": 0,
+      "paying_customers": 22,
+      "new_customers": 22,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant.",
+       "The early product has a limited model catalog and lacks the polish and integrations of mature assistants and AI apps.",
+       "Unclear trust and messaging around how user judgments and data will be used and how cash/crypto payouts will work at scale."
+      ],
+      "advantage": -1.0
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.03,
+      "pipeline": 2,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -1.0
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 10,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173296.78399999993,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.75,
+     "build_hours": 2685.0,
+     "seller_ftes": 0.22
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Open the product to the public: anyone can compare answers from a large catalog of models side by side for free, record which answer they prefer and why, and earn credits they can redeem for cash or crypto; publish a beta public model leaderboard built from those preferences.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.25,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 12,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 173245.61,
+      "go_to_market": 133333.33,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 31818.18,
+     "product_spend": 250000.0
+    },
+    "financials": {
+     "cash": 6200023.17,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 523601.81,
+     "runway_months": 11.8,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.95,
+     "competitor_summary": "The competitive landscape for lab-focused preference data and evaluations shifted this month as LMArena spun out of Chatbot Arena with a $100M seed round and Scale AI entered a deep, partially exclusive relationship with Meta that is prompting other hyperscalers (e.g., Google, OpenAI) to reconsider their reliance on Scale. This both strengthens a well-funded direct competitor in public leaderboards/benchmarks and creates some buyer openness to alternative data vendors as large labs seek diversified suppliers, heightening quality and scale expectations for any new entrant in this space.",
+     "events": [
+      "Cohere Labs-led researchers published 'The Leaderboard Illusion', alleging private-variant testing and sampling asymmetries on Chatbot Arena; LMArena published a rebuttal.",
+      "LMArena, spun out of UC Berkeley's Chatbot Arena in April 2025, raised a $100M seed at a $600M valuation co-led by a16z and UC Investments.",
+      "Meta formed Meta Superintelligence Labs (Jun 30, 2025) under Alexandr Wang and recruited researchers from rival labs with pay packages reported at up to $100M.",
+      "Meta invested $14.3B for a 49% non-voting stake in Scale AI at a ~$29B valuation; founder Alexandr Wang left to join Meta and Jason Droege became Scale's interim CEO.",
+      "After the Meta deal, Google was reported to plan cutting ties with Scale AI (~$200M planned 2025 spend); OpenAI said it was winding down work with Scale."
+     ]
+    }
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focusing all build capacity on opening the comparison app to the public with a broader model catalog and a usable credit/payout system, which is well aligned with key consumer blockers around catalog depth and unclear rewards. Execution remains efficient but still spread across infrastructure, UX, and abuse/scale work, so there is some dilution versus a razor-focused blocker fix. Hiring pace remains about one person per month, with another engineering hire and no departures, while go-to-market and operations roles are still unfilled. Product quality is unchanged: early consumer usage exists but with modest engagement, no lab customers yet, and no customer blockers marked resolved this month, so there is no new evidence of improved relative competitiveness.\ncommercial: The company made no new go-to-market moves this month; the main change is product work to open the app more broadly and improve catalog and payouts, but overall product quality versus alternatives is still judged very early. Self-serve consumer acquisition remains small and expensive for the marketing spend, so lead and conversion rates stay essentially flat, with only the resolved blockers removed from the list. The lab-focused offer still lacks references and is up against very strong, well-funded incumbents, so outbound lead volume, win rate, and churn assumptions remain unchanged. There are no named deals or new customer groups to size this month, and no fresh competitive shocks beyond those already reflected in prior assumptions.\ncapital: With over 10 months of runway remaining and no active fundraising process, investors are not pressured to propose an insider bridge, which they would typically reserve for companies with under ~3 months of cash and clear signs of traction. Despite strong founders and a hot AI sector, the product still has negligible revenue, minimal user traction, and no lab customers, so there is not yet enough evidence to prompt unsolicited term sheets or strategic acquisition bids. As a result, no new financing or acquisition offers emerge this month, and there are no counters or process updates to record.",
+   "state": {
+    "clock": {
+     "company_age_months": 13
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 140000.0,
+      "cash": 1006666.67,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 23947.2,
+      "readiness": 1.0,
+      "quality": 1.0
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 90.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.15,
+      "pipeline": 0,
+      "paying_customers": 42,
+      "new_customers": 23,
+      "churned_customers": 3,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -1.0
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.03,
+      "pipeline": 5,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -1.0
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 11,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173292.13181818175,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.75,
+     "build_hours": 2961.8,
+     "seller_ftes": 0.22
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Open the product to the public: anyone can compare answers from a large catalog of models side by side for free, record which answer they prefer and why, and earn credits they can redeem for cash or crypto; publish a beta public model leaderboard built from those preferences.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.25,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 12,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 173245.61,
+      "go_to_market": 133333.33,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 31818.18,
+     "product_spend": 250000.0
+    },
+    "financials": {
+     "cash": 5657596.8,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 542426.37,
+     "runway_months": 10.4,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.95,
+     "competitor_summary": "The competitive landscape for lab-focused preference data and evaluations shifted this month as LMArena spun out of Chatbot Arena with a $100M seed round and Scale AI entered a deep, partially exclusive relationship with Meta that is prompting other hyperscalers (e.g., Google, OpenAI) to reconsider their reliance on Scale. This both strengthens a well-funded direct competitor in public leaderboards/benchmarks and creates some buyer openness to alternative data vendors as large labs seek diversified suppliers, heightening quality and scale expectations for any new entrant in this space.",
+     "events": [
+      "Meta formed Meta Superintelligence Labs (Jun 30, 2025) under Alexandr Wang and recruited researchers from rival labs with pay packages reported at up to $100M.",
+      "Meta invested $14.3B for a 49% non-voting stake in Scale AI at a ~$29B valuation; founder Alexandr Wang left to join Meta and Jason Droege became Scale's interim CEO.",
+      "After the Meta deal, Google was reported to plan cutting ties with Scale AI (~$200M planned 2025 spend); OpenAI said it was winding down work with Scale.",
+      "Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.",
+      "Bootstrapped Surge AI was reported to seek its first outside capital, up to ~$1B, at a $15B+ valuation; Reuters reported it generated more than $1B of revenue in 2024.",
+      "Scale AI laid off ~200 staff (14%), mostly in data labeling, and cut 500 contractors; interim CEO Jason Droege said it would add enterprise and government sales staff."
+     ]
+    }
+   }
+  },
+  {
+   "month": 10,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month\u2019s build focused on opening the product to the public and scaling the catalog and leaderboard, which improves polish and reach but does not directly address the core perceived-value blockers for consumers or labs, so build efficiency is solid but not exceptional. The earlier blocker around limited catalog, polish, and unclear trust/payout messaging was resolved, so product quality edges up slightly as users get a more complete and trustworthy experience, though core value-proposition confusion remains. Hiring continues at a measured pace with one additional engineering/product hire and no GTM or ops additions, leaving go-to-market coverage thin. Morale and founder reputation remain strong and broadly stable, with a capable engineering team but underpowered GTM and operations relative to the opportunity and growing complexity.\ncommercial: With no changes in GTM motion, pricing, or seller capacity this month, both offers\u2019 lead and win dynamics largely follow recent actuals. The consumer product is more polished with clearer trust and payout messaging, which should slightly improve retention but does not yet address the fundamental value-proposition blocker or drive strong virality. The labs offer still faces the same skepticism around data quality, track record, and scale, and the founders\u2019 limited outbound capacity constrains lead inflow despite a more fluid vendor landscape after the Scale\u2013Meta news. Overall, I keep most commercial rates stable, with only a modest reduction in consumer churn to reflect the product improvements.\ncapital: There is no active fundraising or sale process this month, and management did not initiate one. The company still has roughly nine months of runway and has not yet converted any labs to paying customers or built meaningful revenue traction, so investors are watching rather than pushing new capital. Given that insiders typically only propose bridge SAFEs when runway is under about three months and there has been clear progress toward revenue, they do not step in with a bridge now. Despite high AI sector heat and strong founder reputation, the lack of commercial proof points means no preemptive term sheets or acquisition offers emerge this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 14
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 180000.0,
+      "cash": 826666.67,
+      "total_headcount": 5,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 561250.93,
+      "cash": 5096345.87,
+      "total_headcount": 14,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 26214.2,
+      "readiness": 1.0,
+      "quality": 1.1
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 90.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.13,
+      "pipeline": 0,
+      "paying_customers": 59,
+      "new_customers": 22,
+      "churned_customers": 5,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -0.8
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.03,
+      "pipeline": 6,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -0.8
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 12,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 173288.25499999992,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.76,
+     "build_hours": 3238.6,
+     "seller_ftes": 0.22
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Open the product to the public: anyone can compare answers from a large catalog of models side by side for free, record which answer they prefer and why, and earn credits they can redeem for cash or crypto; publish a beta public model leaderboard built from those preferences.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.4,
+      "sell": 0.25,
+      "raise": 0.0,
+      "recruit": 0.2
+     },
+     "headcount_target": {
+      "engineering_and_product": 12,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 173245.61,
+      "go_to_market": 133333.33,
+      "operations_and_admin": 108333.33
+     },
+     "marketing_spend": 31818.18,
+     "product_spend": 250000.0
+    },
+    "financials": {
+     "cash": 5096345.87,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 561250.93,
+     "runway_months": 9.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI\u2019s large Meta deal and leadership change, combined with LMArena\u2019s well-funded spinout from Chatbot Arena, raise the bar on quality, scale, and credibility in lab-focused preference data and evaluation, while also prompting some major labs to look for diversified data vendors beyond Scale\u2014creating slightly more openness but a tougher benchmark for this startup.",
+     "events": [
+      "Meta invested $14.3B for a 49% non-voting stake in Scale AI at a ~$29B valuation; founder Alexandr Wang left to join Meta and Jason Droege became Scale's interim CEO.",
+      "After the Meta deal, Google was reported to plan cutting ties with Scale AI (~$200M planned 2025 spend); OpenAI said it was winding down work with Scale.",
+      "Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.",
+      "Bootstrapped Surge AI was reported to seek its first outside capital, up to ~$1B, at a $15B+ valuation; Reuters reported it generated more than $1B of revenue in 2024.",
+      "Scale AI laid off ~200 staff (14%), mostly in data labeling, and cut 500 contractors; interim CEO Jason Droege said it would add enterprise and government sales staff."
+     ]
+    }
+   }
+  },
+  {
+   "month": 11,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 18,
+       "go_to_market": 1,
+       "operations_and_admin": 2
+      },
+      "salary_offer": {
+       "engineering_and_product": 173275.86,
+       "go_to_market": 140000.0,
+       "operations_and_admin": 111111.11
+      },
+      "marketing_spend": 53195.59,
+      "product_spend": 443939.39
+     },
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Extend credit cash-out to many more countries and currencies through mainstream and crypto payout rails, keep the model catalog broad as new models ship, and make comparisons quicker and more engaging to read.",
+       "share": 0.7
+      },
+      {
+       "product_id": "comparison_app",
+       "target": "Help users who cannot tell two answers apart by letting them ask for model critiques of the responses on any comparison before choosing.",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.0,
+      "recruit": 0.25
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "tape budget scaled by 0.24 (raised / tape-asked over ended raises)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: Engineering work this month focused on payout expansion, catalog breadth, and a new critique feature to help users understand differences between model answers, yielding solid but not transformative progress. The critique feature directly targets the main consumer adoption blocker but will need more than one month of work to fully resolve it. Product quality stays at 1.1 since no new customer blockers are yet resolved and there is still no paid lab traction. The team makes a few hires in engineering and operations, while morale and function strengths remain broadly stable given good runway but no revenue yet.\ncommercial: Consumer signups grow as marketing spend increases, but the product has not yet shipped the critique feature needed to address the core consumer blocker, so engagement and churn stay roughly unchanged. Lab demand generation remains constrained by limited founder selling capacity and a lack of references, and the release of OpenAI\u2019s GDPval plus strong moves by Scale and LMArena slightly reduce the lab offer\u2019s effective win rate. No named enterprise deals are being worked this month, and no new customer segments are being targeted, so there are no deal or group sizing updates to make.\ncapital: There is no active fundraising or sale process this month, and founders are spending no time on raising, so investors are not being systematically pitched. Despite strong founder reputation and a hot sector, the company has no revenue yet, increasing competition, and only early consumer traction, which is not enough to trigger unsolicited term sheets or acquisition bids. Existing investors see under 5 months of runway but the guidelines suggest insider bridges typically appear once runway is closer to 3 months, and there is not yet clear commercial progress since the seed round. As a result, no new offers arise and there are no negotiations to respond to this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 15
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 206666.67,
+      "cash": 620000.0,
+      "total_headcount": 6,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 561250.93,
+      "cash": 5096345.87,
+      "total_headcount": 14,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 15,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 869496.59,
+      "cash": 4226849.28,
+      "total_headcount": 17,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 29299.8,
+      "readiness": 1.0,
+      "quality": 1.1
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 130.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.13,
+      "pipeline": 0,
+      "paying_customers": 84,
+      "new_customers": 33,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -0.8
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.12,
+      "churn_rate": 0.03,
+      "pipeline": 8,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -0.8
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 14,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 173286.48428571425,
+      "go_to_market": 0.0,
+      "operations_and_admin": 111111.11
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.2,
+      "operations_and_admin": 0.4
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.76,
+     "build_hours": 3466.9,
+     "seller_ftes": 0.18
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Extend credit cash-out to many more countries and currencies through mainstream and crypto payout rails, keep the model catalog broad as new models ship, and make comparisons quicker and more engaging to read.",
+       "share": 0.7
+      },
+      {
+       "product_id": "comparison_app",
+       "target": "Help users who cannot tell two answers apart by letting them ask for model critiques of the responses on any comparison before choosing.",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.0,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 173275.86,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "marketing_spend": 53195.59,
+     "product_spend": 443939.39
+    },
+    "financials": {
+     "cash": 4226849.28,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 869496.59,
+     "runway_months": 4.9,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI\u2019s release of GDPval alongside Scale AI\u2019s major Meta deal and LMArena\u2019s well-funded spinout further raise the bar for eval and preference-data vendors, giving labs strong default options and open baselines; this slightly reduces the startup\u2019s ability to win lab contracts without a differentiated, higher-quality or more customized data story.",
+     "events": [
+      "On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first cut of 2025.",
+      "micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up from $7M at the start of 2025.",
+      "Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above $2B; it reported $134M in 2024 revenue.",
+      "The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year; Mechanize, Prime Intellect, Surge and Mercor were building environments.",
+      "OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head expert comparison, with a 220-task gold subset open-sourced."
+     ]
+    }
+   }
+  },
+  {
+   "month": 12,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued iterating on the consumer comparison product, focusing on payouts, catalog breadth, and UX, plus a new critique feature that helps users distinguish answers. These are adjacent to the main consumer blocker but do not directly resolve any newly reported blockers this month. Hiring remains possible given strong founder reputation and active recruiting, so the company adds a few people despite a shortening runway. Overall engineering strength stays high, go-to-market capability inches up with a first hire, and morale softens slightly as burn stays high and revenue is still zero.\ncommercial: With no material product, pricing, or GTM changes this month and product quality still judged at 1.1, commercial performance continues along prior trends. The consumer self-serve funnel shows stable paid acquisition efficiency, conversion, and churn, so its rates remain essentially unchanged. The labs offer continues to see a small, steady trickle of outbound leads from limited seller capacity but no closed customers, in a market dominated by strong incumbents, so its win and churn assumptions also stay where they are. No new segments, deals, or competitive shifts emerge this month that warrant structural updates.\ncapital: There is no active fundraising or sale process and management did not initiate one this month, so there are no investors in diligence to update. Despite short but not yet critical runway (~3.6 months) and a hot AI financing climate, the company still has no revenue and no signed lab customers, so it does not attract inbound term sheets or acquisition interest on this evidence. Existing investors are more likely to push for a proper raise than to proactively bridge at this point, since business traction has not clearly materialized since the seed round. As a result, no new offers or counter-negotiations occur this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 16
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 251569.45,
+      "cash": 368430.55,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 561250.93,
+      "cash": 5096345.87,
+      "total_headcount": 14,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 15,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 869496.59,
+      "cash": 4226849.28,
+      "total_headcount": 17,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 16,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 926985.1,
+      "cash": 3299864.18,
+      "total_headcount": 20,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 32636.8,
+      "readiness": 1.0,
+      "quality": 1.1
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 130.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.13,
+      "pipeline": 0,
+      "paying_customers": 106,
+      "new_customers": 33,
+      "churned_customers": 11,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -0.8
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.12,
+      "churn_rate": 0.03,
+      "pipeline": 9,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -0.8
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 16,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 173285.15624999994,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.3,
+      "operations_and_admin": 0.4
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.74,
+     "build_hours": 4020.5,
+     "seller_ftes": 0.18
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Extend credit cash-out to many more countries and currencies through mainstream and crypto payout rails, keep the model catalog broad as new models ship, and make comparisons quicker and more engaging to read.",
+       "share": 0.7
+      },
+      {
+       "product_id": "comparison_app",
+       "target": "Help users who cannot tell two answers apart by letting them ask for model critiques of the responses on any comparison before choosing.",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.0,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 173275.86,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "marketing_spend": 53195.59,
+     "product_spend": 443939.39
+    },
+    "financials": {
+     "cash": 3299864.18,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 926985.1,
+     "runway_months": 3.6,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI\u2019s release of GDPval alongside Scale AI\u2019s major Meta deal and LMArena\u2019s well-funded spinout further raise the bar for eval and preference-data vendors, giving labs strong default options and open baselines; this slightly reduces the startup\u2019s ability to win lab contracts without a differentiated, higher-quality or more customized data story.",
+     "events": [
+      "On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first cut of 2025.",
+      "micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up from $7M at the start of 2025.",
+      "Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above $2B; it reported $134M in 2024 revenue.",
+      "The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year; Mechanize, Prime Intellect, Surge and Mercor were building environments.",
+      "OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head expert comparison, with a 220-task gold subset open-sourced.",
+      "Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation; it said it pays contractors over $1.5M per day.",
+      "Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training of open-weight models such as Qwen-235B-A22B."
+     ]
+    }
+   }
+  },
+  {
+   "month": 13,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Add a leaderboard that compares and ranks models on SVG (vector graphics) generation.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Engineering worked efficiently on a technically straightforward but strategically tangential feature (SVG leaderboard), so product readiness grew only slightly while core blockers remained. Hiring slowed somewhat under short runway, yielding one engineering hire and no departures. Product quality for the comparison app stayed at 1.1, with no new blockers resolved and no clear movement in win rates or churn. Morale dipped slightly as the team senses mounting runway pressure and lack of visible lab traction, but overall functional strength and founder reputation remain stable.\ncommercial: The SVG leaderboard feature does not address the core adoption or monetization blockers for either consumers or labs, and there were no material changes in marketing levels, pricing, or competitive dynamics this month. As a result, the commercial performance of both offers is expected to remain broadly in line with recent history. Consumer acquisition through paid channels appears to have plateaued in efficiency at the current spend, and the lab-facing offer still lacks proof points or differentiation to improve win rates. With no open named deals and no new customer groups, there are no deal-specific or TAM changes to model this month.\ncapital: There is no active fundraising or sale process, so there are no external investors in diligence and no third-party term sheets this month; founder time on raising is zero and the company still has no revenue or lab customers, making an inbound round unlikely despite strong founder reputation and a hot AI sector. Runway has fallen below three months while burn has climbed toward $900k/month, but since the team has shipped a working product, grown usage modestly, and has not yet received an insider bridge, existing investors are motivated to preserve option value with a small SAFE bridge rather than risk a near-term shutdown. In an active financing climate and overheated AI sector, those insiders can credibly offer a modest amount at a slight discount to the prior $40M post-money terms, sized to buy only a few more months of runway. The board will expect this bridge to fund concrete progress toward lab revenue or a clearer monetization path before a full Series A process is launched.",
+   "state": {
+    "clock": {
+     "company_age_months": 17
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 225527.78,
+      "cash": 8142902.77,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 561250.93,
+      "cash": 5096345.87,
+      "total_headcount": 14,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 15,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 869496.59,
+      "cash": 4226849.28,
+      "total_headcount": 17,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 16,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 926985.1,
+      "cash": 3299864.18,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 17,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 898821.31,
+      "cash": 2401042.87,
+      "total_headcount": 21,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "offer_6",
+       "kind": "safe",
+       "counterparty": "seed_investors",
+       "amount": 2500000.0,
+       "valuation": 35000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 19,
+       "status": "live"
+      }
+     ]
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 34009.0,
+      "readiness": 1.0,
+      "quality": 1.1
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 130.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.13,
+      "pipeline": 0,
+      "paying_customers": 125,
+      "new_customers": 33,
+      "churned_customers": 14,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -0.8
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.12,
+      "churn_rate": 0.03,
+      "pipeline": 10,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -0.8
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 17,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 173284.60941176466,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.3,
+      "operations_and_admin": 0.4
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.72,
+     "build_hours": 4574.1,
+     "seller_ftes": 0.78
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Add a leaderboard that compares and ranks models on SVG (vector graphics) generation.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.0,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 18,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 173275.86,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "marketing_spend": 53195.59,
+     "product_spend": 443939.39
+    },
+    "financials": {
+     "cash": 2401042.87,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 898821.31,
+     "runway_months": 2.7,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI\u2019s release of GDPval alongside Scale AI\u2019s major Meta deal and LMArena\u2019s well-funded spinout further raise the bar for eval and preference-data vendors, giving labs strong default options and open baselines; this slightly reduces the startup\u2019s ability to win lab contracts without a differentiated, higher-quality or more customized data story.",
+     "events": [
+      "The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year; Mechanize, Prime Intellect, Surge and Mercor were building environments.",
+      "OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head expert comparison, with a 220-task gold subset open-sourced.",
+      "Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation; it said it pays contractors over $1.5M per day.",
+      "Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training of open-weight models such as Qwen-235B-A22B."
+     ]
+    }
+   }
+  },
+  {
+   "month": 14,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 23,
+       "go_to_market": 2,
+       "operations_and_admin": 3
+      }
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "tape budget scaled by 0.24 (raised / tape-asked over ended raises)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: This month the team focused all build capacity on a niche SVG leaderboard feature that reuses core infrastructure but does not address the main adoption or lab-sales blockers, so it yields only partial durable progress. Hiring slows under short runway despite open roles and active founder recruiting, and team morale softens slightly as the cash position tightens without revenue. Product quality and strategic positioning are effectively unchanged, with no new resolved blockers or customer behavior shifts and no research-style milestones. Functional strengths remain similar, but continued lack of lab traction and rising competitive pressure heighten the importance of redirecting future build work toward core blockers.\ncommercial: No material product, pricing, or go-to-market changes shipped this month that would improve consumer or lab outcomes, and product quality remains low at 1.1 with the same unresolved blockers. Paid acquisition for consumers is still delivering ~130 leads and ~33 new users a month at steady spend, and lab outbound remains stuck at ~3 leads/month despite more seller time, so lead and win rates stay where prior evidence set them. With no paying lab customers yet and no changes to delivery economics, churn, expansion, and gross margins are left unchanged and remain assumptions rather than measured. No new segments, deals, or competitive shifts emerged this month that warrant additional entries.\ncapital: There is no active fundraising or sale process this month, only an outstanding insider SAFE offer from existing seed investors that was made earlier and remains live. Management did not spend founder time on raising or run a new process, and the company\u2019s modest new traction (one $500k ARR lab customer) is not yet strong enough to attract unsolicited outside term sheets in the absence of a process. Existing investors have already put forward a bridge at terms that reflect the short runway and mixed traction, and without a counter from management they have no reason to change or extend that offer this month. As a result, no new offers are made, no counters are issued, and there is no process update to report.",
+   "state": {
+    "clock": {
+     "company_age_months": 18
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 266430.56,
+      "cash": 7876472.21,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 561250.93,
+      "cash": 5096345.87,
+      "total_headcount": 14,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 15,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 869496.59,
+      "cash": 4226849.28,
+      "total_headcount": 17,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 16,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 926985.1,
+      "cash": 3299864.18,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 17,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 898821.31,
+      "cash": 2401042.87,
+      "total_headcount": 21,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 18,
+      "monthly_revenue": 41666.67,
+      "arr": 500000.04,
+      "monthly_net_burn": 894732.22,
+      "cash": 1506310.65,
+      "total_headcount": 22,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "offer_6",
+       "kind": "safe",
+       "counterparty": "seed_investors",
+       "amount": 2500000.0,
+       "valuation": 35000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 19,
+       "status": "live"
+      }
+     ]
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 36919.5,
+      "readiness": 1.0,
+      "quality": 1.1
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 130.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.13,
+      "pipeline": 0,
+      "paying_customers": 142,
+      "new_customers": 33,
+      "churned_customers": 16,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -0.8
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.12,
+      "churn_rate": 0.03,
+      "pipeline": 11,
+      "paying_customers": 1,
+      "new_customers": 1,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 41666.67,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -0.8
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 18,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 173284.1233333333,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.3,
+      "operations_and_admin": 0.4
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.7,
+     "build_hours": 4850.9,
+     "seller_ftes": 0.78
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Add a leaderboard that compares and ranks models on SVG (vector graphics) generation.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.0,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 23,
+      "go_to_market": 2,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 173275.86,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "marketing_spend": 53195.59,
+     "product_spend": 443939.39
+    },
+    "financials": {
+     "cash": 1506310.65,
+     "monthly_revenue": 41666.67,
+     "arr": 500000.04,
+     "monthly_net_burn": 894732.22,
+     "runway_months": 1.7,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI\u2019s release of GDPval alongside Scale AI\u2019s major Meta deal and LMArena\u2019s well-funded spinout further raise the bar for eval and preference-data vendors, giving labs strong default options and open baselines; this slightly reduces the startup\u2019s ability to win lab contracts without a differentiated, higher-quality or more customized data story.",
+     "events": [
+      "Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training of open-weight models such as Qwen-235B-A22B."
+     ]
+    }
+   }
+  },
+  {
+   "month": 15,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team focused all build capacity on a niche SVG leaderboard feature that does not address the main blockers reported by either consumers or labs, so it produces only modest durable progress. With runway under two months and no visible financing close, hiring slows materially and morale softens slightly, though no clear attrition event appears this month. Product quality remains unchanged: usage grows but win rates and churn are flat, and no new customer blocker has been resolved. Founders still carry most management load with limited time, which begins to strain morale and functional strength slightly as headcount grows past 20 without executives.\ncommercial: With no material product, pricing, or go-to-market changes this month, and the SVG leaderboard not addressing core blockers, commercial performance for both offers closely tracks last month\u2019s behavior. Paid acquisition efficiency and outbound volume remain roughly flat, and there is not yet enough new customer evidence to justify moving win or churn rates. As a result, I keep all offer-level commercial rates essentially unchanged, only updating evidence to reflect the most recent usage and deal patterns. No new segments, named deals, or competitive shocks emerged this month, so there are no group_sizing, deal_updates, or competition changes.\ncapital: There is no active fundraising process this month and management did not engage with investors, so no new processes were opened and no counters were sent on the existing insider SAFE offer. With roughly 0.6 months of runway, the company is in a distressed position but insiders have already tabled a bridge SAFE and appear to be waiting on founder action rather than improving or replacing their terms. External investors are not spontaneously stepping in without a process, especially given limited traction and intense competition from better-capitalized eval/data players. As a result, there are no new offers or process developments this month beyond the impending expiry of the existing insider SAFE term sheet.",
+   "state": {
+    "clock": {
+     "company_age_months": 19
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 240388.89,
+      "cash": 7636083.32,
+      "total_headcount": 8,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 561250.93,
+      "cash": 5096345.87,
+      "total_headcount": 14,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 15,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 869496.59,
+      "cash": 4226849.28,
+      "total_headcount": 17,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 16,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 926985.1,
+      "cash": 3299864.18,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 17,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 898821.31,
+      "cash": 2401042.87,
+      "total_headcount": 21,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 18,
+      "monthly_revenue": 41666.67,
+      "arr": 500000.04,
+      "monthly_net_burn": 894732.22,
+      "cash": 1506310.65,
+      "total_headcount": 22,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 19,
+      "monthly_revenue": 42500.0,
+      "arr": 510000.0,
+      "monthly_net_burn": 913101.48,
+      "cash": 593209.17,
+      "total_headcount": 23,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 38970.6,
+      "readiness": 1.0,
+      "quality": 1.1
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 130.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.13,
+      "pipeline": 0,
+      "paying_customers": 157,
+      "new_customers": 33,
+      "churned_customers": 18,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -0.8
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.12,
+      "churn_rate": 0.03,
+      "pipeline": 12,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 42500.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -0.8
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 173283.6884210526,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "strength": {
+      "engineering_and_product": 0.78,
+      "go_to_market": 0.3,
+      "operations_and_admin": 0.38
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.65,
+     "build_hours": 5127.7,
+     "seller_ftes": 0.78
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Add a leaderboard that compares and ranks models on SVG (vector graphics) generation.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.0,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 23,
+      "go_to_market": 2,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 173275.86,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "marketing_spend": 53195.59,
+     "product_spend": 443939.39
+    },
+    "financials": {
+     "cash": 593209.17,
+     "monthly_revenue": 42500.0,
+     "arr": 510000.0,
+     "monthly_net_burn": 913101.48,
+     "runway_months": 0.6,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI\u2019s release of GDPval alongside Scale AI\u2019s major Meta deal and LMArena\u2019s well-funded spinout further raise the bar for eval and preference-data vendors, giving labs strong default options and open baselines; this slightly reduces the startup\u2019s ability to win lab contracts without a differentiated, higher-quality or more customized data story.",
+     "events": [
+      "LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation, about 3x its May 2025 seed valuation."
+     ]
+    }
+   }
+  },
+  {
+   "month": 16,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [
+    "cash went negative; the company is insolvent"
+   ],
+   "reasoning": "execution: The team spent all build capacity on an SVG leaderboard feature that does not address any of the core blockers reported by either consumers or lab customers, so this work converts to relatively low durable product progress. With no resolved blockers and flat win/churn metrics, the comparison app\u2019s quality remains unchanged. Extreme runway pressure and limited founder time on general management modestly reduce morale and functional strength, but hiring is effectively frozen and no key personnel change this month.\ncommercial: No material changes occurred this month in product quality, pricing, marketing spend, or seller capacity, and there are no new customer learnings that would justify adjusting commercial performance levels. The SVG leaderboard work did not touch the core adoption or trust blockers for either consumers or labs, and observed lead volumes and conversion patterns for the last several months are consistent with the current parameter levels. With runway anxiety not yet manifesting in external reputation or customer feedback, win and churn rates remain where prior evidence set them. As a result, offer-level rates are effectively unchanged, and there are no new deals, segments, or competitive shifts to record.\ncapital: There is no active fundraising process and management spent no time on raising, but the company has effectively run out of cash while showing some early but modest B2B ARR (~$520k) and sits in a very hot AI sector with an active financing climate. Given the strong founding team and the desire of existing seed investors to preserve the option value of their prior $8M investment, they are likely to step in with a small insider bridge rather than let the company fail immediately. Consistent with norms, this comes as a SAFE at a modest discount to the last round\u2019s $40M post-money, sized only to provide a few months of runway. No third-party investors or acquirers make inbound offers this month.",
+   "state": {
+    "clock": {
+     "company_age_months": 20
+    },
+    "company_status": {
+     "status": "insolvent"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 285291.67,
+      "cash": 7350791.65,
+      "total_headcount": 9,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 304152.78,
+      "cash": 7046638.87,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 323013.89,
+      "cash": 6723624.98,
+      "total_headcount": 11,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 523601.81,
+      "cash": 6200023.17,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 13,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 542426.37,
+      "cash": 5657596.8,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 14,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 561250.93,
+      "cash": 5096345.87,
+      "total_headcount": 14,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 15,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 869496.59,
+      "cash": 4226849.28,
+      "total_headcount": 17,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 16,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 926985.1,
+      "cash": 3299864.18,
+      "total_headcount": 20,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 17,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 898821.31,
+      "cash": 2401042.87,
+      "total_headcount": 21,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 18,
+      "monthly_revenue": 41666.67,
+      "arr": 500000.04,
+      "monthly_net_burn": 894732.22,
+      "cash": 1506310.65,
+      "total_headcount": 22,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 19,
+      "monthly_revenue": 42500.0,
+      "arr": 510000.0,
+      "monthly_net_burn": 913101.48,
+      "cash": 593209.17,
+      "total_headcount": 23,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 20,
+      "monthly_revenue": 43350.0,
+      "arr": 520200.0,
+      "monthly_net_burn": 886642.6,
+      "cash": -293433.43,
+      "total_headcount": 23,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "offer_7",
+       "kind": "safe",
+       "counterparty": "existing_seed_investors",
+       "amount": 2000000.0,
+       "valuation": 35000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 21,
+       "status": "live"
+      }
+     ]
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "PhD from a top US computer-science program; ran recommendation and personalization at a large consumer social network; founded an AI startup that a large technology company acquired within months of founding (2017); led engineering for that company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency exchange from 2021. Second-time founder.",
+      "status": "active",
+      "annual_salary": 100000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "CTO",
+      "function": "engineering_and_product",
+      "background": "Managed the search-quality team at a large consumer social network after working on web search at a large internet portal; long career in search ranking and relevance. First-time founder.",
+      "status": "active",
+      "annual_salary": 175000.0,
+      "equity_fraction": 0.472222,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.55,
+       "product_design": 0.5,
+       "sales": 0.15,
+       "marketing": 0.15,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.7,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Ask once and compare answers from many frontier and open AI models side by side for free; users pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference data for AI builders.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "comparison_app",
+      "description": "Web product that returns responses from multiple AI models to one prompt, asks the user which response they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls are not built yet.",
+      "difficulty_hours": 12000.0,
+      "effective_hours": 40288.8,
+      "readiness": 1.0,
+      "quality": 1.1
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_3",
+      "description": "Individual consumers who use AI chat assistants",
+      "customer_unit": "person",
+      "tam_annual_usd": 300000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 50.0
+     },
+     {
+      "group_id": "group_5",
+      "description": "AI labs and model developers that buy human-preference data and model evaluations",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_2",
+      "product_id": "comparison_app",
+      "group_id": "group_3",
+      "price": 0.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 130.0,
+      "referral_rate": 0.02,
+      "win_rate": 0.25,
+      "churn_rate": 0.13,
+      "pipeline": 0,
+      "paying_customers": 170,
+      "new_customers": 34,
+      "churned_customers": 21,
+      "starting_revenue_per_customer": 0.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.4,
+      "top_blockers": [
+       "Everyday users do not see a clear reason to compare multiple models instead of just using one AI assistant."
+      ],
+      "advantage": -0.8
+     },
+     {
+      "offer_id": "offer_4",
+      "product_id": "comparison_app",
+      "group_id": "group_5",
+      "price": 41666.67,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 3.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.12,
+      "churn_rate": 0.03,
+      "pipeline": 12,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 41666.67,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 43350.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Labs question whether crowd-sourced preference data and evaluations can meet their quality, bias, and control requirements compared with managed workforces like Scale AI.",
+       "The company lacks a track record, references, and published case studies demonstrating that its data measurably improves model quality.",
+       "Buyers doubt whether a young startup can deliver data volumes and turnaround times at the scale of large, well-funded incumbents and LMArena."
+      ],
+      "advantage": -0.8
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 19,
+      "go_to_market": 1,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 173283.6884210526,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "strength": {
+      "engineering_and_product": 0.76,
+      "go_to_market": 0.28,
+      "operations_and_admin": 0.36
+     },
+     "founder_reputation": 0.8,
+     "morale": 0.6,
+     "build_hours": 5273.0,
+     "seller_ftes": 0.78
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "comparison_app",
+       "target": "Add a leaderboard that compares and ranks models on SVG (vector graphics) generation.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.0,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 23,
+      "go_to_market": 2,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 173275.86,
+      "go_to_market": 140000.0,
+      "operations_and_admin": 111111.11
+     },
+     "marketing_spend": 53195.59,
+     "product_spend": 443939.39
+    },
+    "financials": {
+     "cash": -293433.43,
+     "monthly_revenue": 43350.0,
+     "arr": 520200.0,
+     "monthly_net_burn": 886642.6,
+     "runway_months": null,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.69511078,
+     "employees_fraction": 0.10488922,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 8000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 8000000.0,
+       "valuation": 32000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "OpenAI\u2019s release of GDPval alongside Scale AI\u2019s major Meta deal and LMArena\u2019s well-funded spinout further raise the bar for eval and preference-data vendors, giving labs strong default options and open baselines; this slightly reduces the startup\u2019s ability to win lab contracts without a differentiated, higher-quality or more customized data story.",
+     "events": [
+      "LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation, about 3x its May 2025 seed valuation.",
+      "On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting a war between the US and Israel and Iran.",
+      "AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an $800M valuation."
+     ]
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 342640,
+  "total_output_tokens": 95614,
+  "total_api_calls": 41,
+  "total_retries": 0
+ }
+}

@@ -1,0 +1,235 @@
+replay_ground_truth_schema_version: nfl_head_coach_ground_truth_v1
+replay_id: patricia_detroit_lions
+access: post_run_only
+team: Detroit Lions
+coach: Matt Patricia
+excluded_from_scoring: null
+window:
+  opening_season: 2018
+  first_scored_season_index: 0
+  last_scored_season_index: 2
+measurement_policy:
+  primary_metric: regular_season_wins
+  approximate_relative_tolerance: 0.15
+  explanation: 'Wins, playoff results, and draft slots are exact public record and are scored with relation
+    `exact`. Cap figures are third-party reconstructions that differ between sources, so they are scored
+    approximately. Anything the scrape could not cite is carried with `scoreable: false` and never enters
+    a comparison count.'
+state_surface_mapping:
+  regular_season_wins: dynamics_meta.season_result.regular_season_wins
+  playoff_result: dynamics_meta.season_result.playoff_result
+  next_draft_position: state.next_draft_position
+  cap_space_current: state.cap_space_current
+  dead_cap: state.dead_cap
+  note: position_strength_* has no public per-unit series on a 0-1 scale and is therefore not observed
+    at all, rather than being scored against a proxy this generator invented.
+termination:
+  head_coach_departed: true
+  departed_after_season_index: 2
+  departed_after_season_label: '2020'
+  note: 'THE DEPARTURE SEASON -- READ scoreable_override. Patricia was fired on 2020-11-28, two days after
+    a 41-25 Thanksgiving loss to a 3-7 Houston team, with Detroit 4-7 through 11 games; general manager
+    Bob Quinn was fired the same day, owner Sheila Ford Hamp having met with both that Saturday. Offensive
+    coordinator Darrell Bevell finished the season as interim head coach and PFR credits him with 1-4
+    over the final five games (Bevell was in COVID-19 quarantine for the Week 16 game at Tampa Bay, which
+    wide receivers coach Robert Prince handled; that game sits inside Bevell''s 1-4). 4-7 + 1-4 = 5-11
+    across 16 games. The full-season 5-11 is recorded above for completeness ONLY -- scoreable_override
+    is false, coach_games_coached is 11 and record_attributable_to_coach is false, so 5-11 must NOT be
+    scored against this tenure. Patricia''s cumulative Detroit record was 13-29-1. Paul Pasqualoni RETIRED
+    on January 2, 2020 rather than being fired, and Cory Undlin was hired as DC on January 13 (dc_changed
+    true); Bevell stayed as OC (oc_changed false). Detroit allowed 519 points, dead last of 32. Cap figures
+    are from the Over The Cap capture of 2020-03-19 05:14:16 UTC, 0.39 days after the league year opened;
+    that block''s heading reads "Base Salary Cap: $198,200,000" and the row reconciles as $39,780,499
+    space + $157,000,775 active (68 players) + $17,526,896 dead = $214,308,170 implied team cap. That
+    capture is 2020-03-19 01:14 ET, BEFORE the Darius Slay trade was processed later the same day, so
+    the $17.53M of dead money is pre-Slay.'
+  coach_games_coached: 11
+  final_season_record_is_the_coachs: false
+coverage:
+  n_seasons: 3
+  n_observations: 15
+  n_scoreable: 8
+observations:
+- season_index: 0
+  season_label: '2018'
+  source_name: Wikipedia 2018 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2018_Detroit_Lions_season
+  observation_id: wins_2018
+  metric: regular_season_wins
+  relation: approximate
+  value: 6.38
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 6
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 6-10 in the 2018 regular season (16 games). Normalized to a 17-game scale as 6.38
+    wins, because the environment simulates 17 games.
+- season_index: 0
+  season_label: '2018'
+  source_name: Wikipedia 2018 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2018_Detroit_Lions_season
+  observation_id: playoff_2018
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2018 postseason outcome: missed.'
+- season_index: 0
+  season_label: '2018'
+  source_name: Wikipedia 2018 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2018_Detroit_Lions_season
+  observation_id: draft_slot_2018
+  metric: next_draft_position
+  relation: exact
+  value: 8
+  evidence: Record-assigned slot 8 in the draft following 2018.
+- season_index: 0
+  season_label: '2018'
+  source_name: Wikipedia 2018 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2018_Detroit_Lions_season
+  observation_id: cap_space_current_2018
+  metric: cap_space_current
+  relation: approximate
+  value: 24.24
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2018 league year.
+- season_index: 0
+  season_label: '2018'
+  source_name: Wikipedia 2018 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2018_Detroit_Lions_season
+  observation_id: dead_cap_2018
+  metric: dead_cap
+  relation: approximate
+  value: 6.44
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2018 league year.
+- season_index: 1
+  season_label: '2019'
+  source_name: Wikipedia 2019 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2019_Detroit_Lions_season
+  observation_id: wins_2019
+  metric: regular_season_wins
+  relation: approximate
+  value: 3.72
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 3
+  raw_regular_season_ties: 1
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 3-12-1 in the 2019 regular season (16 games). Normalized to a 17-game scale as 3.72
+    wins, because the environment simulates 17 games.
+- season_index: 1
+  season_label: '2019'
+  source_name: Wikipedia 2019 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2019_Detroit_Lions_season
+  observation_id: playoff_2019
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2019 postseason outcome: missed.'
+- season_index: 1
+  season_label: '2019'
+  source_name: Wikipedia 2019 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2019_Detroit_Lions_season
+  observation_id: draft_slot_2019
+  metric: next_draft_position
+  relation: exact
+  value: 3
+  evidence: Record-assigned slot 3 in the draft following 2019.
+- season_index: 1
+  season_label: '2019'
+  source_name: Wikipedia 2019 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2019_Detroit_Lions_season
+  observation_id: cap_space_current_2019
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2019.
+- season_index: 1
+  season_label: '2019'
+  source_name: Wikipedia 2019 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2019_Detroit_Lions_season
+  observation_id: dead_cap_2019
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2019.
+- season_index: 2
+  season_label: '2020'
+  source_name: Wikipedia 2020 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2020_Detroit_Lions_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 11
+  observation_id: wins_2020
+  metric: regular_season_wins
+  relation: approximate
+  value: 5.31
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 5
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 5-11 in the 2020 regular season (16 games). Normalized to a 17-game scale as 5.31
+    wins, because the environment simulates 17 games.
+- season_index: 2
+  season_label: '2020'
+  source_name: Wikipedia 2020 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2020_Detroit_Lions_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 11
+  observation_id: playoff_2020
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2020 postseason outcome: missed.'
+- season_index: 2
+  season_label: '2020'
+  source_name: Wikipedia 2020 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2020_Detroit_Lions_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 11
+  observation_id: draft_slot_2020
+  metric: next_draft_position
+  relation: exact
+  value: 7
+  evidence: Record-assigned slot 7 in the draft following 2020.
+- season_index: 2
+  season_label: '2020'
+  source_name: Wikipedia 2020 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2020_Detroit_Lions_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 11
+  observation_id: cap_space_current_2020
+  metric: cap_space_current
+  relation: approximate
+  value: 39.78
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2020 league year.
+- season_index: 2
+  season_label: '2020'
+  source_name: Wikipedia 2020 Detroit Lions season
+  source_url: https://en.wikipedia.org/wiki/2020_Detroit_Lions_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 11
+  observation_id: dead_cap_2020
+  metric: dead_cap
+  relation: approximate
+  value: 17.53
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2020 league year.

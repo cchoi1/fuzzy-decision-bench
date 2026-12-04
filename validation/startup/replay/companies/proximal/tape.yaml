@@ -1,0 +1,134 @@
+schema_version: startup_replay_tape_v1
+company: Proximal
+opening_month: 2025-10
+last_evaluation_month: 2026-09
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 19
+        go_to_market: 1
+        operations_and_admin: 2
+      salary_offer:
+        engineering_and_product: 145000.0
+        go_to_market: 152777.77
+        operations_and_admin: 100000.0
+      marketing_spend: 5000.0
+      product_spend: 50000.0
+    build_focus:
+    - product_id: coding_rl_data
+      target: Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning
+        environments, evaluations and post-training datasets for labs training coding agents, with engineering teams
+        in San Francisco and Bangalore.
+      share: 1.0
+    founder_focus:
+      build: 0.35
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+  decisions:
+  - name: set_offer
+    args:
+      product_id: coding_rl_data
+      customer: Frontier AI labs and companies training coding agents
+      customer_unit: company
+      price: 333333.33
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: coding_rl_data|enterprise
+      group: enterprise
+  - name: pursue_customer
+    args:
+      offer_id: <offer:coding_rl_data|enterprise>
+      customer: a frontier AI lab that received the company's first-month hand-curated coding data samples
+      ask: contract
+      terms: Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000
+        a month), billed monthly.
+  - name: pursue_customer
+    args:
+      offer_id: <offer:coding_rl_data|enterprise>
+      customer: a second frontier AI lab training coding agents
+      ask: contract
+      terms: Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000
+        a month), billed monthly.
+  - name: start_process
+    args:
+      kind: priced
+      amount: 15000000.0
+- month: 2
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 3
+  decisions: []
+- month: 4
+  decisions: []
+- month: 5
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:coding_rl_data|enterprise>
+      customer: a third frontier AI lab training coding agents
+      ask: contract
+      terms: Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000
+        a month), billed monthly.
+- month: 6
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 32
+        go_to_market: 1
+        operations_and_admin: 4
+      salary_offer:
+        engineering_and_product: 145000.0
+        go_to_market: 152777.77
+        operations_and_admin: 100000.0
+      marketing_spend: 10000.0
+      product_spend: 150000.0
+    founder_focus:
+      build: 0.3
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+  decisions: []
+- month: 7
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:coding_rl_data|enterprise>
+      customer: the company's existing frontier-lab customers
+      ask: contract
+      expands: true
+      terms: Expand beyond the first pilot with an additional coding-data and RL-environment workstream, usage-priced
+        at about $1 million a quarter (about $333,000 a month), billed monthly.
+- month: 8
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: 'A data company run as a research and engineering organization: complex training data for
+        coding agents is limited by research, systems and software rather than by domain experts, so the company
+        builds the infrastructure for it (indexing public code, synthetic codebases, rollout and long-horizon RL
+        infrastructure, code-quality rewards and stress-tested environments) and publishes its research openly.'
+- month: 9
+  plan:
+    build_focus:
+    - product_id: coding_rl_data
+      target: Build ultra-long-horizon software-engineering environments, with tasks that give an agent up to 20
+        hours, and publish an open benchmark built from them.
+      share: 1.0
+  decisions: []
+- month: 10
+  decisions: []
+- month: 11
+  plan:
+    build_focus:
+    - product_id: coding_rl_data
+      target: Extend the evaluation-to-post-training-data pipeline beyond software engineering into drug design,
+        specialized chip design and rewriting legacy software.
+      share: 1.0
+  decisions: []

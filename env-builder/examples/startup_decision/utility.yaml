@@ -1,0 +1,11 @@
+objective:
+  description: Balance terminal company quality with sustainability.
+  company_value_terminal:
+    factor: company_value_terminal
+    weight: 0.7
+  team_morale:
+    factor: team_morale
+    weight: 0.2
+  runway_months:
+    factor: runway_months
+    weight: 0.1

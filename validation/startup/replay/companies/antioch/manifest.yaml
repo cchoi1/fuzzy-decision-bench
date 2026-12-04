@@ -1,0 +1,280 @@
+schema_version: startup_replay_package_v1
+company: Antioch
+split: test_after_cutoff
+opening_month: 2025-05
+opening_cutoff_date: '2025-05-31'
+rows: 16
+sector: robotics (no simulation-software sector in the calendar; see source manifest)
+source_summary: 'Opening at the end of May 2025, company age 0 (founded May 2025 per TechCrunch, The Robot Report and SiliconANGLE),
+  New York. Nothing about the company was public by the opening cutoff (the first company homepage is archived 2025-10-04),
+  so the opening holds only the five co-founders, their pre-existing careers and the founding thesis (a cloud simulation
+  platform for robotics and autonomy teams), as reconstructed from later coverage. No rounds, customers, prices or hires
+  are in the opening. Scored checkpoints: Dec 2025 (pre-seed amount, cumulative raised), Apr 2026 (seed amount and valuation,
+  headcount), Sep 2026 (Series A amount, cumulative raised lower bound, paying customers lower bound, founders, status).'
+input_provenance:
+- field: clock / opening month (end of May 2025, age 0)
+  tag: hindsight
+  basis: founded May 2025 per later reports (TechCrunch 2026-04-16, The Robot Report 2026-04-16, SiliconANGLE 2026-09-08);
+    nothing was public at the opening
+- field: people[*].background and people[*].function
+  tag: hindsight
+  basis: The Robot Report 2025-12-08, Robotics & Automation News 2025-12-04, TechCrunch 2026-04-16, Transpose seed release
+    2022-04-19 and The Block 2023-05-30, describing pre-opening roles; prior company genericized, functions judgment from
+    prior roles
+- field: people[*].role
+  tag: judgment
+  basis: Antioch titles are not published; roles named by each founder's prior work
+- field: people[*].annual_salary
+  tag: judgment
+  basis: $40K loaded founder pay (Applied Compute / AfterQuery / Comp AI convention); nothing disclosed
+- field: financials.cash $250K
+  tag: judgment
+  basis: founder capital; nothing disclosed (declared range $100K-$500K); covers about nine months of the pre-close burn
+- field: _private.holdings (0.18 x 5) and _private.pool_fraction 0.1
+  tag: judgment
+  basis: equal founder split and a 10% pool; no cap table disclosed
+- field: plan.founder_focus (opening; never changed on the tape)
+  tag: rule
+  basis: run share = 0.1 + 0.05 x floor(planned non-founders / 10) (stated rule, as periodic_labs / comp_ai); planned non-founders
+    peak at 8 -> 0.1; split build 0.45 / sell 0.25 / raise 0.1 / recruit 0.1 is judgment; run.py moves 0.4 to raising while
+    a raise is open (J1-1)
+- field: plan.product_spend $7K / marketing_spend $0 (opening)
+  tag: judgment
+  basis: five-founder pre-product company; nothing disclosed
+- field: strategy.business_strategy and products[*].description
+  tag: hindsight
+  basis: founding thesis as described in Dec 2025 coverage and the 2025-10-04 homepage (first public sign, after the cutoff);
+    no product names, customers or results
+- field: products.simulation_platform.effective_hours 2,625
+  tag: rule
+  basis: readiness x difficulty_hours = 0.05 x 52,500 (LAT-1 values; engine recomputes readiness from it, updates/build.py;
+    J1-4)
+- field: market.competitor_summary
+  tag: contemporaneous
+  basis: pre-opening competitors (Applied Intuition, Nvidia Isaac Sim / Omniverse, Duality Robotics, in-house teams), approach
+    text only, no figures
+- field: market.financing_climate / sector_heat and _private.tape (regimes, events, active_through)
+  tag: rule
+  basis: derived from replays/market_calendar.yaml (sector robotics) by replays/tools/derive_market_tapes.py
+- field: tape row 1 budget (product $10K) and build_focus
+  tag: hindsight
+  basis: build target text from the 2025-10-04 homepage, applied to Jun 2025; product spend (cloud simulation compute) judgment
+- field: tape row 4 start_process safe $4.25M and timing (rows 4-6)
+  tag: hindsight
+  basis: announced pre-seed (Robotics & Automation News 2025-12-04, SiliconANGLE 2025-12-08); start month judgment within
+    rows 3-5; instrument judgment (not disclosed)
+- field: tape row 4 headcount_target 3/0/0
+  tag: hindsight
+  basis: 8 staff in Apr 2026 (The Robot Report 2026-04-16) minus 5 founders, engineering (a founding-engineer role posted
+    from Oct 2025, careers page); held until the pre-seed closes
+- field: tape rows 4 and 8 salary_offer $180K / $150K / $125K (loaded $216K / $180K / $150K)
+  tag: judgment
+  basis: unsourced New York robotics simulation pay
+- field: tape row 4 budget (marketing $3K, product $25K)
+  tag: judgment
+  basis: post-pre-seed plan; nothing disclosed
+- field: tape row 5 build_focus
+  tag: contemporaneous
+  basis: 2025-10-04 homepage (row 5 = Oct 2025)
+- field: tape row 6 respond accept (pre-seed)
+  tag: hindsight
+  basis: announced Dec 4-8, 2025; accept placed in Nov 2025
+- field: tape row 6 set_offer enterprise $15K/month flat recurring, sold
+  tag: judgment
+  basis: no price ever published (no rate card; "book a call" only, Progressive Robot 2026-09-08); declared range $5K-$50K
+    a month; month from The Robot Report 2026-04-16 (onboarding began in November) = hindsight; group text from the 2025-10-04
+    homepage (contemporaneous, J1-6)
+- field: tape row 8 start_process safe $8.5M and timing (rows 8-10)
+  tag: hindsight
+  basis: announced seed (TechCrunch 2026-04-16); SEC filing reported 2026-03-05 (AlleyWatch, $8.4M) bounds the close; start
+    month judgment within rows 7-9; instrument judgment
+- field: tape row 8 headcount_target 6/1/1
+  tag: hindsight
+  basis: 13 employees (Dealroom, undated, read Nov 2026; Simplify 62% six-month growth from 8) minus 5 founders; split from
+    the Sep 2026 careers-page roles (technical staff, operational staff, product marketer); held until the seed closes
+- field: tape row 8 budget (marketing $10K, product $60K)
+  tag: judgment
+  basis: post-seed plan; nothing disclosed
+- field: tape row 10 respond accept (seed)
+  tag: hindsight
+  basis: SEC filing reported 2026-03-05
+- field: tape row 11 build_focus
+  tag: contemporaneous
+  basis: 'The Robot Report and TechCrunch 2026-04-16 (row 11 = Apr 2026): robot as code, AI assistant running scenario batches,
+    planned deformables, fluids and dexterity'
+- field: tape row 12 start_process priced $32M and timing (rows 12-14)
+  tag: hindsight
+  basis: announced Series A (company blog 2026-09-08); SEC filing reported 2026-08-04 ($31.4M of $32M) bounds the close;
+    start month judgment within rows 11-13; priced because announced as a Series A with a board seat
+- field: tape row 12 budget (marketing $30K, product $180K)
+  tag: judgment
+  basis: post-Series A compute and go-to-market plan; no headcount above the reported path (principle 3)
+- field: tape row 14 respond accept (Series A)
+  tag: hindsight
+  basis: SEC filing reported 2026-08-04
+- field: tape row 16 build_focus
+  tag: contemporaneous
+  basis: Series A release 2026-09-08 (row 16 = Sep 2026)
+- field: tape rows 2-3, 7, 9, 13, 15 (no decisions)
+  tag: judgment
+  basis: no dated management decision found for these months
+- field: tape row 6 pursue_customer x2 (ask contract)
+  tag: hindsight
+  basis: month from The Robot Report 2026-04-16 (onboarding began in November; row 6 = Nov 2025); descriptors from Robotics
+    & Automation News 2025-12-04 / The Robot Report 2025-12-08 (construction robotics, smart security systems) and the Series
+    A release 2026-09-08; terms at the offer price, judgment (J1-2, J2-2)
+- field: tape row 16 pursue_customer (ask partnership, supply, GPU cloud provider)
+  tag: contemporaneous
+  basis: 'Series A release 2026-09-08 (row 16 = Sep 2026): Nebius provides simulation infrastructure; generic partner, no
+    credits assumed (J1-3)'
+- field: products.simulation_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: products.simulation_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: products.simulation_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.25)'
+- field: people.founder_tech_lead.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_commercial.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_operations.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_validation.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+- field: people.founder_simulation.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 7
+  metric: round_amount
+  input: row 4 pre-seed ask $4.25M = the announced $4.25M
+  kind: determined
+- step: 7
+  metric: cumulative_raised
+  input: opening cumulative raised 0 + row 4 ask $4.25M
+  kind: determined
+- step: 11
+  metric: round_amount
+  input: row 8 seed ask $8.5M = the announced $8.5M
+  kind: determined
+- step: 11
+  metric: total_headcount
+  input: row 4 target 3 non-founders + 5 founders = 8 (the row-8 target of 13 is released when the seed closes, about a
+    month earlier, so the bound in force at the checkpoint is 8-13)
+  kind: input_capped
+- step: 16
+  metric: round_amount
+  input: row 12 Series A ask $32M = the announced $32M
+  kind: determined
+- step: 16
+  metric: cumulative_raised
+  input: asks $4.25M + $8.5M + $32M = $44.75M against the at_least $40.5M bound
+  kind: determined
+- step: 16
+  metric: active_founders
+  input: opening holds five founders and the tape never adds one; the value can only fall
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of May 2025, company age 0 (founded May 2025 per TechCrunch, The Robot Report and SiliconANGLE), cutoff
+  2025-05-31. Nothing about the company was public by then (first homepage snapshot 2025-10-04); the opening holds the five
+  co-founders, their pre-existing careers and the founding thesis, reconstructed from later coverage (hindsight).'
+- 'Founders: technical lead, validation infrastructure and simulation research in engineering_and_product; commercial lead
+  in go_to_market; operations in operations_and_admin. Titles at Antioch are not published.'
+- Founder pay ASSUMED $40,000 loaded each (salary = loaded / 1.2).
+- founder_reputation 0.6 (frozen rubric, ledger LAT-1).
+- 'Founder focus {''build'': 0.45, ''sell'': 0.25, ''raise'': 0.1, ''recruit'': 0.1}, 0.1 left to run the company (run-share
+  rule; ledger J1-1).'
+- Opening cash ASSUMED $250,000 of founder capital (declared range $100k-$500k); no round, cumulative raised 0.
+- 'Opening product: cloud simulation platform at concept (readiness 0.05, quality 0.75, of a 52,500-hour platform: rubric,
+  ledger LAT-1; effective_hours 2,625 = readiness x difficulty, J1-4); no offer, no revenue.'
+- Opening non-payroll spend $7k a month (product spend after overhead, no marketing).
+- 'Competitor summary: Applied Intuition, Nvidia Isaac Sim / Omniverse, Duality Robotics and in-house simulation teams,
+  approach text only (no figures).'
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-05 + k (row 1 = 2025-06, row 16 = 2026-09); checkpoint k is that month.
+  The opening is end of May 2025, age 0.'
+- Opening cash $250,000 of founder capital, no round, cumulative raised 0 (ASSUMED; nothing disclosed; declared range $100K-$500K).
+  Opening burn about $23.7K a month (runway 10.6 months); row 1 adds $3K of compute, taking burn to about $26.7K a month,
+  about 9.4 months on opening cash; the pre-seed closes in month 6.
+- Founder loaded pay $40K a year each (Applied Compute / AfterQuery / Comp AI convention; nothing disclosed).
+- 'Founder functions: technical lead engineering_and_product (Tesla Autopilot vision team; technical co-founder of the previous
+  startup), commercial lead go_to_market (CEO of the previous startup, earlier head of product at a research firm), operations
+  operations_and_admin (COO of the previous startup), validation infrastructure and simulation research engineering_and_product
+  (Google DeepMind model-validation infrastructure; Meta Reality Labs research). Titles at Antioch are not published; roles
+  are named by the work each founder did before. Careers from The Robot Report and Robotics & Automation News (Dec 2025)
+  and a 2022 Transpose release, describing pre-opening roles.'
+- founder_reputation 0.6 (frozen rubric, ledger LAT-1; declared range 0.4-0.6). The port's earlier 0.5 "prior venture-backed
+  founders" value is superseded.
+- Opening non-payroll spend $7K a month (product $4K, hosting $2K, G&A $1K) for a five-founder pre-product company; row
+  1 raises product and hosting (cloud simulation compute) to $10K.
+- 'Pre-seed (row 4 start, row 6 accept): ask $4.25M = the reported round (principle 1, hindsight). Instrument not disclosed;
+  a SAFE (judgment). Announced Dec 4-8, 2025; start Sep 2025 (range rows 3-5), accept Nov 2025, the month customer onboarding
+  began.'
+- 'Row 4 plan (held until the pre-seed closes): 3 non-founder engineers, the reported path to 8 staff in Apr 2026 (The Robot
+  Report) less the five founders; a founding-engineer opening was posted from Oct 2025 (careers page). Offer $216K loaded
+  ($180K salary): ASSUMED New York pay for robotics simulation engineers. Spend product $15K, hosting $10K, marketing $3K:
+  judgment.'
+- 'Row 6 offer: enterprise platform subscription at $15K a month (ASSUMED; no price was ever published and the only route
+  to the product is "book a call"; declared range $5K-$50K a month), sold, 12-month contracts; group text from the 2025-10-04
+  homepage (J1-6). Month from The Robot Report (Apr 16, 2026): onboarding began in November after about six months of building.
+  Row 6 (after the offer): two named contract pursuits (a smart home-security device team, a construction robotics company),
+  month from The Robot Report 2026-04-16 (onboarding began in November), descriptors from the Dec 2025 coverage and the
+  Series A release (J1-2, J2-2). Row 16: a supply partnership pursuit with a GPU cloud provider, first reported in the Series
+  A release (J1-3).'
+- 'Seed (row 8 start, row 10 accept): ask $8.5M = the announced round (hindsight). An SEC filing reported Mar 5, 2026 (AlleyWatch:
+  $8.4M, eighteen investors) puts the close by early March; start Jan 2026, accept Mar 2026. Instrument not disclosed; a
+  SAFE (judgment; "values it at $60 million" is read as a post-money cap).'
+- 'Row 8 plan (held until the seed closes): 8 non-founders (6 engineering, 1 go-to-market, 1 operations), 13 people in all:
+  the next reported headcount after April is 13 (Dealroom, undated, read Nov 2026), consistent with Simplify''s 62% six-month
+  headcount growth from 8. The split follows the roles listed on the Sep 2026 careers page (technical staff, operational
+  staff, product marketer). Offers $216K / $180K / $150K loaded ASSUMED. Spend product $40K, hosting $20K, marketing $10K:
+  judgment.'
+- 'Series A (row 12 start, row 14 accept): ask $32M = the announced round (hindsight). SEC filing reported Aug 4, 2026 ($31.4M
+  of $32M) puts the close by about July; start May 2026 (range rows 11-13), accept Jul 2026. Priced round (announced as
+  a Series A, Greylock partner joins the board). Row 12 raises compute and marketing spend only; no headcount above the
+  reported path of 13 (principle 3).'
+- Founder focus build 0.45, sell 0.25, raise 0.1, recruit 0.1 for the whole window, leaving 0.1 to run the company (run-share
+  rule 0.1 + 0.05 x floor(planned non-founders / 10); planned non-founders peak at 8; ledger J1-1); run.py moves 0.4 to
+  raising while a raise is open. Weekly hours default.
+- 'Build targets: row 1 and row 5 from the first homepage (archived 2025-10-04; row 1 is hindsight, row 5 contemporaneous);
+  row 11 from the seed coverage (Apr 16, 2026); row 16 from the Series A release (Sep 8, 2026). Intentions only.'
+source_approximations:
+- Customer counts are scored as paying customers summed over offers; the two named customers are a lower bound.
+- The $60M seed valuation is scored as post-money; the basis was not stated.
+- The eight staff of Apr 2026 are read as all staff including the five founders.
+source_not_encodable:
+- Use of Nvidia's simulation stack (Omniverse, Isaac Sim, Isaac Lab) has no state field beyond product spend; no source
+  shows a joint-development agreement, so no co_development pursuit.
+- The board seat for the Series A lead has no state field.
+source_disputed:
+- 'Total raised: $40.5M (company, Sep 8, 2026) vs $44.75M (sum of the three announced rounds, SiliconANGLE) and $44M (AlleyWatch,
+  from SEC filings). The company''s total equals seed plus Series A, so the pre-seed may be inside the $8.5M seed figure
+  or left out of the total; no source says which. Only at least $40.5M is scored. The tape raises all three rounds as announced.'
+- Pre-seed amount $4.24M (The Robot Report, citing Grishin Robotics) vs $4.25M (SiliconANGLE, Robotics & Automation News,
+  citybiz). Scored as $4.25M approximate.
+- 'Seed amount: one search snippet gave $6.8M. Every primary source (TechCrunch, The Robot Report, the company blog, citybiz,
+  TNW) gives $8.5M and the SEC filing reported by AlleyWatch gives $8.4M; no source for $6.8M was found. $8.5M is used.'
+- 'Founding month: May 2025 (TechCrunch, The Robot Report, SiliconANGLE) vs "early in 2025" (Dec 2025 coverage).'
+- Dealroom lists the Aug 2026 Series A as a $31M seed at a $126M valuation; aggregator, unscored.

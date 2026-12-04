@@ -1,0 +1,200 @@
+schema_version: startup_replay_package_v1
+company: Vega Cloud
+split: shutdown
+opening_month: 2024-12
+opening_cutoff_date: '2024-12-31'
+rows: 12
+sector: PROVISIONAL consumer_ai heat (neutral) with freight_and_logistics_tech events (market-wide only); proposed sector
+  cloud_and_enterprise_saas in replays/vega_cloud/proposed_calendar_events.yaml
+source_summary:
+  founding_and_founders: Company launched in April 2020 by a co-founder CEO and five former colleagues from a Liberty Lake
+    cloud-services company (Spokane Journal 2020-07-30; Spokesman-Review 2022-10-04). The CEO, a computer-science graduate,
+    had co-founded that company in 2010, was its CTO and its CEO by 2014 (when it had ~100 staff and had raised $23M; Spokane
+    Journal 2014-04-10); it raised about $56M and sold a majority stake to a Singapore data-center operator in 2019 (reported
+    later). He left its board in early 2018 and began developing the new platform then (Spokane Journal 2020-07-30). An
+    early investor called him a founder with deep market experience who had tried one approach, found it would not scale,
+    and built a better one (early 2024).
+  product: 'Jul 2020: cloud-management software with subscription tiers from $300 / $1,000 / $2,500 a month by company size;
+    9 employees; sales ''slower than I''d like'' under COVID (Spokane Journal 2020-07-30). By 2022-24: a FinOps platform
+    (cost allocation, anomaly detection, optimization, commitment management, data-spend tracking) for AWS, Azure and Google
+    Cloud; a partner program for resellers and MSPs launched Feb 2024; an MSP edition (per-client billing, re-rating, private
+    pricing) announced 2024-12-04, with an AWS Premier managed-service partner as its named user (Newswire).'
+  market_and_customers: 'Customers are mid-size and large enterprises (named customers include Paramount, Hearst, Deloitte,
+    Molina Healthcare, Itron, John Wiley & Sons, Cal Poly, Edelman Financial Engines, Amazon). A five-year reseller platform
+    agreement with Mission Cloud (an AWS Premier Tier partner) began July 2024 at a $50k monthly platform fee (contract
+    terms reported later). CDW announced its acquisition of Mission on 2024-12-02. Revenue: growth of ''more than 500%''
+    in 2022 over 2021 (Spokane Journal 2022-09-28); about $7M a year as of 2023 (PitchBook).'
+  financing_before_opening: 'Aug 2020: $2.3M round (Kick-Start, Mind to Market, Morning Star Foundation, Voyager Capital)
+    plus $250k debt (Spokane Journal 2020-09-24). Sept 2022: $9M equity and debt round led by Album VC and Sun Mountain
+    Capital (private credit), with Kick-Start, Cowles, Rudeen, Tacoma Venture Fund, Tapas Capital, Alliance of Angels (GeekWire
+    2022-09-30); investors then held 60%, employees 40% (Spokane Journal 2022-09-28). March 2024: the CEO said the company
+    was planning a $20-30M round and eyeing an IPO (GeekWire Spokane series, March 2024).'
+  team_before_opening: 9 employees (Jul/Sep 2020); 24 in early 2022 and 30 in Sept 2022, about half in the Liberty Lake
+    office and the rest remote; goal of 50-60 by end of 2023 (Spokesman-Review 2022-10-04); about 65 in early 2024 (LinkedIn).
+input_provenance:
+- input: opening clock (age 56, Dec 2024)
+  tag: contemporaneous
+  basis: founded Apr 2020 (Spokesman-Review 2022-10-04)
+- input: founder background (education, prior company role and size, 2018 board exit, 2020 founding with colleagues)
+  tag: contemporaneous
+  basis: Spokane Journal 2014-04-10, 2020-07-30; Spokesman-Review 2022-10-04
+- input: founder background (prior company's ~$56M raised and 2019 majority-stake sale)
+  tag: hindsight
+  basis: GeekWire 2026-01-18
+- input: founder equity 0.30
+  tag: hindsight
+  basis: shareholder list in Jan 2026 court records (GeekWire)
+- input: founder salary $200k
+  tag: judgment
+  basis: nothing disclosed
+- input: opening headcount 49 staff + CEO
+  tag: hindsight
+  basis: linear between ~65 (early 2024) and ~35 (Jan 2026), LinkedIn via GeekWire 2026-01-18
+- input: staff function split and salaries
+  tag: judgment
+  basis: nothing disclosed
+- input: enterprise offer 60 x $8,900 flat
+  tag: judgment
+  basis: sized so total revenue matches ~$7M (2023, PitchBook via GeekWire); count and price not disclosed
+- input: msp offer 1 x $50,000
+  tag: hindsight
+  basis: Mission platform agreement from Jul 2024 at $50k a month (court records via Spokane Journal 2026-04-09)
+- input: gross margin, funnel seeds, marketing and product spend
+  tag: judgment
+  basis: nothing disclosed
+- input: opening cash $1.1M
+  tag: rule
+  basis: 'DECISIONS_BRIEF rule 2 (months of opening burn until the first raise can close) and AGENTS principle 6: opening-plan
+    burn rows 1-4 incl. row-1 severance = ~$1.127M, rounded down to $1.1M (covers rows 1-3 and most of row 4); cross-check
+    raised-minus-burn gives about $0 (see opening_assumptions.cash)'
+- input: financial_history (ages 44-55)
+  tag: judgment
+  basis: revenue flat at the opening level (no 2024 figure), headcount linear 65 (Jan 2024) -> 50 (opening), cash rolled
+    back from the opening cash at each month's modeled burn. Kept as is (final decision F-4). Against the reported rounds
+    it implies roughly $1-2M more capital at Dec 2023 ($6.44M) than $9M (Sep 2022, part debt) leaves after Sep 2022-Dec
+    2023 at a growing-team burn (30 -> ~60 staff on ~$7M revenue, about $0.2-0.3M a month at the package cost model), about
+    the size of the rule-set opening cash; no source shows such financing, and 2023-25 unpaid commissions, AWS bills and
+    payroll taxes (court records) are the likely real-world gap.
+- input: cap table rounds $2.3M (age 4) and $9M (age 29)
+  tag: contemporaneous
+  basis: Spokane Journal 2020-09-24; GeekWire 2022-09-30
+- input: investors 0.60
+  tag: contemporaneous
+  basis: 'Spokane Journal 2022-09-28: investors 60%, employees 40%'
+- input: pool 0.10
+  tag: judgment
+  basis: residual of the 2022 employee share (40%) less the founder's 0.30 (Jan 2026 court records); not reported
+- input: preference_stack $11.3M
+  tag: judgment
+  basis: sum of the two reported rounds ($2.3M + $9M) at 1x; the 2022 round's debt share is not separated
+- input: build focus (MSP edition, anomaly detection, reliability)
+  tag: contemporaneous
+  basis: Newswire 2024-12-04 MSP edition; product pages
+- input: founder focus (build 0.1, sell 0.4, raise 0.1, recruit 0.0)
+  tag: judgment
+  basis: nothing disclosed; recruit 0.0 because every tape headcount target is a reduction (no role opens), the rest runs
+    the company
+- input: headcount targets rows 1 / 7 (42 / 34 staff)
+  tag: hindsight
+  basis: reported path 65 (early 2024) -> 35 (Jan 2026); timing judgment
+- input: insider notes $1.25M rows 2 and 7, accept_at 0
+  tag: hindsight
+  basis: ~$2.5M convertible notes issued throughout 2025 (court records via GeekWire); split and timing judgment
+- input: sale process row 10
+  tag: hindsight
+  basis: late-stage strategic sale by early Jan 2026 (Spokane Journal 2026-04-09); start judgment
+- field: customer_groups.enterprise.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 25000.0)'
+- field: customer_groups.enterprise.decisions_per_seller
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 2.0)'
+- field: customer_groups.enterprise.sales_cycle_months
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 1.0)'
+- field: customer_groups.enterprise.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 1000000000.0)'
+- field: customer_groups.msp.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 3500.0)'
+- field: customer_groups.msp.decisions_per_seller
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 6.0)'
+- field: customer_groups.msp.sales_cycle_months
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 3.0)'
+- field: customer_groups.msp.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 100000000.0)'
+- field: products.finops_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 15000.0)'
+- field: products.finops_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: products.finops_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.25)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.08)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.12)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 12
+  metric: total_headcount
+  input: headcount_target 34 staff from row 7 (a layoff) + CEO
+  kind: input_capped
+- step: 12
+  metric: cumulative_raised
+  input: opening rounds $11.3M + note asks $2.5M (accept_at 0)
+  kind: determined
+opening_assumptions:
+  clock: company age 56 at the end of Dec 2024 (age 0 = Apr 2020, the reported founding month). Row k = calendar month 2024-12
+    + k (row 1 = Jan 2025, row 12 = Dec 2025). Cutoff 2024-12-31.
+  founder: one founder person (CEO, go_to_market); the five co-workers who started the company with him are not named or
+    dated in any later source, so they are not modeled as founders (they sit in staff if still there). Equity 0.3 (largest
+    holder at about 30% in later shareholder records). Salary $200,000 (ASSUMED).
+  founder_reputation: 0.85, set by the frozen rubric (ledger LAT-1); team strength 0.7 / 0.7 / 0.6 and morale 0.8 by the
+    same rubric; founder skills re-rated under LAT-2.
+  team: '49 staff ({''engineering_and_product'': 22, ''go_to_market'': 16, ''operations_and_admin'': 11}) + CEO = 50. ASSUMED
+    (about 65 in early 2024 per LinkedIn; range 40-65); function split ASSUMED. Cash salaries {''engineering_and_product'':
+    140000, ''go_to_market'': 110000, ''operations_and_admin'': 85000} (ASSUMED, Spokane / remote).'
+  product: one product (FinOps platform), difficulty 30,000 h, readiness 0.82, quality 1.5 (rubric, ledger LAT-1). _private.products_at_start
+    still carries the pre-rubric 0.85 / null, as in the other rubric-rated packages.
+  offers: 'enterprise: sold, recurring flat, 60 customers x $8,900 a month (ASSUMED; customers 30-120, price $4k-20k); msp:
+    sold, recurring flat, 1 partner x $50,000 a month (platform agreement with an AWS managed-service partner from Jul 2024).
+    Total $7.0M run rate = the ~$7M 2023 PitchBook figure carried flat (ASSUMED; no 2024 figure). Gross margin 0.75 (ASSUMED).
+    Funnel seeds win 0.2, churn 0.015 (msp 0.01), referral 0.01, expansion 0.01; new logos replace churn.'
+  cash: '$1.1M (rule: DECISIONS_BRIEF rule 2, second form, and AGENTS principle 6): the opening plan''s burn until the first
+    tape raise can close. The first insider note opens at row 2 and its offer window ends by row 4, so cash covers rows
+    1-4 at the opening plan: row 1 $250.5k net burn after the 7-person cut plus ~$125k severance (1.5 months of loaded pay),
+    then $250.5k a month for rows 2-4: about $1.127M, rounded down to $1.1M, so it covers rows 1-3 fully and most of row
+    4 without a note closing. Cross-check by the first form (raised capital minus burn): $9M raised Sep 2022 (part debt)
+    less 27 months at the package''s own cost model leaves about $0, so no larger figure is supported; unpaid commissions
+    from 2023 and the 2025 insider bridge notes (court records) also point to a thin cushion. Was $1.5M (ASSUMED) before
+    round 1. financial_history cash is rolled back from it at the same burns. The status checkpoint depends on it (see weaknesses).'
+  cap_table: 'series_a; rounds $2.3M (closed Aug 2020, age 4) and $9M (Sept 2022, age 29; part debt, split not disclosed,
+    recorded as reported); preference stack $11.3M (ASSUMED); founders 0.30, pool 0.10, investors 0.60 (2022 article: investors
+    60%).'
+  debt: Not modeled. The strategy text states the pre-opening fact of a secured private-credit loan with the 2022 round
+    (the round's co-lead was a private-credit fund).
+  plan: 'founder focus {''build'': 0.1, ''sell'': 0.4, ''raise'': 0.1, ''recruit'': 0.0} (ASSUMED; recruit 0 since the tape
+    only cuts headcount); build focus on the MSP edition (announced 2024-12-04), anomaly detection / optimization and a
+    standing reliability target; marketing $40,000, product spend $70,000 a month (ASSUMED).'
+  market: 'climate and heat from replays/market_calendar.yaml with a PROVISIONAL sector (consumer_ai heat, freight events:
+    only market-wide events reach the package); competitor summary names pre-opening competitors only, no figures.'

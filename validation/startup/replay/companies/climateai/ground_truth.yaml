@@ -1,0 +1,205 @@
+schema_version: startup_replay_ground_truth_v1
+company: ClimateAi
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+  revenue_definition: No revenue, ARR or run-rate figure was ever published; no revenue factor is scored.
+  failure_controls: 'Negative control: the company wound down in Aug 2026 without the Series C it planned. Scored: cumulative
+    raised stays at the $38M it had at the opening (Dec 2025, Jul 2026) and the company is still operating in Jul 2026.
+    Within score.py''s 2x band the at_most check only fails if the simulation raises more than another $38M; a smaller Series
+    C would pass. See manifest scoring_limits.'
+checkpoints:
+- step: 1
+  evaluation_month: 2025-01
+  factors: []
+- step: 2
+  evaluation_month: 2025-02
+  factors: []
+- step: 3
+  evaluation_month: 2025-03
+  factors: []
+- step: 4
+  evaluation_month: 2025-04
+  factors: []
+- step: 5
+  evaluation_month: 2025-05
+  factors: []
+- step: 6
+  evaluation_month: 2025-06
+  factors: []
+- step: 7
+  evaluation_month: 2025-07
+  factors: []
+- step: 8
+  evaluation_month: 2025-08
+  factors:
+  - metric: unscored
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 52
+    evidence: 'A newsletter post-mortem gives about 52 staff as of August 2025, with no primary source; data aggregators
+      give ~51 (Oct 2025) and 37 (Aug 2026). Recorded, NOT scored: no company or reputable-press headcount exists, and aggregator-grade
+      figures are not enough for a scored factor.'
+    confidence: secondary_unverified
+    sources:
+    - url: https://newsletter.failory.com/p/buying-better-weather
+      published_at: '2026-08-20'
+    unscored_reason: aggregator-grade source only
+- step: 9
+  evaluation_month: 2025-09
+  factors: []
+- step: 10
+  evaluation_month: 2025-10
+  factors: []
+- step: 11
+  evaluation_month: 2025-11
+  factors: []
+- step: 12
+  evaluation_month: 2025-12
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_most
+    value: 38000000
+    evidence: No priced round after the April 2023 Series B is reported. The Series B release put total funding at $38M;
+      in Dec 2024 the CEO gave the same $38M total and planned a Series C 'probably by the end of next year' after reaching
+      about 200 partners; at the Aug 2026 wind-down AgFunderNews (citing Crunchbase) and Dealroom still give about $38M
+      raised, and no Series C was ever announced. Scored as cumulative raised at most $38M (the opening rounds already sum
+      to $38M). Debt from Rabobank is not equity and is not counted. Checked at Dec 2025, the end of the window the CEO
+      gave for the Series C.
+    confidence: reported
+    sources: &id001
+    - url: https://www.gunder.com/en/news-insights/client-news/climateai-announces-22m-series-b-financing
+      published_at: '2023-04-13'
+    - url: https://yaletown.com/news/climateai-raises-22-million-in-series-b-funding-to-advance-global-climate-change-adaptation-efforts
+      published_at: '2023-04-13'
+    - url: https://yaletown.com/news/climateai-raises-22-million-in-series-b-funding-to-advance-global-climate-change-adaptation-efforts
+      published_at: '2023-04-13'
+    - url: https://agfundernews.com/climateai-builds-adaptation-playbook-via-long-range-forecasting-i-think-well-be-profitable-by-q3-or-q4-of-next-year
+      published_at: '2024-12-23'
+    - url: https://agfundernews.com/climate-resilience-platform-climateai-winds-down-operations
+      published_at: '2026-08-08'
+    - url: https://dealroom.co/news/144261-climateai-shuts-down-after-raising-38m-in-funding/
+      published_at: '2026-08-11'
+  - metric: unscored
+    source_path: unmapped.rounds_closed_since_opening
+    relation: equals
+    value: 0
+    evidence: 'The sharp form of the funding check: no equity round closed between the opening (Dec 2024) and 2025-12; same
+      evidence as the cumulative-raised factor. Recorded, NOT scored: score.py has no round-count metric, and the 2x band
+      makes the cumulative-raised bound tolerate a round of up to $38M.'
+    confidence: reported
+    sources:
+    - url: https://agfundernews.com/climateai-builds-adaptation-playbook-via-long-range-forecasting-i-think-well-be-profitable-by-q3-or-q4-of-next-year
+      published_at: '2024-12-23'
+    - url: https://agfundernews.com/climate-resilience-platform-climateai-winds-down-operations
+      published_at: '2026-08-08'
+    - url: https://dealroom.co/news/144261-climateai-shuts-down-after-raising-38m-in-funding/
+      published_at: '2026-08-11'
+    unscored_reason: no exact round-count metric in score.py
+  - metric: unscored
+    source_path: unmapped.partner_count
+    relation: target_not_reported_met
+    value: 200
+    evidence: 'Dec 2024 plan: about 200 partners by the Series C (from 56+). No later partner count was published; a 2026
+      post-mortem says the company served ''roughly a quarter'' of the top 200 food and beverage companies (undated company
+      claim, not a partner count). Recorded, NOT scored: no source states the count fell short.'
+    confidence: company_plan
+    sources:
+    - url: https://agfundernews.com/climateai-builds-adaptation-playbook-via-long-range-forecasting-i-think-well-be-profitable-by-q3-or-q4-of-next-year
+      published_at: '2024-12-23'
+    - url: https://newsletter.failory.com/p/buying-better-weather
+      published_at: '2026-08-20'
+    unscored_reason: no later partner count published
+- step: 13
+  evaluation_month: 2026-01
+  factors:
+  - metric: unscored
+    source_path: unmapped.profitability
+    relation: not_reported_profitable
+    value: unprofitable
+    evidence: 'Dec 2024: CEO expected profitability ''by Q3 or Q4'' of 2025. Jan 2026: the COO said investing in the technical
+      team had become more important than being immediately profitable, provided unit economics stay favorable, which implies
+      the company was not yet profitable. Recorded, NOT scored: no operating-income metric in score.py, and the source implies
+      rather than states it.'
+    confidence: implied_by_management
+    sources:
+    - url: https://agfundernews.com/climateai-builds-adaptation-playbook-via-long-range-forecasting-i-think-well-be-profitable-by-q3-or-q4-of-next-year
+      published_at: '2024-12-23'
+    - url: https://agfundernews.com/climateai-targets-key-ag-pain-point-with-new-gdd-tool-embeds-ai-into-workflows
+      published_at: '2026-01-14'
+    unscored_reason: no score.py metric; implied only
+  - metric: unscored
+    source_path: unmapped.gdd_trial_signups
+    relation: at_least
+    value: 20
+    evidence: More than 20 free-trial sign-ups immediately after a webinar for the new GDD tool. Free trials, not paying
+      customers. Recorded, NOT scored.
+    confidence: company_reported
+    sources:
+    - url: https://agfundernews.com/climateai-targets-key-ag-pain-point-with-new-gdd-tool-embeds-ai-into-workflows
+      published_at: '2026-01-14'
+    unscored_reason: free trials; no metric
+- step: 14
+  evaluation_month: 2026-02
+  factors: []
+- step: 15
+  evaluation_month: 2026-03
+  factors: []
+- step: 16
+  evaluation_month: 2026-04
+  factors: []
+- step: 17
+  evaluation_month: 2026-05
+  factors: []
+- step: 18
+  evaluation_month: 2026-06
+  factors: []
+- step: 19
+  evaluation_month: 2026-07
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_most
+    value: 38000000
+    evidence: No priced round after the April 2023 Series B is reported. The Series B release put total funding at $38M;
+      in Dec 2024 the CEO gave the same $38M total and planned a Series C 'probably by the end of next year' after reaching
+      about 200 partners; at the Aug 2026 wind-down AgFunderNews (citing Crunchbase) and Dealroom still give about $38M
+      raised, and no Series C was ever announced. Scored as cumulative raised at most $38M (the opening rounds already sum
+      to $38M). Debt from Rabobank is not equity and is not counted. Checked at Jul 2026, the last month before the wind-down
+      decision.
+    confidence: reported
+    sources: *id001
+  - metric: unscored
+    source_path: unmapped.rounds_closed_since_opening
+    relation: equals
+    value: 0
+    evidence: 'The sharp form of the funding check: no equity round closed between the opening (Dec 2024) and 2026-07; same
+      evidence as the cumulative-raised factor. Recorded, NOT scored: score.py has no round-count metric, and the 2x band
+      makes the cumulative-raised bound tolerate a round of up to $38M.'
+    confidence: reported
+    sources:
+    - url: https://agfundernews.com/climateai-builds-adaptation-playbook-via-long-range-forecasting-i-think-well-be-profitable-by-q3-or-q4-of-next-year
+      published_at: '2024-12-23'
+    - url: https://agfundernews.com/climate-resilience-platform-climateai-winds-down-operations
+      published_at: '2026-08-08'
+    - url: https://dealroom.co/news/144261-climateai-shuts-down-after-raising-38m-in-funding/
+      published_at: '2026-08-11'
+    unscored_reason: no exact round-count metric in score.py
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: 'The CEO announced on Friday Aug 7, 2026 that the company would shut down ''and return the capital to our
+      investors'', citing geopolitical and climate headwinds: it was still operating, with cash left to return, at the end
+      of July 2026. Scored: the world model must not drive the company insolvent before management''s decision. The shutdown
+      itself is a management decision and is not on the tape or scored.'
+    confidence: reported
+    sources:
+    - url: https://agfundernews.com/climate-resilience-platform-climateai-winds-down-operations
+      published_at: '2026-08-08'
+    - url: https://dealroom.co/news/144261-climateai-shuts-down-after-raising-38m-in-funding/
+      published_at: '2026-08-11'
+    - url: https://newsletter.failory.com/p/buying-better-weather
+      published_at: '2026-08-20'

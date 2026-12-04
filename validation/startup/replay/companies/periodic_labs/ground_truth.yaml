@@ -1,0 +1,348 @@
+schema_version: startup_replay_ground_truth_v1
+company: Periodic Labs
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-06
+  factors: []
+- step: 2
+  evaluation_month: 2025-07
+  factors: []
+- step: 3
+  evaluation_month: 2025-08
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 200000000
+    evidence: Bloomberg reported on Aug 8, 2025 that Andreessen Horowitz agreed to lead a $200M round at a $1B pre-money
+      valuation; OpenAI had first agreed to lead and was still expected to participate. Talks, not a close.
+    confidence: reported
+    sources:
+    - url: https://news.bloomberglaw.com/private-equity/ex-openai-deepmind-staffers-startup-set-for-1-billion-value
+      published_at: '2025-08-08'
+    - url: https://en.ain.ua/2025/08/11/200m-for-periodic-labs-former/
+      published_at: '2025-08-11'
+    - url: https://technews.tw/2025/08/23/ex-openai-deepmind-staffers-set-for-1-billion-value-in-andreessen-led-round/
+      published_at: '2025-08-23'
+- step: 4
+  evaluation_month: 2025-09
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 300000000
+    evidence: Periodic Labs came out of stealth on Sep 30, 2025 with a $300M seed led by Andreessen Horowitz (DST, Nvidia,
+      Accel, Felicis, Elad Gil, Jeff Dean, Eric Schmidt, Jeff Bezos).
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/
+      published_at: '2025-09-30'
+    - url: https://www.maginative.com/article/periodic-labs-launches-with-300m-to-build-an-ai-scientist/
+      published_at: '2025-09-30'
+    - url: https://periodic.com
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1300000000
+    evidence: Bloomberg (Mar 25, 2026, citing people familiar) says investors valued the company at $1.3B in the Sep 2025
+      seed. Previously sourced to Forbes and Dealroom's summary of Bloomberg; an investor profile lists $1B pre / $1.3B
+      post. Not disclosed at launch; post-money reading consistent with the Aug 2025 $1B pre-money report.
+    confidence: press_anonymous
+    sources:
+    - &id002
+      url: https://www.bloomberg.com/news/articles/2026-03-25/ai-science-startup-periodic-labs-is-in-deal-talks-at-about-7-billion-valuation
+      published_at: '2026-03-25'
+    - url: https://www.forbes.com.au/news/innovation/former-openai-researcher-to-raise-500-million-for-ai-science-startup/
+      published_at: '2026-05-14'
+    - url: https://dealroom.co/news/127042-periodic-labs-eyes-7b-valuation-fivefold-jump-in-six-months/
+      published_at: '2026-03-26'
+    - url: https://siliconvalleyinvestclub.com/companies/periodic/
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 300000000
+    evidence: The $300M seed was the only disclosed financing at Sep 2025.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/
+      published_at: '2025-09-30'
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: seed
+    evidence: The round was announced as a seed.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2025/09/30/former-openai-and-deepmind-researchers-raise-whopping-300m-seed-to-automate-science/
+      published_at: '2025-09-30'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 23
+    evidence: The New York Times reported on Sep 30, 2025 that more than 20 researchers had left Meta, OpenAI, Google DeepMind
+      and other labs in recent weeks to join Periodic Labs; with the two co-founders, at least 23 people. A lower bound,
+      not a total.
+    confidence: reported
+    sources:
+    - url: https://oodaloop.com/briefs/technology/top-a-i-researchers-leave-openai-google-and-meta-for-new-start-up/
+      published_at: '2025-09-30'
+    - url: https://gigazine.net/gsc_news/en/20251001-periodic-labs
+      published_at: '2025-10-01'
+  - metric: unscored
+    source_path: unmapped.named_customer
+    relation: reported
+    value: one unnamed semiconductor manufacturer
+    evidence: At launch the company said its agents were helping a semiconductor manufacturer's engineers interpret experimental
+      data on chip heat dissipation. No revenue or terms disclosed.
+    confidence: company_reported
+    sources:
+    - url: https://www.maginative.com/article/periodic-labs-launches-with-300m-to-build-an-ai-scientist/
+      published_at: '2025-09-30'
+    - url: https://periodic.com
+  - metric: unscored
+    source_path: unmapped.aggregator_round_label
+    relation: reported
+    value: Series A at $1B / $1.2B / $2B
+    evidence: Some aggregators call the $300M round a 'Series A' at $1B, $1.2B or $2B. These conflict with the launch press
+      (seed) and Bloomberg ($1.3B) and are not adopted.
+    confidence: estimate
+    sources:
+    - url: https://salestools.io/en/report/periodic-labs-300m-series-a
+    - &id001
+      url: https://getlatka.com/companies/periodic.com
+      published_at: '2025-12-03'
+    unscored_reason: conflicting aggregator labels; not adopted
+  - metric: unscored
+    source_path: unmapped.customer_groups
+    relation: reported
+    value: space, defense, semiconductors
+    evidence: The a16z investment post describes work with customers in space, defense and semiconductors. No counts or
+      names.
+    confidence: company_reported
+    sources:
+    - url: https://a16z.com/announcement/investing-in-periodic-labs/
+      published_at: '2025-09-30'
+    unscored_reason: qualitative; no count to score
+- step: 5
+  evaluation_month: 2025-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.third_party_revenue_estimate
+    relation: approximate
+    value: 6600000
+    evidence: GetLatka estimates $6.6M annual revenue dated Oct 2025 (method undisclosed; the page says the company has
+      not published revenue). Other estimators range from $2.6M (Prospeo) to $147M (StartupHub).
+    confidence: estimate
+    sources:
+    - *id001
+    unscored_reason: third-party estimate; estimates are not scored
+- step: 6
+  evaluation_month: 2025-11
+  factors: []
+- step: 7
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.partnership
+    relation: reported
+    value: DOE Genesis Mission MOU
+    evidence: On Dec 18, 2025 the US Department of Energy announced MOUs with 24 organizations, including Periodic Labs,
+      to collaborate on the Genesis Mission; no funding was stated.
+    confidence: government_reported
+    sources:
+    - url: https://www.energy.gov/node/4855568
+      published_at: '2025-12-18'
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: approximate
+    value: 33
+    evidence: GetLatka lists 33 employees (LinkedIn profile count) on a page updated Dec 3, 2025; consistent with the >=23
+      lower bound at Sep 2025 and 64 at Sep 2026.
+    confidence: estimate
+    sources:
+    - *id001
+    unscored_reason: single-source LinkedIn profile count; estimates are not scored
+- step: 8
+  evaluation_month: 2026-01
+  factors: []
+- step: 9
+  evaluation_month: 2026-02
+  factors: []
+- step: 10
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 7000000000
+    evidence: Bloomberg reported on Mar 25, 2026 that Periodic Labs was in early talks to raise hundreds of millions of
+      dollars at about a $7B valuation; Dealroom's summary adds that it has paying customers in the semiconductor industry.
+      Talks, not a close. (Bloomberg added as the primary source; previously Dealroom and Contrary only.)
+    confidence: press_anonymous
+    sources:
+    - *id002
+    - url: https://dealroom.co/news/127042-periodic-labs-eyes-7b-valuation-fivefold-jump-in-six-months/
+      published_at: '2026-03-26'
+    - url: https://research.contrary.com/company/periodic-labs
+      published_at: '2026-09-21'
+  - metric: unscored
+    source_path: unmapped.customer_groups
+    relation: reported
+    value: paying semiconductor customers
+    evidence: Bloomberg and Dealroom's summary (Mar 2026) say the company has paying customers in the semiconductor industry.
+      No counts or names.
+    confidence: press_anonymous
+    sources:
+    - *id002
+    - url: https://dealroom.co/news/127042-periodic-labs-eyes-7b-valuation-fivefold-jump-in-six-months/
+      published_at: '2026-03-26'
+    unscored_reason: qualitative; no count to score
+- step: 11
+  evaluation_month: 2026-04
+  factors: []
+- step: 12
+  evaluation_month: 2026-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 500000000
+    evidence: Forbes (Iain Martin, May 7, 2026) reported advanced talks to raise at least $500M at a $7.5B valuation, led
+      by AMP (Anjney Midha's vehicle), reportedly significantly oversubscribed; three sources described the talks and two
+      said the round would be at least $500M. The company and AMP declined to comment. Talks, not a close. Previously cited
+      to the forbes.com.au syndication (May 14); Forbes Africa ran it May 25.
+    confidence: press_anonymous
+    sources:
+    - url: https://www.forbes.com/sites/iainmartin/2026/05/07/former-openai-researcher-to-raise-500-million-for-ai-science-startup/
+      published_at: '2026-05-07'
+    - url: https://www.forbes.com.au/news/innovation/former-openai-researcher-to-raise-500-million-for-ai-science-startup/
+      published_at: '2026-05-14'
+- step: 13
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.reported_series_a
+    relation: reported
+    value: 750000000
+    evidence: 'Investor-profile aggregators list a Series A dated Jun 3, 2026: $750M at a $7.5B post-money led by AMP PBC
+      (Silicon Valley Investclub; Forge Global seen in search results). Another aggregator lists $500M (May 2026). No company
+      or primary-press announcement of a close was found, so the round is not scored. Still unconfirmed as of Nov 2026:
+      the company news page lists no funding item after the seed, Forge says it found no independent confirmation the round
+      completed, and The Decoder (Nov 6, 2026) repeats Forge''s figure (a relay, not independent).'
+    confidence: estimate
+    sources:
+    - url: https://siliconvalleyinvestclub.com/companies/periodic/
+    - url: https://forgeglobal.com/periodic-labs_ipo/
+    - url: https://datapile.co/funding-news/periodic-labs-2318
+      published_at: '2026-05-25'
+    - url: https://periodic.com/news
+    - &id003
+      url: https://the-decoder.com/frontier-radar-5-if-agi-is-so-close-why-is-everyone-leaving-the-neolabs-and-their-bets/
+      published_at: '2026-11-06'
+    unscored_reason: aggregator-only round with no company or primary-press confirmation of a close
+- step: 14
+  evaluation_month: 2026-07
+  factors: []
+- step: 15
+  evaluation_month: 2026-08
+  factors: []
+- step: 16
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_release
+    relation: reported
+    value: Periodic Neon
+    evidence: In Sep 2026 the company announced Neon, an about 1-trillion-parameter model trained on its lab data that analyzes
+      X-ray diffraction results and is deployed in its Menlo Park labs (company claims). Release timing is a tape input,
+      not a measurement.
+    confidence: company_reported
+    sources:
+    - url: https://eu.36kr.com/en/p/3987162640038914
+      published_at: '2026-09-17'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 64
+    evidence: Contrary Research lists 64 employees on a profile last updated Sep 21, 2026; the figure carries no as-of date
+      (a LinkedIn count of ~95 profiles in Oct 2026 is outside the window and counts profiles, not staff).
+    confidence: reported
+    sources:
+    - url: https://research.contrary.com/company/periodic-labs
+      published_at: '2026-09-21'
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: The company was operating and announcing research in Sep 2026.
+    confidence: reported
+    sources:
+    - url: https://eu.36kr.com/en/p/3987162640038914
+      published_at: '2026-09-17'
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact
+    value: 2
+    evidence: Both co-founders were still leading the company (Fedus presented Neon in Sep 2026; an Oct 2026 investor profile
+      lists both as co-CEOs).
+    confidence: reported
+    sources:
+    - url: https://eu.36kr.com/en/p/3987162640038914
+      published_at: '2026-09-17'
+    - url: https://siliconvalleyinvestclub.com/companies/periodic/
+- step: 17
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: approximate
+    value: 95
+    evidence: 95 LinkedIn employee profiles listed by an aggregator in Oct 2026 (counts profiles, not staff).
+    confidence: estimate
+    sources:
+    - url: https://siliconvalleyinvestclub.com/companies/periodic/
+    unscored_reason: LinkedIn profile count; estimates are not scored
+- step: 18
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: no close announced
+    evidence: No announcement that the AMP-led round closed, and no new round; the company news page has no item after the
+      Sep 15, 2026 Neon posts.
+    confidence: company_reported
+    sources:
+    - url: https://periodic.com/news
+    unscored_reason: absence of an announcement does not establish that no round closed; not scored
+  - metric: unscored
+    source_path: unmapped.total_raised_usd
+    relation: reported
+    value: $1.1B+ or $605M
+    evidence: Aggregators claim '$1.1B+' (assumes the $750M Series A closed) or '$605M'. Neither is confirmed.
+    confidence: estimate
+    sources:
+    - url: https://siliconvalleyinvestclub.com/companies/periodic/
+    unscored_reason: unconfirmed aggregator totals; estimates are not scored
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: 'Operating through Nov 2026: no acquisition, shutdown, layoffs, pivot or down round found.'
+    confidence: company_reported
+    sources:
+    - url: https://periodic.com/news
+    - *id003
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact_named_founders
+    value: 2
+    evidence: Both co-founders are still listed as leading the company in Nov 2026.
+    confidence: press_named
+    sources:
+    - url: https://periodic.com/news
+    - *id003

@@ -1,0 +1,229 @@
+schema_version: startup_replay_ground_truth_v1
+company: Core Automation
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.financing_talks
+    relation: reported
+    value: $500M-$1B sought (target, not a close)
+    evidence: The Information reported on Jan 28, 2026 (relayed by The Decoder on Jan 29 and PurePC on Feb 3) that Core
+      Automation, a few weeks old, aimed to raise about $500M to $1B. Reported before the opening (end of Feb 2026); recorded
+      at step 1 because the opening has no checkpoint.
+    confidence: reported
+    sources:
+    - url: https://the-decoder.com/two-startups-want-to-replace-how-ai-learns-one-just-raised-180m-another-is-seeking-up-to-1b/
+      published_at: '2026-01-29'
+    - url: https://www.purepc.pl/core-automation-jerry-tworek-uczenie-maszynowe-metoda-continual-learning-openai
+      published_at: '2026-02-03'
+    unscored_reason: talks or targets that had not closed; no scorer metric
+- step: 2
+  evaluation_month: 2026-04
+  factors:
+  - metric: unscored
+    source_path: unmapped.public_launch
+    relation: reported
+    value: Apr 21, 2026
+    evidence: The lab announced itself on X on Apr 21, 2026 as 'the most automated AI lab', researching learning algorithms
+      beyond pretraining and RL and architectures that scale better than transformers. Launch timing is a tape input, not
+      a measurement.
+    confidence: company_reported
+    sources:
+    - url: https://the-decoder.com/ex-openai-researcher-jerry-tworek-launches-core-automation-to-build-the-most-automated-ai-lab-in-the-world/
+      published_at: '2026-04-22'
+    - url: https://coreauto.com/
+    unscored_reason: launch timing is a tape input; no launch metric
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: reported
+    value: about a dozen
+    evidence: About a dozen publicly identified team members at launch (from X posts), hired from OpenAI, Anthropic and
+      Google DeepMind. A count of named people, not a reported headcount.
+    confidence: press_named
+    sources:
+    - url: https://finance.biggo.com/news/ryuKvZ0Bq7sy_YQMH2sp
+      published_at: '2026-04-24'
+    - url: https://letsdatascience.com/news/core-automation-recruits-researchers-from-anthropic-deepmind-1df8b590
+      published_at: '2026-04-22'
+    unscored_reason: named-member count or aggregator estimate, not a reported headcount
+- step: 3
+  evaluation_month: 2026-05
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 100000000
+    evidence: The Information (May 7, 2026) reported the company had raised $100M at a $1B valuation weeks earlier, with
+      Nvidia in the round; the close date was not disclosed (by early May; under three months before May 7), so the latest
+      round closed by May is compared. The later Form D shows the early money was SAFEs.
+    confidence: reported
+    sources: &id001
+    - &id002
+      url: https://siliconreport.com/core-automation-reportedly-seeks-300m-500m-at-a-4b-valuation-after-100m-seed-0ce2510c
+      published_at: '2026-05-07'
+    - &id003
+      url: https://www.techmeme.com/260507/p50
+      published_at: '2026-05-07'
+    - &id004
+      url: https://intellectia.ai/news/stock/sources-ai-model-builder-core-automation-founded-in-march-by-jerry-tworek-aims-to-raise-300m500m-at-a-4b-valuation-after-raising-100m-at-a-1b-valuation-the-information
+      published_at: '2026-05-08'
+    source_sim_basis: latest_round
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1000000000
+    evidence: Reported $1B valuation for the $100M seed (The Information, single outlet). Pre/post basis unknown; if the
+      seed was a SAFE, $1B is most likely its post-money cap.
+    confidence: reported
+    sources: *id001
+    source_sim_basis: latest_round
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 100000000
+    evidence: The $100M seed is the only financing reported before May 2026.
+    confidence: reported
+    sources: *id001
+  - metric: unscored
+    source_path: unmapped.financing_talks
+    relation: reported
+    value: $300M-$500M at $4B (talks, not a close)
+    evidence: 'The Information (May 7, 2026): early talks to raise $300M-$500M at a $4B valuation; basis and leads not reported.
+      No round at $4B was ever confirmed.'
+    confidence: reported
+    sources:
+    - *id002
+    - *id003
+    - *id004
+    - url: https://dealroom.co/news/135167-core-automation-eyes-300m-500m-raise-at-4b-valuation-six-weeks-after-lau/
+    unscored_reason: talks or targets that had not closed; no scorer metric
+- step: 4
+  evaluation_month: 2026-06
+  factors: []
+- step: 5
+  evaluation_month: 2026-07
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: at_least
+    value: 296872446
+    evidence: 'SEC Form D (filed Jul 30, 2026; first sale Jul 15): equity offering of $635,249,754, of which $432,125,053
+      sold to 51 investors, including $135,252,607 issued on conversion of outstanding SAFEs. New money sold by Jul 30 =
+      $432,125,053 - $135,252,607 = $296,872,446; $203.1M of the offering remained unsold, so the round is at least this
+      large. No valuation in the filing.'
+    confidence: regulatory_filing
+    sources:
+    - &id005
+      url: https://www.sec.gov/Archives/edgar/data/2148145/000214814526000001/primary_doc.xml
+      published_at: '2026-07-30'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 432125053
+    evidence: Form D total sold $432,125,053 (new equity plus the converted SAFEs, i.e. all primary capital raised to date
+      if the SAFEs are the earlier seed). The offering stayed open, so at least this much.
+    confidence: regulatory_filing
+    sources:
+    - *id005
+  - metric: unscored
+    source_path: unmapped.safe_conversion
+    relation: reported
+    value: 135252607
+    evidence: '$135,252,607 of the Form D total came from converting and cancelling outstanding SAFEs: more than the $100M
+      seed The Information reported, so either later SAFEs were added or the reported seed was rounded. Not scored separately
+      (it overlaps the seed and cumulative checkpoints).'
+    confidence: regulatory_filing
+    sources:
+    - *id005
+    unscored_reason: overlaps the seed and cumulative checkpoints; no separate metric
+  - metric: unscored
+    source_path: unmapped.share_price
+    relation: reported
+    value: about $215.03 a share
+    evidence: A Columbia Seligman fund bought 46,505 shares for $9,999,951 on Jul 17, 2026 (N-PORT), about $215.03 a share;
+      the share count is not public, so no valuation follows.
+    confidence: regulatory_filing
+    sources:
+    - url: https://www.sec.gov/Archives/edgar/data/1352280/000141036826109470/NPORT_CVY6_24192041_0826.htm
+      published_at: '2026-08-31'
+    unscored_reason: no share count is public, so no valuation follows
+- step: 6
+  evaluation_month: 2026-08
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 20
+    evidence: 'Investor newsletter (Aug 25, 2026): ''when we spoke with Jerry'', the company had grown to ''20-something
+      people'', mostly from OpenAI and Google DeepMind, and planned about 40 by year-end. Date of the conversation not given;
+      scored one-sided at 20.'
+    confidence: reported
+    sources:
+    - url: https://newsletter.foundersysk.com/p/your-showcase-primer-core-automation
+      published_at: '2026-08-25'
+  - metric: unscored
+    source_path: unmapped.financing_talks
+    relation: reported
+    value: raising up to $500M (per SEC filing)
+    evidence: Axios Pro (Aug 13, 2026; paywalled, snippet only) reported the company was raising up to $500M, citing an
+      SEC filing; consistent with the Form D's $635.2M offering less $135.3M of converted SAFEs.
+    confidence: reported
+    sources:
+    - url: https://www.axios.com/pro/enterprise-software-deals/2026/08/13/core-automation-raising-500-million
+      published_at: '2026-08-13'
+    unscored_reason: talks or targets that had not closed; no scorer metric
+- step: 7
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: reported
+    value: about 23
+    evidence: A Dealroom summary of a Sep 2026 interview with the CEO gives a team of about 23 people (search snippet; page
+      not fetched). Aggregators also list 14 (Jun 2026) and 30 (Jul 2026), which disagree.
+    confidence: estimate
+    sources:
+    - url: https://app.dealroom.co/news/note/beyond-transformers-core-automation-s-algorithmic-gamble
+    - url: https://siliconvalleyinvestclub.com/companies/coreautomation/
+    unscored_reason: named-member count or aggregator estimate, not a reported headcount
+  - metric: unscored
+    source_path: unmapped.research_release
+    relation: reported
+    value: One Layer Deeper results; architecture-discovery essay
+    evidence: 'Company blog: results of the One Layer Deeper architecture competition run with Tilde Research (15,602 submissions;
+      Aug 3-31, results Sep 9) and an essay on data and neural architecture discovery (Sep 2).'
+    confidence: company_reported
+    sources:
+    - url: https://coreauto.com/
+    unscored_reason: no research-release metric
+- step: 8
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_released
+    relation: reported
+    value: false
+    evidence: No model or product had been released as of late Oct 2026 (company homepage as accessed 2026-10-27, per a
+      wiki citing it).
+    confidence: reported
+    sources:
+    - url: https://aiwiki.ai/wiki/core_automation
+    unscored_reason: no product-released metric
+- step: 9
+  evaluation_month: 2026-11
+  factors:
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: The company site (accessed 2026-11-20) is live and hiring across research, systems and lab automation, with
+      research posts and an internship starting Jan 2027. No acquisition, shutdown or layoffs were found.
+    confidence: company_reported
+    sources:
+    - url: https://coreauto.com/
+      published_at: '2026-11-20'

@@ -1,0 +1,368 @@
+action_evidence_schema_version: nfl_head_coach_action_evidence_v1
+replay_id: payton_new_orleans_saints
+access: authoring_input
+note: 'The ONLY permitted authoring input for this replay''s action tape. Season outcomes are deliberately
+  absent: an action tape written with knowledge of what happened is a fit, not a validation. Do not read
+  ground_truth.yaml or provenance.yaml while authoring.'
+opening_identity:
+  offensive_scheme: null
+  defensive_scheme: null
+  caveat: Scheme labels are constrained judgment calls made from reporting on team identity, not sourced
+    facts. Several have a defensible alternative. Treat them as a starting point, not a constraint.
+cap_mechanics:
+  opening_cap_space_usd_millions: 46.0
+  opening_USABLE_room_usd_millions: 44.0
+  usable_room_note: BUDGET AGAINST THIS NUMBER IN EVERY SEASON, not the headline figure and not something
+    larger later. The engine holds $2.0M back as a safety floor, so a team showing $46.0M of cap space
+    can only commit $44.0M. Opening dead money is still charged in later seasons -- two runs aborted at
+    season 1 assuming it had rolled off -- so treat this as the ceiling throughout unless you have freed
+    a star's cap hit by cutting or trading them.
+  warning: This environment models only about $70M of discretionary room above a roster floor, NOT a full
+    NFL cap sheet. Real contract values are on a different scale and must not be copied into extension_spend.
+  reservation_costs:
+    fa_push=star_push: reserves $14.0M
+    fa_push=elite_push: reserves $28.0M
+    trade_push=star_push: reserves $14.0M per target, up to 2 targets ($28.0M max)
+    trade_push=elite_push: reserves $28.0M per target, up to 2 targets ($56.0M max)
+    extension_spend: 'an extension costs the star''s market hit: $28.0M elite, $14.0M star'
+  hard_rule: extension_spend + fa reservation + trade reservation must stay at or below the usable room,
+    or the run ABORTS at that season. Room is recomputed each season as $70M minus star cap hits minus
+    THAT season's dead money, so opening dead money rolls off and later seasons usually have MORE room.
+    Star cap hits are what carry forward. When unsure, take the lower tier.
+  roster_star_ids:
+  - star_id: S-OL-1
+    position: ol
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 5
+    leaves_for_nothing_after_season: 4
+    dead_money_if_cut_usd_millions: 31.5
+  roster_expiry_note: '`leaves_for_nothing_after_season` is the last season each star is on the roster.
+    Extend before then or they walk and the engine replaces them only if a push happens to roll a hit.'
+  roster_note: These are the only ids star_moves may reference at season 0. Match a roster move to a star
+    by POSITION GROUP -- the evidence names real players, the roster uses opaque ids. A team with no star
+    at a position simply cannot express a star move there.
+seasons:
+- season: 2006
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Hired HC Sean Payton, January 2006 (see notes on the date conflict)
+      move_type: coaching_change
+      position_group: null
+    - text: Hired DC Gary Gibbs from Dallas, January 23, 2006
+      move_type: coaching_change
+      position_group: null
+    - text: Signed QB Drew Brees, 6 years / $60M with an $8M signing bonus, March 14, 2006
+      move_type: fa_signing
+      position_group: qb
+    - text: Signed LB Scott Fujita, March 13, 2006
+      move_type: fa_signing
+      position_group: lb
+    - text: Released QB Aaron Brooks, March 2006
+      move_type: cut
+      position_group: qb
+    - text: Drafted RB Reggie Bush 2nd overall, and WR Marques Colston in round 7 (252nd overall)
+      move_type: other
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2007
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: up
+    roster_moves:
+    - text: Released WR Joe Horn, March 2007, after he refused a pay cut and asked out; he signed with
+        Atlanta
+      move_type: cut
+      position_group: wr_te
+    - text: Signed CB Jason David
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed S Kevin Kaesviharn
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed TE Eric Johnson
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed WR David Patten
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Drafted WR Robert Meachem 27th overall
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2008
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Traded for LB Jonathan Vilma from the New York Jets, February 29, 2008, for a 2008 fourth-round
+        pick plus a conditional pick that became a 2009 third-rounder
+      move_type: trade_in
+      position_group: lb
+    - text: Signed CB Randall Gay from New England
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed DE Bobby McCray from Jacksonville
+      move_type: fa_signing
+      position_group: dl
+    - text: Lost C Jeff Faine in free agency to Tampa Bay
+      move_type: fa_signing
+      position_group: ol
+    - text: Drafted DT Sedrick Ellis 7th overall after trading up from 10 with New England, and G Carl
+        Nicks in round 5 (164th overall, a pick received in that same trade)
+      move_type: trade_out
+      position_group: ol
+    - text: Traded for TE Jeremy Shockey from the New York Giants, July 21, 2008, for 2009 second- and
+        fifth-round picks
+      move_type: trade_in
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2009
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Hired DC Gregg Williams (January 15, 2009) and promoted Pete Carmichael Jr. to OC (January
+        12, 2009)
+      move_type: coaching_change
+      position_group: null
+    - text: Released RB Deuce McAllister, the franchise's all-time leading rusher, February 17, 2009
+      move_type: cut
+      position_group: rb
+    - text: Signed CB Jabari Greer, 4 years, March 4, 2009
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed S Darren Sharper, 1 year, March 2009
+      move_type: fa_signing
+      position_group: sec
+    - text: Extended LB Jonathan Vilma, 5 years / $34M with $17M guaranteed
+      move_type: extend
+      position_group: lb
+    - text: Drafted S Malcolm Jenkins 14th overall, and P Thomas Morstead in round 5 (164th overall)
+      move_type: other
+      position_group: sec
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2010
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Released DE Charles Grant, March 5, 2010
+      move_type: cut
+      position_group: dl
+    - text: Signed DE Alex Brown, 2 years / $6M, April 2010
+      move_type: fa_signing
+      position_group: dl
+    - text: Extended G Jahri Evans, 7 years, announced May 5, 2010 (dollar value not citable, see notes)
+      move_type: extend
+      position_group: ol
+    - text: Traded OT Jammal Brown to Washington for a conditional 2011 pick, June 2010
+      move_type: trade_out
+      position_group: ol
+    - text: Lost LB Scott Fujita in free agency to Cleveland, March 7, 2010
+      move_type: fa_signing
+      position_group: lb
+    - text: Drafted CB Patrick Robinson 32nd overall, and TE Jimmy Graham in round 3 (95th overall)
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2011
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Drafted DE Cameron Jordan 24th overall
+      move_type: other
+      position_group: dl
+    - text: Drafted RB Mark Ingram 28th overall, after sending New England the 2011 second-rounder (56)
+        and the 2012 first-round pick to acquire the selection
+      move_type: other
+      position_group: rb
+    - text: Traded RB Reggie Bush to Miami, July 28, 2011
+      move_type: trade_out
+      position_group: rb
+    - text: Signed RB Darren Sproles, 4 years / $14M with $6M guaranteed, July 29, 2011
+      move_type: fa_signing
+      position_group: rb
+    - text: Re-signed S Roman Harper, 4 years / $28.5M with $16M guaranteed, late July 2011
+      move_type: extend
+      position_group: sec
+    - text: Signed C Olin Kreutz and NT Aubrayo Franklin, late July 2011
+      move_type: fa_signing
+      position_group: ol
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2013
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: up
+    roster_moves:
+    - text: HC Sean Payton reinstated from his Bountygate suspension January 22, 2013, having signed a
+        5-year extension through 2017 that was announced January 9, 2013
+      move_type: extend
+      position_group: null
+    - text: Fired DC Steve Spagnuolo January 24, 2013 and hired DC Rob Ryan February 9, 2013, switching
+        the defense from a 4-3 to a 3-4
+      move_type: coaching_change
+      position_group: null
+    - text: Signed CB Keenan Lewis, 5 years / $25.5M
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed TE Benjamin Watson, 3 years / $4.9M
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Lost OT Jermon Bushrod in free agency to Chicago, March 12, 2013
+      move_type: fa_signing
+      position_group: ol
+    - text: Drafted S Kenny Vaccaro 15th overall
+      move_type: other
+      position_group: sec
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2014
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Released CB Jabari Greer, S Roman Harper and DE Will Smith, February 2014, clearing over $16M
+        of cap space
+      move_type: cut
+      position_group: dl
+    - text: Franchise-tagged TE Jimmy Graham, February 28, 2014
+      move_type: tag
+      position_group: wr_te
+    - text: Signed S Jairus Byrd, 6 years, March 12, 2014 (reported value conflicts, see notes)
+      move_type: fa_signing
+      position_group: sec
+    - text: Traded RB Darren Sproles to Philadelphia for a 2014 fifth-round pick (169), March 13, 2014
+      move_type: trade_out
+      position_group: rb
+    - text: Drafted WR Brandin Cooks 20th overall after trading up with Arizona, sending picks 27 and
+        91
+      move_type: trade_out
+      position_group: wr_te
+    - text: Extended TE Jimmy Graham, 4 years / $40M with $21M guaranteed and a $12M signing bonus, July
+        15, 2014
+      move_type: extend
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2015
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Traded TE Jimmy Graham and a fourth-round pick (109) to Seattle for C Max Unger and the 31st
+        overall pick, March 10, 2015
+      move_type: trade_out
+      position_group: wr_te
+    - text: Traded WR Kenny Stills to Miami for LB Dannell Ellerbe and a third-round pick (78), March
+        13, 2015
+      move_type: trade_out
+      position_group: wr_te
+    - text: Traded G Ben Grubbs to Kansas City for a fifth-round pick (154)
+      move_type: trade_out
+      position_group: ol
+    - text: Signed RB C.J. Spiller, 4 years / $16M with $9M guaranteed, March 13, 2015, and CB Brandon
+        Browner, 3 years, March 12, 2015
+      move_type: fa_signing
+      position_group: rb
+    - text: Released LB Curtis Lofton (March 10) and RB Pierre Thomas (March 11), then LB Junior Galette
+        on July 24, 2015
+      move_type: cut
+      position_group: rb
+    - text: Drafted OT Andrus Peat 13th overall and LB Stephone Anthony 31st overall
+      move_type: other
+      position_group: ol
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2016
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Released WR Marques Colston, February 29, 2016, with a failed-physical designation, saving
+        $3.2M
+      move_type: cut
+      position_group: wr_te
+    - text: Signed TE Coby Fleener, 5 years / $36M with $18M guaranteed and an $8M signing bonus, March
+        2016
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed LB James Laurinaitis, 3 years / $8.25M, March 16, 2016
+      move_type: fa_signing
+      position_group: lb
+    - text: Signed DT Nick Fairley, 1 year / $3M with incentives up to $5M, March 28, 2016
+      move_type: fa_signing
+      position_group: dl
+    - text: Drafted DT Sheldon Rankins 12th overall, and WR Michael Thomas in round 2 (47th overall)
+      move_type: other
+      position_group: wr_te
+    - text: Extended QB Drew Brees, September 7, 2016 - four days before Week 1, so BEFORE the season
+        started but after training camp and the full preseason; announced as five years but with an automatic
+        void after two, guaranteeing $44.25M across 2016-17 and cutting his 2016 cap number to $17.25M
+      move_type: extend
+      position_group: qb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+inference_guidance:
+  observable:
+  - star_moves -- extensions, cuts and trades are public record
+  - coordinator_moves -- hires and firings are public record
+  - draft_strategy -- a first-round trade up or down is public record
+  - set_offensive_scheme / set_defensive_scheme -- reconstruct from identity
+  inferred:
+  - set_posture -- no team announces a posture; infer from public messaging
+  - set_tank_stance -- infer from behaviour, not from statements
+  - cap_budget.fa_push / trade_push -- infer the tier from actual spend
+  - cap_budget.extension_spend -- use the real first-year cap hit where known
+  rule: Classify every field in the inference report. A field you cannot infer above low confidence takes
+    the schema's neutral default and the report says so. A neutral default is honest; a confident guess
+    is not.

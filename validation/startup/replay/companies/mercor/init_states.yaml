@@ -1,0 +1,469 @@
+default:
+- clock:
+    company_age_months: 21
+  company_status:
+    status: operating
+  strategy:
+    business_strategy: The company operates an AI-assisted labor marketplace that screens candidates with automated interviews,
+      matches them to hourly, part-time and full-time work, and manages contractor payments. As of September 2024 its
+      strongest demand came from AI labs and technology companies hiring specialists; management's stated long-run goal
+      was a unified global labor market.
+    product_strategy: ''
+    last_change_kind: none
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Age 21; left a top US university in 2023 to run the company full-time; fellow of a selective program
+      for young founders (March 2024). Co-founded the company in January 2023 matching overseas engineers with startups
+      and took it to a $1M revenue run rate and $80K profit before outside funding; runs product and sales. Earlier ran
+      a small web business in high school. First-time founder; raised a seed led by a top-tier fund (2023) and a preempted
+      $30M Series A led by a top-tier venture firm (September 2024).
+    status: active
+    annual_salary: 133889.17
+    equity_fraction: 0.23
+    joined_month: 0
+    skills:
+      engineering: 0.3
+      research: 0.2
+      product_design: 0.7
+      sales: 0.7
+      marketing: 0.5
+      fundraising: 0.7
+      recruiting_leadership: 0.5
+      operations: 0.5
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Age 21; left a top US university in 2023 to run the company full-time; fellow of a selective program
+      for young founders (March 2024). Built the company's AI interviewer and matching models with his co-founders (fine-tuned
+      off-the-shelf models on the company's hiring data). Won US national high-school policy-debate championships (2021)
+      with the COO. First-time founder.
+    status: active
+    annual_salary: 133889.17
+    equity_fraction: 0.23
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.4
+      product_design: 0.5
+      sales: 0.3
+      marketing: 0.3
+      fundraising: 0.3
+      recruiting_leadership: 0.5
+      operations: 0.3
+  - person_id: founder_coo
+    kind: founder
+    role: COO
+    function: operations_and_admin
+    background: Age 21; left a top US university in 2023 to run the company full-time; fellow of a selective program
+      for young founders (March 2024). Runs enterprise contracts and operations. Won US national high-school policy-debate
+      championships (2021) with the CTO. First-time founder.
+    status: active
+    annual_salary: 133889.17
+    equity_fraction: 0.23
+    joined_month: 0
+    skills:
+      engineering: 0.3
+      research: 0.2
+      product_design: 0.3
+      sales: 0.5
+      marketing: 0.3
+      fundraising: 0.3
+      recruiting_leadership: 0.5
+      operations: 0.7
+  team:
+    headcount:
+      engineering_and_product: 6
+      go_to_market: 1
+      operations_and_admin: 5
+    average_salary:
+      engineering_and_product: 147619.05
+      go_to_market: 125000.0
+      operations_and_admin: 121428.57
+    strength:
+      engineering_and_product: 0.6
+      go_to_market: 0.6
+      operations_and_admin: 0.5
+    morale: 0.8
+    founder_reputation: 0.6
+    build_hours: 1470.5
+    seller_ftes: 2.1
+  products:
+  - product_id: expert_talent_platform
+    description: A platform that uses automated resume review, AI interviews, matching, and payments to connect companies
+      with specialized full-time, part-time, and hourly talent.
+    difficulty_hours: 15000.0
+    effective_hours: 12000.0
+    readiness: 0.8
+    quality: 1.6
+  customer_groups:
+  - group_id: ai_labs_and_tech_employers
+    description: AI labs hiring expert contractors (writers, engineers, other specialists) to create training data, plus
+      technology, consulting, engineering, finance and law employers hiring hourly, part-time and full-time talent
+    customer_unit: company
+    tam_annual_usd: 15000000000.0
+    sales_cycle_months: 2.0
+    decisions_per_seller: 10.0
+  offers:
+  - offer_id: offer_expert_talent_platform_ai_labs
+    product_id: expert_talent_platform
+    group_id: ai_labs_and_tech_employers
+    price: 125000.0
+    price_basis: recurring
+    pricing_structure: usage
+    motion: sold
+    retired: false
+    lead_rate: 8.1
+    referral_rate: 0.05
+    win_rate: 0.3
+    churn_rate: 0.01
+    pipeline: 13
+    paying_customers: 8
+    new_customers: 0
+    churned_customers: 0
+    starting_revenue_per_customer: 125000.0
+    expansion_rate: 0.1
+    monthly_revenue: 1410000.0
+    gross_margin: 0.3
+    top_blockers: []
+  customer_deals: []
+  plan:
+    founder_focus:
+      build: 0.5
+      sell: 0.3
+      raise: 0.1
+      recruit: 0.1
+    build_focus: []
+    headcount_target:
+      engineering_and_product: 6
+      go_to_market: 1
+      operations_and_admin: 5
+    salary_offer:
+      engineering_and_product: 147619.05
+      go_to_market: 125000.0
+      operations_and_admin: 121428.57
+    marketing_spend: 27000.0
+    product_spend: 45000.0
+  financials:
+    cash: 33898914.76
+    monthly_revenue: 1410000.0
+    arr: 16920000.0
+    monthly_net_burn: -131047.53
+    runway_months: null
+    revenue_growth_3m: 0.4779
+    revenue_growth_annualized: null
+  financial_history:
+  - company_age_months: 12
+    monthly_revenue: 83333.33
+    arr: 999999.96
+    monthly_net_burn: -15000.0
+    cash: 3695000.0
+    total_headcount: 3
+    paying_customers: 8
+  - company_age_months: 13
+    monthly_revenue: 83333.33
+    arr: 999999.96
+    monthly_net_burn: -1611.11
+    cash: 3696611.11
+    total_headcount: 3
+    paying_customers: 8
+  - company_age_months: 14
+    monthly_revenue: 83333.33
+    arr: 999999.96
+    monthly_net_burn: -1611.11
+    cash: 3698222.22
+    total_headcount: 3
+    paying_customers: 8
+  - company_age_months: 15
+    monthly_revenue: 126090.48
+    arr: 1513085.76
+    monthly_net_burn: -14438.25
+    cash: 3712660.47
+    total_headcount: 3
+    paying_customers: 8
+  - company_age_months: 16
+    monthly_revenue: 190785.71
+    arr: 2289428.52
+    monthly_net_burn: -18407.93
+    cash: 3731068.4
+    total_headcount: 3
+    paying_customers: 8
+  - company_age_months: 17
+    monthly_revenue: 288675.13
+    arr: 3464101.56
+    monthly_net_burn: -8946.99
+    cash: 3740015.39
+    total_headcount: 4
+    paying_customers: 8
+  - company_age_months: 18
+    monthly_revenue: 436790.23
+    arr: 5241482.76
+    monthly_net_burn: -14553.74
+    cash: 3754569.13
+    total_headcount: 6
+    paying_customers: 8
+  - company_age_months: 19
+    monthly_revenue: 660901.08
+    arr: 7930812.959999999
+    monthly_net_burn: -4131.43
+    cash: 3758700.56
+    total_headcount: 10
+    paying_customers: 8
+  - company_age_months: 20
+    monthly_revenue: 1000000.0
+    arr: 12000000.0
+    monthly_net_burn: -9166.67
+    cash: 33767867.23
+    total_headcount: 15
+    paying_customers: 8
+  - company_age_months: 21
+    monthly_revenue: 1410000.0
+    arr: 16920000.0
+    monthly_net_burn: -131047.53
+    cash: 33898914.76
+    total_headcount: 15
+    paying_customers: 8
+  fundraising:
+    process: null
+    offers: []
+  cap_table:
+    stage: series_a
+    founders_fraction: 0.69
+    employees_fraction: 0.1
+    investors_fraction: 0.21
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 33600000.0
+    last_post_money: 250000000.0
+    rounds:
+    - stage: seed
+      instrument: safe
+      closed_month: 8
+      amount: 3600000.0
+      valuation: null
+    - stage: series_a
+      instrument: priced
+      closed_month: 20
+      amount: 30000000.0
+      valuation: 220000000.0
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'Scale AI: Supplies human-generated AI training data and evaluation to frontier labs such as
+      OpenAI and Nvidia. Raised a $1B Series F at a $13.8B valuation in May 2024. Turing: A remote-developer marketplace
+      repositioned toward expert model training and post-training services for AI labs (coding, STEM and domain knowledge).
+      Its last priced round valued it at $1.1B, with later SAFEs at a $4B cap (Jul 2024). Andela: A global tech-talent
+      marketplace valued at $1.5B (2021 Series E). It appointed former Uber executive Carrol Chang as CEO in Aug 2024
+      and was named in the press as a well-capitalized competitor. Traditional staffing and outsourcing firms adopting
+      off-the-shelf AI tools: Incumbent contract staffing that the press says could add AI screening to compete.'
+    events: []
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.22999999999999998
+      founder_cto: 0.22999999999999998
+      founder_coo: 0.22999999999999998
+    pool_fraction: 0.1
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '21':
+        financing_climate: selective
+        sector_heat: in_favor
+      '23':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models
+            on grader-scored tasks.
+          active_through: 25
+      '24':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: DeepSeek released the open R1 reasoning model (Jan 20). On Jan 27 Nvidia fell 17%, losing $589B in
+            market cap, then a record one-day loss.
+          active_through: 26
+      '26':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Turing raised a $111M Series E at a $2.2B valuation led by Khazanah Nasional; the round was priced
+            at $167M annualized revenue run rate.
+          active_through: 27
+      '27':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 28
+        - event_type: competitive
+          description: Bloomberg reported on Apr 2, 2025 that Scale AI generated about $870M of revenue in 2024, ended
+            the year at a $1.5B annualized run rate, expected about $2B of revenue in 2025, and was discussing a tender
+            offer at about a $25B valuation.
+          active_through: 28
+        - event_type: technology_shift
+          description: Cohere Labs-led researchers published 'The Leaderboard Illusion', alleging private-variant testing
+            and sampling asymmetries on Chatbot Arena; LMArena published a rebuttal.
+          active_through: 29
+      '28':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: LMArena, spun out of UC Berkeley's Chatbot Arena in April 2025, raised a $100M seed at a $600M
+            valuation co-led by a16z and UC Investments.
+          active_through: 29
+      '29':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Meta formed Meta Superintelligence Labs (Jun 30, 2025) under Alexandr Wang and recruited researchers
+            from rival labs with pay packages reported at up to $100M.
+          active_through: 30
+        - event_type: platform_or_supplier
+          description: Meta invested $14.3B for a 49% non-voting stake in Scale AI at a ~$29B valuation; founder Alexandr
+            Wang left to join Meta and Jason Droege became Scale's interim CEO.
+          active_through: 31
+        - event_type: platform_or_supplier
+          description: After the Meta deal, Google was reported to plan cutting ties with Scale AI (~$200M planned 2025
+            spend); OpenAI said it was winding down work with Scale.
+          active_through: 31
+        - event_type: competitive
+          description: Yupp exited stealth with a $33M seed led by a16z crypto, offering free side-by-side AI model comparisons
+            that pay users credits for preference feedback.
+          active_through: 30
+      '30':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 31
+        - event_type: macro_or_capital_markets
+          description: Bootstrapped Surge AI was reported to seek its first outside capital, up to ~$1B, at a $15B+ valuation;
+            Reuters reported it generated more than $1B of revenue in 2024.
+          active_through: 31
+        - event_type: competitive
+          description: Scale AI laid off ~200 staff (14%), mostly in data labeling, and cut 500 contractors; interim
+            CEO Jason Droege said it would add enterprise and government sales staff.
+          active_through: 31
+      '32':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 33
+        - event_type: macro_or_capital_markets
+          description: micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up
+            from $7M at the start of 2025.
+          active_through: 33
+        - event_type: macro_or_capital_markets
+          description: Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above
+            $2B; it reported $134M in 2024 revenue.
+          active_through: 33
+        - event_type: technology_shift
+          description: 'OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head
+            expert comparison, with a 220-task gold subset open-sourced.'
+          active_through: 34
+      '33':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training
+            of open-weight models such as Qwen-235B-A22B.
+          active_through: 35
+      '36':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation,
+            about 3x its May 2025 seed valuation.
+          active_through: 37
+      '37':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 38
+        - event_type: macro_or_capital_markets
+          description: AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an
+            $800M valuation.
+          active_through: 38
+      '38':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 39
+      '39':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Handshake's AI training unit, launched Jan 2025, reached ~$1B gross annualized revenue in Apr
+            2026, up from $550M in Jan 2026 (Sacra).
+          active_through: 40
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 40
+      '41':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 42
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 42
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 42
+      '42':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 43
+    next_id: 1
+    active_events: []
+    tape_applied_through: 21
+    build_hours: 1470.5
+    build_allocation:
+    - product_id: expert_talent_platform
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      expert_talent_platform:
+        readiness: 0.8
+        quality: 1.6
+    changed_products: []
+    group_accounts:
+      ai_labs_and_tech_employers: 50000.0

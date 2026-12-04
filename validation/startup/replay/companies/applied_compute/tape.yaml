@@ -1,0 +1,351 @@
+schema_version: startup_replay_tape_v1
+company: Applied Compute
+opening_month: 2025-05
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  decisions:
+  - name: set_offer
+    args:
+      product_id: enterprise_agent_platform
+      customer: Large enterprises
+      customer_unit: company
+      price: 270000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: enterprise_agent_platform|enterprise
+      group: enterprise
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: an early AI-native design partner with a production-agent evaluation problem
+      ask: contract
+      terms: 'Six-month paid pilot at $270,000 a month, billed monthly: the founders and forward-deployed engineers build
+        and evaluate a custom agent on the customer''s own tasks.'
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: a second AI-native design partner building a software-engineering agent on its own tasks
+      ask: contract
+      terms: 'Six-month paid pilot at $270,000 a month, billed monthly: the founders and forward-deployed engineers build
+        and evaluate a custom agent on the customer''s own tasks.'
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: a large consumer-marketplace enterprise with internal operations workflows suited to a custom agent
+      ask: contract
+      terms: 'Six-month paid pilot at $270,000 a month, billed monthly: the founders and forward-deployed engineers build
+        and evaluate a custom agent on the customer''s own tasks.'
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 2
+  plan:
+    budget:
+      headcount_target:
+        go_to_market: 1
+        engineering_and_product: 6
+        operations_and_admin: 1
+      salary_offer:
+        go_to_market: 152777.77
+        engineering_and_product: 203125.0
+        operations_and_admin: 125000.0
+      marketing_spend: 10000.0
+      product_spend: 175000.0
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Design partners need a private, safe place to evaluate and post-train agents on their own data: evaluation
+        pipelines, deployment controls, multi-tenant isolation and partner onboarding for the private beta.'
+      share: 1.0
+  decisions: []
+- month: 3
+  plan:
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Design partners need results they can reproduce and trust before production: evaluation reproducibility,
+        deployment observability, security controls and runbooks for the founder-delivered engagements.'
+      share: 1.0
+    budget:
+      salary_offer:
+        go_to_market: 178333.33
+        engineering_and_product: 213888.89
+        operations_and_admin: 133333.33
+      marketing_spend: 25000.0
+      product_spend: 250000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 60000000.0
+      ask_valuation: 440000000.0
+      investment_case: The round funds growing the team to about twenty people, mostly research and forward-deployed
+        engineers, and the compute to run more design-partner engagements, take them into production, and package the
+        training and evaluation methods into a platform for a public launch, before larger labs offer the same service.
+- month: 4
+  decisions: []
+- month: 5
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'New enterprise buyers need a clear, packaged offering ahead of a public launch: train custom models on
+        a company''s own knowledge and deploy in-house agents, delivered by engineers embedded in the client''s team.'
+      share: 1.0
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: Build company-specific intelligence for production agents. An integrated training, evaluation,
+        inference, and embedded-engineering platform that turns proprietary enterprise context into continually improving
+        agents. General models are improving quickly, but production agents still need company-specific data, evaluations,
+        post-training, and deployment systems. The founding team combines frontier agent and reasoning-model experience
+        with production ML systems depth.
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 6
+  plan:
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: Make the evaluation and post-training workflow repeatable so engagements do not depend on the founders'
+        hands-on time, with documented security and deployment procedures and an onboarding runbook for the next customer.
+      share: 1.0
+  decisions: []
+- month: 7
+  plan:
+    budget:
+      headcount_target:
+        go_to_market: 2
+        engineering_and_product: 13
+        operations_and_admin: 1
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: Running more than one engagement at a time needs reusable onboarding, evaluation, deployment and security
+        modules, with tenant isolation and observability.
+      share: 1.0
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: one technically engaged inbound enterprise prospect with a scoped proprietary-agent problem
+      ask: contract
+      terms: Services engagement at about $270,000 a month all-in (engineering and compute usage), billed monthly, with
+        the start date subject to technical scoping.
+- month: 8
+  plan:
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: Customers taking agents from pilot to production need production-support plans, clear delivery ownership
+        and no reliability regressions while new engagements onboard.
+      share: 1.0
+    budget:
+      salary_offer:
+        go_to_market: 187500.0
+        engineering_and_product: 221969.7
+        operations_and_admin: 141666.67
+      marketing_spend: 35000.0
+      product_spend: 380000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 70000000.0
+      ask_valuation: 1230000000.0
+      investment_case: The round funds growing to roughly forty-five people, mostly research and forward-deployed engineers,
+        and the compute to run many enterprise engagements in parallel, while packaging the work into platform components
+        so revenue can grow faster than headcount.
+- month: 9
+  plan:
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: Customers' production agents need long-horizon RL, evaluation, deployment monitoring and post-training
+        packaged as reusable platform components rather than one-off engagement work.
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: an inbound enterprise prospect with a proprietary-agent workload suited to post-training
+      ask: contract
+      terms: 'Six-month services engagement at about $270,000 a month all-in, compute included, billed monthly: forward-deployed
+        engineers post-train and evaluate a custom agent on the customer''s own tasks.'
+- month: 10
+  plan:
+    budget:
+      headcount_target:
+        go_to_market: 2
+        engineering_and_product: 18
+        operations_and_admin: 2
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Customers'' RL training runs are slow and costly: find and skip low-value rollouts to speed them up.'
+      share: 1.0
+  decisions: []
+- month: 11
+  plan:
+    founder_focus:
+      build: 0.3
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        go_to_market: 2
+        engineering_and_product: 22
+        operations_and_admin: 2
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Customers deploying agents must choose an inference engine for batch, background and interactive agent
+        workloads: build an open harness that compares engines on these workloads.'
+      share: 1.0
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: a second inbound enterprise prospect evaluating custom post-trained agents for internal workflows
+      ask: contract
+      terms: 'Six-month services engagement at about $270,000 a month all-in, compute included, billed monthly: forward-deployed
+        engineers post-train and evaluate a custom agent on the customer''s own tasks.'
+- month: 12
+  plan:
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Enterprise agents lose company context between tasks: build a context engine that stores, refines and
+        retrieves it at inference time.'
+      share: 1.0
+  decisions: []
+- month: 13
+  plan:
+    budget:
+      headcount_target:
+        go_to_market: 4
+        engineering_and_product: 36
+        operations_and_admin: 3
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Customers pay frontier-model prices on every software-engineering task: train a router that picks the
+        model per task to balance cost and performance.'
+      share: 1.0
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: an enterprise prospect with a production-agent evaluation and post-training need
+      ask: contract
+      terms: 'Six-month services engagement at about $270,000 a month all-in, compute included, billed monthly: forward-deployed
+        engineers post-train and evaluate a custom agent on the customer''s own tasks.'
+- month: 14
+  plan:
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Asynchronous RL training on customer workloads drifts off-policy: learn to predict and control policy
+        staleness.'
+      share: 1.0
+  decisions: []
+- month: 15
+  plan:
+    budget:
+      salary_offer:
+        go_to_market: 188888.89
+        engineering_and_product: 222916.67
+        operations_and_admin: 141666.67
+      marketing_spend: 50000.0
+      product_spend: 850000.0
+    build_focus:
+    - product_id: enterprise_agent_platform
+      target: 'Customers want cheaper, faster post-trained models: productionize self-distillation and an in-house AI
+        research agent.'
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 350000000.0
+      ask_valuation: 2900000000.0
+      investment_case: The company plans to add a training and inference cloud for open-weight models alongside its embedded
+        engagements. Most of the round goes to compute for that cloud; the rest funds continued hiring of research and
+        engineering staff.
+  - name: set_offer
+    args:
+      product: 'A training and inference cloud for open-weight models: model selection, bring-your-own training harness,
+        an RL research console, dedicated inference, and training on production traffic.'
+    bind:
+      product: m15
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: a further enterprise prospect with a scoped proprietary-agent problem
+      ask: contract
+      terms: 'Six-month services engagement at about $270,000 a month all-in, compute included, billed monthly: forward-deployed
+        engineers post-train and evaluate a custom agent on the customer''s own tasks.'
+- month: 16
+  plan:
+    founder_focus:
+      build: 0.25
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+    build_focus:
+    - product_id: <product:m15>
+      target: Customers running open-weight models need guidance for deploying them securely and tooling to analyze very
+        large agent traces.
+      share: 0.5
+    - product_id: enterprise_agent_platform
+      target: 'Customers want cheaper, faster post-trained models: productionize self-distillation and an in-house AI
+        research agent.'
+      share: 0.5
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 17
+  plan:
+    build_focus:
+    - product_id: <product:m15>
+      target: 'Customers want to train and serve open-weight models in one place: make training runs and dedicated inference
+        on the cloud reliable enough for production traffic.'
+      share: 0.5
+    - product_id: enterprise_agent_platform
+      target: 'Customers want cheaper, faster post-trained models: productionize self-distillation and an in-house AI
+        research agent.'
+      share: 0.5
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:enterprise_agent_platform|enterprise>
+      customer: an inbound enterprise prospect that wants to post-train and serve an open-weight model on its own agent
+        traffic
+      ask: contract
+      terms: 'Six-month services engagement at about $270,000 a month all-in, compute included, billed monthly: forward-deployed
+        engineers post-train and evaluate a custom agent on the customer''s own tasks.'
+  - name: start_process
+    args:
+      kind: sale
+- month: 18
+  plan:
+    build_focus:
+    - product_id: <product:m15>
+      target: 'Customers want to train and serve open-weight models in one place: make training runs and dedicated inference
+        on the cloud reliable enough for production traffic.'
+      share: 0.5
+    - product_id: enterprise_agent_platform
+      target: 'Customers want cheaper, faster post-trained models: productionize self-distillation and an in-house AI
+        research agent.'
+      share: 0.5
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_acquisition_offer>
+      response: accept

@@ -1,0 +1,430 @@
+default:
+- clock:
+    company_age_months: 1
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.3
+      founder_research: 0.3
+      founder_engineering: 0.3
+    pool_fraction: 0.1
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '1':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR,
+            up from $7M at the start of 2025.
+          active_through: 1
+        - event_type: macro_or_capital_markets
+          description: Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation
+            above $2B; it reported $134M in 2024 revenue.
+          active_through: 1
+        - event_type: demand_shift
+          description: The Information reported Anthropic leaders discussed spending >$1B on RL environments over
+            a year; Mechanize, Prime Intellect, Surge and Mercor were building environments.
+          active_through: 2
+        - event_type: technology_shift
+          description: 'OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head
+            expert comparison, with a 220-task gold subset open-sourced.'
+          active_through: 2
+        - event_type: macro_or_capital_markets
+          description: Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation;
+            it said it pays contractors over $1.5M per day.
+          active_through: 2
+        - event_type: platform_or_supplier
+          description: Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training
+            of open-weight models such as Qwen-235B-A22B.
+          active_through: 3
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees
+            were furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 1
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said
+            it would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut
+            and Schmid for no change.
+          active_through: 1
+      '2':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025,
+            when a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and
+            delayed BLS and Census releases began to resume.
+          active_through: 2
+        tam_growth: 1.163
+      '3':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its
+            third straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also
+            said it would begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 3
+        - event_type: competitive
+          description: Human-data vendor micro1 said it had passed $100M ARR, up from about $7M at the start of
+            2025, driven by AI labs and AI-heavy enterprises and growing reinforcement-learning work; its CEO put
+            the human data market at $10-15B.
+          active_through: 5
+        tam_growth: 1.181
+        customer_groups:
+        - group_id: group_2
+          tam_annual_usd: 4652000000.0
+      '4':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation,
+            about 3x its May 2025 seed valuation.
+          active_through: 5
+        - event_type: demand_shift
+          description: SemiAnalysis estimated that Anthropic works with more than a dozen RL-environment vendors
+            and that OpenAI bought hundreds of website-replica environments (about $20k each); more than 35 companies
+            build RL environments, mostly seed-stage with one to three customers.
+          active_through: 6
+        - event_type: demand_shift
+          description: An Epoch AI survey of 18 industry insiders found RL-environment contracts often run six to
+            seven figures per quarter, tasks mostly cost $200-$2,000 (up to $20k for complex software-engineering
+            tasks), and exclusive deals cost about 4-5x non-exclusive ones.
+          active_through: 6
+        - event_type: competitive
+          description: Scale AI said 2025 was its strongest financial year, with well over $1B in new business and
+            nearly half of bookings in Q4; its data business grew year over year, did best in the second half and
+            is profitable.
+          active_through: 5
+        tam_growth: 1.21
+      '5':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran,
+            starting a war between the US and Israel and Iran.
+          active_through: 5
+        - event_type: macro_or_capital_markets
+          description: AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ
+            at an $800M valuation.
+          active_through: 6
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA
+            does not authorize the President to impose tariffs. That day President Trump announced replacement global
+            tariffs under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff
+            took effect on February 24.
+          active_through: 5
+        - event_type: competitive
+          description: Mercor acquired Sepal AI, which builds training data, evaluation benchmarks and reinforcement-learning
+            environments for frontier language models; terms were not disclosed.
+          active_through: 6
+        tam_growth: 1.157
+      '6':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Mercor disclosed a breach tied to the LiteLLM PyPI supply-chain compromise; contractors sued,
+            and Meta reportedly paused Mercor contracts indefinitely.
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 6
+        - event_type: macro_or_capital_markets
+          description: Deeptune raised a $43M Series A led by Andreessen Horowitz to build simulated RL 'training
+            gyms' for AI agents in tools such as Slack and Salesforce; it said it had built hundreds of gyms for
+            leading AI labs.
+          active_through: 8
+        tam_growth: 1.162
+      '7':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Handshake's AI training unit, launched Jan 2025, reached ~$1B gross annualized revenue in
+            Apr 2026, up from $550M in Jan 2026 (Sacra).
+          active_through: 8
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 7
+        tam_growth: 1.164
+      '8':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome
+            Powell.
+          active_through: 8
+        tam_growth: 1.167
+      '9':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta
+            Q1 2026 report).
+          active_through: 9
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B.
+            It closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 9
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 9
+        tam_growth: 1.171
+      '10':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in
+            the Strait of Hormuz.
+          active_through: 10
+        - event_type: competitive
+          description: The Information reported that Mercor passed $2B in gross annualized revenue in June 2026,
+            about double its pace at the start of the year; gross revenue includes contractor pay.
+          active_through: 11
+        - event_type: macro_or_capital_markets
+          description: Bespoke Labs raised a $40M Series A led by Wing Venture Capital to build agent training environments
+            that simulate companies with large codebases, microservices, logs, tickets, email and Slack.
+          active_through: 11
+        - event_type: competitive
+          description: Mercor acquired RL-environment startup Deeptune for undisclosed terms, about four months
+            after Deeptune's Series A; Mercor's CEO said every frontier lab had expanded its relationship with Mercor
+            since its March breach.
+          active_through: 11
+        tam_growth: 1.134
+      '11':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Idler launched as a frontier data research lab building evals, benchmarks and RL environments
+            for frontier AI labs, with a $9M seed led by Paradigm and joined by Y Combinator.
+          active_through: 12
+        tam_growth: 1.066
+      '12':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to
+            3.75-4.00%, its first change since December 2025, saying inflation "remains elevated."
+          active_through: 12
+        tam_growth: 1.095
+    next_id: 1
+    build_hours: 276.8
+    build_allocation:
+    - product_id: coding_rl_data
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      coding_rl_data:
+        readiness: 0.2
+        quality: 1.5
+    active_events:
+    - description: micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up
+        from $7M at the start of 2025.
+      through: 1
+    - description: Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above
+        $2B; it reported $134M in 2024 revenue.
+      through: 1
+    - description: The Information reported Anthropic leaders discussed spending >$1B on RL environments over a
+        year; Mechanize, Prime Intellect, Surge and Mercor were building environments.
+      through: 2
+    - description: 'OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head
+        expert comparison, with a 220-task gold subset open-sourced.'
+      through: 2
+    - description: Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation;
+        it said it pays contractors over $1.5M per day.
+      through: 2
+    - description: Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training
+        of open-weight models such as Qwen-235B-A22B.
+      through: 3
+    - description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+        furloughed, and BLS and Census economic data releases were suspended.
+      through: 1
+    - description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+        would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+        for no change.
+      through: 1
+    market_changed_month: 1
+    tape_applied_through: 1
+    changed_products: []
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas
+      manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping
+      startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that
+      startup in Aug 2025.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.6
+      research: 0.4
+      product_design: 0.6
+      sales: 0.5
+      marketing: 0.4
+      fundraising: 0.5
+      recruiting_leadership: 0.5
+      operations: 0.5
+  - person_id: founder_research
+    kind: founder
+    role: Co-founder
+    function: engineering_and_product
+    background: Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools
+      company; early engineer at an AI security startup; then a research engineer at a decentralized AI training
+      startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open
+      RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023)
+      with researchers at a leading machine-learning institute.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.6
+      research: 0.7
+      product_design: 0.5
+      sales: 0.2
+      marketing: 0.3
+      fundraising: 0.4
+      recruiting_leadership: 0.35
+      operations: 0.3
+  - person_id: founder_engineering
+    kind: founder
+    role: Co-founder
+    function: engineering_and_product
+    background: One of the first engineers at a leading AI code editor, where he helped build its tab-completion
+      feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping
+      startup, where he built its web agents; a top contributor to an open-source browser-automation framework;
+      studied computer engineering at a Canadian university; national informatics olympiad silver medalist.
+    status: active
+    annual_salary: 33333.33
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.3
+      product_design: 0.5
+      sales: 0.2
+      marketing: 0.3
+      fundraising: 0.3
+      recruiting_leadership: 0.45
+      operations: 0.3
+  strategy:
+    business_strategy: Coding training data and reinforcement-learning environments for frontier AI labs and companies
+      training coding agents, built from real codebases and agent traces.
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: coding_rl_data
+    description: Reinforcement-learning environments, evaluations and post-training datasets for coding agents,
+      built from real software repositories and agent traces, delivered to teams training coding models.
+    difficulty_hours: 15000.0
+    effective_hours: 3000.0
+    readiness: 0.2
+    quality: 1.5
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.7
+      go_to_market: 0.5
+      operations_and_admin: 0.3
+    founder_reputation: 0.6
+    morale: 0.8
+    build_hours: 276.8
+    seller_ftes: 0.54
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.4
+      sell: 0.3
+      raise: 0.1
+      recruit: 0.1
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 12000.0
+  financials:
+    cash: 500000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 22000.0
+    runway_months: 22.7
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 0.9
+    employees_fraction: 0.1
+    investors_fraction: -0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.65
+    sector_heat: 0.95
+    competitor_summary: 'Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed
+      contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for
+      AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding
+      agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments
+      for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for
+      training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.'
+    events:
+    - micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up from $7M at
+      the start of 2025.
+    - Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above $2B; it reported
+      $134M in 2024 revenue.
+    - The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year; Mechanize,
+      Prime Intellect, Surge and Mercor were building environments.
+    - 'OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head expert comparison,
+      with a 220-task gold subset open-sourced.'
+    - Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation; it said it pays
+      contractors over $1.5M per day.
+    - Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training of open-weight
+      models such as Qwen-235B-A22B.
+    - A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed,
+      and BLS and Census economic data releases were suspended.
+    - On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would end the
+      reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no change.

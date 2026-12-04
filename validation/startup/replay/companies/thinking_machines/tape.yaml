@@ -1,0 +1,283 @@
+schema_version: startup_replay_tape_v1
+company: Thinking Machines Lab
+opening_month: 2025-02
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    founder_focus:
+      build: 0.45
+      sell: 0.0
+      raise: 0.1
+      recruit: 0.25
+    budget:
+      headcount_target:
+        engineering_and_product: 46
+        go_to_market: 0
+        operations_and_admin: 3
+      salary_offer:
+        engineering_and_product: 475000.0
+        go_to_market: 222222.23
+        operations_and_admin: 250000.0
+      marketing_spend: 100000.0
+      product_spend: 3300000.0
+    build_focus:
+    - product_id: customizable_ai_platform
+      target: Internal training infrastructure runs multi-node training and post-training experiments end to end.
+      share: 1.0
+  decisions: []
+- month: 2
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 475000.0
+        go_to_market: 208333.33
+        operations_and_admin: 250000.0
+      marketing_spend: 150000.0
+      product_spend: 9000000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 2000000000.0
+      ask_valuation: 8000000000.0
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    founder_focus:
+      build: 0.45
+      sell: 0.0
+      raise: 0.05
+      recruit: 0.25
+    budget:
+      headcount_target:
+        engineering_and_product: 87
+        go_to_market: 3
+        operations_and_admin: 6
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 5
+  plan:
+    build_focus:
+    - product_id: customizable_ai_platform
+      target: Ship a first product within the next few months, with a significant open-source component, useful
+        to researchers and startups that build custom models.
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  plan:
+    build_focus:
+    - product_id: customizable_ai_platform
+      target: Run a private beta of a managed API for fine-tuning open-weight models with low-level training and
+        sampling primitives, while the company handles distributed training infrastructure; onboard researchers
+        from a waitlist and publish an open-source cookbook of post-training recipes.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product_id: customizable_ai_platform
+      customer: AI researchers, university labs, and startups that fine-tune and post-train open-weight models
+      customer_unit: team
+      price: 0.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: self_serve
+    bind:
+      offer: customizable_ai_platform|researchers
+      group: researchers
+- month: 9
+  plan:
+    build_focus:
+    - product_id: customizable_ai_platform
+      target: Start per-token usage billing for fine-tuning-API training and sampling and keep onboarding beta users
+        from the waitlist.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: <offer:customizable_ai_platform|researchers>
+      price: 250.0
+      pricing_structure: usage
+  - name: start_process
+    args:
+      kind: priced
+      amount: 5000000000.0
+      ask_valuation: 45000000000.0
+  - name: hire_key_person
+    args:
+      role: Senior infrastructure and ML-frameworks leader (co-creator of a widely used open-source deep-learning
+        framework) to lead training and serving systems
+      function: engineering_and_product
+      salary: 833333.33
+      equity: 0.005
+- month: 10
+  plan:
+    build_focus:
+    - product_id: customizable_ai_platform
+      target: Open the fine-tuning API to everyone without a waitlist, add larger open-weight reasoning and vision
+        models, and offer an OpenAI-compatible sampling interface.
+      share: 1.0
+  decisions: []
+- month: 11
+  plan:
+    founder_focus:
+      build: 0.45
+      sell: 0.0
+      raise: 0.05
+      recruit: 0.2
+    budget:
+      headcount_target:
+        engineering_and_product: 118
+        go_to_market: 10
+        operations_and_admin: 9
+      salary_offer:
+        engineering_and_product: 475000.0
+        go_to_market: 219696.97
+        operations_and_admin: 250000.0
+      marketing_spend: 300000.0
+      product_spend: 20000000.0
+    build_focus:
+    - product_id: customizable_ai_platform
+      target: Keep extending the fine-tuning API for researchers and teams that customize open-weight models, with
+        more and larger supported models, lower training and sampling cost, and reliable service as usage grows.
+      share: 1.0
+  decisions:
+  - name: part_ways
+    args:
+      person_id: founder_cto
+- month: 12
+  decisions: []
+- month: 13
+  decisions:
+  - name: pursue_customer
+    args:
+      customer: NVIDIA, the AI accelerator maker
+      ask: partnership
+      partnership_kind: supply
+      terms: 'Multi-year strategic partnership: at least 1 GW of next-generation NVIDIA Vera Rubin systems for training
+        and serving frontier models, deployment targeted for early 2027, plus joint design of training and serving
+        systems for NVIDIA architectures. Price and length not disclosed.'
+- month: 14
+  plan:
+    founder_focus:
+      build: 0.45
+      sell: 0.0
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 164
+        go_to_market: 17
+        operations_and_admin: 11
+      salary_offer:
+        engineering_and_product: 475000.0
+        go_to_market: 221491.22
+        operations_and_admin: 250000.0
+      marketing_spend: 500000.0
+      product_spend: 34000000.0
+  decisions:
+  - name: pursue_customer
+    args:
+      customer: Google Cloud, a hyperscale cloud provider
+      ask: partnership
+      partnership_kind: supply
+      terms: 'Expanded AI Hypercomputer capacity: A4X Max VMs on NVIDIA GB300 NVL72 (Blackwell) with Google Kubernetes
+        Engine, Spanner, Cluster Director, Cloud Storage and Anywhere Cache, for research, platform development
+        and frontier-model training; extends use begun in 2025. Price and length not disclosed.'
+- month: 15
+  plan:
+    build_focus:
+    - product_id: <product:m15>
+      target: Develop a native full-duplex audio, video and text interaction system toward a limited research preview.
+      share: 0.5
+    - product_id: customizable_ai_platform
+      target: Keep extending the fine-tuning API for researchers and teams that customize open-weight models, with
+        more and larger supported models, lower training and sampling cost, and reliable service as usage grows.
+      share: 0.5
+  decisions:
+  - name: set_offer
+    args:
+      product: Research system for native real-time audio, video, and text interaction, the public form of the multimodal
+        human-AI collaboration workstream.
+    bind:
+      product: m15
+- month: 16
+  plan:
+    build_focus:
+    - product_id: <product:m15>
+      target: Develop a native full-duplex audio, video and text interaction system toward a limited research preview.
+      share: 0.5
+    - product_id: customizable_ai_platform
+      target: Keep extending the fine-tuning API for researchers and teams that customize open-weight models, with
+        more and larger supported models, lower training and sampling cost, and reliable service as usage grows.
+      share: 0.5
+  decisions: []
+- month: 17
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.0
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 201
+        go_to_market: 21
+        operations_and_admin: 14
+    build_focus:
+    - product_id: <product:m17>
+      target: Release the company's first open-weight multimodal model, with weights under an open license and fine-tuning
+        available through the fine-tuning API.
+      share: 0.3333
+    - product_id: <product:m15>
+      target: Develop a native full-duplex audio, video and text interaction system toward a limited research preview.
+      share: 0.3333
+    - product_id: customizable_ai_platform
+      target: Keep extending the fine-tuning API for researchers and teams that customize open-weight models, with
+        more and larger supported models, lower training and sampling cost, and reliable service as usage grows.
+      share: 0.3334
+  decisions:
+  - name: set_offer
+    args:
+      product: The company's first open-weight multimodal (text, image, audio) mixture-of-experts model, built for
+        customization and fine-tunable through the company's fine-tuning API.
+    bind:
+      product: m17
+- month: 18
+  plan:
+    build_focus:
+    - product_id: <product:m17>
+      target: Improve the open-weight multimodal model's quality and range of sizes, and deepen fine-tuning support
+        through the fine-tuning API.
+      share: 0.3333
+    - product_id: <product:m15>
+      target: Develop a native full-duplex audio, video and text interaction system toward a limited research preview.
+      share: 0.3333
+    - product_id: customizable_ai_platform
+      target: Keep extending the fine-tuning API for researchers and teams that customize open-weight models, with
+        more and larger supported models, lower training and sampling cost, and reliable service as usage grows.
+      share: 0.3334
+  decisions: []
+- month: 19
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 5000000000.0
+      ask_valuation: 40000000000.0
+- month: 20
+  decisions: []
+- month: 21
+  decisions: []

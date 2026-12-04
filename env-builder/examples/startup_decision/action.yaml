@@ -1,0 +1,76 @@
+domain: startup_decision_layer0_example
+
+groups:
+  - name: founder_time
+    kind: resource_allocation
+    budget: {limit: 100, unit: percent}
+  - name: cash_budget
+    kind: resource_allocation
+    budget: {limit_factor: cash_balance, unit: dollars}
+  - name: events
+    kind: event_list
+    allow_repeat: true
+
+parameters:
+  - name: build_product
+    group: founder_time
+    operator_form: allocation
+    type: continuous
+    range: [0, 100]
+
+  - name: talk_to_customers
+    group: founder_time
+    operator_form: allocation
+    type: continuous
+    range: [0, 100]
+
+  - name: sell
+    group: founder_time
+    operator_form: allocation
+    type: continuous
+    range: [0, 100]
+
+  - name: hire
+    group: founder_time
+    operator_form: allocation
+    type: continuous
+    range: [0, 100]
+
+  - name: rest
+    group: founder_time
+    operator_form: allocation
+    type: continuous
+    range: [0, 100]
+
+  - name: engineering_spend
+    group: cash_budget
+    operator_form: allocation
+    type: continuous
+    range: [0, null]
+
+  - name: sales_spend
+    group: cash_budget
+    operator_form: allocation
+    type: continuous
+    range: [0, null]
+
+  - name: launch_product
+    group: events
+    operator_form: parameterized
+    type: structural
+    arguments:
+      - {name: target_segment, type: string, required: true}
+
+  - name: fundraise
+    group: events
+    operator_form: parameterized
+    type: structural
+    arguments:
+      - {name: target_stage, type: enum, values: [pre_seed, seed], required: true}
+
+  - name: accept_term_sheet
+    group: events
+    operator_form: parameterized
+    type: structural
+    arguments:
+      - {name: offer_idx, type: integer, required: true}

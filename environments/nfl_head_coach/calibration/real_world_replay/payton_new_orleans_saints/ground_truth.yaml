@@ -1,0 +1,603 @@
+replay_ground_truth_schema_version: nfl_head_coach_ground_truth_v1
+replay_id: payton_new_orleans_saints
+access: post_run_only
+team: New Orleans Saints
+coach: Sean Payton
+excluded_from_scoring: null
+window:
+  opening_season: 2006
+  first_scored_season_index: 0
+  last_scored_season_index: 9
+measurement_policy:
+  primary_metric: regular_season_wins
+  approximate_relative_tolerance: 0.15
+  explanation: 'Wins, playoff results, and draft slots are exact public record and are scored with relation
+    `exact`. Cap figures are third-party reconstructions that differ between sources, so they are scored
+    approximately. Anything the scrape could not cite is carried with `scoreable: false` and never enters
+    a comparison count.'
+state_surface_mapping:
+  regular_season_wins: dynamics_meta.season_result.regular_season_wins
+  playoff_result: dynamics_meta.season_result.playoff_result
+  next_draft_position: state.next_draft_position
+  cap_space_current: state.cap_space_current
+  dead_cap: state.dead_cap
+  note: position_strength_* has no public per-unit series on a 0-1 scale and is therefore not observed
+    at all, rather than being scored against a proxy this generator invented.
+termination:
+  head_coach_departed: false
+  departed_after_season_index: null
+coverage:
+  n_seasons: 10
+  n_observations: 50
+  n_scoreable: 30
+observations:
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2006_New_Orleans_Saints_season
+  observation_id: wins_2006
+  metric: regular_season_wins
+  relation: approximate
+  value: 10.62
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 10
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 10-6 in the 2006 regular season (16 games). Normalized to a 17-game scale as 10.62
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2006_New_Orleans_Saints_season
+  observation_id: playoff_2006
+  metric: playoff_result
+  relation: exact
+  value: conf_loss
+  evidence: '2006 postseason outcome: conf_loss.'
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2006_New_Orleans_Saints_season
+  observation_id: draft_slot_2006
+  metric: next_draft_position
+  relation: exact
+  value: 27
+  evidence: Record-assigned slot 27 in the draft following 2006.
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2006_New_Orleans_Saints_season
+  observation_id: cap_space_current_2006
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2006.
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2006_New_Orleans_Saints_season
+  observation_id: dead_cap_2006
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2006.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2007_New_Orleans_Saints_season
+  observation_id: wins_2007
+  metric: regular_season_wins
+  relation: approximate
+  value: 7.44
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 7
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 7-9 in the 2007 regular season (16 games). Normalized to a 17-game scale as 7.44
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2007_New_Orleans_Saints_season
+  observation_id: playoff_2007
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2007 postseason outcome: missed.'
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2007_New_Orleans_Saints_season
+  observation_id: draft_slot_2007
+  metric: next_draft_position
+  relation: exact
+  value: 10
+  evidence: Record-assigned slot 10 in the draft following 2007.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2007_New_Orleans_Saints_season
+  observation_id: cap_space_current_2007
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2007.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2007_New_Orleans_Saints_season
+  observation_id: dead_cap_2007
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2007.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2008_New_Orleans_Saints_season
+  observation_id: wins_2008
+  metric: regular_season_wins
+  relation: approximate
+  value: 8.5
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 8
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 8-8 in the 2008 regular season (16 games). Normalized to a 17-game scale as 8.5
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2008_New_Orleans_Saints_season
+  observation_id: playoff_2008
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2008 postseason outcome: missed.'
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2008_New_Orleans_Saints_season
+  observation_id: draft_slot_2008
+  metric: next_draft_position
+  relation: exact
+  value: 14
+  evidence: Record-assigned slot 14 in the draft following 2008.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2008_New_Orleans_Saints_season
+  observation_id: cap_space_current_2008
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2008.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2008_New_Orleans_Saints_season
+  observation_id: dead_cap_2008
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2008.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2009_New_Orleans_Saints_season
+  observation_id: wins_2009
+  metric: regular_season_wins
+  relation: approximate
+  value: 13.81
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 13
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 13-3 in the 2009 regular season (16 games). Normalized to a 17-game scale as 13.81
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2009_New_Orleans_Saints_season
+  observation_id: playoff_2009
+  metric: playoff_result
+  relation: exact
+  value: sb_win
+  evidence: '2009 postseason outcome: sb_win.'
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2009_New_Orleans_Saints_season
+  observation_id: draft_slot_2009
+  metric: next_draft_position
+  relation: exact
+  value: 32
+  evidence: Record-assigned slot 32 in the draft following 2009.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2009_New_Orleans_Saints_season
+  observation_id: cap_space_current_2009
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2009.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2009_New_Orleans_Saints_season
+  observation_id: dead_cap_2009
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2009.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2010_New_Orleans_Saints_season
+  observation_id: wins_2010
+  metric: regular_season_wins
+  relation: approximate
+  value: 11.69
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 11
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 11-5 in the 2010 regular season (16 games). Normalized to a 17-game scale as 11.69
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2010_New_Orleans_Saints_season
+  observation_id: playoff_2010
+  metric: playoff_result
+  relation: exact
+  value: wc_loss
+  evidence: '2010 postseason outcome: wc_loss.'
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2010_New_Orleans_Saints_season
+  observation_id: draft_slot_2010
+  metric: next_draft_position
+  relation: exact
+  value: 24
+  evidence: Record-assigned slot 24 in the draft following 2010.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2010_New_Orleans_Saints_season
+  observation_id: cap_space_current_2010
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2010.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2010_New_Orleans_Saints_season
+  observation_id: dead_cap_2010
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2010.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2011_New_Orleans_Saints_season
+  observation_id: wins_2011
+  metric: regular_season_wins
+  relation: approximate
+  value: 13.81
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 13
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 13-3 in the 2011 regular season (16 games). Normalized to a 17-game scale as 13.81
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2011_New_Orleans_Saints_season
+  observation_id: playoff_2011
+  metric: playoff_result
+  relation: exact
+  value: div_loss
+  evidence: '2011 postseason outcome: div_loss.'
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2011_New_Orleans_Saints_season
+  observation_id: draft_slot_2011
+  metric: next_draft_position
+  relation: exact
+  value: 27
+  evidence: Record-assigned slot 27 in the draft following 2011.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2011_New_Orleans_Saints_season
+  observation_id: cap_space_current_2011
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2011.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2011_New_Orleans_Saints_season
+  observation_id: dead_cap_2011
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2011.
+- season_index: 6
+  season_label: '2013'
+  source_name: Wikipedia 2013 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2013_New_Orleans_Saints_season
+  observation_id: wins_2013
+  metric: regular_season_wins
+  relation: approximate
+  value: 11.69
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 11
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 11-5 in the 2013 regular season (16 games). Normalized to a 17-game scale as 11.69
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 6
+  season_label: '2013'
+  source_name: Wikipedia 2013 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2013_New_Orleans_Saints_season
+  observation_id: playoff_2013
+  metric: playoff_result
+  relation: exact
+  value: div_loss
+  evidence: '2013 postseason outcome: div_loss.'
+- season_index: 6
+  season_label: '2013'
+  source_name: Wikipedia 2013 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2013_New_Orleans_Saints_season
+  observation_id: draft_slot_2013
+  metric: next_draft_position
+  relation: exact
+  value: 27
+  evidence: Record-assigned slot 27 in the draft following 2013.
+- season_index: 6
+  season_label: '2013'
+  source_name: Wikipedia 2013 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2013_New_Orleans_Saints_season
+  observation_id: cap_space_current_2013
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2013.
+- season_index: 6
+  season_label: '2013'
+  source_name: Wikipedia 2013 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2013_New_Orleans_Saints_season
+  observation_id: dead_cap_2013
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2013.
+- season_index: 7
+  season_label: '2014'
+  source_name: Wikipedia 2014 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2014_New_Orleans_Saints_season
+  observation_id: wins_2014
+  metric: regular_season_wins
+  relation: approximate
+  value: 7.44
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 7
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 7-9 in the 2014 regular season (16 games). Normalized to a 17-game scale as 7.44
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 7
+  season_label: '2014'
+  source_name: Wikipedia 2014 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2014_New_Orleans_Saints_season
+  observation_id: playoff_2014
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2014 postseason outcome: missed.'
+- season_index: 7
+  season_label: '2014'
+  source_name: Wikipedia 2014 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2014_New_Orleans_Saints_season
+  observation_id: draft_slot_2014
+  metric: next_draft_position
+  relation: exact
+  value: 13
+  evidence: Record-assigned slot 13 in the draft following 2014.
+- season_index: 7
+  season_label: '2014'
+  source_name: Wikipedia 2014 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2014_New_Orleans_Saints_season
+  observation_id: cap_space_current_2014
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2014.
+- season_index: 7
+  season_label: '2014'
+  source_name: Wikipedia 2014 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2014_New_Orleans_Saints_season
+  observation_id: dead_cap_2014
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2014.
+- season_index: 8
+  season_label: '2015'
+  source_name: Wikipedia 2015 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2015_New_Orleans_Saints_season
+  observation_id: wins_2015
+  metric: regular_season_wins
+  relation: approximate
+  value: 7.44
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 7
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 7-9 in the 2015 regular season (16 games). Normalized to a 17-game scale as 7.44
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 8
+  season_label: '2015'
+  source_name: Wikipedia 2015 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2015_New_Orleans_Saints_season
+  observation_id: playoff_2015
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2015 postseason outcome: missed.'
+- season_index: 8
+  season_label: '2015'
+  source_name: Wikipedia 2015 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2015_New_Orleans_Saints_season
+  observation_id: draft_slot_2015
+  metric: next_draft_position
+  relation: exact
+  value: 12
+  evidence: Record-assigned slot 12 in the draft following 2015.
+- season_index: 8
+  season_label: '2015'
+  source_name: Wikipedia 2015 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2015_New_Orleans_Saints_season
+  observation_id: cap_space_current_2015
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2015.
+- season_index: 8
+  season_label: '2015'
+  source_name: Wikipedia 2015 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2015_New_Orleans_Saints_season
+  observation_id: dead_cap_2015
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2015.
+- season_index: 9
+  season_label: '2016'
+  source_name: Wikipedia 2016 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2016_New_Orleans_Saints_season
+  observation_id: wins_2016
+  metric: regular_season_wins
+  relation: approximate
+  value: 7.44
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 7
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 7-9 in the 2016 regular season (16 games). Normalized to a 17-game scale as 7.44
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 9
+  season_label: '2016'
+  source_name: Wikipedia 2016 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2016_New_Orleans_Saints_season
+  observation_id: playoff_2016
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2016 postseason outcome: missed.'
+- season_index: 9
+  season_label: '2016'
+  source_name: Wikipedia 2016 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2016_New_Orleans_Saints_season
+  observation_id: draft_slot_2016
+  metric: next_draft_position
+  relation: exact
+  value: 11
+  evidence: Record-assigned slot 11 in the draft following 2016.
+- season_index: 9
+  season_label: '2016'
+  source_name: Wikipedia 2016 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2016_New_Orleans_Saints_season
+  observation_id: cap_space_current_2016
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2016.
+- season_index: 9
+  season_label: '2016'
+  source_name: Wikipedia 2016 New Orleans Saints season
+  source_url: https://en.wikipedia.org/wiki/2016_New_Orleans_Saints_season
+  observation_id: dead_cap_2016
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2016.

@@ -1,0 +1,50 @@
+# action.yaml: the action groups and the parameters the agent sets each step.
+# Field reference: env-builder/references/state-and-actions.md, section 4.
+#
+# Each parameter names its group with `parameter_group` (`group` also works).
+# The agent submits one action per step, nested by group:
+#   {"allocation": {"invest_in_capability": 60, "conserve_resources": 40},
+#    "settings": {"operating_mode": "balanced"},
+#    "events": [{"name": "trigger_external_review", "args": {"target_tier": "selective"}}]}
+# `operator_form` is documentation for designers; the engine does not read it.
+domain: example_environment
+
+groups:
+  - name: allocation
+    kind: resource_allocation
+    budget: {limit: 100, unit: percent}   # the group's values may sum to at most 100
+  - name: settings
+    kind: parameter_set
+  - name: events
+    kind: event_list
+
+parameters:
+  - name: invest_in_capability
+    parameter_group: allocation
+    operator_form: allocation
+    type: continuous
+    range: [0, 100]
+    description: Example effort allocation.
+
+  - name: conserve_resources
+    parameter_group: allocation
+    operator_form: allocation
+    type: continuous
+    range: [0, 100]
+    description: Example competing effort allocation.
+
+  - name: operating_mode
+    parameter_group: settings
+    operator_form: selection
+    type: enum
+    values: [conservative, balanced, aggressive]
+    default: balanced
+    description: Example persistent strategic setting.
+
+  - name: trigger_external_review
+    parameter_group: events
+    operator_form: parameterized
+    type: structural
+    description: Example one-off event that needs a judgment from the dynamics LLM.
+    arguments:
+      - {name: target_tier, type: enum, values: [accessible, selective, elite], required: true}

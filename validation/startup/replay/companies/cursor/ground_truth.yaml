@@ -1,0 +1,491 @@
+schema_version: startup_replay_ground_truth_v1
+company: Anysphere (Cursor)
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2024-11
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 50000000.0
+    evidence: The Information said the March 2025 $200M ARR pace was up from $50M ARR in November 2024. The same outlet
+      described a nearly $50M pace in early November, so the $50M is an early-month level and end-of-November ARR is scored
+      as at least that (source_conflicts in the v4_1 ground truth).
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/briefings/cursor-hits-200-million-annual-recurring-revenue
+      title: The Information retrospective ARR report
+      published_at: '2025-03-28'
+- step: 2
+  evaluation_month: 2024-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.fiscal_year_total_revenue_usd
+    relation: approximate
+    value: 100000000.0
+    evidence: PitchBook reports total revenue of $100.0M for the twelve months ending 31 December 2024. PitchBook's own
+      Data Origination block marks the row Calculated, so it is a derived estimate rather than a company disclosure. See
+      source_conflicts entry pitchbook_fiscal_year_revenue_versus_reported_arr.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/519419-89/company/financials
+      title: PitchBook company profile, income statement
+      published_at: '2026-08-05'
+- step: 3
+  evaluation_month: 2025-01
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 100000000.0
+    evidence: Cursor said the business had exceeded $100M in recurring revenue.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-b
+      title: Cursor Series B announcement
+      published_at: '2025-01-16'
+  - metric: unscored
+    source_path: unmapped.active_user_count
+    relation: at_least
+    value: 2000000
+    evidence: Cursor said it was used by millions of programmers. Two million is the conservative numeric lower-bound translation
+      of the plural millions disclosure.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-b
+      title: Cursor Series B announcement
+      published_at: '2025-01-16'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 105000000.0
+    evidence: Cursor announced $105M of Series B funding.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-b
+      title: Cursor Series B announcement
+      published_at: '2025-01-16'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 2500000000.0
+    evidence: PitchBook lists the $105M Series B at $2.4B pre-money and $2.5B post-money. The displayed values are rounded;
+      the state uses PitchBook's explicit pre-money value rather than subtracting the separately rounded post-money value.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/519419-89/company/deals#deal-276728-14T
+      title: PitchBook Academic Cursor deal 6
+      published_at: '2025-01-14'
+- step: 4
+  evaluation_month: 2025-02
+  factors: []
+- step: 5
+  evaluation_month: 2025-03
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 200000000.0
+    evidence: The Information reported $200M in annual recurring revenue.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/briefings/cursor-hits-200-million-annual-recurring-revenue
+      title: The Information
+      published_at: '2025-03-28'
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: at_least
+    value: 50
+    evidence: The report said Anysphere had hired 50 people and described the company as having more than 50 people.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/briefings/cursor-hits-200-million-annual-recurring-revenue
+      title: The Information
+      published_at: '2025-03-28'
+  - metric: unscored
+    source_path: unmapped.cohort_net_revenue_retention
+    relation: approximate
+    value: 2.5
+    evidence: The Information reported 250% NRR for customers who joined in March 2024. This is a named cohort metric, not
+      a company-wide NRR series.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/briefings/cursor-hits-200-million-annual-recurring-revenue
+      title: The Information
+      published_at: '2025-03-28'
+- step: 6
+  evaluation_month: 2025-04
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 300000000.0
+    evidence: TechCrunch said Anysphere's ARR was $300M as reported in mid-April 2025; CEO Michael Truell's May 1 Lenny's
+      Podcast episode also described Cursor at $300M ARR.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/06/05/cursors-anysphere-nabs-9-9b-valuation-soars-past-500m-arr/
+      title: TechCrunch Series C report (retrospective April figure)
+      published_at: '2025-06-05'
+    - url: https://www.lennysnewsletter.com/p/the-rise-of-cursor-michael-truell
+      title: Lenny's Podcast with Michael Truell
+      published_at: '2025-05-01'
+- step: 7
+  evaluation_month: 2025-05
+  factors: []
+- step: 8
+  evaluation_month: 2025-06
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 500000000.0
+    evidence: Cursor said ARR had grown to more than $500M.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-c
+      title: Cursor Series C announcement
+      published_at: '2025-06-06'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 900000000.0
+    evidence: Cursor announced $900M of new funding.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-c
+      title: Cursor Series C announcement
+      published_at: '2025-06-06'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 9900000000.0
+    evidence: PitchBook lists the $900M Series C at $9.0B pre-money and $9.9B post-money, resolving the ambiguity in Cursor's
+      announcement, which stated only $900M at a $9.9B valuation.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/519419-89/company/deals
+      title: PitchBook Academic Cursor deal 7
+      published_at: '2025-06-06'
+  - metric: unscored
+    source_path: unmapped.target_population_customer_share
+    relation: greater_than
+    value: 0.5
+    evidence: Cursor said it was used by over half of the Fortune 500.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-c
+      title: Cursor Series C announcement
+      published_at: '2025-06-06'
+- step: 9
+  evaluation_month: 2025-07
+  factors: []
+- step: 10
+  evaluation_month: 2025-08
+  factors: []
+- step: 11
+  evaluation_month: 2025-09
+  factors: []
+- step: 12
+  evaluation_month: 2025-10
+  factors: []
+- step: 13
+  evaluation_month: 2025-11
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 1000000000.0
+    evidence: Cursor said it had crossed $1B in annualized revenue. The source does not call this ARR.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-d
+      title: Cursor Series D announcement
+      published_at: '2025-11-13'
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: greater_than
+    value: 300
+    evidence: Cursor reported a team of more than 300 engineers, researchers, designers, and operators.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-d
+      title: Cursor Series D announcement
+      published_at: '2025-11-13'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 2300000000.0
+    evidence: Cursor announced a $2.3B Series D.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-d
+      title: Cursor Series D announcement
+      published_at: '2025-11-13'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 29300000000.0
+    evidence: Cursor explicitly announced a $29.3B post-money valuation.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/series-d
+      title: Cursor Series D announcement
+      published_at: '2025-11-13'
+- step: 14
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.fiscal_year_total_revenue_usd
+    relation: approximate
+    value: 1000000000.0
+    evidence: PitchBook reports total revenue of $1.0B for the twelve months ending 31 December 2025, marked Calculated
+      in its Data Origination block. It coincides with the company's own November 2025 statement of crossing $1B annualized
+      revenue, which is a run rate rather than a year total; the agreement suggests this series tracks an exit run rate,
+      not a calendar-year sum.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/519419-89/company/financials
+      title: PitchBook company profile, income statement
+      published_at: '2026-08-05'
+- step: 15
+  evaluation_month: 2026-01
+  factors:
+  - metric: unscored
+    source_path: unmapped.cash_and_cash_equivalents_usd
+    relation: approximate
+    value: 2700000000.0
+    evidence: SpaceX's prospectus said Cursor had $2.7B of cash and cash equivalents as of its January 31, 2026 fiscal year-end.
+      This is not automatically identical to startup_v3 unrestricted cash, so it is a balance-sheet check.
+    confidence: reported
+    sources:
+    - url: https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf
+      title: SpaceX EU prospectus
+      published_at: '2026-06-05'
+  - metric: unscored
+    source_path: unmapped.total_assets_usd
+    relation: approximate
+    value: 3100000000.0
+    evidence: The prospectus reported $3.1B of Cursor total assets as of January 31, 2026.
+    confidence: reported
+    sources:
+    - url: https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf
+      title: SpaceX EU prospectus
+      published_at: '2026-06-05'
+  - metric: unscored
+    source_path: unmapped.total_liabilities_usd
+    relation: approximate
+    value: 550000000.0
+    evidence: The prospectus reported $0.55B of Cursor total liabilities as of January 31, 2026.
+    confidence: reported
+    sources:
+    - url: https://content.spacex.com/cms-assets/FINAL_Documents%20and%20Updates/SpaceX%20-%20EU%20Prospectus%20%28Approved%20by%20Bafin%29%20-%20June%205%2C%202026.pdf
+      title: SpaceX EU prospectus
+      published_at: '2026-06-05'
+- step: 16
+  evaluation_month: 2026-02
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: greater_than
+    value: 2000000000.0
+    evidence: Bloomberg reported that Cursor's annualized revenue topped $2B in February and defined the measure as current
+      sales projected over twelve months.
+    confidence: reported
+    sources:
+    - url: https://www.bloomberg.com/news/articles/2026-03-02/cursor-recurring-revenue-doubles-in-three-months-to-2-billion
+      title: Bloomberg
+      published_at: '2026-03-02'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 505
+    evidence: An Internet Archive capture of the cursorai LinkedIn page on February 23, 2026 showed 505 members listing
+      the company (self-declared band 201-500); the older anysphereinc page is excluded because its member count far exceeds
+      reported staff.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20260223154801/https://www.linkedin.com/company/cursorai/
+      title: Internet Archive capture of Cursor LinkedIn page
+      published_at: '2026-02-23'
+- step: 17
+  evaluation_month: 2026-03
+  factors: []
+- step: 18
+  evaluation_month: 2026-04
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 3000000000.0
+    evidence: Bloomberg reported on May 21, 2026 that Cursor's annualized revenue reached $3B in late April, up from $2B
+      in February.
+    confidence: reported
+    sources:
+    - url: https://www.bloomberg.com/news/articles/2026-05-21/cursor-hits-3-billion-annual-sales-rate-ahead-of-spacex-deal
+      title: Bloomberg
+      published_at: '2026-05-21'
+    - url: https://www.investing.com/news/stock-market-news/cursors-annual-revenue-hits-3-billion-ahead-of-spacex-acquisition--bloomberg-93CH-4705459
+      title: Investing.com summary of Bloomberg report
+      published_at: '2026-05-21'
+  - metric: unscored
+    source_path: unmapped.company_sale_option_value_usd
+    relation: approximate
+    value: 60000000000.0
+    evidence: SpaceX announced on April 21, 2026 an agreement giving it the right to acquire Cursor for $60B later in the
+      year or pay $10B for the companies' work together; it was an option, not a signed merger.
+    confidence: reported
+    sources:
+    - url: https://www.cnbc.com/2026/04/21/spacex-says-it-can-buy-cursor-later-this-year-for-60-billion-or-pay-10-billion-for-our-work-together.html
+      title: CNBC
+      published_at: '2026-04-21'
+    - url: https://www.bloomberg.com/news/articles/2026-04-21/spacex-says-has-agreement-to-acquire-cursor-for-60-billion
+      title: Bloomberg
+      published_at: '2026-04-21'
+  - metric: unscored
+    source_path: unmapped.run_rate_forecast_end_2026_usd
+    relation: greater_than
+    value: 6000000000.0
+    evidence: TechCrunch, citing two anonymous sources, reported a company forecast of more than $6B annualized revenue
+      by end-2026 and that gross margin had recently turned slightly positive. A forecast, not a level.
+    confidence: press_anonymous
+    sources:
+    - url: https://techcrunch.com/2026/04/17/sources-cursor-in-talks-to-raise-2b-at-50b-valuation-as-enterprise-growth-surges/
+      title: TechCrunch
+      published_at: '2026-04-17'
+    unscored_reason: company forecast relayed by anonymous sources; not a measured level
+- step: 19
+  evaluation_month: 2026-05
+  factors: []
+- step: 20
+  evaluation_month: 2026-06
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 4000000000.0
+    evidence: Forbes reported on June 8, 2026, citing a person familiar with the matter, that Cursor's company-wide annualized
+      revenue had topped $4B in early June, up from $3B in late April, with enterprise about 75% of it. Correction (2026-11-12)
+      of the previous approximate $2.6B from Reuters (2026-06-16), which was annualized B2B revenue only and is kept here
+      as the enterprise-segment figure; 75% of $4B is $3B, so the relayed segment arithmetic does not reconcile exactly.
+    confidence: press_anonymous
+    sources:
+    - url: https://dealroom.co/news/134107-cursor-tops-4b-annualized-revenue/
+      title: Dealroom relay of the Forbes report (Forbes original 2026-06-08)
+      published_at: '2026-06-09'
+    - url: https://www.investing.com/news/stock-market-news/spacex-to-buy-cursor-ai-coding-agent-operator-anysphere-for-60-billion-4744289
+      title: Reuters ($2.6B annualized B2B revenue)
+      published_at: '2026-06-16'
+  - metric: unscored
+    source_path: unmapped.company_sale_agreement_equity_value_usd
+    relation: approximate
+    value: 60000000000.0
+    evidence: SpaceX disclosed a signed merger agreement based on an implied $60B Cursor equity value, subject to closing
+      conditions and expected to close in the third quarter.
+    confidence: reported
+    sources:
+    - url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026043411/spaceexplorationtechnologi.htm
+      title: SpaceX Form 8-K
+      published_at: '2026-06-16'
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: approximate
+    value: 700
+    evidence: PitchBook records a captured employee count of 700 dated 17 June 2026. It is a third-party capture of a public
+      employee-population signal, not a company payroll disclosure.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/519419-89/company/financials
+      title: PitchBook company profile, employee-count capture
+      published_at: '2026-06-17'
+- step: 21
+  evaluation_month: 2026-07
+  factors: []
+- step: 22
+  evaluation_month: 2026-08
+  factors:
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: acquired
+    evidence: Cursor announced that it had officially been acquired by SpaceX.
+    confidence: reported
+    sources:
+    - url: https://cursor.com/blog/joining-spacex
+      title: Cursor acquisition-closing announcement
+      published_at: '2026-08-14'
+  - metric: unscored
+    source_path: unmapped.company_sale_equity_consideration_usd
+    relation: approximate
+    value: 60000000000.0
+    evidence: The closing report said Cursor shares converted into rights to SpaceX Class A shares based on an implied Cursor
+      equity value of $60B.
+    confidence: reported
+    sources:
+    - url: https://cincodias.elpais.com/companias/2026-08-14/spacex-cierra-oficialmente-la-compra-de-la-empresa-de-ia-cursor-por-52000-millones-de-euros.html
+      title: Cinco Dias acquisition-closing report
+      published_at: '2026-08-14'
+  - metric: unscored
+    source_path: unmapped.acquisition_completed
+    relation: equals
+    value: true
+    evidence: Cursor acquired Firetiger on August 13, 2026, terms undisclosed. v11 has no buy-side acquisitions, so this
+      is context only.
+    confidence: press_named
+    sources:
+    - url: https://thenextweb.com/news/spacex-cursor-acquisition-completed-gpu-fleet
+      title: The Next Web
+      published_at: '2026-08-14'
+    unscored_reason: buy-side acquisition; no state field in v11
+- step: 23
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    scored_metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 4620000000.0
+    evidence: SpaceX's Q3 2026 earnings release (Form 8-K Exhibit 99.1) states Cursor contributed $608M of revenue to consolidated
+      results from the August 14, 2026 closing through September 30, 2026. Annualized here as $608M / 48 days (Aug 14-Sep
+      30 inclusive) x 365 = about $4.62B; this is recognized post-close revenue, not a company-stated run rate. Cursor was
+      already acquired at step 22, so a simulated trace ends before this checkpoint.
+    confidence: company_reported
+    sources:
+    - url: https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm
+      title: SpaceX Form 8-K Exhibit 99.1, Q3 2026 results
+      published_at: '2026-10-20'
+    - url: https://pulse2.com/spacex-q3-revenue-surges-161-to-14-6-billion-as-super-intelligence-and-starlink-growth-accelerate/
+      title: Pulse 2 relay of the SpaceX Q3 release
+      published_at: '2026-10-20'
+    unscored_reason: 'replay_final round 1 (2026-11-12): the tape now reaches step 23, but this stays unscored. It is revenue
+      recognized in the acquirer''s books after the step 22 close, not a company run rate, and a trace that follows history
+      ends at the acquisition, so scoring it would count a historically faithful trace as not reached. Escalated for the
+      user.'
+  - metric: unscored
+    source_path: unmapped.acquisition_gaap_purchase_consideration_usd
+    relation: approximate
+    value: 42500000000.0
+    evidence: SpaceX's Q3 reporting gave GAAP purchase consideration of $42.5B against the $60B implied equity value, with
+      $23.4B of equity awards tied to post-acquisition service.
+    confidence: company_reported
+    sources:
+    - url: https://pulse2.com/spacex-q3-revenue-surges-161-to-14-6-billion-as-super-intelligence-and-starlink-growth-accelerate/
+      title: Pulse 2 relay of the SpaceX Q3 release
+      published_at: '2026-10-20'
+    unscored_reason: acquirer accounting figure relayed by an aggregator; no state field
+  - metric: unscored
+    source_path: unmapped.acquirer_sbc_tied_to_cursor_usd
+    relation: approximate
+    value: 1200000000.0
+    evidence: TechCrunch reported $1.2B of share-based compensation tied to the Cursor acquisition in SpaceX's Q3 2026 Super
+      Intelligence segment.
+    confidence: press_named
+    sources:
+    - url: https://techcrunch.com/2026/10/20/spacexs-ai-business-is-beating-expectations/
+      title: TechCrunch
+      published_at: '2026-10-20'
+    unscored_reason: acquirer accounting figure; no state field

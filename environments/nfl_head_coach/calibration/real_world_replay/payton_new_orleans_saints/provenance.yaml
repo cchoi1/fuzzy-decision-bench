@@ -1,0 +1,433 @@
+replay_id: payton_new_orleans_saints
+fixture_id: tenure_7e48b6be
+team: New Orleans Saints
+coach: Sean Payton
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2006
+  head_coach: Sean Payton
+  offensive_coordinator: Doug Marrone
+  defensive_coordinator: Gary Gibbs
+  notable_moves:
+  - Hired HC Sean Payton, January 2006 (see notes on the date conflict)
+  - Hired DC Gary Gibbs from Dallas, January 23, 2006
+  - Signed QB Drew Brees, 6 years / $60M with an $8M signing bonus, March 14, 2006
+  - Signed LB Scott Fujita, March 13, 2006
+  - Released QB Aaron Brooks, March 2006
+  - Drafted RB Reggie Bush 2nd overall, and WR Marques Colston in round 7 (252nd overall)
+  notes: 'Payton''s first season. The entire coordinator staff turned over on his arrival -- 2005 under
+    Jim Haslett had OC Mike Sheppard and DC Rick Venturi, so both `oc_changed` and `dc_changed` are true.
+    The 2nd overall pick used on Bush was earned by the 3-13 Katrina-displaced 2005 season, not by anything
+    Payton did. Postseason path - #2 seed, first-round bye, beat Philadelphia 27-24 in the divisional
+    round, lost the NFC Championship at Chicago 14-39, hence `conf_loss`. Marrone''s formal title was
+    "offensive coordinator/offensive line". SOURCE CONFLICT on Payton''s hire date - the Wikipedia season
+    page says January 17, 2006, the team''s own career timeline says January 18, 2006. The move is recorded
+    as "January 2006" rather than picking one silently. Cap fields UNVERIFIED - this is five years before
+    the 2011 CBA and no start-of-league-year figure is citable.'
+  sources:
+  - name: Wikipedia 2006 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2006_New_Orleans_Saints_season
+    covers: record, playoff seed and path, playoff result, coordinators, draft picks, Brees signing
+  - name: Wikipedia 2007 NFL draft
+    url: https://en.wikipedia.org/wiki/2007_NFL_draft
+    covers: next_draft_first_round_pick (own slot 27, no trade)
+  - name: NewOrleansSaints.com - Sean Payton career timeline
+    url: https://www.neworleanssaints.com/news/sean-payton-new-orleans-saints-head-coach-nfl-career-timeline
+    covers: Payton hire date (January 18 reading; conflicts with Wikipedia's January 17)
+  - name: ESPN - Brees agrees to six-year deal with Saints
+    url: https://www.espn.com/nfl/news/story?id=2368304
+    covers: Brees contract length, total value and signing bonus
+  - name: Wikipedia Scott Fujita
+    url: https://en.wikipedia.org/wiki/Scott_Fujita
+    covers: Fujita signing with the Saints on March 13, 2006
+- season: 2007
+  head_coach: Sean Payton
+  offensive_coordinator: Doug Marrone
+  defensive_coordinator: Gary Gibbs
+  notable_moves:
+  - Released WR Joe Horn, March 2007, after he refused a pay cut and asked out; he signed with Atlanta
+  - Signed CB Jason David
+  - Signed S Kevin Kaesviharn
+  - Signed TE Eric Johnson
+  - Signed WR David Patten
+  - Drafted WR Robert Meachem 27th overall
+  notes: Started 0-4 and were eliminated from contention for the first time since 2005. DELIBERATE OMISSION
+    - the Saints franchise-tagged and then extended DE Charles Grant this offseason, which is a genuine
+    and significant move, but the only report carrying its terms (ESPN story id 2850322) now returns HTTP
+    404, and the surviving figures conflict badly (ESPN's "as much as $63 million" with $20M guaranteed
+    vs contract trackers' $52.75M). It is left out rather than cited to a dead link. For the same reason
+    the Jason David entry is recorded as a bare signing - the offer-sheet mechanics and the fourth-round
+    compensation to Indianapolis are almost certainly right, but the contemporaneous ESPN report is also
+    404, and the reported value conflicts ($15.6M vs $16.5M). The 2007 signings are cited to a surviving
+    list rather than to per-move reports, so no dollar figures are recorded for any of them. The following
+    draft is the trade-up entry - the Saints' own slot was 10, and they moved to 7 in a trade with New
+    England to take DT Sedrick Ellis, sending picks 10 and 78 for picks 7 and 164. `traded_up_or_down`
+    therefore reads `up` on this season, since the field describes what happened to the pick this season
+    earned. Cap fields UNVERIFIED (pre-2011-CBA).
+  sources:
+  - name: Wikipedia 2007 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2007_New_Orleans_Saints_season
+    covers: record, playoff result, coordinators, Robert Meachem drafted 27th overall
+  - name: Wikipedia 2008 NFL draft
+    url: https://en.wikipedia.org/wiki/2008_NFL_draft
+    covers: next_draft_first_round_pick (own slot 10), trade up to 7
+  - name: ESPN 2008 draft trades wire
+    url: https://www.espn.com/espn/wire/_/section/nfl/id/3371483
+    covers: exact terms of the New England trade-up (Saints sent 10 and 78, received 7 and 164)
+  - name: Wikipedia Joe Horn
+    url: https://en.wikipedia.org/wiki/Joe_Horn
+    covers: Horn's departure after the 2006 season, the refused pay cut, and his move to Atlanta
+  - name: Sports Illustrated - Saints free agent signings in the Sean Payton era
+    url: https://www.si.com/nfl/saints/editorial-opinion/saints-free-agent-signings-sean-payton-era
+    covers: the 2007 free agent class (Jason David, David Patten, Eric Johnson, Kevin Kaesviharn and others);
+      names only, no contract terms
+- season: 2008
+  head_coach: Sean Payton
+  offensive_coordinator: Doug Marrone
+  defensive_coordinator: Gary Gibbs
+  notable_moves:
+  - Traded for LB Jonathan Vilma from the New York Jets, February 29, 2008, for a 2008 fourth-round pick
+    plus a conditional pick that became a 2009 third-rounder
+  - Signed CB Randall Gay from New England
+  - Signed DE Bobby McCray from Jacksonville
+  - Lost C Jeff Faine in free agency to Tampa Bay
+  - Drafted DT Sedrick Ellis 7th overall after trading up from 10 with New England, and G Carl Nicks in
+    round 5 (164th overall, a pick received in that same trade)
+  - Traded for TE Jeremy Shockey from the New York Giants, July 21, 2008, for 2009 second- and fifth-round
+    picks
+  notes: Second straight missed postseason. Both coordinators were replaced immediately afterward - Gibbs
+    fired January 7, 2009, and Marrone left December 11, 2008 to become head coach at Syracuse. Both the
+    Vilma and Shockey trades are offseason moves - Shockey's July 21 date is before the season opened.
+    No citable terms were found for the Gay and McCray signings, so no figures are recorded. Cap fields
+    UNVERIFIED (pre-2011-CBA).
+  sources:
+  - name: Wikipedia 2008 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2008_New_Orleans_Saints_season
+    covers: record, playoff result, coordinators, draft
+  - name: Wikipedia 2009 NFL draft
+    url: https://en.wikipedia.org/wiki/2009_NFL_draft
+    covers: next_draft_first_round_pick (own slot 14, no trade)
+  - name: ESPN wire - Jets trade Vilma to Saints
+    url: https://www.espn.com/espn/wire/_/section/nfl/id/3271039
+    covers: Vilma trade date and compensation
+  - name: ESPN - Shockey headed to Saints
+    url: https://www.espn.com/nfl/news/story?id=3498795
+    covers: Shockey trade date and compensation
+- season: 2009
+  head_coach: Sean Payton
+  offensive_coordinator: Pete Carmichael Jr.
+  defensive_coordinator: Gregg Williams
+  notable_moves:
+  - Hired DC Gregg Williams (January 15, 2009) and promoted Pete Carmichael Jr. to OC (January 12, 2009)
+  - Released RB Deuce McAllister, the franchise's all-time leading rusher, February 17, 2009
+  - Signed CB Jabari Greer, 4 years, March 4, 2009
+  - Signed S Darren Sharper, 1 year, March 2009
+  - Extended LB Jonathan Vilma, 5 years / $34M with $17M guaranteed
+  - Drafted S Malcolm Jenkins 14th overall, and P Thomas Morstead in round 5 (164th overall)
+  notes: 'THE SUPER BOWL SEASON. #1 seed, first-round bye, beat Arizona 45-14 in the divisional round,
+    beat Minnesota 31-28 in overtime in the NFC Championship, and beat Indianapolis 31-17 in Super Bowl
+    XLIV. Note the labelling convention - the game was played in February 2010 but the season is labelled
+    2009, the year it started. Both coordinators were new - Carmichael promoted January 12, 2009 and Williams
+    hired January 15, 2009. The next-draft slot of 32 is definitional: the Super Bowl winner picks last
+    in round one. SOURCE CONFLICT on the Darren Sharper signing date - the Wikipedia season page says
+    March 18, 2009, Canal Street Chronicles says March 24, 2009; recorded as "March 2009". His reported
+    1-year / $2.5M terms come from a contract aggregator rather than contemporaneous reporting, so the
+    dollar figure is omitted. Cap fields UNVERIFIED (pre-2011-CBA).'
+  sources:
+  - name: Wikipedia 2009 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2009_New_Orleans_Saints_season
+    covers: record, playoff seed and full path, Super Bowl XLIV result, coordinators and hire dates, free
+      agent signings, first-round pick
+  - name: Wikipedia 2010 NFL draft
+    url: https://en.wikipedia.org/wiki/2010_NFL_draft
+    covers: next_draft_first_round_pick (own slot 32, no trade)
+  - name: WLBT - Saints release Deuce McAllister
+    url: https://www.wlbt.com/story/9857967/saints-release-deuce-mcallister/
+    covers: McAllister release date and cap context
+- season: 2010
+  head_coach: Sean Payton
+  offensive_coordinator: Pete Carmichael Jr.
+  defensive_coordinator: Gregg Williams
+  notable_moves:
+  - Released DE Charles Grant, March 5, 2010
+  - Signed DE Alex Brown, 2 years / $6M, April 2010
+  - Extended G Jahri Evans, 7 years, announced May 5, 2010 (dollar value not citable, see notes)
+  - Traded OT Jammal Brown to Washington for a conditional 2011 pick, June 2010
+  - Lost LB Scott Fujita in free agency to Cleveland, March 7, 2010
+  - Drafted CB Patrick Robinson 32nd overall, and TE Jimmy Graham in round 3 (95th overall)
+  notes: Title defense ended in the wild-card round, a 36-41 loss at Seattle - the "Beast Quake" game.
+    The Saints used their own slot 24 in the 2011 draft on DE Cameron Jordan with no trade, so `traded_up_or_down`
+    is none. They separately traded BACK INTO round one at 28 for RB Mark Ingram, sending New England
+    their 2011 second-rounder (56) plus their 2012 first-round pick; that acquired pick is not `next_draft_first_round_pick`,
+    which tracks only the team's own slot. The Jahri Evans extension is widely reported at 7 years / $56.7M
+    and as the richest deal for an interior offensive lineman at the time, but the surviving team announcement
+    gives only the 7-year length and the May 5, 2010 date, so no dollar figure is recorded. SOURCE CONFLICT
+    on the Jammal Brown trade date - Wikipedia says June 19, 2010, other reporting says June 21; the move
+    is recorded as "June 2010". Cap fields UNVERIFIED, and here for a stronger reason than elsewhere -
+    the 2010 league year had NO salary cap at all. It was the uncapped final year of the 2006 CBA, so
+    `cap_space` and `dead_cap` are not merely uncited for this season, they are undefined. Do not ever
+    backfill them.
+  sources:
+  - name: Wikipedia 2010 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2010_New_Orleans_Saints_season
+    covers: record, playoff result and score, coordinators, first-round pick
+  - name: Wikipedia 2011 NFL draft
+    url: https://en.wikipedia.org/wiki/2011_NFL_draft
+    covers: next_draft_first_round_pick (own slot 24, no trade), the acquired 28th pick
+  - name: NFL.com - Saints trade back into first round to draft Ingram at No. 28
+    url: https://www.nfl.com/news/saints-trade-back-into-first-round-to-draft-ingram-at-no-28-09000d5d81f8eb08
+    covers: terms of the Ingram trade, including the 2012 first-rounder sent to New England
+  - name: ESPN - Alex Brown agrees to two-year deal with Saints
+    url: https://www.espn.com/nfl/news/story?id=5064623
+    covers: Alex Brown signing
+  - name: NewOrleansSaints.com - Jahri Evans agrees to 7-year contract
+    url: https://www.neworleanssaints.com/news/jahri-evans-agrees-to-7-year-contract-2266289
+    covers: Jahri Evans extension length (7 years) and announcement date; no dollar value stated
+  - name: Wikipedia Jammal Brown
+    url: https://en.wikipedia.org/wiki/Jammal_Brown
+    covers: Jammal Brown trade to Washington and the conditional 2011 pick
+  - name: Wikipedia Charles Grant (defensive end)
+    url: https://en.wikipedia.org/wiki/Charles_Grant_(defensive_end)
+    covers: Charles Grant's release by the Saints on March 5, 2010
+  - name: Wikipedia Scott Fujita
+    url: https://en.wikipedia.org/wiki/Scott_Fujita
+    covers: Fujita leaving as a free agent for Cleveland on March 7, 2010
+- season: 2011
+  head_coach: Sean Payton
+  offensive_coordinator: Pete Carmichael Jr.
+  defensive_coordinator: Gregg Williams
+  notable_moves:
+  - Drafted DE Cameron Jordan 24th overall
+  - Drafted RB Mark Ingram 28th overall, after sending New England the 2011 second-rounder (56) and the
+    2012 first-round pick to acquire the selection
+  - Traded RB Reggie Bush to Miami, July 28, 2011
+  - Signed RB Darren Sproles, 4 years / $14M with $6M guaranteed, July 29, 2011
+  - Re-signed S Roman Harper, 4 years / $28.5M with $16M guaranteed, late July 2011
+  - Signed C Olin Kreutz and NT Aubrayo Franklin, late July 2011
+  notes: '2011 LOCKOUT SEASON. The lockout ran until July 25, 2011 and the league year did not open until
+    late July, so the entire offseason calendar was compressed into days rather than months. The reopening
+    was staged - club facilities reopened and trading resumed 10:00 a.m. ET July 26, clubs could sign
+    free agents (including drafted and undrafted rookies) from 6:00 p.m. ET July 29, and the 2011 League
+    Year formally began August 4. Free agency therefore ran concurrently with the start of training camps,
+    and the April 28-30 draft was the only normal offseason event. Every signing above is compressed into
+    that late-July window as a direct result. 13-3 but only the #3 seed on tiebreakers, so no bye - beat
+    Detroit 45-28 in the wild card, then lost 32-36 at San Francisco in the divisional round, hence `div_loss`.
+    The Saints had NO 2012 first-round pick - their own slot would have been 27, but it had already gone
+    to New England in the 2011 Mark Ingram trade. This is NOT a Bountygate forfeiture; Bountygate cost
+    second-rounders in 2012 and 2013 only. `head_coach_departed_after` is false - Payton did not leave,
+    he was suspended for 2012 and returned in 2013. DC Gregg Williams'' contract expired after this season
+    and he joined the Rams in January 2012, before the bounty findings were announced in March 2012. QB
+    Drew Brees played 2011 in the final year of his 2006 six-year deal with no extension - he was under
+    contract, NOT franchise-tag eligible; the tag came in March 2012 after that deal expired.'
+  sources:
+  - name: Wikipedia 2011 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2011_New_Orleans_Saints_season
+    covers: record, seed, playoff path and result, coordinators, first-round picks
+  - name: Wikipedia 2011 NFL lockout
+    url: https://en.wikipedia.org/wiki/2011_NFL_lockout
+    covers: lockout end date July 25 2011 and the compressed league-year calendar
+  - name: Wikipedia 2012 NFL draft
+    url: https://en.wikipedia.org/wiki/2012_NFL_draft
+    covers: absence of a Saints first-round pick; own slot 27 shown as "from New Orleans via New England"
+  - name: ESPN - Darren Sproles, Saints agree to four-year deal
+    url: https://www.espn.com/nfl/story/_/id/6815132/darren-sproles-new-orleans-saints-agree-four-year-deal
+    covers: Sproles signing date, length, value and guarantee
+  - name: ESPN - Reggie Bush agrees to contract with Dolphins in trade
+    url: https://www.espn.com/nfl/story/_/id/6811714/new-orleans-saints-reggie-bush-agrees-contract-miami-dolphins-trade
+    covers: Reggie Bush trade date and terms
+  - name: ESPN - Drew Brees wins franchise tag ruling
+    url: https://www.espn.com/nfl/story/_/id/8126187/drew-brees-new-orleans-saints-wins-franchise-tag-ruling
+    covers: Brees was tagged in March 2012, after his 2006 deal expired, not during 2011
+- season: 2013
+  head_coach: Sean Payton
+  offensive_coordinator: Pete Carmichael Jr.
+  defensive_coordinator: Rob Ryan
+  notable_moves:
+  - HC Sean Payton reinstated from his Bountygate suspension January 22, 2013, having signed a 5-year
+    extension through 2017 that was announced January 9, 2013
+  - Fired DC Steve Spagnuolo January 24, 2013 and hired DC Rob Ryan February 9, 2013, switching the defense
+    from a 4-3 to a 3-4
+  - Signed CB Keenan Lewis, 5 years / $25.5M
+  - Signed TE Benjamin Watson, 3 years / $4.9M
+  - Lost OT Jermon Bushrod in free agency to Chicago, March 12, 2013
+  - Drafted S Kenny Vaccaro 15th overall
+  notes: 'Payton''s first season back from the Bountygate suspension. `oc_changed` is false because Carmichael
+    also held the title through 2012; only the DC changed, from Spagnuolo to Rob Ryan. The #6 seed won
+    at Philadelphia 26-24 - the franchise''s first road playoff win, ending an 0-5 drought - then lost
+    15-23 at Seattle in the divisional round. This offseason the Saints also forfeited their second-round
+    pick as the final installment of the Bountygate penalty. CAP-DISTRESS CORRECTION - the Saints were
+    tight against the 2013 cap but there were NO marquee cap releases this offseason; compliance by the
+    March 12, 2013 deadline came from restructuring DE Will Smith and LB Jonathan Vilma plus releasing
+    backup LB Will Herring. The name-brand purge belongs to the 2014 offseason, not this one. The following
+    draft is the trade-up entry - own slot 27, moved to 20 by sending picks 27 and 91 to Arizona for WR
+    Brandin Cooks. Payton''s reported ~$8M/year extension salary came from an unnamed league source; the
+    team never released terms, so no figure is recorded.'
+  sources:
+  - name: Wikipedia 2013 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2013_New_Orleans_Saints_season
+    covers: record, seed, playoff path and result, coordinators, first-round pick, free agent signings
+  - name: Wikipedia 2014 NFL draft
+    url: https://en.wikipedia.org/wiki/2014_NFL_draft
+    covers: next_draft_first_round_pick (own slot 27), trade up to 20 with Arizona
+  - name: NFL.com - NFL announces management discipline in Saints bounty matter
+    url: https://www.nfl.com/news/nfl-announces-management-discipline-in-saints-bounty-matter-09000d5d827c15b2
+    covers: forfeiture of the 2013 second-round selection
+  - name: ESPN - Sean Payton reinstated from suspension
+    url: https://www.espn.com/nfl/story/_/id/8868385/sean-payton-new-orleans-saints-reinstated-suspension
+    covers: reinstatement date January 22, 2013
+  - name: ESPN - Sean Payton officially signs 5-year contract extension
+    url: https://www.espn.com/nfl/story/_/id/8829996/sean-payton-new-orleans-saints-officially-signs-5-year-contract-extension
+    covers: extension length and announcement date
+  - name: NFL.com - Steve Spagnuolo fired by New Orleans Saints
+    url: https://www.nfl.com/news/steve-spagnuolo-fired-by-new-orleans-saints-0ap1000000130682
+    covers: Spagnuolo firing date
+  - name: ESPN - Rob Ryan lands with New Orleans Saints
+    url: https://www.espn.com/nfl/story/_/id/8931793/rob-ryan-lands-new-orleans-saints-work-1-month
+    covers: Rob Ryan hire date and scheme change
+- season: 2014
+  head_coach: Sean Payton
+  offensive_coordinator: Pete Carmichael Jr.
+  defensive_coordinator: Rob Ryan
+  notable_moves:
+  - Released CB Jabari Greer, S Roman Harper and DE Will Smith, February 2014, clearing over $16M of cap
+    space
+  - Franchise-tagged TE Jimmy Graham, February 28, 2014
+  - Signed S Jairus Byrd, 6 years, March 12, 2014 (reported value conflicts, see notes)
+  - Traded RB Darren Sproles to Philadelphia for a 2014 fifth-round pick (169), March 13, 2014
+  - Drafted WR Brandin Cooks 20th overall after trading up with Arizona, sending picks 27 and 91
+  - Extended TE Jimmy Graham, 4 years / $40M with $21M guaranteed and a $12M signing bonus, July 15, 2014
+  notes: First of three straight 7-9 seasons. The Saints used their own slot 13 in the 2015 draft on OT
+    Andrus Peat with no trade; they also held pick 31, acquired from Seattle in the Jimmy Graham trade
+    and spent on LB Stephone Anthony, but that acquired pick is not `next_draft_first_round_pick`. SOURCE
+    CONFLICT on the Jairus Byrd contract - NFL.com says 6 years / $56M with $28M guaranteed, while ESPN
+    and others say 6 years / $54M with an $11M signing bonus. Both are widely republished and neither
+    could be resolved, so only the 6-year length is recorded. An arbitrator ruled July 2, 2014 that Jimmy
+    Graham counted as a tight end for franchise-tag purposes; the reported tag amount itself appears in
+    transposed variants ($7.035M vs $7.053M) across sources and is not recorded. A 2014 Drew Brees restructure
+    is frequently asserted but could NOT be verified - only his January 2014 public willingness to restructure
+    is citable - so it is deliberately absent. Cap fields UNVERIFIED - contemporaneous reporting put the
+    Saints at roughly $2.5M of space entering free agency, but that is an approximate, post-signing-wave
+    figure and not a start-of-league-year reading, so it is not promoted into the scored field.
+  sources:
+  - name: Wikipedia 2014 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2014_New_Orleans_Saints_season
+    covers: record, playoff result, coordinators, Brandin Cooks trade-up terms, Sproles trade, Graham
+      franchise tag
+  - name: Wikipedia 2015 NFL draft
+    url: https://en.wikipedia.org/wiki/2015_NFL_draft
+    covers: next_draft_first_round_pick (own slot 13, no trade), the acquired 31st pick from Seattle
+  - name: NFL.com - Saints release Jabari Greer, Roman Harper, Will Smith
+    url: https://www.nfl.com/news/saints-release-jabari-greer-roman-harper-will-smith-0ap2000000325473
+    covers: the February 2014 releases and cap savings
+  - name: NFL.com - Jimmy Graham franchise tagged by New Orleans Saints
+    url: https://www.nfl.com/news/jimmy-graham-franchise-tagged-by-new-orleans-saints-0ap2000000330077
+    covers: franchise tag date
+  - name: NFL.com - Jimmy Graham, Saints agree to 4-year $40M contract
+    url: https://www.nfl.com/news/jimmy-graham-saints-agree-to-4-year-40m-contract-0ap2000000365229
+    covers: Graham extension date, length, value and guarantee
+  - name: NFL.com - Saints trade Darren Sproles to Philadelphia Eagles
+    url: https://www.nfl.com/news/saints-trade-darren-sproles-to-philadelphia-eagles-0ap2000000333709
+    covers: Sproles trade date and compensation
+- season: 2015
+  head_coach: Sean Payton
+  offensive_coordinator: Pete Carmichael Jr.
+  defensive_coordinator: Rob Ryan
+  notable_moves:
+  - Traded TE Jimmy Graham and a fourth-round pick (109) to Seattle for C Max Unger and the 31st overall
+    pick, March 10, 2015
+  - Traded WR Kenny Stills to Miami for LB Dannell Ellerbe and a third-round pick (78), March 13, 2015
+  - Traded G Ben Grubbs to Kansas City for a fifth-round pick (154)
+  - Signed RB C.J. Spiller, 4 years / $16M with $9M guaranteed, March 13, 2015, and CB Brandon Browner,
+    3 years, March 12, 2015
+  - Released LB Curtis Lofton (March 10) and RB Pierre Thomas (March 11), then LB Junior Galette on July
+    24, 2015
+  - Drafted OT Andrus Peat 13th overall and LB Stephone Anthony 31st overall
+  notes: 'MID-SEASON DC CHANGE. Rob Ryan opened the season as DC and is recorded as such, so `dc_changed`
+    is false at Week 1. He was fired Monday November 16, 2015, the day after a 14-47 Week 10 loss at Washington
+    in which the defense allowed 526 yards; senior defensive assistant Dennis Allen took over the defense
+    for the rest of the year (his first game running it was Week 12 at Houston, since Week 11 was the
+    bye). Sources disagree on when Allen''s DC TITLE formally began - contemporaneous NFL.com/ESPN reporting
+    says he was promoted to defensive coordinator on November 16, 2015, while the official Saints staff
+    bio lists him as "2015: senior defensive assistant" and "2016-present: defensive coordinator." This
+    file follows the official-title reading. Cap fields UNVERIFIED - ESPN reported $21.65M of dead money
+    and about $1.75M of space against a $145M adjusted cap, but dated March 20, 2015, ten days after the
+    league year opened and after the Graham, Stills and Grubbs trades had already landed, so it is not
+    a start-of-league-year reading. That same ESPN piece ranks the Saints SECOND in league dead money
+    in 2015, while other summaries assert they LED the NFL in 2015 - an unresolved conflict, and another
+    reason the field stays UNVERIFIED. Note also that Ben Grubbs was TRADED, not released; he is often
+    miscited as a cap cut. Brandon Browner''s widely repeated ~$18M value is a single reporter''s figure
+    with nothing disclosed by the team, so only the 3-year length is recorded.'
+  sources:
+  - name: Wikipedia 2015 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2015_New_Orleans_Saints_season
+    covers: record, playoff result, coordinators, mid-season DC change, Graham/Stills/Grubbs trade terms,
+      first-round picks
+  - name: ESPN - Saints fire Rob Ryan as defensive coordinator
+    url: https://www.espn.com/nfl/story/_/id/14148993/new-orleans-saints-fire-rob-ryan-defensive-coordinator
+    covers: exact firing date and Dennis Allen taking over the defense
+  - name: Wikipedia 2016 NFL draft
+    url: https://en.wikipedia.org/wiki/2016_NFL_draft
+    covers: next_draft_first_round_pick (own slot 12, no trade)
+  - name: ESPN - Saints agree to trade Jimmy Graham to Seahawks
+    url: https://www.espn.com/nfl/story/_/id/12456100/new-orleans-saints-agree-trade-tight-end-jimmy-graham-seattle-seahawks
+    covers: Graham trade date and full compensation both ways
+  - name: NFL.com - Saints trading WR Kenny Stills to Dolphins
+    url: https://www.nfl.com/news/saints-trading-wr-kenny-stills-to-dolphins-0ap3000000478797
+    covers: Stills trade date and compensation
+  - name: NFL.com - New Orleans Saints will release Junior Galette
+    url: https://www.nfl.com/news/new-orleans-saints-will-release-junior-galette-0ap3000000503473
+    covers: Galette release date
+  - name: ESPN - Dead money hurts Saints in 2015
+    url: https://www.espn.com/blog/new-orleans-saints/post/_/id/14047/dead-money-hurts-saints-in-2015-but-prognosis-better-for-salary-cap-future
+    covers: the March 20 2015 dead-money and cap-space figures quoted in notes, and their snapshot date
+      (recorded in notes only; NOT promoted into the scored cap fields)
+- season: 2016
+  head_coach: Sean Payton
+  offensive_coordinator: Pete Carmichael Jr.
+  defensive_coordinator: Dennis Allen
+  notable_moves:
+  - Released WR Marques Colston, February 29, 2016, with a failed-physical designation, saving $3.2M
+  - Signed TE Coby Fleener, 5 years / $36M with $18M guaranteed and an $8M signing bonus, March 2016
+  - Signed LB James Laurinaitis, 3 years / $8.25M, March 16, 2016
+  - Signed DT Nick Fairley, 1 year / $3M with incentives up to $5M, March 28, 2016
+  - Drafted DT Sheldon Rankins 12th overall, and WR Michael Thomas in round 2 (47th overall)
+  - Extended QB Drew Brees, September 7, 2016 - four days before Week 1, so BEFORE the season started
+    but after training camp and the full preseason; announced as five years but with an automatic void
+    after two, guaranteeing $44.25M across 2016-17 and cutting his 2016 cap number to $17.25M
+  notes: Third straight 7-9. `dc_changed` is true because the DC of record at Week 1 changed from Rob
+    Ryan (2015 opener) to Dennis Allen; see the 2015 note for the mid-2015 handoff and the source disagreement
+    over when Allen's title formally started. Allen held the job through 2021. The Saints used their own
+    slot 11 in the 2017 draft on CB Marshon Lattimore with no trade; they also held pick 32, acquired
+    from New England for WR Brandin Cooks in March 2017 and spent on OT Ryan Ramczyk, but that acquired
+    pick is not `next_draft_first_round_pick`. Cap fields UNVERIFIED - the Saints were widely reported
+    as carrying the league's largest dead-money burden in 2016 (a figure of $42.1M against a $155.27M
+    cap circulates, but it traces to a fan-forum compilation rather than a primary source), and reporting
+    also put them roughly $10M OVER the projected cap before free agency opened March 9. None of these
+    is a citable start-of-league-year reading. FAIRLEY CORRECTION - his 2016 deal was 1 year / $3M. The
+    4-year, roughly $30M contract often attached to this offseason is from MARCH 2017, after his strong
+    2016 season, and it was voided when he failed a physical; do not put that figure here. The Brees extension
+    is included above because it predates the season opener, but its September 7 date is stated explicitly
+    so the distinction from a March-style move is visible.
+  sources:
+  - name: Wikipedia 2016 New Orleans Saints season
+    url: https://en.wikipedia.org/wiki/2016_New_Orleans_Saints_season
+    covers: record, playoff result, coordinators, draft picks
+  - name: Wikipedia 2017 NFL draft
+    url: https://en.wikipedia.org/wiki/2017_NFL_draft
+    covers: next_draft_first_round_pick (own slot 11, no trade), the acquired 32nd pick from New England
+  - name: NFL.com - Saints trade Brandin Cooks to Patriots for No. 32 pick
+    url: https://www.nfl.com/news/saints-trade-brandin-cooks-to-patriots-for-no-32-pick-0ap3000000792444
+    covers: origin of the acquired 32nd pick
+  - name: ESPN - Saints release longtime wide receiver Marques Colston
+    url: https://www.espn.com/nfl/story/_/id/14871533/new-orleans-saints-release-long-wide-receiver-marques-colston
+    covers: Colston release date, designation and cap savings
+  - name: ESPN - James Laurinaitis to sign with New Orleans Saints
+    url: https://www.espn.com/nfl/story/_/id/14991248/james-laurinaitis-sign-new-orleans-saints
+    covers: Laurinaitis signing date, length and value
+  - name: ESPN - Saints sign defensive tackle Nick Fairley to 1-year deal
+    url: https://www.espn.com/nfl/story/_/id/15082451/new-orleans-saints-sign-defensive-tackle-nick-fairley-1-year-deal
+    covers: Fairley's actual 2016 terms (1 year / $3M), refuting the commonly miscited 2017 figure
+  - name: ESPN - Drew Brees, Saints agree to contract extension
+    url: https://www.espn.com/nfl/story/_/id/17486329/drew-brees-new-orleans-saints-agree-contract-extension
+    covers: Brees extension date and structure

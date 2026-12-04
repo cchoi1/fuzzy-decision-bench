@@ -1,0 +1,258 @@
+schema_version: startup_replay_package_v1
+company: Mirendil
+split: test_after_cutoff
+opening_month: 2025-12
+opening_cutoff_date: '2025-12-31'
+rows: 11
+sector: frontier_ai_labs (calendar_entry.yaml)
+source_summary: 'Opening at founding (end of Dec 2025: the two founders left Anthropic that month), company age 0. Nothing
+  about the company was public until The Information reported its seed talks in mid-March 2026. The opening holds the two
+  founders, their pre-cutoff careers (Google/DeepMind, SAM 2020, Anthropic), the founding thesis (as stated publicly in
+  Jun 2026) and assumed founder capital. THIN OPERATING DATA: no revenue, customers or pricing was ever disclosed; the replay
+  mainly tests seed and Series A financing of a pre-product research lab.'
+input_provenance:
+- field: people[].background (SAM co-invention)
+  tag: contemporaneous
+  basis: arXiv 2010.01412 (Oct 2020)
+- field: people[].background (CEO PhD, postdoc, generalization work, Blueshift co-lead, Minerva, first-Gemini reasoning,
+    senior staff title, Anthropic computer-use work; CTO gated-state-spaces paper)
+  tag: contemporaneous
+  basis: 'Opening audit 2026-11-27 (OA-3/OA-4). CEO personal site, Wayback snapshot 2025-04-07 (www.neyshabur.net: TTI-Chicago
+    CS PhD 2017; NYU / IAS postdoc 2018-2019; Senior Staff Research Scientist at Google DeepMind, co-led Blueshift from
+    2022; Minerva 2022; reasoning of the first Gemini 2023; joined Anthropic Dec 2024 on Claude computer use); Minerva arXiv
+    2206.14858 (2022-06-29); NeurIPS 2017 "Exploring Generalization in Deep Learning". CTO first author of arXiv 2206.13947
+    (2022-06; ICLR 2023).'
+- field: people.founder_cto.background (Minerva and Gemini work at Google; initiated and led Anthropic's automated AI R&D
+    effort)
+  tag: hindsight
+  basis: 'OA-7 (opening audit 2026-11-27, amended source rule): pre-Dec-2025 roles described in Kleiner Perkins, "Mirendil:
+    Building the System that Builds Systems", 2026-06-24 (kleinerperkins.com/perspectives/mirendil-building-the-system-that-builds-systems/);
+    the platform build is corroborated by TNW 2026-06-29.'
+- field: people[].background (Google/DeepMind and Gemini reasoning co-lead, Anthropic roles, internal research-automation
+    platform)
+  tag: hindsight
+  basis: TNW 2026-06-29, The Decoder 2026-03-14, a16z 2026-06-24 (the careers predate the opening, but these sources are
+    later)
+- field: people[].annual_salary
+  value: 125000.0
+  tag: judgment
+  basis: roster convention $150k loaded per founder; no source
+- field: _private.holdings / cap_table
+  value: founders 0.45 + 0.45, pool 0.10
+  tag: judgment
+  basis: no cap table disclosed; equal split and 10% pool (package convention)
+- field: financials.cash
+  value: 1720000
+  tag: rule
+  basis: row-1 burn $268,000 a month x 6 months (rows 1-6, seed announced 2026-06-24) + recruiting for 2 hires (Humans&
+    decision F-2 rule); nothing disclosed
+- field: plan.product_spend / plan.marketing_spend (opening)
+  value: $160,000 / $5,000
+  tag: judgment
+  basis: assumed early research compute for two founders; no source
+- field: plan.founder_focus (opening, row 7)
+  value: '{''build'': 0.45, ''sell'': 0.0, ''raise'': 0.1, ''recruit'': 0.25}; {''build'': 0.55, ''sell'': 0.0, ''raise'':
+    0.1, ''recruit'': 0.15}'
+  tag: judgment
+  basis: no source allocation; research and hiring heavy, 0.2 left to run the company (principle 6)
+- field: strategy.business_strategy and row-1 product text
+  tag: hindsight
+  basis: thesis as stated publicly at the Jun 2026 launch (a16z 2026-06-24, TNW, SiliconANGLE), taken as the founding intent;
+    that it dates from Dec 2025 is judgment
+- field: market competitors
+  tag: contemporaneous
+  basis: Periodic Labs (Sep 2025), Lila Sciences (Mar 2025), Sakana AI Scientist (Aug 2024), FutureHouse; all public before
+    2025-12-31
+- field: row 1 headcount target (2 non-founders)
+  tag: hindsight
+  basis: two named founding members besides the founders in Mar 2026 reports (The Decoder, TechStartups)
+- field: salary offers $375,000 engineering (loaded $450k)
+  tag: judgment
+  basis: roster convention for early frontier labs (Humans&, Periodic Labs); no source
+- field: row 3 headcount target (18 non-founders, 20 total)
+  tag: hindsight
+  basis: about 20 researchers and engineers at the 2026-06-24 launch (TNW); set with the seed start, held until it closes
+- field: row 7 headcount target (19 non-founders, 21 total)
+  tag: hindsight
+  basis: more than 20 staff on 2026-09-22 (Bloomberg via PYMNTS); set two months ahead; held to the end (the Nov 2026 release
+    says 'still a small team', no number)
+- field: row 3 seed start, amount and ask
+  value: $175,000,000 at $825,000,000 pre
+  tag: contemporaneous
+  basis: The Information talks reported 2026-03-14 (The Decoder) / 2026-03-18 (TechStartups); $1B read as post-money (convention).
+    Start month = month of the report (judgment); must precede the Jun close; row 3 is the latest plausible start month
+    (terms already set when reported); an earlier start is not sourced
+- field: row 8 compute-supply partnership (pursue_customer, ask partnership, partnership_kind supply, about $100M multiyear
+    TPU and GPU capacity)
+  tag: contemporaneous
+  basis: TechCrunch 2026-08-06 (techcrunch.com/2026/08/06/exclusive-mirendil-inks-100m-google-cloud-deal-to-scale-self-improving-ai/),
+    a multiyear Google Cloud deal of upward of $100M for TPUs and Nvidia GPUs; row = announcement month, negotiation start
+    unsourced (timing judgment); partner identity removed; the world model decides the deal (ledger R10-1, replaces OA-5)
+- field: row 9 Series A start, amount and ask
+  value: $1,000,000,000 at $4,000,000,000 pre
+  tag: contemporaneous
+  basis: 'Bloomberg talks 2026-09-22 (PYMNTS, Dealroom): up to $1B at $5B, read as post-money'
+- field: accept_at 0 on both raises
+  tag: hindsight
+  basis: the company took both rounds (seed 2026-06-24; Series A release 2026-11-12)
+- field: investment_case texts (rows 3, 9)
+  tag: contemporaneous
+  basis: 'row 3: stated focus in the Mar 2026 reports and the team/compute use of a seed; row 9: Bloomberg''s reported use
+    of funds (own model, future training runs)'
+- field: post-close product spend (rows 3, 9)
+  value: $4,375,000 / $25,000,000 a month
+  tag: rule
+  basis: 0.6 of the ask over 24 months (Periodic Labs port rule; frontier-lab compute norm); held by FundingGate and scaled
+    by raised / asked
+- field: post-close marketing spend $50k
+  tag: judgment
+  basis: Humans& value; no source
+- field: row 7 coding-model product (m7)
+  tag: hindsight
+  basis: company release 2026-11-12 (Mirendil-Base pretrained from scratch in about 3.5 months); product text states intent
+    only; the creation month is judgment from that duration
+- field: build targets rows 1-2, 6-8, 10-11
+  tag: hindsight
+  basis: a16z 2026-06-24 and SiliconANGLE 2026-06-25 (research loop, data prep, debugging); launch 2026-06-24; Fern early
+    access (2026-10-26) and Lor private beta (Oct 2026); written as intentions in their month
+- field: build-focus shares (rows 8, 10, 11)
+  tag: judgment
+  basis: one researcher plus agents pretrained the model, so the platform keeps most build time
+- field: row 10 private-beta offer (m1, price 0, self_serve, group beta_users)
+  tag: hindsight
+  basis: CASRAI (beta introduced Oct 28, 2026, single source) and company release 2026-11-12 (Lor in private beta); free
+    per one profile (single source, see not_sourced)
+- field: market events (_private.tape market_events, _private.active_events, market.events)
+  tag: contemporaneous
+  basis: replays/market_calendar.yaml (sha 4766af11...) via derive_market_tapes.derive with calendar_entry.yaml; each event
+    carries its own dated source in the calendar and enters on or after its date
+- field: market.financing_climate / market.sector_heat and tape regimes
+  tag: rule
+  basis: derive_market_tapes maps the calendar's monthly financing_climate series and its frontier_ai_labs sector_heat series
+    (each entry sourced, with its basis) to company-age months; nothing set by hand
+- field: market event active_through
+  tag: rule
+  basis: copied by derive_market_tapes from each calendar event's active_through, re-keyed to company age
+- field: opening_month / opening_cutoff_date / clock.company_age_months
+  value: 2025-12, 2025-12-31, 0
+  tag: judgment
+  basis: founding month inferred from the founders leaving Anthropic in Dec 2025 (TNW 2026-06-29, The Decoder 2026-03-14);
+    not company-stated
+- field: people[].kind / role
+  value: two founders, CEO and CTO
+  tag: hindsight
+  basis: Kleiner Perkins (2026-06-24) names the two founders; SiliconANGLE (2026-06-25) gives their titles
+- field: team.headcount (opening) and placement of the two other founding members as row-1 hires
+  value: founders only; 2 row-1 hires
+  tag: judgment
+  basis: the sources name only the two founders; the two founding members are first reported in Mar 2026 (The Decoder, TechStartups)
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 6
+  metric: round_amount
+  input: row 3 seed amount $175M (reported talks; 0.875x the realized $200M)
+  kind: determined
+- step: 6
+  metric: round_post_money
+  input: row 3 ask $825M pre + $175M = $1B post, equal to the reported talks and the realized valuation
+  kind: determined
+- step: 6
+  metric: cumulative_raised
+  input: seed ask; opening founder capital is not a round
+  kind: determined
+- step: 6
+  metric: total_headcount
+  input: row 3 headcount target 18 non-founders + 2 founders = 20
+  kind: input_capped
+- step: 9
+  metric: total_headcount
+  input: row 7 headcount target 19 non-founders + 2 founders = 21
+  kind: input_capped
+- step: 9
+  metric: cumulative_raised
+  input: seed ask; the Series A starts in row 9 and cannot close before offers arrive
+  kind: determined
+- step: 11
+  metric: round_amount
+  input: row 9 Series A amount $1B = the realized round
+  kind: determined
+- step: 11
+  metric: cumulative_raised
+  input: seed + Series A asks ($175M + $1B, vs realized $1.2B)
+  kind: determined
+opening_assumptions:
+- 'Opening: end of Dec 2025, company age 0 (founders left Anthropic in Dec 2025 per TNW and The Decoder; founding month
+  inferred), cutoff 2025-12-31. Nothing about the company was public until mid-March 2026.'
+- 'Founders: CEO and CTO, both engineering_and_product, no other staff. Kleiner Perkins names these two as the founders;
+  the two other named founding members are row-1 hires.'
+- 'Founder backgrounds: pre-cutoff careers (Google/DeepMind and Gemini reasoning, SAM 2020, Anthropic from late 2024, the
+  internal automated-research platform); names left out, labs and the SAM method kept. Added in the opening audit 2026-11-27
+  (OA-3/OA-4): the CEO''s 2017 PhD and NYU/IAS postdoc, generalization work, co-lead of the team behind a 2022 math-reasoning
+  model and the first Gemini''s reasoning, and Anthropic computer-use work; the CTO''s 2022 gated-state-spaces paper.'
+- Founder pay ASSUMED $150,000 loaded each (salary = loaded / 1.2).
+- founder_reputation 0.7, morale 0.8, team strength (engineering 0.85, go-to-market 0.0, operations 0.15) and both founders'
+  skills set by rubric 0db73e058c3a (ledger LAT-1, skills re-rated in LAT-2; re-rated in OA-LAT 2026-11-27 (supersedes the
+  LAT-1 values); latents/out/mirendil/).
+- 'Founder focus ASSUMED {''build'': 0.45, ''sell'': 0.0, ''raise'': 0.1, ''recruit'': 0.25} (sums to 0.8; Humans& opening
+  value); row 7 {''build'': 0.55, ''sell'': 0.0, ''raise'': 0.1, ''recruit'': 0.15}.'
+- 'Opening cash by rule (Humans& F-2): row-1 monthly burn (2 founders, 2 hires at $450k loaded plus $1.5k overhead each,
+  opening product and marketing spend) x 6 months (rows 1-6, the seed announced 2026-06-24) + recruiting 0.15 x salary for
+  the 2 hires. Nothing disclosed.'
+- Opening non-payroll spend ASSUMED $165k a month (research $100k, hosting $50k, G&A $10k, marketing $5k), migrated to product
+  spend minus per-employee overhead plus marketing.
+- No product at the opening; row 1 creates the AI research-and-engineering system and the world model judges its difficulty.
+- 'Competitors: frontier labs'' internal research automation; Periodic Labs ($300M seed, Sep 2025) and Lila Sciences ($200M
+  seed, Mar 2025); Sakana AI''s AI Scientist (Aug 2024) and FutureHouse. All public before the cutoff.'
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-12 + k (row 1 = 2026-01, row 9 = 2026-09); checkpoint k is that month.
+  The engine names a product created in row k product_m<k-1>, so row 1 creates product_m0.'
+- Founding month Dec 2025 is inferred from the founders' departure month (TNW, The Decoder); not company-stated.
+- Two founders (CEO, CTO), per Kleiner Perkins ("Mirendil's founders ... Behnam and Harsh") and SiliconANGLE's titles. Two
+  named founding members (ex-xAI engineer, MIT graduate) are counted as row-1 hires, not founders.
+- Opening cash $1.72M of founder capital is assumed (rule, see the port manifest); no round, cumulative raised 0.
+- Founder loaded cost $150k/yr each and opening non-payroll spend $165k/month are assumed.
+- Opening latents (founder_reputation 0.7, morale, team strength, founder skills) are set by rubric 0db73e058c3a (LAT-1/LAT-2),
+  superseding the source file's emerging / solid defaults. talent_brand unknown (neutral default).
+- 'Seed process starts in row 3 (Mar 2026), the month The Information reported the talks: $175M at $1B, read as post-money
+  (convention), so the ask is $825M pre-money. Standing accept (the company took the round). The raise was already underway
+  when reported on 2026-03-14 (terms set), so March is the latest plausible start month and the real start may have been
+  earlier; no earlier date is sourced, so row 3 is kept.'
+- Series A process starts in row 9 (Sep 2026), the month Bloomberg reported the talks; up to $1B at $5B, read as post-money,
+  so the ask is $4B pre-money.
+- 'Hiring: row 1 targets 4 (founders plus the two named founding members); row 3 targets 20 (about 20 researchers and engineers
+  reported at the Jun 2026 launch), held until the seed closes; row 7 targets 21 (more than 20 staff in Sep 2026). Offers
+  $450k loaded for research/engineering (roster convention for early frontier labs).'
+- Post-close spend (rows 3 and 9) by rule, 0.6 of the ask over 24 months on compute (Periodic Labs port rule); no figure
+  disclosed.
+source_approximations:
+- Seed valuation $1B is scored against post_money; no report states pre or post.
+- Seed-launch headcount 'about 20' is ambiguous about whether it includes the four named founding members (TNW vs Tech Funding
+  News); 20 is used.
+source_not_encodable: []
+source_disputed:
+- Seed leads differ (SiliconANGLE and a16z name a16z as lead; TNW and Dealroom say a16z and Kleiner co-led). Immaterial
+  to scoring.
+- A tear sheet claiming '$1B at $1B' and an AI Weekly headline with a $5B Series A valuation are not used; the company's
+  Series A release (PR Newswire, 2026-11-12) gives no valuation.
+valuation_basis: 'Seed $1B: pre/post not stated by any source; scored as post-money (convention). Series A: no valuation
+  disclosed; only its amount is scored.'

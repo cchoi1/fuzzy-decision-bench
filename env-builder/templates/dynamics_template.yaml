@@ -1,0 +1,16 @@
+# dynamics.yaml: the phases one step runs, in order (read by
+# fuzzy_bench/runtime/plugin_base.py `read_phases`). Optional: without it a step
+# runs the dynamics LLM once with the prompt named in state.yaml.
+# Each phase has a `name`, a `type` (llm, code, derived or noop; a resolver
+# phase is rejected at run time, so resolve outcomes in plugin hooks), an
+# optional `owner`, and for code and derived phases a `hook: plugin.<method>`.
+phases:
+  - name: unified_dynamics
+    type: llm
+    owner: llm
+    prompt: dynamics/prompts/main.md
+
+  - name: derived_metrics
+    type: derived
+    owner: derived
+    hook: plugin.recompute_derived   # a method you add to the environment's Plugin

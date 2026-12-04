@@ -1,0 +1,347 @@
+schema_version: startup_replay_package_v1
+company: Periodic Labs
+split: test_after_cutoff
+opening_month: 2025-05
+opening_cutoff_date: '2025-05-31'
+rows: 18
+sector: frontier_ai_labs (reasoning in source manifest evidence_boundary.market_conditioning)
+source_summary: 'Opening at founding (early May 2025, per Bloomberg via TechNews and Dealroom), end of month. One founder''s
+  plan was public (Fedus left OpenAI in Mar 2025 to start an AI materials-science company); the company itself was first
+  named publicly by Bloomberg on Jun 5, 2025 (raising more than $100M for Periodic Labs, backed by OpenAI and others), and
+  Bloomberg reported the a16z-led $200M talks on Aug 8, 2025 (corrected in the opening audit 2026-11-27, ledger OA-1). The
+  opening holds the two co-founders, their pre-existing careers, the founding thesis as public in March 2025 (TechCrunch
+  2025-03-17) and assumed founder capital. The seed close, the >20 research hires, the semiconductor customer, the 2026
+  Series A talks and Neon are not in the opening. THIN OPERATING DATA: no revenue, pricing or customer count was disclosed;
+  headcount is a Sep 2025 lower bound, a Dec 2025 LinkedIn count and a Sep 2026 profile figure. The replay mainly tests
+  mega-seed financing and hiring.'
+input_provenance:
+- input: opening cash
+  location: init_states financials.cash
+  value: 3000000
+  tag: judgment
+  basis: nothing disclosed; Humans& convention; declared range $1-10M
+- input: founder_reputation
+  location: init_states team.founder_reputation
+  value: 0.8
+  tag: judgment
+  basis: frozen rubric value (rubric 0db73e058c3a, median of 3 blinded raters); kept by decision rule 7
+- input: founder loaded pay
+  location: init_states people[].annual_salary
+  value: 150000 loaded (125000 salary)
+  tag: judgment
+  basis: Ricursive two-founder convention
+- input: opening non-payroll spend
+  location: init_states plan.product_spend / marketing_spend
+  value: 105000 a month authored burn
+  tag: judgment
+  basis: Ricursive two-founder convention
+- input: opening founder focus
+  location: init_states plan.founder_focus
+  value: build 0.45, sell 0.05, raise 0.1, recruit 0.3
+  tag: judgment
+  basis: no source allocation; research and hiring heavy
+- input: opening strategy text
+  location: init_states strategy.business_strategy
+  value: March 2025 thesis
+  tag: contemporaneous
+  basis: TechCrunch 2025-03-17 (archived scope draft wording)
+- input: row 1 product
+  location: tape row 1 set_offer
+  value: lab programme m1
+  tag: contemporaneous
+  basis: TechCrunch 2025-03-17 thesis; creation month is judgment
+- input: seed ask and timing
+  location: tape row 1 start_process
+  value: $200M priced, Jun 2025
+  tag: hindsight
+  basis: timing - Bloomberg 2025-06-05 (raise of more than $100M under way; contemporaneous for the month) and TechCrunch
+    2025-10-20 (pre-incorporation commitment); amount - Bloomberg 2025-08-08 ($200M, the same negotiation), later than the
+    row (opening audit OA-1)
+- input: seed accept month
+  location: tape row 3 respond
+  value: Aug 2025
+  tag: hindsight
+  basis: a16z reported as lead 2025-08-08; close announced 2025-09-30; Aug is the last open month of the row-1 process (opening
+    audit OA-1)
+- input: founder backgrounds (facts with pre-opening sources)
+  location: init_states people[].background
+  value: OpenAI post-training VP, ChatGPT, Google Brain, Switch Transformer; Google Brain/DeepMind materials work, GNoME
+  tag: contemporaneous
+  basis: pre-opening records. Switch Transformer arXiv 2101.03961 (2021-01, Google Brain affiliation); GNoME (Nature, 2023);
+    other pre-opening records (ledger R10-7)
+- input: founder backgrounds (credentials, tenure and group size from later sources)
+  location: init_states people[].background
+  value: ML PhD, physics undergraduate degree; applied-physics PhD and postdoc; materials team of about 22 people over eight
+    years at Google
+  tag: hindsight
+  basis: pre-opening facts from later sources (Amendment; opening audit OA-2; ledger R10-7). Felicis 2025-09-30 (Mila PhD;
+    Harvard PhD, Stanford postdoc); Physics Today 2026-03-20 (Harvard applied-physics PhD 2016, eight years at Google, group
+    of 22)
+- input: row 3 headcount target
+  location: tape row 3 budget.headcount_target
+  value: 19/0/2
+  tag: hindsight
+  basis: NYT 2025-09-30 (more than 20 research hires) + founders = at least 23; ops ratio rule
+- input: row 3 salary offers
+  location: tape row 3 budget.salary_offer
+  value: $450k / $250k loaded
+  tag: judgment
+  basis: Humans& values, unsourced; declared range $300-900k
+- input: row 3 product spend
+  location: tape row 3 budget.product_spend
+  value: 5000000
+  tag: rule
+  basis: 0.6 x ask / 24 months frontier-lab compute norm
+- input: row 3 marketing spend
+  location: tape row 3 budget.marketing_spend
+  value: 50000
+  tag: judgment
+  basis: Humans& value
+- input: agents offer price
+  location: tape row 4 set_offer.price
+  value: $50,000 a month flat, sold
+  tag: judgment
+  basis: no price published; declared range $20-200k
+- input: agents offer and first pursuit
+  location: tape row 4 set_offer / pursue_customer
+  value: semiconductor heat-dissipation engagement
+  tag: contemporaneous
+  basis: Maginative / periodic.com 2025-09-30
+- input: row 5 headcount target
+  location: tape row 5 budget.headcount_target
+  value: 28/0/3
+  tag: hindsight
+  basis: GetLatka 33 employees (2025-12-03) minus founders
+- input: row 7 headcount target
+  location: tape row 7 budget.headcount_target
+  value: 37/0/4
+  tag: hindsight
+  basis: linear path 33 (Dec 2025) to 64 (Sep 2026), three months ahead
+- input: row 7 partnership
+  location: tape row 7 pursue_customer
+  value: national-laboratory AI-for-science MOU
+  tag: contemporaneous
+  basis: DOE 2025-12-18
+- input: row 8 second semiconductor pursuit
+  location: tape row 8 pursue_customer
+  value: contract at $50,000 a month
+  tag: hindsight
+  basis: Bloomberg 2026-03-25 paying semiconductor customers; month is judgment
+- input: Series A ask and timing
+  location: tape row 10 start_process
+  value: $500M priced, Mar 2026, no accept
+  tag: hindsight
+  basis: timing Bloomberg 2026-03-25 (contemporaneous); amount Forbes 2026-05-07
+- input: row 10 headcount target
+  location: tape row 10 budget.headcount_target
+  value: 47/0/5
+  tag: hindsight
+  basis: linear path to 64 (Sep 2026)
+- input: row 13 headcount target
+  location: tape row 13 budget.headcount_target
+  value: 56/0/6
+  tag: hindsight
+  basis: Contrary 64 employees (2026-09-21) minus founders
+- input: row 17 headcount target
+  location: tape row 17 budget.headcount_target
+  value: 85/0/8
+  tag: hindsight
+  basis: 95 LinkedIn profiles (aggregator, Oct 2026) minus founders; ops ratio rule; decision rule 8 (value only; timing
+    in the next entry)
+- input: row 17 headcount target timing
+  location: tape row 17 budget.headcount_target (row placement)
+  value: row 17 (Oct 2026, the month of the count)
+  tag: judgment
+  basis: reconciliation of the conflicting Contrary 64 (2026-09-21) and LinkedIn 95 (Oct 2026) counts (source_disputed);
+    no source dates the plan (ledger F-3, R10-1, R10-2)
+- input: founder focus steps
+  location: tape rows 3, 5, 7, 10, 13, 17 plan.founder_focus
+  value: running share 0.2 to 0.55
+  tag: rule
+  basis: founder focus rule in source_assumptions (the rule itself is a judgment)
+- input: build targets
+  location: tape rows 1, 4, 5, 16 plan.build_focus
+  value: closed loop / heat-dissipation agents / Neon
+  tag: contemporaneous
+  basis: thesis 2025-03-17; launch 2025-09-30; 36Kr 2026-09-17
+- input: build shares
+  location: tape rows 4, 5, 16 plan.build_focus
+  value: m1 0.8 / m4 0.2
+  tag: judgment
+  basis: research-first company with one customer engagement
+- input: opening capitalization
+  location: init_states _private.holdings / cap_table
+  value: founders 0.45 + 0.45, pool 0.10
+  tag: judgment
+  basis: no cap table disclosed; equal co-founder split and a 10% pool are the package convention
+- input: market_events
+  location: init_states _private.tape[*].market_events and market.events
+  value: shared-calendar events (frontier_ai_labs)
+  tag: contemporaneous
+  basis: derived from replays/market_calendar.yaml by derive_market_tapes; each event carries its own dated source there;
+    text holds only what was known by its date (rule 2) (ledger R10-8)
+- input: market regimes (financing climate, sector heat)
+  location: init_states _private.tape / market
+  value: selective -> active, frenzy
+  tag: judgment
+  basis: shared market_calendar.yaml regime calls (sourced judgments made by the calendar owner); rows 17-18 carry the Sep
+    2026 regime because the calendar ends 2026-09
+- input: row 2 build focus
+  location: tape row 2 plan.build_focus
+  value: row-1 closed-loop target repeated
+  tag: contemporaneous
+  basis: TechCrunch 2025-03-17 thesis; repeated because run.py drops a build row for a product created the same row
+- input: row 4 strategy
+  location: tape row 4 set_strategy
+  value: launch thesis (superconductors, learning from failures, industrial R&D teams)
+  tag: contemporaneous
+  basis: launch post and coverage 2025-09-30 (periodic.com, Maginative, a16z)
+- input: row 16 build target timing
+  location: tape row 16 plan.build_focus
+  value: Neon intention set Sep 2026
+  tag: judgment
+  basis: 36Kr 2026-09-17 gives the content; no source dates when the intention began
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: people.founder_ai_research.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+- field: people.founder_materials.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+input_determined_checkpoints:
+- step: 4
+  metric: total_headcount
+  input: row 3 headcount target 21 non-founders + 2 founders = 23 (the at_least bound)
+  kind: input_capped
+- step: 16
+  metric: total_headcount
+  input: row 13 headcount target 62 non-founders + 2 founders = 64
+  kind: input_capped
+- step: 16
+  metric: active_founders
+  input: opening holds two founders and the tape never adds one; the value can only fall
+  kind: input_capped
+- step: 18
+  metric: active_founders
+  input: opening holds two founders and the tape never adds one; the value can only fall
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of May 2025, company age 0 (founded early May 2025 per Bloomberg via TechNews 2025-08-23, Dealroom and Contrary),
+  cutoff 2025-05-31. Only the two co-founders, their pre-existing careers and the founding thesis are in the opening; the
+  company was first named publicly on 2025-06-05 (Bloomberg, after the cutoff), so the opening text does not name the raise;
+  the tape opens it in row 1.'
+- 'Founders: both in engineering_and_product, no other staff.'
+- Founder backgrounds from the source's founder_market_fit_evidence; names left out, labs and papers kept (by design, the
+  founders' pre-cutoff record is the reputation evidence). GNoME wording corrected in round 1 to 2.2 million predicted crystals,
+  about 380,000 of them stable. Opening audit 2026-11-27 (ledger OA-2) added the AI founder's Google Brain role and ML PhD,
+  and the materials founder's group size, years at Google, PhD and postdoc. All are pre-opening records.
+- Founder pay ASSUMED $150,000 loaded each (salary = loaded / 1.2).
+- 'founder_reputation 0.8 (frozen rubric value, ledger LAT-1 / F-2): see source_assumptions.'
+- 'Founder focus ASSUMED {''build'': 0.45, ''sell'': 0.05, ''raise'': 0.1, ''recruit'': 0.3} (no source allocation; research
+  and hiring heavy); 0.1 left to run a two-person company. Later rows follow the founder focus rule in source_assumptions.'
+- Opening cash ASSUMED $3,000,000 of founder capital (declared range $1-10M), no round, cumulative raised 0. OpenAI's March
+  2025 plan to invest is not a closed round.
+- No product at the opening; row 1 creates the lab programme (m1) and the world model judges its difficulty.
+- 'Opening strategy trimmed in round 1 to the thesis public in March 2025 (archived scope_2026-10-11 draft, TechCrunch 2025-03-17):
+  AI trained on real experiments run in the company''s own automated labs, starting with materials discovery. The superconductor
+  target, learning from failures and industrial R&D early users are first dated at launch (2025-09-30) and enter at row
+  4.'
+- 'Opening non-payroll spend: source $105k a month (research $60k, hosting $30k, G&A $10k, marketing $5k) migrated to product
+  spend minus per-employee overhead plus marketing, so the authored burn is kept.'
+- 'Competitor summary from the source''s pre-opening competitors (Google DeepMind GNoME, Microsoft MatterGen/MatterSim,
+  Lila Sciences with its Mar 2025 $200M seed): all public before the cutoff.'
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-05 + k (row 1 = 2025-06, row 18 = 2026-11); checkpoint k is that month.
+  The opening is end of May 2025 (company age 0). The engine names a product created in row k product_m<k-1>; the tape''s
+  bind keys are the row numbers, so key m1 (row 1) becomes product_m0 and key m4 (row 4) becomes product_m3.'
+- 'Tape window extended 2026-11-12 from 16 to 18 rows (to 2026-11, gt_update_20261112.window_extension_pending). Rows 17-18
+  carry no new decisions. The shared market calendar covers only through 2026-09, so the market tape has no rows 17-18:
+  the engine keeps the Sep 2026 regime (active / frenzy) and the Sep 2026 events whose active_through reaches 17-18. Extending
+  the calendar is a shared-file change (noted in proposer_notes).'
+- Opening cash $3.0M of founder capital is assumed (nothing disclosed; Humans& convention), with no round and cumulative_capital_raised
+  0. OpenAI's March 2025 stated plan to invest is not a closed round and is not encoded.
+- Founder loaded cost $150k/yr each and opening non-payroll spend $105k/month (research $60k, hosting $30k, G&A $10k, marketing
+  $5k) are assumed (Ricursive two-founder convention).
+- Both co-founders are counted as engineering_and_product headcount. Their titles are not used (later sources call them
+  co-CEOs); roles are descriptive.
+- 'founder_reputation 0.8 = the frozen rubric value (rubric 0db73e058c3a, median of 3 blinded raters; ledger LAT-1), kept
+  by decision rule 7 (ledger F-2): an OpenAI VP of Research and ChatGPT co-creator plus the senior author of GNoME, first-time
+  founders with no closed round at opening. talent_brand unknown, talent_quality solid (neutral defaults).'
+- Seed process starts in row 1 (Jun 2025; moved from row 3 in the opening audit 2026-11-27, ledger OA-1). The raise was
+  under way at the opening. Felicis committed a check shortly after the 2025-03-17 departure announcement, before incorporation
+  (TechCrunch 2025-10-20). Bloomberg on 2025-06-05 reported the founder raising more than $100M for Periodic Labs, backed
+  by OpenAI and others. Ask $200M = the round as Bloomberg reported it on 2025-08-08 (a16z to lead $200M at $1B pre-money),
+  the same negotiation (principle 1, hindsight for the Jun row). The realized $300M is the upsized close, which the simulation
+  must produce itself. The $1B pre-money is not passed as an ask.
+- 'Row 3 (Aug 2025) accepts the best live term sheet: the month a16z was reported as lead (Bloomberg 2025-08-08), and the
+  last month the three-month process opened in row 1 is open (state.yaml: three months counting the opening month). The
+  company announced the close on 2025-09-30. Under v11 an accepted sheet closes in the month it is accepted, so the simulated
+  seed closes in Aug 2025 (row 3); Aug is the inferred signing month (a16z reported as lead 2025-08-08), and the 2025-09-30
+  announcement does not imply a separate simulated closing delay. Moved from row 4 in the opening audit (OA-1).'
+- The pre-incorporation investor commitment (Felicis, amount undisclosed; TechCrunch 2025-10-20) and OpenAI's stated plan
+  to invest (TechCrunch 2025-03-17; it did not invest, TechCrunch 2025-10-20) have no state field. A commitment of unknown
+  size is not a round, a SAFE or an offer. Not encoded (opening audit OA-1).
+- 'Row 3 post-close plan (held by the FundingGate until a simulated close, then scaled by raised/asked): non-founder headcount
+  target 21 (19 research, engineering and lab staff, 2 operations) = the Sep 2025 report of more than 20 research hires
+  plus two founders (at least 23 people) minus the founders, planned in the month the round was agreed (hires joined "in
+  recent weeks" before Sep 30). Offers $450k engineering / $250k operations loaded (Humans& values, unsourced); compute
+  and lab spend $5.0M/month = 0.6 x the $200M ask / 24 months (frontier-lab compute norm public before the round); marketing
+  $50k/month.'
+- 'Hiring path after the seed (principle 1; seed-funded, so not tied to the Series A): row 5 target 31 non-founders (33
+  people, GetLatka LinkedIn count updated 2025-12-03), row 7 target 41 and row 10 target 52 (linear steps from 33 in Dec
+  2025 to 64 in Sep 2026, each set about three months ahead of the month it reaches), row 13 target 62 (Contrary, 64 people
+  on a page updated 2026-09-21, minus the founders). Mix: operations about 1 per 10 engineering hires (rule); no go-to-market
+  hires (no source names a sales team; the sold offer is founder-led). Row 17 (Oct 2026) target 93 non-founders (85 engineering,
+  8 operations) = 95 LinkedIn profiles listed in Oct 2026 minus the founders (decision rule 8: a LinkedIn-type count, the
+  same kind as the Dec 2025 GetLatka 33, is not deflated; ledger F-3). Placed in row 17 (the month of the count) as a reconciliation
+  of the two conflicting counts (judgment, ledger F-3, R10-2); no source dates the plan. Row 18 keeps it.'
+- 'Founder focus rule (principle 6; judgment): the share left to run the company = 0.1 + 0.05 x floor(planned non-founder
+  headcount / 10), so 0.1 at the opening, 0.2 at 21, 0.25 at 31, 0.3 at 41, 0.35 at 52, 0.4 at 62 and 0.55 at 93. The rest
+  keeps the opening emphasis (build first, then recruit; sell 0.05; standing raise 0.1 until the seed, 0.05 after), with
+  recruit trimmed as the team fills. run.py moves raise to 0.4 while a raise is open.'
+- Row 4 creates the custom R&D-agents product (key m4) for enterprise buyers, founder-led, at an assumed $50k/month (no
+  price was published) and pursues one semiconductor manufacturer (the customer named at launch, 2025-09-30). The pursuit
+  started before launch; Sep 2025 is the first dated source.
+- 'Row 8 (Jan 2026) pursues a second semiconductor manufacturer: Bloomberg (2026-03-25) and Dealroom report paying customers
+  (plural) in the semiconductor industry by Mar 2026. Hindsight; the month is a judgment (between launch and the March report).
+  Whether it signs is the world model''s call.'
+- 'Row 10 (Mar 2026) starts a Series A process: Bloomberg first reported talks on 2026-03-25 ("hundreds of millions" at
+  ~$7B). Ask $500M = the round being raised per Forbes (2026-05-07; three sources described the talks, two said at least
+  $500M at $7.5B). Hindsight under principle 1: the March and May reports describe one negotiation. The ~$7B / $7.5B valuations
+  are not passed. No accept is authored: no company or primary-press close was found (aggregators list a Jun 3, 2026 Series
+  A of $750M at $7.5B; Forge found no confirmation; the company news page lists none through Nov 2026). Without an accept
+  the simulated process cannot close a round (action spec: offers stay live for respond), so the ask decides no scored checkpoint.'
+- Row 7 (Dec 2025) starts a co-development partnership with a federal science agency's AI-for-science program and its national
+  laboratories (the agency announced MOUs with 24 organizations including the company on 2025-12-18; no funding). The agency
+  and program are not named in model-facing text. The signing is the world model's call.
+- Rows 4 and 16 release_public_artifact stand for the Sep 30, 2025 launch post and the Sep 2026 Neon announcement (an internal
+  model deployed in the company's own labs, not sold); no commercial stream for either and no action encodes them.
+source_approximations:
+- Seed valuation $1.3B is scored against post_money. At launch no valuation was disclosed; later reports give $1.3B and
+  one profile states $1B pre / $1.3B post, consistent with the Aug 2025 $1B pre-money report.
+- Sep 2026 headcount 64 (Contrary, page updated 2026-09-21) has no as-of date; scored at step 16 (Sep 2026), approximate.
+- Sep 2025 headcount is a lower bound (at least 23 = more than 20 research hires plus two founders), not a total.
+source_not_encodable:
+- The Menlo Park autonomous lab build-out (robots, furnaces, lab space) has no separate action; it is part of product spend.
+- OpenAI's stated plan (Mar 2025) to invest in and partner with the company; the launch investor list does not include OpenAI.
+source_disputed:
+- 'Headcount Sep-Oct 2026: Contrary 64 (page updated 2026-09-21) vs 95 LinkedIn profiles (aggregator, Oct 2026); a one-month
+  jump of 31 is not a plausible hiring pace, so one count is stale or overcounts.'
+- 'Lead investor: Andreessen Horowitz in most sources and the company''s launch; one secondary source says Felicis led.
+  a16z is used.'
+- 'Founding year: 2025 (Bloomberg, Dealroom, Built In) vs 2024 in two company databases; see founding_boundary_note.'
+- 'Series A size: $750M (Silicon Valley Investclub, Forge) vs $500M (datapile, Forbes talks); unscored.'

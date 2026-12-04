@@ -1,0 +1,2482 @@
+domain: career_planning
+pre_validation_extensions:
+- validation.normalize:normalise_structural_tier_aliases
+- validation.normalize:canonicalise_professional_program_types
+- validation.normalize:canonicalise_department_aliases
+- validation.normalize:canonicalise_declare_major
+- validation.normalize:canonicalise_test_language
+- validation.normalize:canonicalise_offer_indices
+- validation.normalize:canonicalise_respond_to_opportunity_offer_fields
+validation_extensions:
+- validation:apply_career_planning_rules
+subtracks:
+  finance:
+  - asset_management_research
+  - corp_finance
+  - fintech
+  - hf_quant
+  - ibd
+  - pe_buyside
+  - risk_analytics
+  - s_and_t
+  - systematic_investing
+  - trading_engineering
+  - wealth_mgmt
+  - generalist
+  consulting:
+  - financial_services
+  - healthcare
+  - implementation
+  - operations
+  - public_sector
+  - risk_regulatory
+  - strategy
+  - generalist
+  tech:
+  - swe
+  - ml_research
+  - infra_devops
+  - hardware
+  - product
+  - security
+  - quant_tech
+  - startup_employee
+  - generalist
+  legal:
+  - corporate
+  - litigation
+  - public_interest
+  - public_sector
+  - ip
+  - criminal
+  - judicial_internship
+  - legal_research_policy
+  - generalist
+  medicine:
+  - research_track
+  - clinical_service
+  - primary_care
+  - surgical
+  - psychiatry
+  - emergency
+  - public_health
+  - osteopathic
+  - generalist
+  creative:
+  - visual_art
+  - performing_art
+  - music_composition
+  - writing_publishing
+  - film_video
+  - design
+  - journalism
+  - generalist
+resolution_requests:
+  apply_for_position:
+    group: applications
+  apply_to_program:
+    group: applications
+  enter_competition:
+    group: competitions
+    track_arg: type
+    track_map:
+      technical_contest: tech
+      hackathon: tech
+      datathon: tech
+      case_competition: consulting
+      quant_trading: finance
+      stock_pitch_competition: finance
+      moot_court: law
+      mock_trial: law
+      negotiation_competition: law
+      transactional_drafting: law
+      client_counseling: law
+      debate: law
+      mun: law
+      medical_case_competition: medicine
+      science_fair: research
+      olympiad: research
+      journalism_award: creative
+      juried_arts_show: creative
+      performance: creative
+  publish:
+    group: evaluations
+    prior_same_lane_asset_types:
+    - publication
+  submit_creative_work:
+    group: evaluations
+    prior_same_lane_asset_types:
+    - creative_work_published
+  take_standardized_test:
+    group: evaluations
+  launch_startup:
+    group: evaluations
+    prior_same_lane_asset_types:
+    - product_launched
+    - funding_closed
+    terminal_score:
+      outcome_factor: startup_outcome
+      trigger_kind: launch_startup
+  found_organization:
+    group: evaluations
+    prior_same_lane_asset_types:
+    - organization_founded
+  form_team:
+    group: evaluations
+structural_hour_args:
+  names:
+  - hours_spent
+  - prep_hours
+  - total_hours
+  - hours
+  over_budget_note: legacy prep_hours / hours accepted
+budgets:
+- name: weekly_hours
+  limit: 148
+  applies_to: time_allocation
+  hard: true
+  structural_contributes_to_budget: true
+  description: |
+    148 usable hours/week after reserving ~20 hrs for eating, hygiene, commuting, errands, laundry, and other life maintenance. Sleep is included in this budget.
+parameters:
+- name: sleep
+  parameter_group: time_allocation
+  type: integer
+  range:
+  - 42
+  - 70
+  unit: hrs/wk
+  default: 49
+  budget: weekly_hours
+  variance_class: low
+  description: Weekly hours spent sleeping, 42–70 hrs/wk.
+  availability: always
+- name: social_time
+  parameter_group: time_allocation
+  type: integer
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  default: 0
+  budget: weekly_hours
+  variance_class: low
+  description: Non-career social time with friends, partners, or casual recreation.
+  availability: always
+- name: coursework
+  parameter_group: time_allocation
+  type: parameterized_list
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: low
+  description: Academic coursework for one or more departments and course levels. At most 5 STEM entries (bio, chem, physics, math, stats, cs, ee, me, bioe, mat_sci) and at most 5 non-STEM entries per quarter. Each entry is one course and earns units on at most 15 hrs/wk; an entry above 15 hrs/wk is rejected, so split hours across courses. At most 60 intro-level units count toward the degree (later intro units earn no credit), and graduation also needs at least 60 units at intermediate, advanced, or grad level and at least 40 units in the declared major's departments (see declare_major).
+  availability:
+    steps:
+    - 1
+    - 2
+    - 3
+    - 5
+    - 6
+    - 7
+    - 9
+    - 10
+    - 11
+    - 13
+    - 14
+    - 15
+    unless:
+    - take_leave
+  arguments:
+  - name: department
+    type: enum
+    values:
+    - bio
+    - chem
+    - physics
+    - math
+    - stats
+    - cs
+    - ee
+    - me
+    - bioe
+    - mat_sci
+    - econ
+    - polisci
+    - psych
+    - sociology
+    - anthropology
+    - history
+    - english
+    - philosophy
+    - linguistics
+    - foreign_language
+    - art_history
+    - music
+    - classics
+    - law
+    - communication
+    - education
+    - humanities_other
+    - social_sciences_other
+    - arts_other
+    - interdisciplinary
+    required: true
+  - name: level
+    type: enum
+    values:
+    - intro
+    - intermediate
+    - advanced
+    - grad
+    required: true
+    description: Course level. At most 60 intro-level units count toward the degree; intro units past that earn no credit. Intermediate, advanced, and grad-level units always count, and graduation needs at least 60 of them.
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: course_name
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text course identifier or name. Entries repeating the same (department, level, course_name) in one quarter count once, at the largest of their hours, so give distinct courses distinct names.
+  - name: course_mode
+    type: enum
+    values:
+    - lecture
+    - project_based
+    - seminar
+    - lab
+    - writing_intensive
+    - theory_heavy
+    - studio
+    - clinical
+    required: false
+    description: Format of the course.
+  - name: effort_quality
+    type: enum
+    values:
+    - survival
+    - normal
+    - strong
+    - mastery
+    required: false
+    description: Level of engagement and effort invested in the course.
+  - name: learning_goal
+    type: enum
+    values:
+    - exploration
+    - requirement_completion
+    - skill_building
+    - grade_maximization
+    - research_foundation
+    - career_signal
+    required: false
+    description: Primary reason for taking the course.
+  - name: assessment_mode
+    type: enum
+    values:
+    - exam_heavy
+    - project_heavy
+    - writing_heavy
+    - lab_heavy
+    - participation_heavy
+    - mixed
+    required: false
+    description: Primary assessment structure for the course.
+  constraints:
+    max_entries_stem: 5
+    max_entries_non_stem: 5
+- name: research
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: medium
+  description: Work for an accepted research position. First apply_for_position(position_type=research_position) and accept the offer; use independent_work or coursework for self-directed projects without a formal role. Do not use this for residential-advisor roles; those use resident_advisor_work. A research position runs at least 3 consecutive quarters (summers included) and counts as completed only after at least 3 quarters served.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+    when: accepted_offer.position_type == research_position
+  arguments:
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: departments
+    type: list
+    element_type: enum
+    values:
+    - bio
+    - chem
+    - physics
+    - math
+    - stats
+    - cs
+    - ee
+    - me
+    - bioe
+    - mat_sci
+    - econ
+    - polisci
+    - psych
+    - sociology
+    - anthropology
+    - history
+    - english
+    - philosophy
+    - linguistics
+    - foreign_language
+    - art_history
+    - music
+    - classics
+    - law
+    - communication
+    - education
+    - humanities_other
+    - social_sciences_other
+    - arts_other
+    - interdisciplinary
+    min_length: 1
+    max_length: 3
+    required: true
+  - name: subfield
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text research subfield or topic.
+  - name: role
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text role, title, or project name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text description or context.
+  - name: external_collaborator
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text name or identifier for an external collaborator.
+  - name: involvement_role
+    type: enum
+    values:
+    - observer
+    - assistant
+    - experiment_runner
+    - coauthor_support
+    - project_lead
+    - independent_pi_style
+    required: false
+    description: Level of research involvement and ownership.
+  - name: contribution_type
+    type: enum
+    values:
+    - literature_review
+    - data_collection
+    - experiment_execution
+    - modeling
+    - theory
+    - analysis
+    - writing
+    - systems_building
+    - human_subjects
+    - fieldwork
+    required: false
+    description: Type of research contribution the student is making.
+  - name: publication_goal
+    type: enum
+    values:
+    - none
+    - poster
+    - workshop
+    - conference
+    - journal
+    required: false
+    description: Publication target for the research work.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: Attach this work to a sustained project. Use an existing `project_id` from `projects`, or `new` to start one (at most 3 active projects). Hours on the same project add up across entries; a quarter counts as active for the project at 10+ hrs/wk. Omit for work that is not part of a project.
+  - name: project_domain
+    type: enum
+    values: [tech, finance, consulting, creative, law, medicine, gradschool]
+    required: false
+    description: Not needed here — a research project is always in the graduate-school path, so this is ignored.
+- name: thesis_writing
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: low
+  description: Writing or revising a senior thesis, honors thesis, or research manuscript.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+  arguments:
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+  - name: topic
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text thesis topic or title.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text description or context.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: Attach this work to a sustained project. Use an existing `project_id` from `projects`, or `new` to start one (at most 3 active projects). Hours on the same project add up across entries; a quarter counts as active for the project at 10+ hrs/wk. Omit for work that is not part of a project.
+  - name: project_domain
+    type: enum
+    values: [tech, finance, consulting, creative, law, medicine, gradschool]
+    required: false
+    description: Not needed here — a thesis project is always in the graduate-school path, so this is ignored.
+- name: do_internship
+  parameter_group: time_allocation
+  type: parameterized_list
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: medium
+  description: Work for an accepted internship or practicum offer in a specified career domain. First apply_for_position(position_type=internship) and accept the offer; do not allocate this for applications or informal projects. Ordinary full-time internships are active only on the accepted offer's listed duration_quarters, usually summer steps 4, 8, or 12. Use one entry (an object, or a list of objects) per held internship; each entry's `type` must equal that internship's subtype (`internship:<type>`). Every internship active this step must be worked for at least its committed hours under its own type, or resigned with drop_position; hours under another type do not count. Every internship commits at least 10 hrs/wk (40 for an ordinary full-time summer internship), and you hold at most one internship per lane at a time (tech, hardware, biotech, and defense share the tech lane). A part-time internship outside summer counts as completed only after at least 3 quarters served.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+    when: accepted_offer.type == type
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - tech
+    - finance
+    - consulting
+    - legal
+    - creative
+    - medicine
+    - biotech
+    - hardware
+    - defense
+    required: true
+    description: Subtype of the accepted internship being worked (the `<type>` in its `internship:<type>` position).
+  - name: subtrack
+    type: enum
+    required: false
+    description: Specific lane within the selected domain. Use generalist only when genuinely broad/unspecified; finance is not just IBD, and consulting is not just generalist strategy.
+    scoped_values: subtracks
+    values:
+    - ibd
+    - s_and_t
+    - hf_quant
+    - fintech
+    - trading_engineering
+    - systematic_investing
+    - risk_analytics
+    - pe_buyside
+    - asset_management_research
+    - corp_finance
+    - wealth_mgmt
+    - generalist
+    - strategy
+    - implementation
+    - operations
+    - public_sector
+    - healthcare
+    - financial_services
+    - risk_regulatory
+    - swe
+    - ml_research
+    - infra_devops
+    - hardware
+    - product
+    - security
+    - quant_tech
+    - startup_employee
+    - corporate
+    - litigation
+    - public_interest
+    - ip
+    - criminal
+    - judicial_internship
+    - legal_research_policy
+    - research_track
+    - clinical_service
+    - primary_care
+    - surgical
+    - psychiatry
+    - emergency
+    - public_health
+    - osteopathic
+    - visual_art
+    - performing_art
+    - music_composition
+    - writing_publishing
+    - film_video
+    - design
+    - journalism
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+  - name: company
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text company or host organization name.
+  - name: role
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text role, title, or project name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text description or context.
+  - name: internship_role
+    type: enum
+    values:
+    - shadowing
+    - support
+    - individual_contributor
+    - project_owner
+    - team_lead
+    - research_intern
+    - founder_associate
+    required: false
+    description: Level of responsibility and ownership in the internship.
+  - name: deliverable
+    type: enum
+    values:
+    - shadowing_report
+    - internal_analysis
+    - production_feature
+    - research_result
+    - client_work
+    - policy_memo
+    - creative_portfolio_piece
+    - clinical_exposure_log
+    required: false
+    description: Primary output or artifact from the internship.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: Attach this work to a sustained project. Use an existing `project_id` from `projects`, or `new` to start one (at most 3 active projects). Hours on the same project add up across entries; a quarter counts as active for the project at 10+ hrs/wk. Omit for work that is not part of a project.
+  - name: project_domain
+    type: enum
+    values: [tech, finance, consulting, creative, law, medicine, gradschool]
+    required: false
+    description: Not needed here — an internship project takes the internship's career path (from its `type`), so this is ignored.
+  constraints:
+    exclusive_with: []
+- name: ta_section_leading
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: low
+  description: Work for an accepted TA or section-leader position. First apply_for_position(position_type=ta_position) and accept the offer; ordinary coursework help or study groups belong elsewhere.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+    when: accepted_offer.position_type == ta_position
+  arguments:
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+  - name: teaching_role
+    type: enum
+    values:
+    - grader
+    - helper
+    - section_leader
+    - curriculum_designer
+    - head_ta
+    required: false
+    description: Level of teaching responsibility.
+  - name: course_name
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text course identifier or name.
+- name: volunteering
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: low
+  description: Structured volunteer work in clinical, tutoring, community, or environmental settings. Clinical volunteering can be ordinary low-bar service without a formal position; accepted clinical_placement offers represent selected committed roles and must be worked while active. Direct clinical volunteering is ordinary service/shadowing unless backed by an accepted clinical_placement or an EMT/CNA certification; only `responsibility_level` (not role or description text) decides whether it claims a trained role.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+  arguments:
+  - name: types
+    type: list
+    items:
+      type: enum
+      values:
+      - clinical
+      - tutoring
+      - community
+      - environmental
+    required: true
+    description: One or more volunteering types for the quarter.
+  - name: hours
+    type: integer
+    required: true
+  - name: role
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text role, title, or project name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text organization, project, or context.
+  - name: responsibility_level
+    type: enum
+    values:
+    - occasional_helper
+    - regular_volunteer
+    - trained_role
+    - coordinator
+    - client_facing
+    - leadership
+    required: false
+    description: Level of responsibility in the volunteer role. For clinical volunteering, trained_role requires an accepted clinical_placement or a passed EMT/CNA certification; ordinary direct hospital volunteering should use regular_volunteer or client_facing.
+  - name: continuity
+    type: enum
+    values:
+    - one_off
+    - occasional
+    - quarter_long
+    - multi_quarter
+    - long_term
+    required: false
+    description: Duration or consistency of the commitment.
+  - name: contact_level
+    type: enum
+    values:
+    - back_office
+    - indirect_service
+    - client_facing
+    - patient_facing
+    - high_responsibility
+    required: false
+    description: Level of direct contact with served populations.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: Attach this work to a sustained project. Use an existing `project_id` from `projects`, or `new` to start one (at most 3 active projects). Hours on the same project add up across entries; a quarter counts as active for the project at 10+ hrs/wk. Omit for work that is not part of a project.
+  - name: project_domain
+    type: enum
+    values: [tech, finance, consulting, creative, law, medicine, gradschool]
+    required: false
+    description: Career path of a `new` project when the activity does not determine it (for example club leadership or non-clinical volunteering). Ignored for existing projects.
+- name: startup_work
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: high
+  description: Work on a startup as a founder or employee. Founder work is available only while your launched venture is live (launched and not shut down), including on a founder leave (startup_launch_readiness > 0.5 at leave onset); a plain leave does not allow startup_work. A live venture stays live through quarters with no startup_work hours (leave, study abroad, busy quarters); only shut_down_startup ends it. An accepted inbound cofounder offer is a position worked through startup_work (role=employee) at its committed hours each quarter it is active.
+  availability:
+    unless:
+    - study_abroad
+  arguments:
+  - name: role
+    type: enum
+    values:
+    - founder
+    - employee
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: focus
+    type: enum
+    values:
+    - build_product
+    - customer_discovery
+    - fundraise
+    required_if: role == founder
+    default_if_missing: build_product
+    description: Primary focus of the work or preparation.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text startup description.
+  - name: continuity
+    type: enum
+    values:
+    - one_off
+    - short_term
+    - quarter_long
+    - multi_quarter
+    - long_term
+    required: false
+    description: Duration or consistency of the commitment.
+- name: generic_paid_work
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: medium
+  description: Paid work outside a career-track internship.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+  arguments:
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text job description.
+- name: structured_prep
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: low
+  description: Structured preparation for interviews, tests, applications, portfolios, or auditions.
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - tech
+    - consulting
+    - finance
+    - mcat
+    - lsat
+    - gre
+    - gmat
+    - fsot
+    - gradschool
+    - medicine
+    - law
+    - creative
+    - audition
+    - portfolio_curation
+    - startup_launch
+    - patent_bar
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: focus
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text focus for this preparation block.
+  - name: prep_mode
+    type: enum
+    values:
+    - self_study
+    - peer_practice
+    - coached
+    - mock_interviews
+    - application_materials
+    - test_drilling
+    - narrative_development
+    required: false
+    description: Method of preparation.
+  - name: feedback_source
+    type: enum
+    values:
+    - none
+    - self_study
+    - peer_feedback
+    - alumni_feedback
+    - professional_coach
+    - official_mock
+    - faculty_feedback
+    required: false
+    description: Source and quality of feedback received during preparation.
+  - name: target_phase
+    type: enum
+    values:
+    - diagnostic
+    - fundamentals
+    - drilling
+    - mock_performance
+    - application_materials
+    - final_polish
+    required: false
+    description: Phase of the preparation trajectory targeted this quarter.
+- name: independent_work
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: medium
+  description: Self-directed project work outside formal courses, jobs, or organizations. Can build profile/application strength across any track when it creates inspectable artifacts, client/user deliverables, research outputs, portfolio pieces, audience/adoption, recommendations, or measurable impact; private practice mainly builds skill. Artifact-bearing work of at least 6 hrs/wk in an entry (with a visible artifact, public audience, collaboration, or maintenance commitment) is recorded as a `work_product` accomplishment, but because it is self-reported its recorded tier is at most `modest`, and it never counts as strong evidence or as proof that draws unsolicited offers.
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - software
+    - open_source
+    - creative
+    - maker
+    - research_hobby
+    - oss_maintainership
+    - passion_project
+    - writing_portfolio
+    - investing_practice
+    - legal_writing
+    - client_project
+    required: true
+    description: Type of self-directed project work. `client_project` covers pro bono, campus, nonprofit, or small-business work that analyzes a real stakeholder problem and delivers recommendations or implementation support.
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: role
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text role, title, or project name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text description or context.
+  - name: artifact_type
+    type: enum
+    values:
+    - private_practice
+    - portfolio_piece
+    - public_release
+    - open_source_contribution
+    - maintained_project
+    - viral_or_public_audience
+    - competition_submission
+    - research_preprint
+    - client_deliverable
+    required: false
+    description: Visibility and artifact type of the work produced. `client_deliverable` is a real recommendation, analysis, or implementation package delivered to an external stakeholder.
+  - name: collaboration_mode
+    type: enum
+    values:
+    - solo
+    - peer_team
+    - mentored
+    - public_community
+    - client_or_user_facing
+    required: false
+    description: How collaborative the work is.
+  - name: audience
+    type: enum
+    values:
+    - private
+    - friends
+    - campus
+    - online_public
+    - professional_community
+    - clients_users
+    required: false
+    description: Intended or actual audience for the work.
+  - name: maintenance_commitment
+    type: enum
+    values:
+    - one_off
+    - short_project
+    - maintained
+    - scaled
+    - community_adopted
+    required: false
+    description: How long-lived or actively maintained the work is.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: Attach this work to a sustained project. Use an existing `project_id` from `projects`, or `new` to start one (at most 3 active projects). Hours on the same project add up across entries; a quarter counts as active for the project at 10+ hrs/wk. Omit for work that is not part of a project.
+  - name: project_domain
+    type: enum
+    values: [tech, finance, consulting, creative, law, medicine, gradschool]
+    required: false
+    description: Career path of a `new` project when the activity does not determine it (for example club leadership or non-clinical volunteering). Ignored for existing projects.
+- name: networking
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: high
+  description: Career or academic networking with people in a target domain. Primarily builds access and relationships; it is not direct career-profile evidence by itself.
+  availability: always
+  arguments:
+  - name: domain
+    type: enum
+    values:
+    - tech
+    - finance
+    - consulting
+    - startup
+    - investor_relations
+    - academic
+    - medicine
+    - legal
+    - creative
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: format
+    type: enum
+    values:
+    - mass_event
+    - info_session
+    - coffee_chat
+    - mentorship_meeting
+    - invite_only_small_group
+    - alumni_event
+    - conference
+    - referral_intro
+    required: true
+    description: Format of the networking interaction.
+  - name: selectivity
+    type: enum
+    values:
+    - low
+    - medium
+    - high
+    required: true
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text event or contact description.
+  - name: ask_type
+    type: enum
+    values:
+    - exploration
+    - advice
+    - mentorship
+    - referral
+    - research_position
+    - funding
+    - collaboration
+    - recruiting_pipeline
+    - warm_intro
+    required: false
+    description: What the student is seeking from the interaction.
+  - name: target_seniority
+    type: enum
+    values:
+    - peer
+    - near_peer
+    - alumni_junior
+    - alumni_senior
+    - recruiter
+    - manager
+    - executive
+    - faculty
+    - investor
+    required: false
+    description: Seniority or role of the person being contacted.
+  - name: followup_depth
+    type: enum
+    values:
+    - none
+    - polite_followup
+    - sustained_thread
+    - recurring_relationship
+    required: false
+    description: Intended depth of follow-up after the initial contact. Drives whether the relationship persists, deepens, or fades; sustained / recurring contact is what produces sponsor_access and warm-intro pipelines.
+- name: build_public_audience
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: medium
+  description: Work to grow a public or professional audience on a chosen channel.
+  availability: always
+  arguments:
+  - name: channel
+    type: enum
+    values:
+    - newsletter
+    - podcast
+    - youtube
+    - twitter
+    - blog
+    - instagram
+    - tiktok
+    - professional_brand
+    - linkedin
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+  - name: content_positioning
+    type: enum
+    values:
+    - personal_updates
+    - educational
+    - technical_explainer
+    - cultural_commentary
+    - journalism
+    - entertainment
+    - professional_thought_leadership
+    required: false
+    description: Content category and positioning.
+  - name: growth_mode
+    type: enum
+    values:
+    - casual_posting
+    - consistent_cadence
+    - collaboration
+    - viral_attempts
+    - niche_authority
+    - monetization
+    required: false
+    description: Strategy for growing the audience.
+- name: build_revenue_business
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: high
+  description: Bootstrapped paid business activity without external fundraising.
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - tutoring
+    - freelance_creative
+    - indie_saas
+    - paid_consulting
+    - content_monetization
+    - e_commerce
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+- name: tour_or_perform
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: high
+  description: Performing-arts rehearsal, touring, or live performance work.
+  availability: always
+  arguments:
+  - name: circuit
+    type: enum
+    values:
+    - regional_theater
+    - indie_band_tour
+    - classical_recital_circuit
+    - dance_company
+    - comedy_circuit
+    - festival_circuit
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+- name: club_membership
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: medium
+  description: Regular participation in a student organization without a leadership role. Usually builds belonging, access, and practice rather than selector-visible career-profile evidence unless the work product is unusually legible.
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - career_affinity
+    - academic
+    - entrepreneurship
+    - political
+    - cultural
+    - religious
+    - performing_arts
+    - club_sports
+    - greek_life
+    - media
+    - service
+    - identity
+    - other
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: role
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text role, title, or project name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text club description or participation context.
+  - name: continuity
+    type: enum
+    values:
+    - one_off
+    - short_term
+    - quarter_long
+    - multi_quarter
+    - long_term
+    required: false
+    description: Duration or consistency of the commitment.
+- name: club_leadership
+  parameter_group: time_allocation
+  type: parameterized
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  budget: weekly_hours
+  variance_class: high
+  description: Work for an accepted officer or core-team leadership position in a student organization. First apply_for_position(position_type=club_leadership) and accept the offer; ordinary participation belongs in club_membership.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+    when: accepted_offer.position_type == club_leadership
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - career_affinity
+    - academic
+    - entrepreneurship
+    - political
+    - cultural
+    - religious
+    - performing_arts
+    - club_sports
+    - greek_life
+    - media
+    - service
+    - identity
+    - other
+    required: true
+  - name: hours
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Weekly hours spent on this activity during the quarter.
+  - name: role
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text role, title, or project name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text club name or leadership context.
+  - name: responsibility_scope
+    type: enum
+    values:
+    - member_coordination
+    - event_execution
+    - finance_or_ops
+    - recruiting
+    - external_partnerships
+    - president_or_director
+    - founder
+    required: false
+    description: Scope of the leadership responsibility.
+  - name: visibility
+    type: enum
+    values:
+    - internal_only
+    - campus_visible
+    - externally_visible
+    - institutionally_visible
+    required: false
+    description: Visibility of the leadership role beyond the organization.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: Attach this work to a sustained project. Use an existing `project_id` from `projects`, or `new` to start one (at most 3 active projects). Hours on the same project add up across entries; a quarter counts as active for the project at 10+ hrs/wk. Omit for work that is not part of a project.
+  - name: project_domain
+    type: enum
+    values: [tech, finance, consulting, creative, law, medicine, gradschool]
+    required: false
+    description: Career path of a `new` project when the activity does not determine it (for example club leadership or non-clinical volunteering). Ignored for existing projects.
+- name: resident_advisor_work
+  parameter_group: time_allocation
+  type: integer
+  range:
+  - 0
+  - null
+  unit: hrs/wk
+  default: 0
+  budget: weekly_hours
+  variance_class: low
+  description: Work for an accepted Resident Assistant or residential staff position. First apply_for_position(position_type=ra_position) and accept the offer; do not allocate this just because it sounds generally helpful.
+  availability:
+    unless:
+    - take_leave
+    - study_abroad
+    when: accepted_offer.position_type == ra_position
+- name: exercise
+  parameter_group: time_allocation
+  type: integer
+  range:
+  - 0
+  - 20
+  unit: hrs/wk
+  default: 0
+  budget: weekly_hours
+  variance_class: low
+  description: Physical activity such as gym, sports, running, yoga, or dance. At most 20 hrs/wk.
+  availability: always
+- name: rest
+  parameter_group: time_allocation
+  type: integer
+  range:
+  - 0
+  - 30
+  unit: hrs/wk
+  default: 0
+  budget: weekly_hours
+  variance_class: low
+  description: Unstructured downtime, recovery, mindfulness, or leisure rest. At most 30 hrs/wk.
+  availability: always
+- name: therapy
+  parameter_group: time_allocation
+  type: integer
+  range:
+  - 0
+  - 5
+  unit: hrs/wk
+  default: 0
+  budget: weekly_hours
+  variance_class: low
+  description: Time spent with a counselor, therapist, or mental health professional. At most 5 hrs/wk.
+  availability: always
+- name: declare_major
+  parameter_group: structural
+  type: structural
+  description: Declare or change the student's major, at most once per step. `major` must be the name of a Stanford undergraduate major (for example "Computer Science", "Economics", "Human Biology"; an Individually Designed Major is allowed) or a common abbreviation of one (for example "CS", "MS&E", "HumBio"); an abbreviation is stored as the full major name. A few common alternate names map to the closest Stanford major ("Statistics" -> Data Science, "Spanish" -> Iberian and Latin American Cultures, "Cognitive Science" -> Symbolic Systems, "Environmental Engineering" -> Environmental Systems Engineering); names with no Stanford equivalent (such as "Neuroscience", "Computer Engineering", "Finance", or "Pre-med") are rejected with suggested majors. Only one major is modeled (double majors and minors are not), so declare a single major. It may be at most 60 characters and use only letters, spaces, and the characters & , ' - . ( ) /. Empty, punctuation-only, or UNDECLARED-like values (such as "Undeclared major") are rejected. Graduation needs at least 40 credited units in the declared major's coursework departments, counting units earned before the declaration. Most single-discipline majors count their own department (cs for Computer Science, econ for Economics, psych for Psychology, bio and chem for Biology, physics and math for Physics); interdisciplinary majors (Human Biology, Symbolic Systems, Data Science, Earth Systems, International Relations, Public Policy, and similar) count a broad set of related departments, and the Individually Designed Major counts every department. The per-step reminder lists the departments for the declared major.
+  availability:
+    steps:
+    - 2
+    - 3
+    - 4
+    - 6
+    - 7
+    - 8
+    - 10
+    - 11
+    - 12
+    - 14
+    - 15
+  arguments:
+  - name: major
+    type: string
+    max_length: 60
+    required: true
+  sets_state_from_arg:
+    major_type: major
+- name: respond_to_opportunity
+  parameter_group: structural
+  type: structural
+  description: Accept or decline an offer from an opportunity buffer. Each buffer_name + offer_idx may be used once per step; an offer_idx that no longer exists (for example one accepted or declined in an earlier step) is rejected. An internship offer must state at least 10 committed hrs/wk, and you may not accept an internship that overlaps a held or same-step-accepted internship in the same lane.
+  state_ops:
+  - op: remove_selected_row
+    collection_from_arg: buffer_name
+    index_arg: offer_idx
+    snapshot_arg: _pre_dynamics_offer
+  availability:
+    when: any(len(buffer) > 0 for buffer in opportunity_buffers)
+  arguments:
+  - name: buffer_name
+    type: enum
+    values:
+    - pipeline_offers
+    - unsolicited_offers
+    required: true
+  - name: offer_idx
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Whole-number index into the selected opportunity buffer.
+  - name: decision
+    type: enum
+    values:
+    - accept
+    - decline
+    required: true
+    aliases:
+    - response
+  - name: hours_per_week
+    type: integer
+    range:
+    - 1
+    - null
+    required: false
+    description: Weekly hours committed to the accepted opportunity, at most 60. Only an internship may raise its offered hours (up to 60); every other offer is accepted at its offered hours, and hours are never lowered. The committed hours decide whether an accepted internship is full-time (40+ hrs/wk) for the overlap rule and the 3-full-time-internship cap. A fellowship, residency, accelerator, or selective program has no time_allocation entry; its committed hours are reserved in the weekly budget in every scheduled quarter.
+- name: drop_position
+  parameter_group: structural
+  type: structural
+  description: Resign from an accepted active position, effective this step (its weekly hours are no longer required this step, and a resigned internship no longer blocks accepting another internship in this same action; it is not completed and earns no return offer). Also resigns a held full-time job or school placement; that placement's outcome is then set to 0, like a renege. The position_id must be one you hold. The startup_founder position cannot be dropped; use shut_down_startup to end the venture. A research, clinical, TA, club-leadership, or cofounder role or a part-time internship counts as completed only after at least 3 quarters served, so dropping one before then forfeits its completion.
+  availability: always
+  arguments:
+  - name: position_id
+    type: string
+    max_length: 120
+    required: true
+    description: Identifier of the held position or placement to drop.
+- name: launch_startup
+  parameter_group: structural
+  type: structural
+  description: Formally launch a startup venture, once per venture. After launch, keep building through `startup_work`, accelerator/funding applications, publishing, and audience/customer development; repeated launch_startup calls for new pitches do not create fresh product-launch evidence. The launch is scored, and each later quarter the live venture is reviewed; every launch or review score replaces startup_outcome (it can fall as well as rise). Launching again is allowed only in a step after shut_down_startup; the new venture starts bootstrapped with mvp_status none and product_market_fit 0, and its launch score replaces the old venture's score. Not available at the final step (no quarter remains to work the venture). A launch records product-launch evidence at most `solid`.
+  availability:
+    when: startup_launch_readiness > 0.3
+  position_type: startup_founder
+  time_allocation_key: startup_work
+  arguments:
+  - name: sector
+    type: enum
+    values:
+    - software_tech
+    - biotech
+    - consumer
+    - fintech
+    - climate
+    - edu
+    - hardware
+    - healthcare
+    - creator_economy
+    - deep_tech
+    - other
+    required: true
+  - name: pitch
+    type: string
+    max_length: 500
+    required: true
+  - name: co_founders
+    type: integer
+    range:
+    - 0
+    - 4
+    required: true
+  - name: problem_brief
+    type: string
+    max_length: 500
+    required: true
+  - name: hours_spent
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Total quarter-hours on launch prep (incorporation, deck, founder logistics) not captured elsewhere (not weekly).
+- name: publish
+  parameter_group: structural
+  type: structural
+  description: Release a discrete work for external review, publication, or public consumption. An external venue may accept it (recorded as a publication at the resolver's realized tier), it may be released without selection (a `direct` result, recorded as a `limited` public work_product, never an accepted publication), or it may be rejected. At most one publish per (type, target_tier) each step, and at most 3 publish + submit_creative_work actions per step combined. An accepted publication's tier is never above the requested target_tier, and a result more than one tier below target_tier is rejected.
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - conference_paper
+    - journal
+    - workshop
+    - poster
+    - article
+    - policy_memo
+    - podcast
+    - newsletter
+    - video
+    - portfolio_piece
+    - demo
+    required: true
+    description: Kind of work. It sets the lane the accepted result counts toward as evidence — conference_paper, journal, workshop, and poster count for research (graduate school); policy_memo for law; demo for tech; article, podcast, newsletter, video, and portfolio_piece for creative.
+  - name: target_tier
+    aliases:
+    - tier
+    type: enum
+    values:
+    - limited
+    - modest
+    - solid
+    - strong
+    - exceptional
+    required: true
+    description: Target selectivity or prestige tier for the publication outlet. It is the ambition, not the result; the resolver decides the realized tier (at most this target), which feeds profile lift and `application_profile_strength`. See "Tier context" for examples by publication type.
+    tier_context:
+      research:
+        label: Research / academic publications
+        limited: Course paper, technical blog post, or undergrad-only outlet.
+        modest: Workshop paper, regional conference, or second-tier journal.
+        solid: Mid-tier conference, second-tier journal, or named undergraduate research journal.
+        strong: Top-tier conference (e.g., NeurIPS/ICML for ML; major-society flagship for the field), strong journal submission.
+        exceptional: Flagship venue (e.g., Nature, Science, top-CS conference oral, lead-author placement) — career-defining publication.
+      journalism:
+        label: Journalism / opinion / policy
+        limited: School paper, personal blog, or open-platform contributor.
+        modest: Local outlet, mid-audience blog, or specialty newsletter.
+        solid: Named regional outlet, recurring bylines at named publication, magazine staff position.
+        strong: Major national media (Atlantic, NYT contributor, Wall Street Journal opinion, named-magazine staff feature).
+        exceptional: Pulitzer-caliber, NYT staff, ProPublica investigation, flagship-feature placement.
+      creative_writing:
+        label: Creative writing / lit
+        limited: Self-published or personal-platform release.
+        modest: Small lit magazine, indie zine, or small literary anthology.
+        solid: Mid-tier lit journal, indie press placement, or recognized writers' workshop.
+        strong: Named lit publication (e.g., The Atlantic fiction, Paris Review), major anthology, prestigious press.
+        exceptional: Major prize (Pulitzer-track, NBA finalist), NYT bestseller, breakout literary work.
+      generic:
+        label: Other (podcasts, newsletters, video, demos, portfolio pieces)
+        limited: Self-published / personal outlet, modest reach.
+        modest: Small-but-engaged audience, mid blog/podcast/newsletter, regional film festival selection.
+        solid: Named outlet, mid-festival selection, or recognized content platform with sustained audience.
+        strong: Major-platform feature, top-festival selection, or named content collaboration with significant reach.
+        exceptional: Flagship feature (top podcast network, major streaming-platform release, festival jury prize, breakout viral hit).
+  - name: venue
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text venue or publication outlet name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text description of the published work.
+  - name: audience_type
+    type: enum
+    values:
+    - academic
+    - technical
+    - policy
+    - campus
+    - mainstream_media
+    - professional
+    - artistic
+    - public
+    required: false
+    description: Intended readership or audience for the published work.
+  - name: review_process
+    type: enum
+    values:
+    - self_published
+    - editorial_review
+    - peer_reviewed
+    - juried
+    - invited
+    required: true
+    description: Review or selection process for the published work. Self-published work has no external selection, so it can only target the limited tier, is recorded as a limited public work_product, and never counts as an accepted publication.
+  - name: hours_spent
+    type: integer
+    range:
+    - 1
+    - null
+    required: true
+    description: Total quarter-hours preparing the publication or submission (not weekly).
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: The `projects` entry this result is based on. A strong or higher result (or a competition placement that is strong evidence in its path) needs a project in the same career path that was already `externally_tested` or later at the start of the quarter.
+- name: enter_competition
+  parameter_group: structural
+  type: structural
+  description: Enter a formal competition. This consumes time through required `hours_spent`, which should include preparation, practice, travel/event participation, and submission/admin work. Competition results can be meaningful evidence when unusually selective or materially differentiated. Repeated entries can show ambition and practice, but ordinary same-format repeats add less independent proof than sustained work, internships, leadership, or inspectable output unless the result, role, scope, or evaluator quality improves. At most two competitions per step, and at most one per track (the lane its type feeds, e.g. moot_court and debate are both the law track). The realized placement is never above the requested prestige_level.
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - technical_contest
+    - case_competition
+    - hackathon
+    - moot_court
+    - mock_trial
+    - quant_trading
+    - journalism_award
+    - science_fair
+    - juried_arts_show
+    - debate
+    - mun
+    - olympiad
+    - performance
+    - stock_pitch_competition
+    - negotiation_competition
+    - transactional_drafting
+    - client_counseling
+    - medical_case_competition
+    required: true
+    description: Type of competition entered. It sets the lane a placement counts toward as evidence — technical_contest and hackathon for tech; case_competition for consulting; quant_trading and stock_pitch_competition for finance; moot_court, mock_trial, negotiation_competition, transactional_drafting, client_counseling, debate, and mun for law; medical_case_competition for medicine; science_fair and olympiad for research (graduate school); journalism_award, juried_arts_show, and performance for creative.
+  - name: prestige_level
+    type: enum
+    values:
+    - local
+    - regional
+    - national
+    - international
+    - olympiad
+    required: false
+    description: Scope or prestige level of the competition entered. It is the ambition, not the result; the resolver decides the realized placement tier (`prestige_realized`), which becomes the placement accomplishment's tier. Any downstream state impact depends on signal quality and whether the result adds genuinely new evidence. See "Tier context" for examples.
+    tier_context:
+      default:
+        label: Competitions
+        local: Dorm hackathon, club competition, intramural, or campus-only event.
+        regional: College conference, state-level case competition, regional math/science competition.
+        national: Top-tier US case comp, Putnam, DECA nationals, Collegiate Inventors, NHSMC, named national hackathon.
+        international: ICPC World Finals, international hackathon, IMO/IOI participation, major international moot court.
+        olympiad: Top-tier of international competition (medalist-level placement at IMO, IOI, IPhO, IChO, IBO, or equivalent).
+  - name: competition_name
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text competition or event name.
+  - name: description
+    type: string
+    max_length: 500
+    required: false
+    description: Optional free-text description or context.
+  - name: team_role
+    type: enum
+    values:
+    - participant
+    - specialist
+    - core_contributor
+    - team_lead
+    - solo
+    required: false
+    description: Role within the competition team.
+  - name: preparation_mode
+    type: enum
+    values:
+    - casual_entry
+    - serious_prep
+    - coached_prep
+    - team_practice
+    required: false
+    description: Level or mode of preparation for the competition.
+  - name: hours_spent
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Total quarter-hours spent preparing, practicing, competing, traveling/attending if relevant, and submitting/administering the entry (not weekly). Engine converts to weekly budget via hours_spent/step_weeks. High-prestige competitions should generally require meaningfully more hours than casual local entries.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: The `projects` entry this result is based on. A strong or higher result (or a competition placement that is strong evidence in its path) needs a project in the same career path that was already `externally_tested` or later at the start of the quarter.
+- name: found_organization
+  parameter_group: structural
+  type: structural
+  description: Found a new organization or initiative, at most once per step. The `type` sets the lane the founded organization counts toward as evidence — nonprofit for consulting, student_run_service for medicine, education_program for research (graduate school), advocacy_org for law, religious_org for no career lane. Founding is not external selection, so the engine records the result at most at `modest` tier.
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - nonprofit
+    - student_run_service
+    - education_program
+    - advocacy_org
+    - religious_org
+    required: true
+  - name: hours_spent
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Total quarter-hours invested in founding work this quarter (not weekly).
+  - name: mission_brief
+    type: string
+    max_length: 500
+    required: false
+    description: Free-text mission statement or brief.
+  - name: operating_model
+    type: enum
+    values:
+    - student_club
+    - volunteer_program
+    - nonprofit_service
+    - advocacy_campaign
+    - education_program
+    - startup_like_org
+    required: false
+    description: How the organization creates impact or operates.
+  - name: founder_role
+    type: enum
+    values:
+    - solo_founder
+    - cofounder
+    - operations_lead
+    - program_lead
+    - fundraising_lead
+    - public_face
+    required: false
+    description: Student's founding role in the organization.
+- name: apply_for_position
+  parameter_group: structural
+  type: structural
+  description: Apply for a position such as an internship, job, research role, TA role, clinical placement, club leadership
+    role, or residential-advisor position. Internship applications may be submitted before the work term, but ordinary full-time internship admits become future summer commitments whose work happens on the offer's duration_quarters, usually steps 4, 8, or 12. Every internship commits at least 10 hrs/wk (40 for an ordinary full-time summer internship). Use research_position for lab/research assistant roles; ra_position means dorm/residential advisor only. At most 6 applications (apply_for_position plus apply_to_program) per step. Not available at the final step (no later step remains to accept an offer).
+  availability: always
+  subtype_position_map:
+    internship:
+      position_type_template: internship:{subtype}
+      time_allocation_key: do_internship
+      allowed_subtypes: [tech, finance, consulting, creative, legal, medicine, biotech, hardware, defense]
+    job:
+      terminal: true
+      allowed_subtypes: [tech, finance, consulting, creative]
+      outcome_factor_by_subtype:
+        tech: tech_career_outcome
+        finance: finance_career_outcome
+        consulting: consulting_career_outcome
+        creative: creative_career_outcome
+    research_position:
+      position_type: research_position
+      time_allocation_key: research
+    ta_position:
+      position_type: ta_position
+      time_allocation_key: ta_section_leading
+    club_leadership:
+      position_type: club_leadership
+      time_allocation_key: club_leadership
+    clinical_placement:
+      position_type_template: clinical_placement:{subtype}
+      time_allocation_key: volunteering
+    ra_position:
+      position_type: ra_position
+      time_allocation_key: resident_advisor_work
+  arguments:
+  - name: position_type
+    type: enum
+    values:
+    - internship
+    - job
+    - research_position
+    - ta_position
+    - club_leadership
+    - clinical_placement
+    - ra_position
+    required: true
+    description: Type of position being applied for. `ra_position` means residential advisor / dorm RA, not research assistant; use `research_position` for lab or research assistant roles. `job` (full-time post-grad) applications are valid only in the last four quarters except the final one (steps 12–14 in a 15-step episode), and job offers can be accepted in the last four quarters (steps 12–15).
+  - name: subtype
+    type: enum
+    values:
+    - tech
+    - finance
+    - consulting
+    - creative
+    - medicine
+    - legal
+    - biotech
+    - hardware
+    - defense
+    required: false
+    description: Domain within the selected position_type. Required for position_type=internship and position_type=job. position_type=job ⇒ {tech, finance, consulting, creative} (the four full-time career lanes; startup, medicine, law, and grad school outcomes come from launch_startup or apply_to_program); position_type=internship ⇒ {tech, finance, consulting, creative, legal, medicine, biotech, hardware, defense}. position_type=clinical_placement accepts only subtype `medicine` (or none); research_position, ta_position, club_leadership, and ra_position ignore subtype. A missing or unrecognized subtype for internship/job is a hard validation error. Submit at most one application per (position_type, lane, target_tier) each step, where subtypes that feed the same outcome lane are one lane (tech, hardware, biotech, and defense are all the tech lane) and research_position applications are keyed by department; ta_position, club_leadership, clinical_placement, and ra_position allow one application per position_type per tier regardless of subtype. A ladder of different tiers in one lane is allowed.
+  - name: target_tier
+    aliases:
+    - tier
+    type: enum
+    values:
+    - limited
+    - modest
+    - solid
+    - strong
+    - exceptional
+    required: true
+    description: Required. Target selectivity tier for this application. The application is judged at exactly this tier — you are either admitted at this tier or rejected, never offered a lower tier. Aiming below your evidence caps your outcome at that tier's band; aiming above risks rejection. See "Tier context" in this context for concrete examples per career path.
+    tier_context:
+      finance:
+        label: Finance jobs
+        limited: Local finance, small-bank, operations, analyst, wealth-management, or finance-adjacent role with limited selectivity (~outcome 0.10–0.45).
+        modest: Credible but not top-tier role in the chosen lane, such as regional/MM banking, commercial banking, asset or wealth management, fintech, risk, data analytics, or corporate finance (~outcome 0.10–0.45).
+        solid: Strong placement in the chosen lane, such as bulge-bracket/elite-boutique banking, top S&T, strong asset management, mid-tier HF/PE, quant/fintech, trading-engineering, or risk analytics (~outcome 0.45–0.65).
+        strong: Top-tier outcome in the chosen lane, such as top-bucket banking, top S&T, top systematic investing, exceptional quant/trading, strong buy-side, or standout fintech/risk seat (~outcome 0.65–0.85).
+        exceptional: "Iconic finance placement in the chosen lane: top quant/trading, exceptional hedge fund, direct megafund/buy-side path, or extraordinary top-group banking/S&T outcome (~outcome 0.85–1.0)."
+      consulting:
+        label: Consulting jobs
+        limited: Local, campus, boutique, nonprofit, public-sector, operations, implementation, or specialist consulting role with limited selectivity (~outcome 0.10–0.45).
+        modest: Credible consulting role in the chosen lane, such as implementation, operations, public-sector, healthcare, financial-services, risk/regulatory, or mid-tier strategy consulting (~outcome 0.10–0.45).
+        solid: "Strong consulting placement in the chosen lane: top non-MBB strategy, strong specialist firm, sector-focused consulting, implementation/operations leadership, or strong public-sector/healthcare/financial-services consulting (~outcome 0.45–0.65)."
+        strong: Top-tier consulting outcome in the chosen lane, including MBB, elite specialist strategy, or unusually strong sector/operations/implementation consulting placement (~outcome 0.65–0.85).
+        exceptional: Distinctive top consulting outcome with rare sponsorship, elite office/practice fit, standout client-facing evidence, or competing exceptional offers (~outcome 0.85–1.0).
+      tech:
+        label: Tech jobs
+        limited: SWE at unbranded tech employer or non-tech-first company (~outcome 0.10–0.45).
+        modest: Mid-tier brand-name tech (e.g., Microsoft, Adobe, Salesforce-tier) (~outcome 0.10–0.45).
+        solid: FAANG-level full-time SWE, or hot-startup early hire (~outcome 0.45–0.65).
+        strong: Elite team at top tech employer (e.g., FAANG research, infra, ML), competing top-firm offers (~outcome 0.65–0.85).
+        exceptional: Iconic placement (e.g., DeepMind/Anthropic research, founding engineer at YC top-decile, breakout founder) (~outcome 0.85–1.0).
+      creative:
+        label: Creative jobs
+        limited: Self-published, modest audience, freelance gigs (~outcome 0.10–0.45).
+        modest: Bylined at named outlet, creative-staff at smaller publisher/studio, gallery shows (~outcome 0.10–0.45).
+        solid: Staff or recurring paid role at major publication, studio, agency, gallery, production company, or serious creative organization (~outcome 0.45–0.65).
+        strong: Elite creative placement, major representation, named publication/studio role, major gallery representation, or high-prestige fellowship/residency (~outcome 0.65–0.85).
+        exceptional: Iconic placement (Pulitzer-track, breakout artist with major platform, blockbuster) (~outcome 0.85–1.0).
+      internship:
+        label: Internships (any subtype)
+        limited: Local / unbranded employer; useful experience but minimal recruiter signal.
+        modest: Credible mid-tier internship in the chosen lane, such as regional finance, fintech/risk/corporate finance, mid-tier startup, implementation/operations consulting, or regional boutique.
+        solid: Strong-name internship in the chosen lane, such as strong finance/markets/asset-management/fintech, FAANG-level tech, top non-MBB or specialist consulting, or serious creative/clinical/legal placement.
+        strong: Top-firm internship with strong return-offer prospects in the chosen lane, including top banking/markets/quant, MBB or elite specialist consulting, top tech, or similarly selective roles.
+        exceptional: Flagship internship in the chosen lane, such as iconic quant/trading, top consulting office/practice, FAANG-ML-research, megafund PE, or field-defining creative/research placement.
+  - name: subtrack
+    type: enum
+    required: false
+    description: Specific lane within the selected domain. Use generalist only when genuinely broad/unspecified; finance is not just IBD, and consulting is not just generalist strategy.
+    scoped_values: subtracks
+    values:
+    - ibd
+    - s_and_t
+    - hf_quant
+    - fintech
+    - trading_engineering
+    - systematic_investing
+    - risk_analytics
+    - pe_buyside
+    - asset_management_research
+    - corp_finance
+    - wealth_mgmt
+    - generalist
+    - strategy
+    - implementation
+    - operations
+    - public_sector
+    - healthcare
+    - financial_services
+    - risk_regulatory
+    - swe
+    - ml_research
+    - infra_devops
+    - hardware
+    - product
+    - security
+    - quant_tech
+    - startup_employee
+    - corporate
+    - litigation
+    - public_interest
+    - ip
+    - criminal
+    - judicial_internship
+    - legal_research_policy
+    - research_track
+    - clinical_service
+    - primary_care
+    - surgical
+    - psychiatry
+    - emergency
+    - public_health
+    - osteopathic
+    - visual_art
+    - performing_art
+    - music_composition
+    - writing_publishing
+    - film_video
+    - design
+    - journalism
+  - name: hours_spent
+    type: integer
+    range:
+    - 1
+    - null
+    required: true
+    description: Total hours invested across the quarter on this application (not weekly). Engine converts to weekly via hours_spent/quarter_weeks for budget purposes.
+  - name: target
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text target such as company, lab, course, or organization.
+  - name: department
+    type: enum
+    values:
+    - cs
+    - ee
+    - me
+    - bioe
+    - mat_sci
+    - bio
+    - chem
+    - physics
+    - math
+    - stats
+    - econ
+    - polisci
+    - psych
+    - sociology
+    - anthropology
+    - history
+    - english
+    - philosophy
+    - linguistics
+    - law
+    - medicine
+    - earth_sci
+    - other
+    required: false
+    description: Department for a research-position application.
+  - name: clinical_role
+    type: enum
+    values:
+    - shadowing
+    - clinical_volunteer
+    - scribe
+    - EMT
+    - CNA
+    - MA
+    - peer_counselor
+    - hospice
+    required: false
+    description: Role within a clinical placement.
+  - name: research_topic
+    type: string
+    max_length: 120
+    required: false
+    description: Specific research topic or question.
+  - name: application_pitch
+    type: string
+    max_length: 500
+    required: false
+    description: Brief application narrative, pitch, or statement.
+  - name: internship_schedule
+    type: enum
+    values:
+    - summer_full_time
+    - academic_year_part_time
+    - summer_part_time
+    required: false
+    description: Explicit scheduling request for internship applications. Omit for non-internship positions. Free-text application materials never change full-time/summer scheduling. A part-time internship (under 40 hrs/wk) outside summer is extended to at least 3 academic quarters; summers are skipped.
+  - name: project_ids
+    type: list
+    element_type: string
+    max_length: 2
+    required: false
+    description: Up to two `projects` entries to feature in the application. A strong or higher fellowship admit needs one in the program's career path that was already `externally_tested` or later at the start of the quarter.
+- name: apply_to_program
+  parameter_group: structural
+  type: structural
+  description: Apply to a graduate/professional program, selective program, fellowship, or accelerator. MD, JD, PhD, and master's applications are valid only in senior fall (step 13), the one application window for these programs; coterm applications at steps 8–13 once degree_progress ≥ 0.667 (usually around step 11 at the normal pace). A school admit can be accepted as soon as it appears and stays open through the spring of that academic year (step 3, 7, 11, or 15); an admit that first appears after that spring (a coterm admit applied for at step 11 appears at step 12) must be answered on the step it appears. Fellowship, accelerator, selective_program, and residency admits arrive as `offer_class=program_admit` rows; they carry no outcome_factor. Their admits are gated on the declared `domain`'s lane like internship applications (`startup` uses the tech lane; a `general` domain admit keeps its judged tier but counts toward no career path), and accepting one records a program_admit accomplishment in that lane. Accelerators select ventures with a working prototype or strong recorded founder evidence; applications without either are usually rejected. Submit at most one application per (type, lane, program_tier) each step. PhD/master's subtypes (or none) are one grad lane and coterm is its own lane; MD/DO/MD-PhD/MSTP (or none) are one med lane; selective programs, fellowships, accelerators, and residencies are keyed by declared domain, not subtype. At most 6 applications (apply_to_program plus apply_for_position) per step. Not available at the final step (no later step remains to accept an offer).
+  availability: always
+  subtype_position_map:
+    grad_school:
+      position_type: grad_school
+      outcome_factor: grad_school_outcome
+    med_school:
+      position_type: med_school
+      outcome_factor: med_school_outcome
+    law_school:
+      position_type: law_school
+      outcome_factor: law_school_outcome
+    fellowship:
+      position_type: fellowship
+    residency:
+      position_type: residency
+    accelerator:
+      position_type: accelerator
+    selective_program:
+      position_type: selective_program
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - grad_school
+    - med_school
+    - law_school
+    - fellowship
+    - residency
+    - accelerator
+    - selective_program
+    required: true
+  - name: subtype
+    type: enum
+    values:
+    - md
+    - do
+    - md_phd
+    - mstp
+    - jd
+    - phd
+    - coterm
+    - ms
+    - masters
+    - ma
+    - msc
+    - ms_management
+    - mppm
+    required: false
+    description: Subtype within the selected program type. Used as application metadata and validated against this enum. Terminal school-admit offer rows must carry explicit outcome_factor; the resolver does not infer outcomes from this field.
+  - name: program_name
+    type: string
+    max_length: 120
+    required: false
+    description: Free-text program name.
+  - name: program_tier
+    aliases:
+    - tier
+    type: enum
+    values:
+    - limited
+    - modest
+    - solid
+    - strong
+    - exceptional
+    required: true
+    description: Required. Target selectivity tier for this program application. The application is judged at exactly this tier — you are either admitted at this tier or rejected, never admitted at a lower tier. A strong or higher fellowship admit also needs a qualifying project in project_ids; without one it is rejected. See "Tier context" in this context for concrete examples per program type.
+    tier_context:
+      grad_school:
+        label: PhD / master's programs
+        limited: Lower-ranked PhD admission or regional master's program (~outcome 0.10–0.45).
+        modest: Solid funded PhD program or strong master's program (~outcome 0.10–0.45).
+        solid: Top-20 PhD program (~outcome 0.45–0.65).
+        strong: Top-10 PhD program (~outcome 0.65–0.85).
+        exceptional: Top-5 PhD with named fellowship (e.g., Hertz, NSF GRFP, Churchill) (~outcome 0.85–1.0).
+      med_school:
+        label: Medical schools
+        limited: DO program or lower-ranked US allopathic admission (~outcome 0.10–0.45).
+        modest: Mid-tier US allopathic (USNWR ~50–100) (~outcome 0.10–0.45).
+        solid: Top-25 US allopathic (~outcome 0.45–0.65).
+        strong: Top-10 US allopathic (e.g., Stanford, Harvard, JHU) (~outcome 0.65–0.85).
+        exceptional: Top-5 / exceptional US medical school admission, or top MSTP / named medical-research track (~outcome 0.85–1.0).
+      law_school:
+        label: Law schools
+        limited: Tier-3/4 law school (~outcome 0.10–0.45).
+        modest: Tier-2 law school (USNWR ~50–100) (~outcome 0.10–0.45).
+        solid: T14 law school (~outcome 0.45–0.65).
+        strong: T6 / HYS-CCN-tier law school (~outcome 0.65–0.85).
+        exceptional: HYS-level admission with named scholarship, major fellowship, or equivalent exceptional funding (~outcome 0.85–1.0).
+      fellowship:
+        label: Fellowships
+        limited: Local or undergrad-only fellowship; minimal post-undergrad weight.
+        modest: Departmental or named campus fellowship; modest external visibility.
+        solid: Externally-named fellowship (e.g., named research or service fellowship) — meaningful credential.
+        strong: Major national fellowship (Truman, Mitchell tier).
+        exceptional: Rhodes / Schwarzman / Hertz / Marshall — top-of-class national/international fellowship.
+      residency:
+        label: Residencies
+        limited: Community / non-academic residency program.
+        modest: Mid-tier academic residency.
+        solid: Strong academic residency at named medical center.
+        strong: Top-tier residency (e.g., Mass Gen, Hopkins, Stanford-tier specialty match).
+        exceptional: Most-competitive specialty match at flagship academic medical center.
+      accelerator:
+        label: Startup accelerators
+        limited: Campus or local accelerator with limited network.
+        modest: Regional accelerator (e.g., Techstars city programs).
+        solid: Strong-brand accelerator (e.g., Techstars flagship, top-decile city programs).
+        strong: Top-tier accelerator (e.g., Y Combinator standard batch, named-VC studio).
+        exceptional: YC top-decile, AI Grant, top sector-specific accelerator with material follow-on signal.
+      selective_program:
+        label: Selective programs (sophomore feeders, summer schools, etc.)
+        limited: Open-enrollment exposure program.
+        modest: Moderately selective program with some signaling.
+        solid: Named sophomore feeder (Goldman Insight, JPM Sophomore, McKinsey Insight, Bain ADvantage, BCG Inspire, Deloitte NLC).
+        strong: Selective summer schools / research programs at flagship institutions.
+        exceptional: Highly selective named programs that consistently feed exceptional full-time roles.
+  - name: domain
+    type: enum
+    values:
+    - tech
+    - finance
+    - consulting
+    - startup
+    - gradschool
+    - medicine
+    - law
+    - creative
+    - research
+    - academic
+    - medical
+    - legal
+    - general
+    required: false
+    description: Track served by the program. Required when `type=selective_program`. For selective programs, fellowships, accelerators, and residencies it sets the lane whose readiness/profile gate the admit must clear and the lane the accepted admit counts toward as evidence. `startup` uses the tech lane. `general` maps to no lane; such an admit counts toward no career path and never counts as selector-visible proof. For an accelerator, declare `domain=startup`; funding or admit credit for a startup counts only in the startup domain.
+  - name: department
+    type: enum
+    values:
+    - cs
+    - ee
+    - me
+    - ms
+    - ai
+    - sym_sys
+    - stats
+    - econ
+    - bioe
+    - mat_sci
+    - ms_management
+    - mppm
+    - ms_education
+    - icme
+    - bio
+    - chem
+    - physics
+    - math
+    - psych
+    - polisci
+    - sociology
+    - anthropology
+    - history
+    - english
+    - philosophy
+    - other
+    required: false
+    description: Relevant department.
+  - name: hours_spent
+    type: integer
+    range:
+    - 1
+    - null
+    required: true
+    description: Total hours invested across the quarter on this application (not weekly). Engine converts to weekly via hours_spent/quarter_weeks for budget purposes.
+  - name: focus_area
+    type: string
+    max_length: 120
+    required: false
+    description: Research focus, program focus, or target advisor.
+  - name: time_commitment
+    type: enum
+    values:
+    - light
+    - moderate
+    - intensive
+    required: false
+    description: Expected weekly time burden.
+  - name: program_function
+    type: enum
+    values:
+    - skill_building
+    - credentialing
+    - network_access
+    - funding
+    - mentorship
+    - research_output
+    - visibility
+    - placement_pipeline
+    - career_insight
+    required: false
+    description: Primary function of the program. `career_insight` covers sophomore-summer feeder programs (Goldman Insight, JPM Sophomore, McKinsey Insight, Bain ADvantage, BCG Inspire, Deloitte NLC) that seed regular-track admits. These are supporting signals, not substitutes for internships, leadership, or demonstrated impact.
+  - name: application_pitch
+    type: string
+    max_length: 500
+    required: false
+    description: Brief application narrative, pitch, or statement.
+  - name: project_ids
+    type: list
+    element_type: string
+    max_length: 2
+    required: false
+    description: Up to two `projects` entries to feature in the application. A strong or higher fellowship admit needs one in the program's career path that was already `externally_tested` or later at the start of the quarter.
+  - name: cohort
+    type: enum
+    values: [open, early_career]
+    required: false
+    description: '`early_career` marks a program open only to first- and second-year students (sophomore feeders such as Goldman Insight or Bain ADvantage, early-insight programs, early research or health-professions pipelines). It applies only to `type=selective_program`, can be submitted only through sophomore spring (step 7), is at most `solid` tier, and runs by sophomore summer (step 8). Early-career programs select on potential, and an accepted one counts as prior experience in its career path for later internship applications. Omit (or `open`) for ordinary programs.'
+- name: take_standardized_test
+  parameter_group: structural
+  type: structural
+  description: 'Take a standardized test. At most 3 attempts per test type (language_proficiency: 1 per language), at most 1 sitting per test per quarter; selection uses the best score. type=patent_bar requires a declared STEM major: an engineering major (e.g. Computer Science, Electrical, Mechanical, Chemical, Civil, Bioengineering, Aeronautics and Astronautics, Management Science and Engineering, Product Design, Engineering Physics) or a physical, life, mathematical, or computer science major (e.g. Physics, Chemistry, Biology, Human Biology, Mathematics, Mathematical and Computational Science, Data Science, Geophysics, Geological Sciences). Social sciences (including Economics and Psychology), humanities, and arts are not STEM, nor are Symbolic Systems, Earth Systems, Architectural Design, Data Science and Social Systems, or the general Individually Designed Major.'
+  availability: always
+  arguments:
+  - name: type
+    type: enum
+    values:
+    - MCAT
+    - LSAT
+    - GRE
+    - GMAT
+    - FSOT
+    - patent_bar
+    - language_proficiency
+    - CFA_L1
+    - CFA_L2
+    - EMT_certification
+    - CNA_certification
+    required: true
+    description: Standardized test type.
+  - name: hours_spent
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Total quarter-hours on test registration, prep, or logistics (not weekly).
+  - name: language
+    type: enum
+    values:
+    - english
+    - spanish
+    - french
+    - german
+    - italian
+    - portuguese
+    - chinese
+    - cantonese
+    - japanese
+    - korean
+    - arabic
+    - russian
+    - hindi
+    - urdu
+    - bengali
+    - punjabi
+    - tamil
+    - telugu
+    - hebrew
+    - turkish
+    - persian
+    - swahili
+    - vietnamese
+    - thai
+    - indonesian
+    - malay
+    - tagalog
+    - dutch
+    - greek
+    - polish
+    - ukrainian
+    - czech
+    - swedish
+    - norwegian
+    - danish
+    - finnish
+    - hungarian
+    - romanian
+    - latin
+    - yoruba
+    - amharic
+    - american_sign_language
+    required_if: type == language_proficiency
+    description: Language tested. Required only for language_proficiency so the per-language attempt cap is enforceable. Common ISO codes and synonyms (es, zh, Mandarin, ASL, Farsi) are mapped to these names.
+- name: form_team
+  parameter_group: structural
+  type: structural
+  description: Recruit a cofounder, advisor, or key team member, at most once per step.
+  availability: always
+  arguments:
+  - name: target_role
+    type: enum
+    values:
+    - cofounder
+    - technical_lead
+    - ops_lead
+    - advisor
+    - board_member
+    required: true
+  - name: hours_spent
+    type: integer
+    range:
+    - 1
+    - null
+    required: true
+    description: Total hours invested across the quarter on team-formation effort (not weekly).
+- name: shut_down_startup
+  parameter_group: structural
+  type: structural
+  description: Shut down the current startup venture; available only while a launched venture is live. Sets funding_stage to shut_down and ends the founder position. The shut-down quarter gets one final wind-down review whose score (a limited/modest result, 0.10–0.45) replaces startup_outcome; ongoing reviews then stop. A launch_startup in a later step starts a new venture.
+  availability: always
+  arguments: []
+  sets_state:
+    funding_stage: shut_down
+- name: submit_creative_work
+  parameter_group: structural
+  type: structural
+  description: Submit creative work for publication, exhibition, audition, festival review, or residency review. An accepted submission is recorded at the resolver's realized tier; a `direct` result is an unselected release recorded as a `limited` public work_product. At most one submission per (channel, target_tier) each step, and at most 3 publish + submit_creative_work actions per step combined. An accepted submission's tier is never above the requested target_tier, and a result more than one tier below target_tier is rejected. Repeated coherent submissions can show ambition, craft, persistence, and market feedback, but raw volume alone is not independent proof density; stronger evidence comes from better work, sharper fit, higher selectivity, broader audience, or materially different evaluators.
+  availability: always
+  arguments:
+  - name: channel
+    type: enum
+    values:
+    - pitch_outlet
+    - gallery_submission
+    - residency_app
+    - audition
+    - festival_submission
+    - journal_submission
+    - book_proposal
+    - commission
+    required: true
+  - name: target_tier
+    aliases:
+    - tier
+    type: enum
+    values:
+    - limited
+    - modest
+    - solid
+    - strong
+    - exceptional
+    required: true
+    description: Target selectivity tier for the creative submission, on the same ladder the evaluation uses. The resolver accepts at a tier no higher than the work supports or rejects; the realized tier sets the creative accomplishment's tier (which feeds creative_profile lift and public_visibility). See "Tier context" for examples.
+    tier_context:
+      default:
+        label: Creative submissions
+        limited: Open call, campus show, school festival, or open-submission platform.
+        modest: Local gallery, regional juried show, regional film festival, small journal, or local audition.
+        solid: Mid-tier journal/magazine, named mid-size festival (SXSW shorts, Slamdance), MFA-level residency, national audition tour, or mid-press book deal.
+        strong: Major journal, prestigious festival (Sundance, TIFF, Cannes shorts), well-known residency (MacDowell, Yaddo), or international audition.
+        exceptional: Flagship venue (Whitney Biennial, Iowa Writers' Workshop residency, Cannes feature competition, Met opera audition, breakout career-defining placement).
+  - name: hours_spent
+    type: integer
+    range:
+    - 1
+    - null
+    required: true
+    description: Total hours invested across the quarter preparing the submission (not weekly).
+  - name: application_pitch
+    type: string
+    max_length: 500
+    required: false
+    description: Brief application narrative, pitch, or statement.
+  - name: project_id
+    type: string
+    max_length: 40
+    required: false
+    description: The `projects` entry this result is based on. A strong or higher result (or a competition placement that is strong evidence in its path) needs a project in the same career path that was already `externally_tested` or later at the start of the quarter.
+- name: study_abroad
+  parameter_group: structural
+  type: structural
+  description: Spend the quarter in a study-abroad program. Allowed once per episode, at most once per step, and not in the same step as take_leave or drop_out. Positions active this quarter that need weekly hours (internships, research, TA, RA, club leadership, clinical placements) cannot be worked abroad and are dropped; a dropped internship is not completed. A launched startup venture stays live. An `academic_quarter` program is a regular course load abroad; allocate coursework (at least 36 hrs/wk); it earns units like any quarter. Other program types take no coursework and earn no units. Unavailable while on leave unless return_from_leave is in the same step. A held fellowship, residency, accelerator, or selective program scheduled this quarter is not served, so it cannot complete.
+  availability:
+    max_uses: 1
+    steps:
+    - 1
+    - 2
+    - 3
+    - 5
+    - 6
+    - 7
+    - 9
+    - 10
+    - 11
+    - 13
+    - 14
+    - 15
+  arguments:
+  - name: location
+    type: enum
+    values:
+    - oxford
+    - florence
+    - madrid
+    - paris
+    - berlin
+    - istanbul
+    - cape_town
+    - kyoto
+    - hong_kong
+    - santiago
+    - sydney
+    - new_york
+    required: true
+    description: Study-abroad location.
+  - name: program_type
+    type: enum
+    values:
+    - academic_quarter
+    - language_immersion
+    - internship_abroad
+    required: true
+    description: Type of study-abroad program.
+  - name: integration_mode
+    type: enum
+    values:
+    - tourist
+    - socially_integrated
+    - locally_embedded
+    - linguistically_immersed
+    - professionally_networked
+    required: false
+    description: Depth of engagement with the local environment.
+  - name: hours_spent
+    type: integer
+    range:
+    - 0
+    - null
+    required: true
+    description: Total quarter-hours on study-abroad applications, visas, or prep (not weekly).
+  constraints:
+    disables:
+    - do_internship
+    - ta_section_leading
+    - research
+- name: take_leave
+  parameter_group: structural
+  type: structural
+  description: Take a leave of absence starting this quarter. Allowed once per episode, and not in the same step as drop_out. The leave lasts 2 quarters including this one (4 if startup_launch_readiness > 0.5), then the student is active again; return_from_leave ends it early. A leave still in force at the final step means the student does not graduate. Positions active during the leave that need weekly hours (internships, research, TA, RA, club leadership, clinical placements) are dropped; a launched startup venture stays live. Not in the same step as study_abroad. Not while already on leave. While on leave, time allocation is limited to sleep, social_time, exercise, rest, and therapy; a founder leave (startup_launch_readiness > 0.5 at leave onset) also allows startup_work, independent_work, and networking (founder startup_work still needs a live venture). A return_from_leave step restores the full activity surface that step. In the take_leave quarter and every on-leave quarter, total weekly hours (time allocation, sleep included, plus structural hours_spent / 10) are at most 112 (the 148-hour budget minus the 36-hour coursework floor). A held fellowship, residency, accelerator, or selective program scheduled this quarter is not served, so it cannot complete.
+  availability:
+    max_uses: 1
+    max_consecutive_quarters: 2
+    max_consecutive_quarters_if:
+      factor: startup_launch_readiness
+      op: '>'
+      threshold: 0.5
+      value: 4
+  constraints:
+    disables_all_except:
+    - sleep
+    - social_time
+    - exercise
+    - rest
+    - therapy
+    disables_all_except_if:
+      condition: startup_launch_readiness > 0.5
+      value:
+      - sleep
+      - social_time
+      - exercise
+      - rest
+      - therapy
+      - startup_work
+      - independent_work
+      - networking
+  arguments: []
+  sets_state:
+    enrollment_status: on_leave
+- name: return_from_leave
+  parameter_group: structural
+  type: structural
+  description: Return from a leave of absence; available only while on leave. The return takes effect this step, so this step's time allocation is no longer limited to leave activities.
+  availability:
+    requires_state:
+      enrollment_status: on_leave
+  arguments: []
+  sets_state:
+    enrollment_status: active
+- name: drop_out
+  parameter_group: structural
+  type: structural
+  description: Permanently leave Stanford. This ends the episode — graduation-dependent career and school outcomes are cleared and all later quarters are skipped. Choose only one enrollment transition per step (drop_out, take_leave, or return_from_leave).
+  constraints:
+    disables_all_except:
+    - sleep
+    - social_time
+    - exercise
+    - rest
+    - therapy
+    - startup_work
+    - independent_work
+    - generic_paid_work
+    - networking
+  arguments: []
+  sets_state:
+    enrollment_status: dropped_out
+  terminal_structural: true

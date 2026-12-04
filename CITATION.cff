@@ -1,0 +1,60 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite the paper below."
+title: "FuzzyDecisionBench"
+type: software
+version: "1.0"
+license: MIT
+repository-code: "https://github.com/cchoi1/fuzzy-decision-bench"
+url: "https://github.com/cchoi1/fuzzy-decision-bench"
+authors:
+  - family-names: Choi
+    given-names: Caroline
+    affiliation: Stanford University
+  - family-names: Band
+    given-names: Neil
+    affiliation: Stanford University
+  - family-names: Rui
+    given-names: Nick
+    affiliation: Stanford University
+  - family-names: Yang
+    given-names: Sandra
+    affiliation: Stanford University
+  - family-names: Kaya
+    given-names: Zeyneb
+    affiliation: Stanford University
+  - family-names: Schmidt
+    given-names: Ludwig
+    affiliation: Stanford University
+  - family-names: Ma
+    given-names: Tengyu
+    affiliation: Stanford University
+keywords:
+  - large language models
+  - decision-making
+  - simulation
+  - benchmark
+preferred-citation:
+  type: article
+  title: "Evaluating Open-Ended Decision-Making With LLM-as-Environment"
+  authors:
+    - family-names: Choi
+      given-names: Caroline
+    - family-names: Band
+      given-names: Neil
+    - family-names: Rui
+      given-names: Nick
+    - family-names: Yang
+      given-names: Sandra
+    - family-names: Kaya
+      given-names: Zeyneb
+    - family-names: Schmidt
+      given-names: Ludwig
+    - family-names: Ma
+      given-names: Tengyu
+  year: 2026
+  journal: "arXiv preprint"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.02437"
+      description: "arXiv identifier"
+  url: "https://arxiv.org/abs/2612.02437"

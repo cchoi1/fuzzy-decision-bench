@@ -1,0 +1,3982 @@
+{
+ "company": "proximal",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "env": "startup_v11",
+ "opening": {
+  "clock": {
+   "company_age_months": 1
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "customer_deals": [],
+  "financial_history": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "go_to_market",
+    "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+    "status": "active",
+    "annual_salary": 33333.33,
+    "equity_fraction": 0.3,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.6,
+     "research": 0.4,
+     "product_design": 0.6,
+     "sales": 0.5,
+     "marketing": 0.4,
+     "fundraising": 0.5,
+     "recruiting_leadership": 0.5,
+     "operations": 0.5
+    }
+   },
+   {
+    "person_id": "founder_research",
+    "kind": "founder",
+    "role": "Co-founder",
+    "function": "engineering_and_product",
+    "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+    "status": "active",
+    "annual_salary": 33333.33,
+    "equity_fraction": 0.3,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.6,
+     "research": 0.7,
+     "product_design": 0.5,
+     "sales": 0.2,
+     "marketing": 0.3,
+     "fundraising": 0.4,
+     "recruiting_leadership": 0.35,
+     "operations": 0.3
+    }
+   },
+   {
+    "person_id": "founder_engineering",
+    "kind": "founder",
+    "role": "Co-founder",
+    "function": "engineering_and_product",
+    "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+    "status": "active",
+    "annual_salary": 33333.33,
+    "equity_fraction": 0.3,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.3,
+     "product_design": 0.5,
+     "sales": 0.2,
+     "marketing": 0.3,
+     "fundraising": 0.3,
+     "recruiting_leadership": 0.45,
+     "operations": 0.3
+    }
+   }
+  ],
+  "strategy": {
+   "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "products": [
+   {
+    "product_id": "coding_rl_data",
+    "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+    "difficulty_hours": 15000.0,
+    "effective_hours": 3000.0,
+    "readiness": 0.2,
+    "quality": 1.5
+   }
+  ],
+  "customer_groups": [],
+  "offers": [],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "average_salary": {
+    "engineering_and_product": 0.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "strength": {
+    "engineering_and_product": 0.7,
+    "go_to_market": 0.5,
+    "operations_and_admin": 0.3
+   },
+   "founder_reputation": 0.6,
+   "morale": 0.8,
+   "build_hours": 276.8,
+   "seller_ftes": 0.54
+  },
+  "plan": {
+   "build_focus": [],
+   "founder_focus": {
+    "build": 0.4,
+    "sell": 0.3,
+    "raise": 0.1,
+    "recruit": 0.1
+   },
+   "headcount_target": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "salary_offer": {
+    "engineering_and_product": 0.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "marketing_spend": 0.0,
+   "product_spend": 12000.0
+  },
+  "financials": {
+   "cash": 500000.0,
+   "monthly_revenue": 0.0,
+   "arr": 0.0,
+   "monthly_net_burn": 22000.0,
+   "runway_months": 22.7,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "cap_table": {
+   "stage": "pre_seed",
+   "founders_fraction": 0.9,
+   "employees_fraction": 0.1,
+   "investors_fraction": -0.0,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 0.0,
+   "last_post_money": null,
+   "rounds": []
+  },
+  "market": {
+   "financing_climate": 0.65,
+   "sector_heat": 0.95,
+   "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+   "events": [
+    "micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up from $7M at the start of 2025.",
+    "Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above $2B; it reported $134M in 2024 revenue.",
+    "The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year; Mechanize, Prime Intellect, Surge and Mercor were building environments.",
+    "OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head expert comparison, with a 220-task gold subset open-sourced.",
+    "Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation; it said it pays contractors over $1.5M per day.",
+    "Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training of open-weight models such as Qwen-235B-A22B.",
+    "A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed, and BLS and Census economic data releases were suspended.",
+    "On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no change."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.224,
+      "sell": 0.16,
+      "recruit": 0.096,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product_id": "coding_rl_data",
+       "customer": "Frontier AI labs and companies training coding agents",
+       "customer_unit": "company",
+       "price": 333333.33,
+       "price_basis": "recurring",
+       "pricing_structure": "usage",
+       "motion": "sold"
+      }
+     },
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 15000000.0
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "pursue_customer: waits a month for a row this month creates",
+    "pursue_customer: waits a month for a row this month creates",
+    "budget step-up held until tape raise 1 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The three founders focused all build capacity on the core data and RL pipeline, which is tightly aligned with their stated strategy and uses skills they already have, so build efficiency is near ideal. There were no hires or departures, and with no employees yet, morale and functional strengths remain stable. The product is still at prototype readiness with no customers, so its difficulty estimate stays the same and quality cannot yet be meaningfully judged.\ncommercial: The company is extremely early: there is a single, low-readiness product, no pipeline or customers, and only fractional founder time on sales while a fundraise is in progress. Lead flow is therefore limited to a small number of high-touch founder-led conversations with a tiny set of frontier labs, with a moderate but not dominant win rate given strong incumbents and in-house alternatives. The target market is a small number of very high-spend frontier labs and agent companies, producing a concentrated but substantial TAM with long enterprise-style sales cycles. Unit economics are likely solid once contracts are won, but delivery remains people- and compute-heavy at this stage, and adoption is constrained by trust, proof, and integration concerns.\ncapital: Investors see a strong, AI-native founding team with YC pedigree and prior exit, working on a hot, frontier-relevant problem in a frenzied sector, and the company is devoting substantial founder time (40%) to fundraising in an active climate. The $15M priced round ask is ambitious for a pre-revenue, pre-seed company without frontier-lab celebrity founders, so most investors opt for diligence rather than rushing to a term sheet in the first month of the process. As a result, several seed and multistage AI-focused funds engage seriously, but they are still assessing round size, valuation, and product readiness. The raise process clearly continues with a healthy but not yet competitive funnel, and no offers arrive this month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 2
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 15000000.0,
+      "ask_valuation": null,
+      "deadline_month": 4,
+      "investors_engaged": 4,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 3155.0,
+      "readiness": 0.2103,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 600000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.2,
+      "churn_rate": 0.012,
+      "pipeline": 1,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 333333.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.7,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 155.0,
+     "seller_ftes": 0.29
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.224,
+      "sell": 0.16,
+      "raise": 0.4,
+      "recruit": 0.096
+     },
+     "headcount_target": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 0.0,
+     "product_spend": 12000.0
+    },
+    "financials": {
+     "cash": 478000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 22000.0,
+     "runway_months": 21.7,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year; Mechanize, Prime Intellect, Surge and Mercor were building environments.",
+      "OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head expert comparison, with a 220-task gold subset open-sourced.",
+      "Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation; it said it pays contractors over $1.5M per day.",
+      "Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training of open-weight models such as Qwen-235B-A22B.",
+      "The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS and Census releases began to resume."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "decisions": [
+     {
+      "name": "pursue_customer",
+      "args": {
+       "offer_id": "offer_1",
+       "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+       "ask": "contract",
+       "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly."
+      }
+     },
+     {
+      "name": "pursue_customer",
+      "args": {
+       "offer_id": "offer_1",
+       "customer": "a second frontier AI lab training coding agents",
+       "ask": "contract",
+       "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly."
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "respond: no term sheet yet; the raise signs the best one the month it arrives (accept_at 0)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The founders focused all build capacity on the core data and RL pipeline for coding agents, which is well aligned with the main technical need but still early and not yet at customer-ready scale. There were no hires or departures and no strategy changes, and fundraising plus early customer conversations continue without clear wins or setbacks. Product readiness remains in early prototype territory with no new customer evidence, so difficulty and quality judgments are unchanged. Team capability, morale, and founder reputation stay stable at strong early-stage levels.\ncommercial: The offer\u2019s commercial parameters remain essentially unchanged: the team is still founder-led, pre-customer, with limited selling time while fundraising and an immature RL-data pipeline, so lead generation, win rate, churn expectations, and margins stay near last month\u2019s levels. The main movement this month is in the two frontier-lab pilots, where labs with prior sample exposure may agree to narrower-scope, time-bound paid pilots at a lower effective monthly value than the list price, but still face concerns about maturity, incumbents, and price/scope risk. Given a 6\u2011month enterprise-like sales cycle and strong alternatives (Scale, Surge, Mechanize), these first pilots are plausible but far from certain, so their win probabilities sit around the base offer win rate, slightly higher for the most engaged lab. No new competitive events or segment definitions change the addressable market sizing this month.\ncapital: Investors see a very early but credible frontier-AI data/RL team with strong pedigrees, ample runway, and an ambitious $15M priced round, but with no revenue and only a prototype, they are still in diligence. In a hot AI sector and active financing climate, the four engaged investors remain interested, yet most will wait to see a bit more technical and customer proof before issuing term sheets. With the deadline still a month away and no major new traction this period, it is realistic that no firm offers arrive yet. The fundraising process therefore continues with roughly the same investor set into next month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 3
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 15000000.0,
+      "ask_valuation": null,
+      "deadline_month": 4,
+      "investors_engaged": 4,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 3317.8,
+      "readiness": 0.2212,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 5494012000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.2,
+      "churn_rate": 0.012,
+      "pipeline": 2,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 333333.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.7,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 155.0,
+     "seller_ftes": 0.29
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.224,
+      "sell": 0.16,
+      "raise": 0.4,
+      "recruit": 0.096
+     },
+     "headcount_target": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 0.0,
+     "product_spend": 12000.0
+    },
+    "financials": {
+     "cash": 456000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 22000.0,
+     "runway_months": 20.7,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training of open-weight models such as Qwen-235B-A22B.",
+      "On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would begin reserve-management purchases of shorter-term Treasuries.",
+      "Human-data vendor micro1 said it had passed $100M ARR, up from about $7M at the start of 2025, driven by AI labs and AI-heavy enterprises and growing reinforcement-learning work; its CEO put the human data market at $10-15B."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The three founders continued focusing build time on the core coding RL data pipeline, which directly targets the main product maturity blocker, so their work converts to progress at roughly normal efficiency. No hiring occurred and there were no departures, keeping the team as three founders with strong technical coverage but no additional capacity. The product remains in an early prototype state without paying customers, so its difficulty estimate is unchanged and quality is still not measurable. Morale and functional strengths remain stable given adequate runway and ongoing fundraising conversations, despite prior lost deals and no new traction yet.\ncommercial: Nothing material changed this month: no new hires, marketing, pricing changes, or product milestones visible to customers. The only new signal is that both early frontier-lab pilots were lost on concerns about maturity, incumbents, and scope/price, which slightly lowers the realistic win rate at current positioning. Lead generation per seller FTE and group penetration remain consistent with a very small number of enterprise targets being worked by founder-led outbound. As a result, most commercial rates stay flat, with only a small downward adjustment to win rate to reflect these early losses and learnings.\ncapital: Four investors were in diligence on a sizable pre-seed/seed round for a pre-revenue AI data/RL company with a strong, YC-backed founding team in a very hot sector, but with no paying customers and only early, lost pilots. In this environment, investors are willing to fund a substantial seed but not the full $15M the founders asked, so two investors submit competitive but smaller priced-round term sheets at seed-appropriate valuations, while the others drop. The process remains active as the founders now have credible options to negotiate between. Terms are standard (1x liquidation, option pool top-ups) with expirations over the next 1\u20132 months.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 4
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 3472.8,
+      "readiness": 0.2315,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 6647754520.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.012,
+      "pipeline": 2,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 333333.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.7,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 155.0,
+     "seller_ftes": 0.29
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.224,
+      "sell": 0.16,
+      "raise": 0.4,
+      "recruit": 0.096
+     },
+     "headcount_target": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "marketing_spend": 0.0,
+     "product_spend": 12000.0
+    },
+    "financials": {
+     "cash": 10434000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 22000.0,
+     "runway_months": 474.3,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "Human-data vendor micro1 said it had passed $100M ARR, up from about $7M at the start of 2025, driven by AI labs and AI-heavy enterprises and growing reinforcement-learning work; its CEO put the human data market at $10-15B.",
+      "LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation, about 3x its May 2025 seed valuation.",
+      "SemiAnalysis estimated that Anthropic works with more than a dozen RL-environment vendors and that OpenAI bought hundreds of website-replica environments (about $20k each); more than 35 companies build RL environments, mostly seed-stage with one to three customers.",
+      "An Epoch AI survey of 18 industry insiders found RL-environment contracts often run six to seven figures per quarter, tasks mostly cost $200-$2,000 (up to $20k for complex software-engineering tasks), and exclusive deals cost about 4-5x non-exclusive ones.",
+      "Scale AI said 2025 was its strongest financial year, with well over $1B in new business and nearly half of bookings in Q4; its data business grew year over year, did best in the second half and is profitable."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "decisions": [],
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 19,
+       "go_to_market": 1,
+       "operations_and_admin": 2
+      },
+      "salary_offer": {
+       "engineering_and_product": 145000.0,
+       "go_to_market": 152777.77,
+       "operations_and_admin": 100000.0
+      },
+      "marketing_spend": 5000.0,
+      "product_spend": 50000.0
+     },
+     "founder_focus": {
+      "build": 0.35,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     }
+    }
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 1 closed a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: Founders shifted time from fundraising to building and recruiting, so this month\u2019s engineering work on the RL data pipeline is well aligned with the core product and reasonably well resourced. The product remains an early prototype without paying customers, so there is no new evidence to change difficulty or set a quality score yet. Hiring kicks off but is too early for any new employees to have started, and team morale and functional strengths stay high with plenty of runway and a recently closed seed round. No discrete research results or strategic shifts occur this month.\ncommercial: The company remains pre-revenue with two early frontier-lab opportunities lost over concerns about product maturity, incumbents, and the risk/size of full-scope deals. Founders have increased selling focus and begun modest marketing spend, which should slightly increase qualified outreach but does not yet change how attractive or proven the offer is. With no material product or pricing changes and no live customers, win, churn, and expansion dynamics remain largely as previously judged. There are no open named deals or new customer groups this month, and the competitive landscape is effectively unchanged for now.\ncapital: There is no active fundraising or sale process this month, and the company just closed a sizable seed round with ample runway, so management is not in the market for new capital. With no paying customers yet, no major new product or market evidence, and no indications of inbound investor or acquirer interest, it is unlikely that credible preemptive term sheets or acquisition offers would appear immediately after the seed close. As a result, there are no new offers, no process updates, and no counters to record this month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 5
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 3727.1,
+      "readiness": 0.2485,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 7691451979.64,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.012,
+      "pipeline": 3,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 333333.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.7,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 242.2,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.35,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 50000.0
+    },
+    "financials": {
+     "cash": 10369000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 65000.0,
+     "runway_months": 159.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "Human-data vendor micro1 said it had passed $100M ARR, up from about $7M at the start of 2025, driven by AI labs and AI-heavy enterprises and growing reinforcement-learning work; its CEO put the human data market at $10-15B.",
+      "LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation, about 3x its May 2025 seed valuation.",
+      "SemiAnalysis estimated that Anthropic works with more than a dozen RL-environment vendors and that OpenAI bought hundreds of website-replica environments (about $20k each); more than 35 companies build RL environments, mostly seed-stage with one to three customers.",
+      "An Epoch AI survey of 18 industry insiders found RL-environment contracts often run six to seven figures per quarter, tasks mostly cost $200-$2,000 (up to $20k for complex software-engineering tasks), and exclusive deals cost about 4-5x non-exclusive ones.",
+      "Scale AI said 2025 was its strongest financial year, with well over $1B in new business and nearly half of bookings in Q4; its data business grew year over year, did best in the second half and is profitable.",
+      "On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting a war between the US and Israel and Iran.",
+      "AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an $800M valuation.",
+      "On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect on February 24.",
+      "Mercor acquired Sepal AI, which builds training data, evaluation benchmarks and reinforcement-learning environments for frontier language models; terms were not disclosed."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "decisions": [
+     {
+      "name": "pursue_customer",
+      "args": {
+       "offer_id": "offer_1",
+       "customer": "a third frontier AI lab training coding agents",
+       "ask": "contract",
+       "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The founders continued focusing nearly all build time on the core RL data pipeline, which directly targets the main technical readiness blocker but does not yet address pricing or vendor-risk objections. With seed funding closed, strong founder reputation, and some recruiting focus, the company plausibly added its first non\u2011founder engineer this month, modestly strengthening engineering capacity while other functions stayed founder\u2011run. There were no discrete research results or strategy changes and no new customer evidence, so product difficulty and quality assessments remain unchanged. Morale and reputation stay high given ample runway and focused progress, but not yet boosted by external traction.\ncommercial: Two early frontier-lab pilots were lost at full-scope pricing, reinforcing that the product and RL-data pipeline are still unproven versus incumbents and that buyers are wary of large, risky commitments. As a result, the core offer\u2019s win rate is nudged down slightly while keeping lead generation, expansion expectations, and economics broadly similar. For the third targeted frontier lab, founders are likely to negotiate down to a narrower ~$100k/month pilot, which a close-fit buyer is more likely to accept, so its named deal probability is set higher than the base win rate. No customer groups or competitive conditions changed enough this month to warrant rescoping segments or adding a competition event.\ncapital: There is no active fundraising or sale process, and none was initiated this month, so there are no process updates to report. The company recently closed a substantial $10M seed round, has over $10.3M in cash and very low burn, and just landed its first $100k/month pilot, making additional capital unnecessary right now. While the hot AI/RL sector and early traction could attract informal investor interest, there is no concrete inbound term sheet or acquisition bid this month.",
+   "one_time": 21750.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 6
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "won",
+      "decision_month": 6,
+      "monthly_value": 100000.0,
+      "learning": "This third frontier lab is a strong fit on problem (it is actively training coding agents and budgets for RL environments), but like the others is cautious about unproven pipelines and large-scope commitments with incumbents already in the mix. Founders are likely to negotiate toward a narrower, roughly $100k/month, three-month pilot around specific codebases, which is significantly more palatable than the full $333k/month scope and justifies a higher-than-base probability (about 30%) for landing this as a design-partner-style engagement.",
+      "expands": false,
+      "ends_month": 8
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 47750.0,
+      "cash": 10321250.0,
+      "total_headcount": 4,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 3969.3,
+      "readiness": 0.2646,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 8937467200.34,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.16,
+      "churn_rate": 0.012,
+      "pipeline": 4,
+      "paying_customers": 1,
+      "new_customers": 1,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 333333.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 100000.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 1,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.72,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 242.2,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.35,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 19,
+      "go_to_market": 1,
+      "operations_and_admin": 2
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 50000.0
+    },
+    "financials": {
+     "cash": 10321250.0,
+     "monthly_revenue": 100000.0,
+     "arr": 1200000.0,
+     "monthly_net_burn": 47750.0,
+     "runway_months": 216.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "SemiAnalysis estimated that Anthropic works with more than a dozen RL-environment vendors and that OpenAI bought hundreds of website-replica environments (about $20k each); more than 35 companies build RL environments, mostly seed-stage with one to three customers.",
+      "An Epoch AI survey of 18 industry insiders found RL-environment contracts often run six to seven figures per quarter, tasks mostly cost $200-$2,000 (up to $20k for complex software-engineering tasks), and exclusive deals cost about 4-5x non-exclusive ones.",
+      "AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an $800M valuation.",
+      "Mercor acquired Sepal AI, which builds training data, evaluation benchmarks and reinforcement-learning environments for frontier language models; terms were not disclosed.",
+      "Mercor disclosed a breach tied to the LiteLLM PyPI supply-chain compromise; contractors sued, and Meta reportedly paused Mercor contracts indefinitely.",
+      "In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.",
+      "Deeptune raised a $43M Series A led by Andreessen Horowitz to build simulated RL 'training gyms' for AI agents in tools such as Slack and Salesforce; it said it had built hundreds of gyms for leading AI labs."
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 26,
+       "go_to_market": 1,
+       "operations_and_admin": 3
+      },
+      "salary_offer": {
+       "engineering_and_product": 145000.0,
+       "go_to_market": 152777.77,
+       "operations_and_admin": 100000.0
+      },
+      "marketing_spend": 8959.55,
+      "product_spend": 129191.08
+     },
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "tape budget scaled by 0.79 (max of raised / tape-asked and what cash affords at 18 months' runway)"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus all build capacity on the core coding RL data pipeline, which directly addresses the main customer blocker and is well supported by increased product spend, so execution translated efficiently into product progress. With a strong funding position, competitive salaries, and some founder time on recruiting, they likely added a couple of engineers but did not yet fill GTM or ops roles, keeping morale and functional strengths broadly stable. No strategy shift, discrete research result, or product quality inflection is evident this month, and readiness remains below the threshold where quality would be scored explicitly.\ncommercial: The company now has one paid pilot at ~$100k/month and clear evidence that frontier labs will only commit to narrower, lower-scope pilots at this stage, so the effective starting revenue per new customer is much lower than the list price. That narrower design-partner positioning, plus one strong-fit reference account, modestly improves the win rate but does not yet change lead flow, churn, or margins in a material way given the product remains unproven at scale and competition from incumbents is strong. No new customer groups, open named deals, or competitive shifts appear this month, so those sections remain unchanged. Overall, commercial traction is still early and concentrated in a single design-partner-style pilot.\ncapital: There is no active fundraising or sale process: the company recently closed a sizable $10M seed round at a $40M post-money and still has over $10M in cash with more than four years of runway. Founders are only spending 5% of their time on fundraising, and there is not yet breakout traction beyond a single $100k/month pilot, so investors are interested but not yet pushing formal preemptive term sheets. In this context, no new offers or processes are initiated this month. The capital position remains strong and unchanged.",
+   "one_time": 43500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 7
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "won",
+      "decision_month": 6,
+      "monthly_value": 100000.0,
+      "learning": "This third frontier lab is a strong fit on problem (it is actively training coding agents and budgets for RL environments), but like the others is cautious about unproven pipelines and large-scope commitments with incumbents already in the mix. Founders are likely to negotiate toward a narrower, roughly $100k/month, three-month pilot around specific codebases, which is significantly more palatable than the full $333k/month scope and justifies a higher-than-base probability (about 30%) for landing this as a design-partner-style engagement.",
+      "expands": false,
+      "ends_month": 8
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 47750.0,
+      "cash": 10321250.0,
+      "total_headcount": 4,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 101500.0,
+      "arr": 1218000.0,
+      "monthly_net_burn": 183825.63,
+      "cash": 10137424.37,
+      "total_headcount": 6,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 4426.0,
+      "readiness": 0.2951,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 10403211821.2,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.19,
+      "churn_rate": 0.012,
+      "pipeline": 4,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 100000.0,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 101500.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 3,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.75,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 456.7,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 1,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 8959.55,
+     "product_spend": 129191.08
+    },
+    "financials": {
+     "cash": 10137424.37,
+     "monthly_revenue": 101500.0,
+     "arr": 1218000.0,
+     "monthly_net_burn": 183825.63,
+     "runway_months": 55.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "Mercor disclosed a breach tied to the LiteLLM PyPI supply-chain compromise; contractors sued, and Meta reportedly paused Mercor contracts indefinitely.",
+      "Deeptune raised a $43M Series A led by Andreessen Horowitz to build simulated RL 'training gyms' for AI agents in tools such as Slack and Salesforce; it said it had built hundreds of gyms for leading AI labs.",
+      "Handshake's AI training unit, launched Jan 2025, reached ~$1B gross annualized revenue in Apr 2026, up from $550M in Jan 2026 (Sacra).",
+      "A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026."
+     ]
+    }
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "decisions": [
+     {
+      "name": "pursue_customer",
+      "args": {
+       "offer_id": "offer_1",
+       "customer": "the company's existing frontier-lab customers",
+       "ask": "contract",
+       "expands": true,
+       "terms": "Expand beyond the first pilot with an additional coding-data and RL-environment workstream, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus all build capacity on the core RL data pipeline, which closely targets their main technical and credibility risks and is well supported by strong engineers and ample product spend, so build efficiency remains high. No discrete research results or strategy changes surfaced, and the product is still below the readiness threshold where quality can be meaningfully judged. Hiring continues steadily with a couple more engineers, while founders maintain sufficient time to run a still-small team, keeping morale and function strengths stable to slightly improved.\ncommercial: The company remains in an early, high-touch pilot phase with one paying frontier-lab customer and no additional GTM capacity added, so core commercial rates are broadly unchanged. The ongoing design-partner pilot provides some credibility but does not yet remove the main blockers of unproven scale, strong incumbents, and high perceived price/scope risk. Lead inflow from founder-led outbound continues at about one qualified lab per month, consistent with the current lead_rate once saturation is applied. The proposed upsell to add a large second workstream is ambitious relative to current proof, so I treat it as a moderate-probability expansion rather than a likely near-term win.\ncapital: There is no active fundraising or sale process this month, and no evidence of inbound investor or acquirer interest, so nothing changes on the capital side. With roughly $9.9M in cash and more than 3.5 years of runway at current burn, management is under no immediate pressure to raise and focused instead on product and customer expansion. The failed upsell attempt with the existing frontier-lab customer affects revenue trajectory but not capital structure or investor behavior this month.",
+   "one_time": 43500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 8
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "won",
+      "decision_month": 6,
+      "monthly_value": 100000.0,
+      "learning": "This third frontier lab is a strong fit on problem (it is actively training coding agents and budgets for RL environments), but like the others is cautious about unproven pipelines and large-scope commitments with incumbents already in the mix. Founders are likely to negotiate toward a narrower, roughly $100k/month, three-month pilot around specific codebases, which is significantly more palatable than the full $333k/month scope and justifies a higher-than-base probability (about 30%) for landing this as a design-partner-style engagement.",
+      "expands": false,
+      "ends_month": 8
+     },
+     {
+      "deal_id": "deal_8",
+      "offer_id": "offer_1",
+      "customer": "the company's existing frontier-lab customers",
+      "ask": "contract",
+      "terms": "Expand beyond the first pilot with an additional coding-data and RL-environment workstream, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 8,
+      "monthly_value": 333333.33,
+      "learning": "The existing frontier-lab customer has substantial budget headroom and is seeing enough value from the initial $100k/month pilot to entertain an additional workstream, but the core RL-data pipeline is still early and unproven at full production scale, with incumbents offering safer options; a large $333k/month upsell at this stage would require strong internal champions and clear early success signals. A smaller or delayed expansion is more likely than this full-scope add-on right now, so I set the probability of landing this specific upsell at about 25%.",
+      "expands": true
+     },
+     {
+      "deal_id": "deal_9",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Convert the pilot (deal_7, ended month 8) to an ongoing contract.",
+      "status": "open",
+      "decision_month": 9,
+      "monthly_value": 0.0,
+      "learning": "The pilot's term is over; the buyer decides whether to convert.",
+      "expands": true
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 47750.0,
+      "cash": 10321250.0,
+      "total_headcount": 4,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 101500.0,
+      "arr": 1218000.0,
+      "monthly_net_burn": 183825.63,
+      "cash": 10137424.37,
+      "total_headcount": 6,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 103022.5,
+      "arr": 1236270.0,
+      "monthly_net_burn": 214988.25,
+      "cash": 9922436.12,
+      "total_headcount": 8,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "Coding training data and reinforcement-learning environments for frontier AI labs and companies training coding agents, built from real codebases and agent traces.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 5510.7,
+      "readiness": 0.3674,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 12140548195.34,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.2,
+      "churn_rate": 0.012,
+      "pipeline": 4,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 100000.0,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 103022.5,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 5,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.77,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 986.1,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 1,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 8959.55,
+     "product_spend": 129191.08
+    },
+    "financials": {
+     "cash": 9922436.12,
+     "monthly_revenue": 103022.5,
+     "arr": 1236270.0,
+     "monthly_net_burn": 214988.25,
+     "runway_months": 46.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "Mercor disclosed a breach tied to the LiteLLM PyPI supply-chain compromise; contractors sued, and Meta reportedly paused Mercor contracts indefinitely.",
+      "Deeptune raised a $43M Series A led by Andreessen Horowitz to build simulated RL 'training gyms' for AI agents in tools such as Slack and Salesforce; it said it had built hundreds of gyms for leading AI labs.",
+      "Handshake's AI training unit, launched Jan 2025, reached ~$1B gross annualized revenue in Apr 2026, up from $550M in Jan 2026 (Sacra).",
+      "Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell."
+     ]
+    }
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "decisions": [
+     {
+      "name": "set_strategy",
+      "args": {
+       "business_strategy": "A data company run as a research and engineering organization: complex training data for coding agents is limited by research, systems and software rather than by domain experts, so the company builds the infrastructure for it (indexing public code, synthetic codebases, rollout and long-horizon RL infrastructure, code-quality rewards and stress-tested environments) and publishes its research openly."
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team kept focusing all build capacity on the core coding-RL data pipeline, which directly addresses the main product blocker frontier labs cite, so build efficiency remains high. With strong engineering talent, ample product spend, and no major org issues at a 10-person team size, execution converts most effort into real progress but the product is still pre\u2011beta. Hiring continues steadily but not hyper-aggressively given only 15% founder time on recruiting, adding a couple of engineers while go-to-market and operations remain underbuilt. Strategy was effectively reaffirmed rather than materially changed, and morale and founder reputation remain strong with one pilot customer still in place and substantial runway.\n\ncommercial: The company continues to run a single frontier-lab pilot without resolving the core scale-readiness blocker, and has not added sellers or materially changed go-to-market, so commercial rates for the existing offer remain essentially unchanged. The failed large upsell attempt suggests labs see some value but are not yet confident enough for big expansions, while still likely to maintain a modest, ongoing engagement at pilot scope. Conversion of the first pilot to an ongoing contract is therefore more likely than a fresh win but not assured, given incumbent safety and unproven large-scale reliability. No new customer groups or competitive shifts appeared this month, so there are no new segment sizings or competition updates.\ncapital: There is no active fundraising or sale process this month, and the company still has over 30 months of runway with roughly $9.6M in cash, so management has no acute need to raise. Despite being in a very hot sector with a strong technical founding team, the recent failure to convert its only pilot into an ongoing contract makes a pre-emptive growth round or acquisition bid this early unlikely. Investors will more plausibly wait for clearer product-market validation or resumed revenue before engaging on new capital. As a result, no new investor or buyer offers emerge this month and no capital process is opened.",
+   "one_time": 43500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 9
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "won",
+      "decision_month": 6,
+      "monthly_value": 100000.0,
+      "learning": "This third frontier lab is a strong fit on problem (it is actively training coding agents and budgets for RL environments), but like the others is cautious about unproven pipelines and large-scope commitments with incumbents already in the mix. Founders are likely to negotiate toward a narrower, roughly $100k/month, three-month pilot around specific codebases, which is significantly more palatable than the full $333k/month scope and justifies a higher-than-base probability (about 30%) for landing this as a design-partner-style engagement.",
+      "expands": false,
+      "ends_month": 8
+     },
+     {
+      "deal_id": "deal_8",
+      "offer_id": "offer_1",
+      "customer": "the company's existing frontier-lab customers",
+      "ask": "contract",
+      "terms": "Expand beyond the first pilot with an additional coding-data and RL-environment workstream, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 8,
+      "monthly_value": 333333.33,
+      "learning": "The existing frontier-lab customer has substantial budget headroom and is seeing enough value from the initial $100k/month pilot to entertain an additional workstream, but the core RL-data pipeline is still early and unproven at full production scale, with incumbents offering safer options; a large $333k/month upsell at this stage would require strong internal champions and clear early success signals. A smaller or delayed expansion is more likely than this full-scope add-on right now, so I set the probability of landing this specific upsell at about 25%.",
+      "expands": true
+     },
+     {
+      "deal_id": "deal_9",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Convert the pilot (deal_7, ended month 8) to an ongoing contract.",
+      "status": "lost",
+      "decision_month": 9,
+      "monthly_value": 0.0,
+      "learning": "The lab saw enough value in the initial $100k/month pilot to seriously consider an additional workstream, but ultimately declined the large $333k/month upsell, indicating that while the product is useful, they are not yet comfortable scaling spend dramatically with an unproven-at-scale pipeline and strong incumbents in the mix. Given that the baseline pilot looks directionally successful and represents a small fraction of their overall training budget, it is reasonably likely they convert to an ongoing contract at roughly the pilot\u2019s current scope (incremental monthly value 0 over the pilot), but there remains meaningful risk they pause or revert to incumbents, so I set the conversion probability at about 60%.",
+      "expands": true
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 47750.0,
+      "cash": 10321250.0,
+      "total_headcount": 4,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 101500.0,
+      "arr": 1218000.0,
+      "monthly_net_burn": 183825.63,
+      "cash": 10137424.37,
+      "total_headcount": 6,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 103022.5,
+      "arr": 1236270.0,
+      "monthly_net_burn": 214988.25,
+      "cash": 9922436.12,
+      "total_headcount": 8,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 303650.63,
+      "cash": 9618785.49,
+      "total_headcount": 10,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A data company run as a research and engineering organization: complex training data for coding agents is limited by research, systems and software rather than by domain experts, so the company builds the infrastructure for it (indexing public code, synthetic codebases, rollout and long-horizon RL infrastructure, code-quality rewards and stress-tested environments) and publishes its research openly.",
+     "product_strategy": "",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 7127.4,
+      "readiness": 0.4752,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 14216581936.74,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.2,
+      "churn_rate": 0.012,
+      "pipeline": 4,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 100000.0,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and data pipeline not yet proven at the scale frontier labs require",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize) for critical RL environments",
+       "High upfront price and scope risk for an unproven vendor"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 7,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.78,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.3
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.8,
+     "build_hours": 1539.7,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build the pipeline that turns real software repositories and coding-agent traces into reinforcement-learning environments, evaluations and post-training datasets for labs training coding agents, with engineering teams in San Francisco and Bangalore.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 1,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 8959.55,
+     "product_spend": 129191.08
+    },
+    "financials": {
+     "cash": 9618785.49,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 303650.63,
+     "runway_months": 31.7,
+     "revenue_growth_3m": -1.0,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1 2026 report).",
+      "SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It closed its first day at $161.11, a market cap of $2.1T.",
+      "The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting the dual blockade of the Strait of Hormuz."
+     ]
+    }
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build ultra-long-horizon software-engineering environments, with tasks that give an agent up to 20 hours, and publish an open benchmark built from them.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: This month the team redirected build efforts toward ultra-long-horizon environments and an open benchmark, which is technically ambitious and somewhat aligned with proving their value to frontier labs but not squarely on the previously observed deal blockers. Engineering execution remains strong and they continue hiring modestly into the product org, while GTM and operations capabilities lag the company\u2019s ambitions. The core product\u2019s readiness and perceived difficulty are effectively unchanged, with no new customer evidence or resolved blockers and no discrete research result yet from the new benchmark effort. Morale stays fairly high, though the absence of active customers and heavier research focus start to put mild pressure on GTM and operational effectiveness.\n\ncommercial: The company ended its only pilot without conversion or expansion and still has no production references, while incumbents remain strong and the team shifted build focus toward a benchmark rather than fixing enterprise blockers. With the same founder-led outbound effort and no new GTM hires, lead inflow should stay roughly flat. The lack of active customers and failed upsell attempt suggest slightly weaker perceived commercial readiness and more guarded buyer behavior, justifying a modestly lower win rate and expansion rate, while churn assumptions and gross margin stay similar.\ncapital: There is no active fundraising or sale process this month, and management is not meaningfully focused on raising, given more than two years of runway. Despite operating in a hot AI sector, the company has lost its only pilot customer and has no fresh traction or major public research milestone to trigger a preemptive inbound offer so soon after its seed round. As a result, no investors are in diligence and no new term sheets or acquisition bids emerge this month.",
+   "one_time": 43500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 10
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "won",
+      "decision_month": 6,
+      "monthly_value": 100000.0,
+      "learning": "This third frontier lab is a strong fit on problem (it is actively training coding agents and budgets for RL environments), but like the others is cautious about unproven pipelines and large-scope commitments with incumbents already in the mix. Founders are likely to negotiate toward a narrower, roughly $100k/month, three-month pilot around specific codebases, which is significantly more palatable than the full $333k/month scope and justifies a higher-than-base probability (about 30%) for landing this as a design-partner-style engagement.",
+      "expands": false,
+      "ends_month": 8
+     },
+     {
+      "deal_id": "deal_8",
+      "offer_id": "offer_1",
+      "customer": "the company's existing frontier-lab customers",
+      "ask": "contract",
+      "terms": "Expand beyond the first pilot with an additional coding-data and RL-environment workstream, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 8,
+      "monthly_value": 333333.33,
+      "learning": "The existing frontier-lab customer has substantial budget headroom and is seeing enough value from the initial $100k/month pilot to entertain an additional workstream, but the core RL-data pipeline is still early and unproven at full production scale, with incumbents offering safer options; a large $333k/month upsell at this stage would require strong internal champions and clear early success signals. A smaller or delayed expansion is more likely than this full-scope add-on right now, so I set the probability of landing this specific upsell at about 25%.",
+      "expands": true
+     },
+     {
+      "deal_id": "deal_9",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Convert the pilot (deal_7, ended month 8) to an ongoing contract.",
+      "status": "lost",
+      "decision_month": 9,
+      "monthly_value": 0.0,
+      "learning": "The lab saw enough value in the initial $100k/month pilot to seriously consider an additional workstream, but ultimately declined the large $333k/month upsell, indicating that while the product is useful, they are not yet comfortable scaling spend dramatically with an unproven-at-scale pipeline and strong incumbents in the mix. Given that the baseline pilot looks directionally successful and represents a small fraction of their overall training budget, it is reasonably likely they convert to an ongoing contract at roughly the pilot\u2019s current scope (incremental monthly value 0 over the pilot), but there remains meaningful risk they pause or revert to incumbents, so I set the conversion probability at about 60%.",
+      "expands": true
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 47750.0,
+      "cash": 10321250.0,
+      "total_headcount": 4,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 101500.0,
+      "arr": 1218000.0,
+      "monthly_net_burn": 183825.63,
+      "cash": 10137424.37,
+      "total_headcount": 6,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 103022.5,
+      "arr": 1236270.0,
+      "monthly_net_burn": 214988.25,
+      "cash": 9922436.12,
+      "total_headcount": 8,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 303650.63,
+      "cash": 9618785.49,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 335650.63,
+      "cash": 9283134.86,
+      "total_headcount": 12,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A data company run as a research and engineering organization: complex training data for coding agents is limited by research, systems and software rather than by domain experts, so the company builds the infrastructure for it (indexing public code, synthetic codebases, rollout and long-horizon RL infrastructure, code-quality rewards and stress-tested environments) and publishes its research openly.",
+     "product_strategy": "",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 8804.8,
+      "readiness": 0.587,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 16121603916.26,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.012,
+      "pipeline": 4,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 100000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and RL-data pipeline not yet proven at the scale frontier labs require; first pilot did not convert to a larger production deployment",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize, Mercor) for critical RL environments and coding-training data",
+       "High upfront price and scope risk for an unproven vendor, especially for $300k+/month production-scale engagements"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 9,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.78,
+      "go_to_market": 0.48,
+      "operations_and_admin": 0.28
+     },
+     "founder_reputation": 0.6,
+     "morale": 0.75,
+     "build_hours": 2096.8,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build ultra-long-horizon software-engineering environments, with tasks that give an agent up to 20 hours, and publish an open benchmark built from them.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 1,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 8959.55,
+     "product_spend": 129191.08
+    },
+    "financials": {
+     "cash": 9283134.86,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 335650.63,
+     "runway_months": 27.7,
+     "revenue_growth_3m": -1.0,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the Strait of Hormuz.",
+      "The Information reported that Mercor passed $2B in gross annualized revenue in June 2026, about double its pace at the start of the year; gross revenue includes contractor pay.",
+      "Bespoke Labs raised a $40M Series A led by Wing Venture Capital to build agent training environments that simulate companies with large codebases, microservices, logs, tickets, email and Slack.",
+      "Mercor acquired RL-environment startup Deeptune for undisclosed terms, about four months after Deeptune's Series A; Mercor's CEO said every frontier lab had expanded its relationship with Mercor since its March breach."
+     ]
+    }
+   }
+  },
+  {
+   "month": 10,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focusing all build capacity on the long\u2011horizon environment and open benchmark, which is well aligned with their research-heavy strategy but only indirectly addresses the main commercial blockers frontier labs report. With strong research skills and adequate product spend, that work was reasonably efficient and reached the milestone for the first public benchmark result this month. Hiring likely continued at a steady but not explosive pace in engineering, with no new GTM or ops leaders yet, while morale stayed solid and founder reputation ticked up slightly from the public release. Product quality remains only modestly competitive, as the prior pilot did not convert and there are no active paying customers despite the new benchmark.\ncommercial: The company published a notable long-horizon coding benchmark, which marginally improves awareness and founder reputation but does not yet address the core commercial blockers: lack of proven production-scale RL data pipelines on customer workloads, strong incumbents, and high perceived price/scope risk. Go-to-market capacity and motion are unchanged (still founder-led with ~0.45 seller FTEs), outbound metrics remain stable, and there are no open or new named deals this month. As a result, I keep the core commercial rates for the frontier-lab offer essentially unchanged, with only the benchmark release reflected in the evidence, and make no changes to market sizing or competitive landscape.\ncapital: There is no active fundraising or sale process this month, and management did not initiate any new capital-raising activity. With roughly $9M in cash and over two years of runway, investors are not being pursued, so no new diligence, offers, or negotiations occur. The new public benchmark slightly improves the company\u2019s visibility but, absent proactive outreach, does not on its own trigger inbound term sheets. As a result, the capital position is unchanged from last month.",
+   "one_time": 43500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 11
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "won",
+      "decision_month": 6,
+      "monthly_value": 100000.0,
+      "learning": "This third frontier lab is a strong fit on problem (it is actively training coding agents and budgets for RL environments), but like the others is cautious about unproven pipelines and large-scope commitments with incumbents already in the mix. Founders are likely to negotiate toward a narrower, roughly $100k/month, three-month pilot around specific codebases, which is significantly more palatable than the full $333k/month scope and justifies a higher-than-base probability (about 30%) for landing this as a design-partner-style engagement.",
+      "expands": false,
+      "ends_month": 8
+     },
+     {
+      "deal_id": "deal_8",
+      "offer_id": "offer_1",
+      "customer": "the company's existing frontier-lab customers",
+      "ask": "contract",
+      "terms": "Expand beyond the first pilot with an additional coding-data and RL-environment workstream, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 8,
+      "monthly_value": 333333.33,
+      "learning": "The existing frontier-lab customer has substantial budget headroom and is seeing enough value from the initial $100k/month pilot to entertain an additional workstream, but the core RL-data pipeline is still early and unproven at full production scale, with incumbents offering safer options; a large $333k/month upsell at this stage would require strong internal champions and clear early success signals. A smaller or delayed expansion is more likely than this full-scope add-on right now, so I set the probability of landing this specific upsell at about 25%.",
+      "expands": true
+     },
+     {
+      "deal_id": "deal_9",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Convert the pilot (deal_7, ended month 8) to an ongoing contract.",
+      "status": "lost",
+      "decision_month": 9,
+      "monthly_value": 0.0,
+      "learning": "The lab saw enough value in the initial $100k/month pilot to seriously consider an additional workstream, but ultimately declined the large $333k/month upsell, indicating that while the product is useful, they are not yet comfortable scaling spend dramatically with an unproven-at-scale pipeline and strong incumbents in the mix. Given that the baseline pilot looks directionally successful and represents a small fraction of their overall training budget, it is reasonably likely they convert to an ongoing contract at roughly the pilot\u2019s current scope (incremental monthly value 0 over the pilot), but there remains meaningful risk they pause or revert to incumbents, so I set the conversion probability at about 60%.",
+      "expands": true
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 47750.0,
+      "cash": 10321250.0,
+      "total_headcount": 4,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 101500.0,
+      "arr": 1218000.0,
+      "monthly_net_burn": 183825.63,
+      "cash": 10137424.37,
+      "total_headcount": 6,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 103022.5,
+      "arr": 1236270.0,
+      "monthly_net_burn": 214988.25,
+      "cash": 9922436.12,
+      "total_headcount": 8,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 303650.63,
+      "cash": 9618785.49,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 335650.63,
+      "cash": 9283134.86,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 312650.63,
+      "cash": 8970484.23,
+      "total_headcount": 14,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A data company run as a research and engineering organization: complex training data for coding agents is limited by research, systems and software rather than by domain experts, so the company builds the infrastructure for it (indexing public code, synthetic codebases, rollout and long-horizon RL infrastructure, code-quality rewards and stress-tested environments) and publishes its research openly.",
+     "product_strategy": "",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 10650.3,
+      "readiness": 0.71,
+      "quality": 0.9,
+      "results": [
+       {
+        "month": 11,
+        "target": "Build ultra-long-horizon software-engineering environments, with tasks that give an agent up to 20 hours, and publish an open benchmark built from them.",
+        "result": "The team released a public benchmark suite of ultra-long-horizon software-engineering environments, allowing agents to work on realistic multi-hour coding and maintenance tasks, with baseline model results and documentation for external labs to reproduce and compare against.",
+        "public": true,
+        "significance": "notable"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 17185629774.73,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.012,
+      "pipeline": 5,
+      "paying_customers": 1,
+      "new_customers": 1,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 100000.0,
+      "expansion_rate": 0.01,
+      "monthly_revenue": 100000.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and RL-data pipeline not yet proven at the scale frontier labs require; first pilot did not convert to a larger production deployment",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize, Mercor) for critical RL environments and coding-training data",
+       "High upfront price and scope risk for an unproven vendor, especially for $300k+/month production-scale engagements"
+      ],
+      "advantage": -1.0
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 11,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.78,
+      "go_to_market": 0.47,
+      "operations_and_admin": 0.28
+     },
+     "founder_reputation": 0.62,
+     "morale": 0.75,
+     "build_hours": 2636.5,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Build ultra-long-horizon software-engineering environments, with tasks that give an agent up to 20 hours, and publish an open benchmark built from them.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 1,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 8959.55,
+     "product_spend": 129191.08
+    },
+    "financials": {
+     "cash": 8970484.23,
+     "monthly_revenue": 100000.0,
+     "arr": 1200000.0,
+     "monthly_net_burn": 312650.63,
+     "runway_months": 28.7,
+     "revenue_growth_3m": -0.0099,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "The Information reported that Mercor passed $2B in gross annualized revenue in June 2026, about double its pace at the start of the year; gross revenue includes contractor pay.",
+      "Bespoke Labs raised a $40M Series A led by Wing Venture Capital to build agent training environments that simulate companies with large codebases, microservices, logs, tickets, email and Slack.",
+      "Mercor acquired RL-environment startup Deeptune for undisclosed terms, about four months after Deeptune's Series A; Mercor's CEO said every frontier lab had expanded its relationship with Mercor since its March breach.",
+      "Idler launched as a frontier data research lab building evals, benchmarks and RL environments for frontier AI labs, with a $9M seed led by Paradigm and joined by Y Combinator."
+     ]
+    }
+   }
+  },
+  {
+   "month": 11,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Extend the evaluation-to-post-training-data pipeline beyond software engineering into drug design, specialized chip design and rewriting legacy software.",
+       "share": 1.0
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team redirected all build capacity into extending their pipeline into new domains (drug and chip design, legacy rewriting), which does little to address current frontier-lab blockers around scale proof, incumbents, and pricing, so this work is relatively inefficient for the existing coding-focused product. Product quality remains unchanged: they still have a single paying lab, win rates have dipped slightly, and no reported blockers have been resolved. With solid runway and continued research output, morale and founder reputation stay high, and aggressive hiring likely adds several engineers but no go-to-market or operations hires yet, leaving functional imbalances intact.\ncommercial: This month the team focused its build efforts on new verticals (drug design, chip design, legacy software) rather than de\u2011risking the core coding RL-data pipeline for frontier labs, so the product\u2019s quality and main blockers for this group are effectively unchanged. Outbound remains founder-led with 0.45 seller FTE and about one qualified lead per month, and there is still only one small-scope $100k/month pilot customer, so I keep lead generation, win rate, and churn flat. The failed attempt at a large $333k/month upsell and prior non-converting pilot suggest that meaningful expansions are hard to realize at this stage, so I slightly lower the judged expansion rate while leaving gross margin unchanged.\ncapital: There is no active fundraising or sale process, and management did not allocate meaningful founder time to raising this month. With ~$8.6M cash, ~22.5 months of runway, and ARR around $1.2M but flat customer count and difficult expansions, investors have no strong trigger to preempt a new round this soon after a $10M seed at a $40M post. The team is credible and the sector is hot, but traction is not yet at the breakout level that typically generates unsolicited term sheets. No strategic acquirer pressure or distress is evident, so no acquisition offers emerge this month.",
+   "one_time": 65250.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 12
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_3",
+      "offer_id": "offer_1",
+      "customer": "a frontier AI lab that received the company's first-month hand-curated coding data samples",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "This frontier lab has already received hand-curated coding data samples and is engaged, but remains wary of the unproven RL-data pipeline, the presence of established vendors like Scale and Surge, and the size/risk of a full-production-scope deal; a more realistic outcome is a narrower 3\u2011month paid pilot around specific codebases at roughly $100k/month if they proceed.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_4",
+      "offer_id": "offer_1",
+      "customer": "a second frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 3,
+      "monthly_value": 100000.0,
+      "learning": "The second frontier lab is exploring coding-agent training but has less prior hands-on exposure to the company\u2019s data and faces similar concerns about maturity, incumbents, and scope risk, making a 3\u2011month, narrower paid pilot at around $100k/month possible but only slightly above the base offer win rate.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Paid coding-data and RL-environment pilot, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "won",
+      "decision_month": 6,
+      "monthly_value": 100000.0,
+      "learning": "This third frontier lab is a strong fit on problem (it is actively training coding agents and budgets for RL environments), but like the others is cautious about unproven pipelines and large-scope commitments with incumbents already in the mix. Founders are likely to negotiate toward a narrower, roughly $100k/month, three-month pilot around specific codebases, which is significantly more palatable than the full $333k/month scope and justifies a higher-than-base probability (about 30%) for landing this as a design-partner-style engagement.",
+      "expands": false,
+      "ends_month": 8
+     },
+     {
+      "deal_id": "deal_8",
+      "offer_id": "offer_1",
+      "customer": "the company's existing frontier-lab customers",
+      "ask": "contract",
+      "terms": "Expand beyond the first pilot with an additional coding-data and RL-environment workstream, usage-priced at about $1 million a quarter (about $333,000 a month), billed monthly.",
+      "status": "lost",
+      "decision_month": 8,
+      "monthly_value": 333333.33,
+      "learning": "The existing frontier-lab customer has substantial budget headroom and is seeing enough value from the initial $100k/month pilot to entertain an additional workstream, but the core RL-data pipeline is still early and unproven at full production scale, with incumbents offering safer options; a large $333k/month upsell at this stage would require strong internal champions and clear early success signals. A smaller or delayed expansion is more likely than this full-scope add-on right now, so I set the probability of landing this specific upsell at about 25%.",
+      "expands": true
+     },
+     {
+      "deal_id": "deal_9",
+      "offer_id": "offer_1",
+      "customer": "a third frontier AI lab training coding agents",
+      "ask": "contract",
+      "terms": "Convert the pilot (deal_7, ended month 8) to an ongoing contract.",
+      "status": "lost",
+      "decision_month": 9,
+      "monthly_value": 0.0,
+      "learning": "The lab saw enough value in the initial $100k/month pilot to seriously consider an additional workstream, but ultimately declined the large $333k/month upsell, indicating that while the product is useful, they are not yet comfortable scaling spend dramatically with an unproven-at-scale pipeline and strong incumbents in the mix. Given that the baseline pilot looks directionally successful and represents a small fraction of their overall training budget, it is reasonably likely they convert to an ongoing contract at roughly the pilot\u2019s current scope (incremental monthly value 0 over the pilot), but there remains meaningful risk they pause or revert to incumbents, so I set the conversion probability at about 60%.",
+      "expands": true
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 478000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 456000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 22000.0,
+      "cash": 10434000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 65000.0,
+      "cash": 10369000.0,
+      "total_headcount": 3,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 47750.0,
+      "cash": 10321250.0,
+      "total_headcount": 4,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 7,
+      "monthly_revenue": 101500.0,
+      "arr": 1218000.0,
+      "monthly_net_burn": 183825.63,
+      "cash": 10137424.37,
+      "total_headcount": 6,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 8,
+      "monthly_revenue": 103022.5,
+      "arr": 1236270.0,
+      "monthly_net_burn": 214988.25,
+      "cash": 9922436.12,
+      "total_headcount": 8,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 9,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 303650.63,
+      "cash": 9618785.49,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 10,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 335650.63,
+      "cash": 9283134.86,
+      "total_headcount": 12,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 11,
+      "monthly_revenue": 100000.0,
+      "arr": 1200000.0,
+      "monthly_net_burn": 312650.63,
+      "cash": 8970484.23,
+      "total_headcount": 14,
+      "paying_customers": 1
+     },
+     {
+      "company_age_months": 12,
+      "monthly_revenue": 100500.0,
+      "arr": 1206000.0,
+      "monthly_net_burn": 382125.63,
+      "cash": 8588358.6,
+      "total_headcount": 17,
+      "paying_customers": 1
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "go_to_market",
+      "background": "Built sneaker bots and dropshipping tools as a teenager; built order-management software for overseas manufacturers and sold it; left college to co-found and lead a Y Combinator (Winter 2023) AI fashion-shopping startup, where he trained diffusion models for virtual try-on and worked on web agents; the team exited that startup in Aug 2025.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.4,
+       "product_design": 0.6,
+       "sales": 0.5,
+       "marketing": 0.4,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.5,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_research",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "Left university physics studies in 2023 to co-found a Y Combinator (Summer 2023) open-source developer-tools company; early engineer at an AI security startup; then a research engineer at a decentralized AI training startup (Dec 2024 - Aug 2025), where he started its reinforcement-learning work and contributed to its open RL training framework and models. First author of a peer-reviewed language-model privacy paper (ACL 2023) with researchers at a leading machine-learning institute.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.4,
+       "recruiting_leadership": 0.35,
+       "operations": 0.3
+      }
+     },
+     {
+      "person_id": "founder_engineering",
+      "kind": "founder",
+      "role": "Co-founder",
+      "function": "engineering_and_product",
+      "background": "One of the first engineers at a leading AI code editor, where he helped build its tab-completion feature and its browser integration; co-founder and head of engineering of the CEO's previous AI fashion-shopping startup, where he built its web agents; a top contributor to an open-source browser-automation framework; studied computer engineering at a Canadian university; national informatics olympiad silver medalist.",
+      "status": "active",
+      "annual_salary": 33333.33,
+      "equity_fraction": 0.3,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.3,
+       "product_design": 0.5,
+       "sales": 0.2,
+       "marketing": 0.3,
+       "fundraising": 0.3,
+       "recruiting_leadership": 0.45,
+       "operations": 0.3
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A data company run as a research and engineering organization: complex training data for coding agents is limited by research, systems and software rather than by domain experts, so the company builds the infrastructure for it (indexing public code, synthetic codebases, rollout and long-horizon RL infrastructure, code-quality rewards and stress-tested environments) and publishes its research openly.",
+     "product_strategy": "",
+     "last_change_kind": "refinement"
+    },
+    "products": [
+     {
+      "product_id": "coding_rl_data",
+      "description": "Reinforcement-learning environments, evaluations and post-training datasets for coding agents, built from real software repositories and agent traces, delivered to teams training coding models.",
+      "difficulty_hours": 15000.0,
+      "effective_hours": 11444.4,
+      "readiness": 0.763,
+      "quality": 0.9,
+      "results": [
+       {
+        "month": 11,
+        "target": "Build ultra-long-horizon software-engineering environments, with tasks that give an agent up to 20 hours, and publish an open benchmark built from them.",
+        "result": "The team released a public benchmark suite of ultra-long-horizon software-engineering environments, allowing agents to work on realistic multi-hour coding and maintenance tasks, with baseline model results and documentation for external labs to reproduce and compare against.",
+        "public": true,
+        "significance": "notable"
+       }
+      ]
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_2",
+      "description": "Frontier AI labs and companies training coding agents",
+      "customer_unit": "company",
+      "tam_annual_usd": 18818264603.33,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_1",
+      "product_id": "coding_rl_data",
+      "group_id": "group_2",
+      "price": 333333.33,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 1.3,
+      "referral_rate": 0.01,
+      "win_rate": 0.15,
+      "churn_rate": 0.012,
+      "pipeline": 5,
+      "paying_customers": 1,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 100000.0,
+      "expansion_rate": 0.005,
+      "monthly_revenue": 100500.0,
+      "gross_margin": 0.55,
+      "top_blockers": [
+       "Product and RL-data pipeline not yet proven at the scale frontier labs require; first pilot did not convert to a larger production deployment",
+       "Prospects prefer in-house or incumbent vendors (Scale, Surge, Mechanize, Mercor) for critical RL environments and coding-training data",
+       "High upfront price and scope risk for an unproven vendor, especially for $300k+/month production-scale engagements"
+      ],
+      "advantage": -1.0
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 14,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.77,
+      "go_to_market": 0.47,
+      "operations_and_admin": 0.28
+     },
+     "founder_reputation": 0.64,
+     "morale": 0.74,
+     "build_hours": 3176.3,
+     "seller_ftes": 0.45
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "coding_rl_data",
+       "target": "Extend the evaluation-to-post-training-data pipeline beyond software engineering into drug design, specialized chip design and rewriting legacy software.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.25,
+      "raise": 0.05,
+      "recruit": 0.15
+     },
+     "headcount_target": {
+      "engineering_and_product": 26,
+      "go_to_market": 1,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 145000.0,
+      "go_to_market": 152777.77,
+      "operations_and_admin": 100000.0
+     },
+     "marketing_spend": 8959.55,
+     "product_spend": 129191.08
+    },
+    "financials": {
+     "cash": 8588358.6,
+     "monthly_revenue": 100500.0,
+     "arr": 1206000.0,
+     "monthly_net_burn": 382125.63,
+     "runway_months": 22.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6075,
+     "employees_fraction": 0.1425,
+     "investors_fraction": 0.25,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 10000000.0,
+     "last_post_money": 40000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 4,
+       "amount": 10000000.0,
+       "valuation": 30000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.95,
+     "competitor_summary": "Scale AI: Large data-labeling and RLHF data vendor to frontier AI labs, with a managed contractor workforce. Surge AI: Bootstrapped vendor of expert-written RLHF, coding and evaluation data for AI labs. Mechanize: Well-funded young startup building a small number of robust RL environments for coding agents for AI labs. Prime Intellect: Open-source RL infrastructure company with a public hub of RL environments for smaller developers. Mercor: AI-run hiring marketplace that supplies vetted domain experts to AI labs for training-data work. Turing: Supplies software engineers and coding data to frontier labs for model training.",
+     "events": [
+      "Idler launched as a frontier data research lab building evals, benchmarks and RL environments for frontier AI labs, with a $9M seed led by Paradigm and joined by Y Combinator.",
+      "On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%, its first change since December 2025, saying inflation \"remains elevated.\""
+     ]
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 302917,
+  "total_output_tokens": 86522,
+  "total_api_calls": 34,
+  "total_retries": 1
+ }
+}

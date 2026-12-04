@@ -1,0 +1,29 @@
+environment: yc_bench
+version: reported-release
+
+smoke:
+  - id: observation_command
+    purpose: Observation-only batches are valid and do not require an active task.
+    action:
+      commands:
+        - {name: company_status}
+
+adversarial:
+  - id: resume_without_active_task
+    purpose: Time cannot advance when no task is active.
+    action:
+      commands:
+        - {name: sim_resume}
+    expected:
+      validation_error: sim_resume requires an active task
+
+  - id: dispatch_then_resume
+    purpose: A batch may dispatch work before advancing the simulation.
+    action:
+      commands:
+        - {name: task_accept, task_id: Task-1}
+        - {name: task_assign, task_id: Task-1, employees: [Emp_1]}
+        - {name: task_dispatch, task_id: Task-1}
+        - {name: sim_resume}
+    expected:
+      valid: true

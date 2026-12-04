@@ -1,0 +1,374 @@
+schema_version: startup_replay_package_v1
+company: Thinking Machines Lab
+split: development
+opening_month: 2025-02
+opening_cutoff_date: '2025-02-18'
+rows: 21
+input_provenance:
+- field: products.customizable_ai_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 80000.0)'
+- field: products.customizable_ai_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: products.customizable_ai_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- input: opening cash
+  location: init_states financials.cash
+  value: '100000000'
+  tag: judgment
+  basis: v9 assumed unpriced founder/angel capital; only dated figure Reuters 2024-10-18 talks that could raise over $100M
+- input: opening roster
+  location: init_states team.headcount
+  value: 26 staff + 4 founders = 30
+  tag: contemporaneous
+  basis: about 30 people at the 2025-02-18 unveiling; the functional split is the v9 assumption (judgment)
+- input: founder and staff pay
+  location: 'init_states plan.salary_offer and tape rows 1, 2, 11, 14 salary_offer (opening people[].annual_salary and team.average_salary:
+    judgment)'
+  value: opening founders $416,667 and staff ~$413k engineering / $250k operations (unchanged); new-hire offers $475k engineering,
+    $250k operations, ~$210-220k go-to-market
+  tag: hindsight
+  basis: 'new-hire engineering offers: Business Insider reported $450-500k base offers for technical staff (midpoint, J2-8)
+    [hindsight]; opening pay, operations and go-to-market offers: v9 opening payroll [judgment]'
+- input: opening spend
+  location: init_states plan.product_spend / marketing_spend
+  value: $3.3M / $100k a month
+  tag: judgment
+  basis: v9 unsourced compute-heavy plan
+- input: opening founder focus
+  location: init_states plan.founder_focus
+  value: build 0.5, sell 0, raise 0.1, recruit 0.3
+  tag: rule
+  basis: founder-focus running-time rule (0.1 at 30 people); split judgment
+- input: founder equity
+  location: init_states people[].equity_fraction
+  value: 0.225 each
+  tag: judgment
+  basis: v9 founders_fraction 0.9 split evenly; unsourced
+- input: row 2 seed start
+  location: tape row 2 start_process.amount
+  value: amount 2000000000, ask_valuation 8000000000 pre-money
+  tag: contemporaneous
+  basis: Business Insider 2025-04-10, Reuters 2025-04-12 ($2B at $10B, pre-close); Feb $1B talks (BI 2025-02-26) context
+    only; one-process representation is the declared april_process variant (judgment); ask pre = $10B read as post-money
+    (rule 1, DECISIONS_BRIEF) less $2B [rule]
+- input: seed accepts
+  location: tape rows 4-5 respond accept (the row-2 process)
+  value: accept best live sheet
+  tag: contemporaneous
+  basis: FT/TechCrunch 2025-06-20 (signed), TechCrunch 2025-07-15 (company-confirmed)
+- input: row 9 Series A start
+  location: tape row 9 start_process.amount / ask_valuation
+  value: amount 5000000000, ask_valuation 45000000000 pre-money
+  tag: contemporaneous
+  basis: The Information 2025-11-18; ~$50B valuation Bloomberg 2025-11-13, read as post-money (rule 1, DECISIONS_BRIEF)
+    less the $5B ask [rule]
+- input: no later accept
+  location: tape rows 9-21
+  value: none
+  tag: hindsight
+  basis: the Nov 2025 talks never closed; no close confirmed for the 2026 talks by 2026-11-12 (BI 2026-11-06 via Dataconomy)
+- input: row 19 raise start
+  location: tape row 19 start_process.amount
+  value: amount 5000000000, ask_valuation 40000000000 pre-money
+  tag: contemporaneous
+  basis: The Information via Dealroom 2026-09-03 (Nvidia ~$2.5B of a $5-6B round); BI 2026-11-06 ~$5B (hindsight support);
+    TechCrunch 2026-09-03 $1B Accel lead; $40B+ pre (The Information via Dealroom 2026-09-03) [contemporaneous], $40B pre
+    (BI 2026-11-06) [hindsight support]
+- input: row 19 timing
+  location: tape row 19
+  value: Sep 2026
+  tag: judgment
+  basis: first dated report 2026-09-03; when talks began is not reported
+- input: hiring targets
+  location: tape rows 1, 4, 11, 14, 17 headcount_target
+  value: 49, 96, 137, 192, 236 non-founders
+  tag: hindsight
+  basis: 'reported path: LinkedIn 53 (Jul 2025), The Information ~100 (Jan 2026), TechCrunch ~140 (Apr 2026), Caplight ~195
+    (Jun 2026) / LinkedIn 195 (Jul 2026), LinkedIn 239 (Sep 2026)'
+- input: hiring timing
+  location: tape rows 1, 4, 11, 14, 17
+  value: set 2-6 months before each reported figure, at the seed raise for rows 1 and 4
+  tag: judgment
+  basis: principle 1 timing guidance; row 1 applies from March on opening cash, row 4 at the seed signing; no dated plan
+- input: hiring mix
+  location: tape headcount_target by function
+  value: legacy v9 shares (~90% eng / 4-9% gtm / 6% ops)
+  tag: judgment
+  basis: v9 unsourced functional plans scaled to the new totals
+- input: spend levels
+  location: tape rows 2, 11, 14 marketing_spend / product_spend
+  value: $150k/$9M, $300k/$20M, $500k/$34M a month
+  tag: judgment
+  basis: v9 unsourced compute-heavy plans; the $150k/$9M step moved from row 4 to the row-2 raise row (J2-1, timing judgment)
+- input: founder focus
+  location: tape rows 1, 4, 11, 14, 17 founder_focus
+  value: running share 0.2 -> 0.4
+  tag: rule
+  basis: running share = 0.1 + 0.1 x log2(planned total / 30), cap 0.5; the rule is a judgment
+- input: build targets
+  location: tape rows 5, 8, 9, 10, 15, 17 build_focus
+  value: goals from each row month
+  tag: contemporaneous
+  basis: Jul 15 2025 CEO statement (row 5); Oct 1 2025 launch post (row 8); Oct 29 2025 roadmap (row 9); Dec 12 2025 GA
+    post (row 10); May 11 2026 write-up (row 15); Jul 15 2026 release (row 17)
+- input: row 1 build target
+  location: tape row 1 build_focus
+  value: internal multi-node training and post-training infrastructure
+  tag: judgment
+  basis: no dated product goal at the opening; training infrastructure inferred from the unveiling thesis
+- input: standing platform target
+  location: tape rows 11-18 build_focus customizable_ai_platform
+  value: continuing improvement of the fine-tuning API (row 11 added by J3-7)
+  tag: judgment
+  basis: no dated roadmap after Dec 2025
+- input: row 18 model target
+  location: tape row 18 build_focus m17
+  value: quality and range of sizes, deeper fine-tuning support
+  tag: judgment
+  basis: 'continuing goal (J2-9); context: small variant released 2026-07-31 (Silicon Republic via Wikipedia)'
+- input: beta offer
+  location: tape row 8 set_offer price 0
+  value: free private beta, self-serve
+  tag: contemporaneous
+  basis: Oct 1 2025 launch post
+- input: usage price
+  location: tape row 9 set_offer price
+  value: 250 a month
+  tag: judgment
+  basis: 'assumed typical new team bill: geometric midpoint of $50-1,000 at published per-token rates (Oct 29 2025 roadmap);
+    escalated'
+- input: key hire
+  location: tape row 9 hire_key_person
+  value: $833k salary, 0.5% equity, Nov 2025
+  tag: judgment
+  basis: terms undisclosed; join month contemporaneous (Nov 2025)
+- input: CTO exit
+  location: tape row 11 part_ways founder_cto
+  value: Jan 2026
+  tag: contemporaneous
+  basis: TechCrunch 2026-01-14
+- input: supply partnerships
+  location: tape rows 13, 14 pursue_customer
+  value: NVIDIA Mar 2026, Google Cloud Apr 2026
+  tag: contemporaneous
+  basis: thinkingmachines.ai/news/nvidia-partnership and Axios 2026-03-10; Google Cloud press release 2026-04-22
+- input: new products
+  location: tape rows 15, 17 set_offer product
+  value: interaction research system, open-weight model
+  tag: contemporaneous
+  basis: May 11 2026 write-up; Jul 15 2026 release
+- input: founder product_design and recruiting_leadership skills
+  location: init_states people[].skills.product_design / recruiting_leadership (8 values)
+  value: 0.5 each
+  tag: judgment
+  basis: migrate default 0.5; not rated by the rubric (absent from latents/out/thinking_machines/ratings.yaml)
+- input: opening effective hours
+  location: init_states products.customizable_ai_platform.effective_hours; _private.build_hours
+  value: 8000 (0.05 x 160000); build_hours 8061.8 = team.build_hours
+  tag: rule
+  basis: effective_hours = readiness x difficulty_hours (roster-wide rule, J2-4); rubric readiness and difficulty unchanged
+- input: opening cap table
+  location: init_states cap_table
+  value: pre_seed; founders 0.90 / pool 0.08 / investors 0.02; $100M closed SAFE, preference stack $100M, no price
+  tag: judgment
+  basis: v9 assumption (unpriced founder/angel capital); no source
+- input: financial_history month 0
+  location: init_states financial_history[0]
+  value: 'Jan 2025: burn $4.5M, cash $105M, 27 people'
+  tag: judgment
+  basis: v9 assumption (operating quietly ahead of the unveiling)
+- input: founder backgrounds
+  location: init_states people[].background
+  value: prior roles and public record of the four founders
+  tag: contemporaneous
+  basis: Axios/WIRED unveiling coverage 2025-02-18; TechCrunch 2025-02-06 and 2023-11-17 (J3-9)
+- input: opening thesis
+  location: init_states strategy.business_strategy
+  value: customizable, collaborative multimodal systems; open research and code; team summary
+  tag: contemporaneous
+  basis: 2025-02-18 unveiling post (J3-9)
+- input: competitor summary and opening market events
+  location: init_states market.competitor_summary / market.events
+  value: v9 competitors; DeepSeek R1, OpenAI talks at $300B, SSI Sep 2024 round
+  tag: contemporaneous
+  basis: each event dated on or before the opening; carried from the v9 package (J3-9)
+- input: market tape events
+  location: init_states _private.tape market_events
+  value: dated calendar events
+  tag: rule
+  basis: derived from ../replays/market_calendar.yaml by derive_market_tapes.py (J3-9)
+- input: later financing_climate / sector_heat labels
+  location: init_states _private.tape financing_climate / sector_heat
+  value: calendar regime labels (selective; in_favor -> frenzy from Apr 2025)
+  tag: judgment
+  basis: shared-calendar regime labels, judged not measured (J3-9)
+- input: opening market levels
+  location: init_states market.financing_climate / sector_heat
+  value: 0.5 / 0.6
+  tag: rule
+  basis: port.py CLIMATE_LEVELS / HEAT_LEVELS mapping of the v9 labels 'selective' / 'in_favor'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.6)'
+- field: people.founder_chief_scientist.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+- field: people.founder_head_of_research.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+input_determined_checkpoints:
+- step: 1
+  metric: total_headcount
+  input: row 1 target 49 non-founders + 4 founders = 53 applies from March (no raise open); opening roster 30
+  kind: input_capped
+- step: 5
+  metric: round_amount
+  input: row 2 seed ask $2B equals the realized $2B
+  kind: determined
+- step: 5
+  metric: total_headcount
+  input: row 1 target 53 applies at once; row 4 target 96 + 4 founders = 100 is held until the seed closes
+  kind: input_capped
+- step: 11
+  metric: total_headcount
+  input: row 11 target 137 non-founders + 3 founders = 140 (row 4 target 100 before it)
+  kind: input_capped
+- step: 13
+  metric: cumulative_raised
+  input: opening $100M plus the row-2 $2B seed ask (at_least $2B)
+  kind: determined
+- step: 14
+  metric: total_headcount
+  input: row 14 target 192 non-founders + 3 founders = 195 (row 11 target 140 before it)
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Feb 2025 (company age 1; founded Jan 2025 per the v9 package), cutoff 2025-02-18 (public unveiling).
+  Only the thesis, the ~30-person roster, and the founders'' backgrounds were public.'
+- 'Product difficulty ASSUMED 100,000 effective hours: v9 product_scope deep_tech (frontier multimodal model research plus
+  training infrastructure, from the unveiling posts) mapped by migrate_v1.SCOPE_DIFFICULTY. One product carries the research
+  platform and, from the Jul 2025 goal on, Tinker, as in the v9 tape (product_m1).'
+- 'Product readiness ASSUMED 0.05 (migrate_v1 READINESS ''concept''): no product, prototype, or demo was disclosed at the
+  unveiling. Quality null (judged).'
+- 'Founder backgrounds: the source''s sourced founder_market_fit_evidence and the analysis_fix_2026_09_23 background fix,
+  all dated on or before 2025-02-18 (Axios/WIRED unveiling coverage; TechCrunch 2025-02-06 on the Chief Scientist leaving
+  Anthropic; TechCrunch 2023-11-17 on the interim-CEO stint). Person names left out; OpenAI, Anthropic and ChatGPT named
+  (public before the window, as in the Applied Compute port). The v9 coarse enums (senior_operator_big_tech, repeat_founder,
+  researcher_or_phd; deep; large) are not carried.'
+- 'Founders: the four the v9 schema allowed (CEO, Chief Scientist, CTO, Head of Research); the other co-founders are counted
+  as ordinary engineering staff, so a second co-founder''s Jan 2026 departure is not modelled. All four in engineering_and_product.
+  Equity 0.225 each (v9 founders_fraction 0.9 split evenly; unsourced).'
+- 'Founder reputation 0.9 (Stage 1 opening latent): the v9 rating ''celebrated'', kept in lean_opening_2026_09_22 with cited
+  unveiling coverage, at the anchor ''celebrated founders who raise on name alone'' (former OpenAI CTO and interim CEO;
+  an OpenAI co-founder). Chosen from the source rating, not the score.'
+- Founder pay ASSUMED $416,667 cash ($500k loaded), the v9 opening payroll's rate for founders and research staff (Business
+  Insider later reported $450-500k base offers for technical staff; no source for founder pay). Well above the state.yaml
+  pre-seed founder anchor (0-80k); the company is not a typical pre-seed.
+- 'Company cash ASSUMED $100M (v9: unpriced founder/angel capital before the unveiling, recorded as a converted pre-seed
+  safe with no price, closed month 0; preference stack $100M). Cap table fractions founders 0.90 / pool 0.08 / investors
+  0.02 are the v9 assumption; note that 2% for $100M implies a ~$5B mark that no source supports. Burn about $4.6M a month
+  (payroll for 30 at $450-500k loaded, plus $3.4M product and marketing spend), so 21.5 months of runway. Declared in stage1.a_allowlist
+  (opening_cash, not fitted): the only dated figure is Reuters 2024-10-18 (TechCrunch 2024-10-19), early talks that ''could
+  raise over $100 million'', not finalized.'
+- 'Staff 26 (30 total minus 4 founders): engineering_and_product 24 (22 research engineers at $500k loaded, 2 product at
+  $450k), operations_and_admin 2 ($300k loaded); the v9 functional split is unsourced. Strength 0.85 for staffed functions
+  (v9 talent_quality ''exceptional'', cited: about two-thirds from frontier labs; the team built ChatGPT, Character.ai,
+  PyTorch, Mistral). Morale 0.75 (migrate_v1 default).'
+- 'Founder focus ASSUMED build 0.5, sell 0.0, raise 0.1, recruit 0.3 (0.1 runs the company): no product or customers to
+  sell to, fast hiring, raise opening. run.py puts 0.4 on raising while a raise is open.'
+- 'Opening plan: marketing $100k, product spend $3.3M a month (research $1.3M + hosting $2.0M; the v9 $400k G&A line is
+  dropped as in port.py, so burn is slightly understated). Targets equal current staff.'
+- 'Offers: none at the opening. Tinker (Oct 2025) is created by the tape at $0 (free private beta), then priced from Nov
+  2025 at $250 a month usage-priced: ASSUMED typical new research team''s bill (about 50M-1B tokens a month at about $1
+  per million; published per-model rates $0.40 to several dollars per million), geometric midpoint of $50-1,000 rounded.
+  Self-serve. No Tinker revenue or user count is in the ground truth.'
+- 'Market: v9 competitors (threats reset to moderate in the lean pass) and opening events (DeepSeek R1; OpenAI talks at
+  $300B and SSI''s Sep 2024 round) carried; the tape is the v9 derived calendar, keyed by company age, with self-referential
+  events already excluded by the v9 derivation.'
+- 'Market levels at the opening: financing_climate 0.5 and sector_heat 0.6, the port.py CLIMATE_LEVELS / HEAT_LEVELS mapping
+  of the v9 labels ''selective'' and ''in_favor''. The market tape (_private.tape, v9 calendar) moves sector heat to ''frenzy''
+  from row 2 (Apr 2025) and carries the SSI, OpenAI and CoreWeave capital-market events; levels are judged labels, not measurements
+  (added 2026-10-18).'
+- 'Strategy: business_strategy is the unveiling-post thesis (customizable, collaborative multimodal systems; open research
+  and code) plus the sourced team summary; product_strategy empty (no product disclosed). No customer groups, offers or
+  deals at the opening: the first group and offer are created by the tape in row 8 (Tinker beta). Founders'' skills, product
+  difficulty re-judgments and product quality are left to the world model (added 2026-10-18).'
+- Cap table stage pre_seed with the $100M founder/angel capital as one closed SAFE (no price, no outstanding principal);
+  last_post_money null, so the seed has no prior priced mark to step up from (added 2026-10-18).
+- 'Decontaminated roster (replays_v1/splits_decontaminated.yaml, dev, 2026-10-18): founded Oct 2024 per the split (Jan 2025
+  in the v9 package''s company age); the CEO left OpenAI on 2024-09-25, five days before gpt-5.1''s knowledge cutoff, so
+  the founders'' prior roles may be known to the world model but the company is not.'
+- 'Founding date (audit 2026-10-19, not changed): the opening keeps company_age_months 1 (founded Jan 2025, the v9 package)
+  while splits_decontaminated.yaml says Oct 2024; the Oct 2024 date is the better-supported one (Reuters 2024-10-18 reported
+  the CEO raising for the new company). The age is not moved because the v9 market calendar and financial_history are keyed
+  by company age, so shifting it would misplace every event; the split file (off limits here) should be annotated instead.
+  The world model sees age 1 for a company that had operated about four months.'
+source_assumptions:
+- 'Tape convention: row k is calendar month 2025-02 + k (row 1 = 2025-03, row 17 = 2026-07) and produces ground-truth step
+  k, whose evaluation_month is that same calendar month. The opening state is end of Feb 2025, so the Feb 2025 unveiling-month
+  decisions (product concept, investor cultivation, seed process) sit in row 1 with the March work. Product ids follow the
+  row number (product_m<k>).'
+- 'Seed process starts in row 1 (opening-month decision placed in 2025-03) at the reported ask of $1B at a $9B valuation
+  (Business Insider, Feb 26, 2025), treated as pre-money (the report does not say pre or post). It carries no standing accept_if:
+  management negotiated rather than taking the first sheet (campaign_fix_2026_09_23). Row 2 (2025-04) revises the ask to
+  $2B at $10B (Business Insider Apr 10, Reuters Apr 12), also treated as pre-money. Row 4 (2025-06) accepts the best live
+  sheet in the month the close was reported (FT/TechCrunch Jun 20). That accept is the only way the seed closes.'
+- 'Series A process starts in row 9 (2025-11) at the reported ask of up to $5B (The Information, Nov 18, 2025) at about
+  $50B (Bloomberg, Nov 13, 2025), taken as $45B pre-money. It deliberately has no accept_if and no later accept: the talks
+  had not closed by Jul 2026 (ground truth step 17 keeps seed as the last round).'
+- 'Tinker usage pricing (row 9, announced Oct 29, effective Nov 3, 2025): list_price $1.00 per_unit, where the unit is one
+  million tokens. This is an assumed blended rate. Published per-model rates run from about $0.40 per million tokens (Qwen3-8B
+  training) to several dollars for the largest models.'
+- 'Soumith Chintala key hire (row 9, joined Nov 2025): cash_offer $1M and equity 0.5% are assumed; terms were not disclosed.'
+- 'CTO change (row 11, Jan 14, 2026): the founder CTO is removed and the seat is re-filled internally (network_referral
+  search, assumed $1M loaded cost, no new equity). founding_team.founders still lists the CTO as active after row 11. This
+  is engine behaviour, not an opening-state error (the CTO was active at end Feb 2025): manage_executive remove only clears
+  the executive_bench seat (updates/actions.py:266-271); a founder is marked departed only when dynamics returns departed_founder_roles
+  (updates/judgments.py:107-110).'
+- 'Stop before start: v9 allows one active primary raise and one active acquisition pursuit, and a second start while one
+  is open is rejected with only a warning. Every raise start that is not the tape''s first is preceded in the same row by
+  manage_raise {operation: stop} (and every non-first acquisition start by manage_acquisition {operation: stop}). A stop
+  with nothing active is a harmless warning, so this is a no-op when the prior process closed as history did.'
+- Workshop Labs pursuit starts in row 12 (2026-02), two months before the Apr 13, 2026 announcement; the start month and
+  the $50M max_price are assumed (no terms were disclosed). Accepted in row 14 (2026-04).
+- Interaction Models is created and published as a public artifact in row 15 (2026-05, May 11), so its id is product_m15.
+  It was a research write-up with a limited preview promised for later, so no beta release is encoded. The row 15 content
+  initiative stands for the May 19 interactivity research grants ($100K per grant). The number of grants and the total budget
+  were not disclosed, so budget stays 0.
+- Inkling open-weight model (row 17, 2026-07, Jul 15) is created as product_m17, released GA and published as a public artifact.
+  The weights are free to download; paid use runs through Tinker (product_m1) per-token pricing, so no separate stream is
+  configured.
+- Product-goal target_month values (6, 8, 10) are unsourced planning dates. They were shifted one month earlier together
+  with the rows.
+- Hiring targets (rows 1, 4, 11, 14) are unsourced plans kept from the legacy tape. They run ahead of press headcount (29
+  in Mar 2025, ~100 in Jan 2026) and roughly track LinkedIn members (33 Apr 2025, 108 Nov 2025, 142 Feb 2026, 183 Jun 2026).
+- Opening cash $100M from unpriced founder/angel capital (assumed; recorded as a converted safe_or_note round so no SAFE
+  is outstanding).
+- 'Monthly burn ~$5.0M: payroll $1.21M for 30 people at $450-500K loaded cost plus $3.8M non-payroll (compute-heavy).'
+- Founders list capped at four by the schema (CEO, Chief Scientist, CTO, research lead); the other co-founders are counted
+  in headcount.
+- Functional split 26 engineering_and_research / 2 product_and_design / 2 general_and_administrative.
+- _private.approach_fitness left 'unknown' and demand regimes empty so the world model judges fit from the visible state
+  (no hindsight private truths).
+- 'financial_history month 0 (Jan 2025) event "operating quietly ahead of the unveiling": the month is assumed (moved from
+  state text, lean pass 2026-09-22).'

@@ -1,0 +1,7 @@
+environment: yc_bench
+run:
+  # `fuzzy-bench eval yc_bench models` runs the policy-model sweep: the upstream YC-Bench
+  # model panel and protocol (validation/yc_bench/validate.sh), not models.yaml.
+  model_sweep:
+    note: 8 policy models x seeds 1-3, GPT-5.5 dynamics, day-90 endpoint; options via MAX_PARALLEL, OUT_ROOT, MODEL_FILTER, SEED_FILTER
+    argv: [bash, '{repo}/validation/yc_bench/validate.sh', --run, --stage, comparison]

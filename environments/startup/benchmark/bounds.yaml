@@ -1,0 +1,15 @@
+# Normalization bounds for fuzzy_bench/evaluation/run.py. The lower bound is the scripted reference policy in
+# environments/startup/scripted_reference.py. `upper-bound` runs a code-reading Claude search into
+# traces/startup_bounds/<label>/upper_bound/.
+lower_bound:
+  method: run_episode_agent
+  agent: scripted_reference   # environments/startup/scripted_reference.py
+  max_parallel: 6
+upper_bound:
+  method: claude_code_search  # Claude Code agent code-ub-searcher reads the env and plays reference_search.py
+  model: claude-fable-5-2     # one Claude Fable 5.2 search per opening
+  effort: high
+  budget: 144                 # successful step-transitions across all branches (4 episodes of 36)
+  attempt_ceiling: 288
+  real_names: false
+  max_parallel: 6

@@ -1,0 +1,374 @@
+default:
+- clock:
+    company_age_months: 27
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.24
+      founder_cpto: 0.24
+      founder_cmo: 0.24
+    pool_fraction: 0.08
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '27':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the API at
+            $1.25/$10 per M input/output tokens, reporting 74.9% on SWE-bench Verified.
+          active_through: 29
+        - event_type: regulatory_decision
+          description: Parents of 16-year-old Adam Raine sued OpenAI and Sam Altman in SF Superior Court over his suicide.
+          active_through: 29
+        - event_type: macro_or_capital_markets
+          description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays. On
+            August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption ended
+            globally.
+          active_through: 27
+      '28':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first cut
+            of 2025.
+          active_through: 28
+        - event_type: regulatory_decision
+          description: The FTC voted 3-0 to send 6(b) orders on companion-chatbot practices (minors, safety testing, monetization)
+            to Alphabet, Character.AI, Instagram, Meta, OpenAI, Snap and xAI.
+          active_through: 30
+        - event_type: competitive
+          description: OpenAI unveiled Sora 2 on Sep 30, 2025 with a TikTok-style iOS app for select US and Canada users.
+          active_through: 29
+      '29':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: regulatory_decision
+          description: Gov. Newsom signed SB 243, requiring companion-chatbot operators to have self-harm protocols, disclose
+            AI status, give minors break reminders and block sexual images for minors.
+          active_through: 31
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were furloughed,
+            and BLS and Census economic data releases were suspended.
+          active_through: 29
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it would
+            end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid for no change.
+          active_through: 29
+      '30':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when a
+            continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS and Census
+            releases began to resume.
+          active_through: 30
+        - event_type: technology_shift
+          description: Google released Gemini 3 Pro (1501 Elo, top of LMArena) in the Gemini app, AI Studio, Vertex AI and
+            the new Antigravity agentic IDE; the Gemini app had 650M+ monthly users.
+          active_through: 32
+      '31':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini
+            3 Pro, following a reported internal 'code red' memo.
+          active_through: 33
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third straight
+            cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would begin reserve-management
+            purchases of shorter-term Treasuries.
+          active_through: 31
+      '33':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 33
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does not
+            authorize the President to impose tariffs. That day President Trump announced replacement global tariffs under
+            Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect on February
+            24.
+          active_through: 33
+      '34':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 34
+      '35':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting 82.7%
+            on Terminal-Bench 2.0.
+          active_through: 37
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 35
+      '36':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 36
+      '37':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1 2026
+            report).
+          active_through: 37
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It closed
+            its first day at $161.11, a market cap of $2.1T.
+          active_through: 37
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting the
+            dual blockade of the Strait of Hormuz.
+          active_through: 37
+      '38':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the Strait
+            of Hormuz.
+          active_through: 38
+      '40':
+        financing_climate: active
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%,
+            its first change since December 2025, saying inflation "remains elevated."
+          active_through: 40
+        - event_type: technology_shift
+          description: OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid ChatGPT
+            users the next day; it claimed state-of-the-art coding, math and computer-use results.
+          active_through: 42
+        - event_type: technology_shift
+          description: OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.
+          active_through: 42
+    next_id: 1
+    build_hours: 944.6
+    build_allocation:
+    - product_id: meal_planner
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      meal_planner:
+        readiness: 0.8
+        quality: 1.5
+    blocker_catalog:
+      meal_planner: []
+    active_events:
+    - description: OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the API at $1.25/$10
+        per M input/output tokens, reporting 74.9% on SWE-bench Verified.
+      through: 29
+    - description: Parents of 16-year-old Adam Raine sued OpenAI and Sam Altman in SF Superior Court over his suicide.
+      through: 29
+    - description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays. On August
+        27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption ended globally.
+      through: 27
+    market_changed_month: 27
+    tape_applied_through: 27
+    changed_products: []
+    group_accounts:
+      consumer: 30000000.0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: Holds a PhD in AI; previously co-founded a software startup that was acquired; most recently an entrepreneur-in-residence
+      in AI research before this company.
+    status: active
+    annual_salary: 100000.0
+    equity_fraction: 0.24
+    joined_month: 0
+    skills:
+      engineering: 0.5
+      research: 0.6
+      product_design: 0.5
+      sales: 0.4
+      marketing: 0.3
+      fundraising: 0.7
+      recruiting_leadership: 0.5
+      operations: 0.5
+  - person_id: founder_cpto
+    kind: founder
+    role: CPTO
+    function: engineering_and_product
+    background: Former engineer and product leader at a large technology company, where he worked on its voice assistant for
+      families and kids; co-founder, leads product and technology.
+    status: active
+    annual_salary: 100000.0
+    equity_fraction: 0.24
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.35
+      product_design: 0.7
+      sales: 0.2
+      marketing: 0.3
+      fundraising: 0.3
+      recruiting_leadership: 0.5
+      operations: 0.3
+  - person_id: founder_cmo
+    kind: founder
+    role: CMO
+    function: go_to_market
+    background: Co-founder; leads marketing and growth.
+    status: active
+    annual_salary: 100000.0
+    equity_fraction: 0.24
+    joined_month: 0
+    skills:
+      engineering: 0.1
+      research: 0.1
+      product_design: 0.3
+      sales: 0.3
+      marketing: 0.5
+      fundraising: 0.3
+      recruiting_leadership: 0.35
+      operations: 0.3
+  strategy:
+    business_strategy: An AI assistant for families that takes the planning load off busy parents, starting with weekly meal
+      planning and grocery shopping. Paid by subscription so that household data is never sold or used for advertising.
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: meal_planner
+    description: A mobile app that plans a family's weekly dinners around dietary needs, picky eaters and local grocery sales,
+      lets parents swipe through recipes, swap ingredients and scale portions, and turns the week into a grocery list that
+      can be sent to Instacart or Amazon Fresh.
+    difficulty_hours: 8000.0
+    effective_hours: 6400.0
+    readiness: 0.8
+    quality: 1.5
+  customer_groups:
+  - group_id: consumer
+    description: 'Families with children, usually the parent who carries the household''s planning: meals, groceries, school
+      and activity schedules'
+    customer_unit: household
+    tam_annual_usd: 3600000000.0
+    sales_cycle_months: 0.3
+    decisions_per_seller: 0.0
+  offers:
+  - offer_id: offer_meal_planner_consumer
+    product_id: meal_planner
+    group_id: consumer
+    price: 9.99
+    price_basis: recurring
+    motion: self_serve
+    lead_rate: 293.33
+    referral_rate: 0.05
+    win_rate: 0.3
+    churn_rate: 0.08
+    pipeline: 0
+    paying_customers: 800
+    new_customers: 100
+    churned_customers: 0
+    starting_revenue_per_customer: 9.99
+    expansion_rate: 0.0
+    monthly_revenue: 7992.0
+    gross_margin: 0.7
+    top_blockers: []
+    retired: false
+    pricing_structure: flat
+  team:
+    headcount:
+      engineering_and_product: 3
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 150000.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.7
+      go_to_market: 0.5
+      operations_and_admin: 0.5
+    founder_reputation: 0.6
+    morale: 0.8
+    build_hours: 944.6
+    seller_ftes: 0.45
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.45
+      sell: 0.25
+      raise: 0.1
+      recruit: 0.1
+    headcount_target:
+      engineering_and_product: 3
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 150000.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 15000.0
+    product_spend: 20000.0
+  financials:
+    cash: 2060000.0
+    monthly_revenue: 7992.0
+    arr: 95904.0
+    monthly_net_burn: 108905.6
+    runway_months: 18.9
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: seed
+    founders_fraction: 0.72
+    employees_fraction: 0.08
+    investors_fraction: 0.2
+    safe_principal_outstanding: 5000000.0
+    safe_promised_fraction: 0.2
+    preference_stack: 0.0
+    last_post_money: null
+    rounds:
+    - stage: seed
+      instrument: safe
+      closed_month: 24
+      amount: 5000000.0
+      valuation: 25000000.0
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.4
+    competitor_summary: 'ChatGPT (OpenAI): General-purpose consumer chatbot that parents already use to draft meal plans and
+      shopping lists. Cozi: Long-running family organizer app with a shared calendar, shopping lists and recipe box. Other
+      AI meal-planning and family-organizer apps: Startups offering AI meal planning, pantry tracking and family scheduling
+      apps to parents.'
+    events:
+    - OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the API at $1.25/$10 per M
+      input/output tokens, reporting 74.9% on SWE-bench Verified.
+    - Parents of 16-year-old Adam Raine sued OpenAI and Sam Altman in SF Superior Court over his suicide.
+    - On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays. On August 27 an extra
+      25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption ended globally.

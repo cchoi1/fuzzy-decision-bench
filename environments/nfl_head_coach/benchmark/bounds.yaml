@@ -1,0 +1,18 @@
+# Normalization bounds for fuzzy_bench/evaluation/run.py (score). The lower bound is the scripted reference policy in
+# environments/nfl_head_coach/scripted_reference.py. `upper-bound` runs a code-reading Claude search into
+# traces/nfl_head_coach_bounds/<label>/upper_bound/:
+# the agent reads the env code and plays sessions through `python -m fuzzy_bench.cli.interactive_episode`
+# (init/show/step/fork/list, via reference_search.py), keeping the best complete attempt.
+lower_bound:
+  method: run_episode_agent
+  agent: scripted_reference   # environments/nfl_head_coach/scripted_reference.py
+  max_parallel: 8
+upper_bound:
+  method: claude_code_search  # Claude Code agent code-ub-searcher reads the env and plays reference_search.py
+  model: claude-opus-5-5
+  effort: high
+  searches: 3                 # three independent searches per opening; the best complete attempt is kept
+  budget: 40                  # successful season transitions per search, across its starts and forks
+  attempt_ceiling: 80
+  real_names: false
+  max_parallel: 5

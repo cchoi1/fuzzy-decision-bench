@@ -1,0 +1,354 @@
+schema_version: startup_replay_ground_truth_v1
+company: Comp AI
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-03
+  factors: []
+- step: 2
+  evaluation_month: 2025-04
+  factors: []
+- step: 3
+  evaluation_month: 2025-05
+  factors: []
+- step: 4
+  evaluation_month: 2025-06
+  factors: []
+- step: 5
+  evaluation_month: 2025-07
+  factors: []
+- step: 6
+  evaluation_month: 2025-08
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 2600000
+    evidence: $2.6M pre-seed co-led by OSS Capital and Grand Ventures, with angels including Sentry founder David Cramer
+      and Ben Tossell. Grand Ventures posted about it on Aug 1, 2025 and Pulse 2.0 reported it on Aug 7, 2025, so it closed
+      by early August (Papermark lists the announcement as Sep 2025). Instrument and valuation not disclosed in press; PitchBook's
+      post-money is scored below.
+    confidence: company_reported
+    sources:
+    - url: https://grandvcp.com/why-we-invested-in-comp-ai/
+      published_at: '2025-08-01'
+    - &id001
+      url: https://pulse2.com/comp-ai-2-6-million-pre-seed-raised-for-transforming-the-soc-2-market/amp/
+      published_at: '2025-08-07'
+    - &id002
+      url: https://www.papermark.com/customers/compai-fundraising
+      published_at: 2026-09
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 29000000
+    evidence: 'PitchBook (deal dated Jul 28, 2025; profile updated Oct 26, 2026): $2.58M pre-seed at a $26.42M pre-money,
+      $29.0M post-money, from its cap table (not marked as an estimate). Not disclosed in press.'
+    confidence: database_reported
+    sources:
+    - url: https://pitchbook.com/profiles/company/758405-26
+      published_at: '2026-10-26'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 2600000
+    evidence: At least the $2.6M pre-seed. TechCrunch's $37.5M total in Sep 2026 leaves about $0.9M beyond the two announced
+      rounds, undated, so only the lower bound is scored.
+    confidence: company_reported
+    sources:
+    - *id001
+    - &id005
+      url: https://techcrunch.com/2026/09/17/comp-ai-sets-eyes-on-a-continiously-agentic-future-for-security-and-complaince/
+      published_at: '2026-09-17'
+- step: 7
+  evaluation_month: 2025-09
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 1000000
+    evidence: COO Claudio Fuentes posted on LinkedIn (post id decodes to 2025-09-13) that the team hit $1M ARR, about four
+      months after launch (ARR Club listing 2025-09-16).
+    confidence: company_reported
+    sources:
+    - url: https://www.linkedin.com/posts/claudiofuen_extremely-proud-of-the-team-for-hitting-1m-activity-7372611104633630720-URhU
+      published_at: '2025-09-13'
+    - url: https://www.arr.club/signal/comp-ai-reaches-100000000-arr-2025-09
+      published_at: '2025-09-16'
+  - metric: unscored
+    source_path: unmapped.users
+    relation: reported
+    value: 4000
+    evidence: Papermark says Comp AI had 4,000 users when it announced the pre-seed (Sep 2025). Users, not paying customers;
+      unscored.
+    confidence: company_reported
+    sources:
+    - *id002
+- step: 8
+  evaluation_month: 2025-10
+  factors: []
+- step: 9
+  evaluation_month: 2025-11
+  factors: []
+- step: 10
+  evaluation_month: 2025-12
+  factors: []
+- step: 11
+  evaluation_month: 2026-01
+  factors: []
+- step: 12
+  evaluation_month: 2026-02
+  factors: []
+- step: 13
+  evaluation_month: 2026-03
+  factors: []
+- step: 14
+  evaluation_month: 2026-04
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 5000000
+    evidence: CEO Lewis Carhart posted on X (post id decodes to 2026-04-16) that Comp AI reached $5M ARR and 680+ customers
+      in its first year (ARR Club listing 2026-04-17).
+    confidence: company_reported
+    sources:
+    - url: https://x.com/lewiscarhart/status/2044775239880507684
+      published_at: '2026-04-16'
+    - url: https://www.arr.club/signal/comp-ai-hit-5m-arr-and-680-customers-in-first-year
+      published_at: '2026-04-17'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 680
+    evidence: 680+ customers in the same post (a lower bound). Scored against paying customers summed over offers.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/lewiscarhart/status/2044775239880507684
+      published_at: '2026-04-16'
+    - url: https://www.arr.club/signal/comp-ai-hit-5m-arr-and-680-customers-in-first-year
+      published_at: '2026-04-17'
+- step: 15
+  evaluation_month: 2026-05
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 6000000
+    evidence: COO Claudio Fuentes posted on LinkedIn (post id decodes to 2026-05-27) $6M ARR with 700 customers in 12 months
+      (ARR Club listing 2026-05-28).
+    confidence: company_reported
+    sources:
+    - url: https://www.linkedin.com/posts/claudiofuen_if-youre-looking-for-stability-and-great-share-7465463819515961344-sfSu/
+      published_at: '2026-05-27'
+    - url: https://www.arr.club/signal/comp-ai-hit-6m-arr-with-700-customers-in-12-months
+      published_at: '2026-05-28'
+  - metric: named_customers
+    source_path: named_customers
+    relation: approximate
+    value: 700
+    evidence: 700 customers in the same post.
+    confidence: company_reported
+    sources:
+    - url: https://www.linkedin.com/posts/claudiofuen_if-youre-looking-for-stability-and-great-share-7465463819515961344-sfSu/
+      published_at: '2026-05-27'
+    - url: https://www.arr.club/signal/comp-ai-hit-6m-arr-with-700-customers-in-12-months
+      published_at: '2026-05-28'
+- step: 16
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.key_hires
+    relation: reported
+    value: Head of Partnerships (Auburn Stevens, ex-Ramp)
+    evidence: Company press release naming Auburn Stevens Head of Partnerships (Jun 2026).
+    unscored_reason: individual hire, no scored metric
+    confidence: company_reported
+    sources:
+    - url: https://cioinfluence.com/security/comp-ai-names-auburn-stevens-head-of-partnerships/
+      published_at: 2026-06
+- step: 17
+  evaluation_month: 2026-07
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 7000000
+    evidence: Claudio Fuentes posted on X (post id decodes to 2026-07-18) $7M ARR with over 850 customers (ARR Club 2026-07-22);
+      Refresh Miami (Jul 31, 2026) says 'zero to over $7 million ARR in the last 14 months'. Scored as at least $7M.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/claud_fuen/status/2078480521479213204
+      published_at: '2026-07-18'
+    - url: https://www.arr.club/signal/comp-ai-hit-7m-arr-with-over-850-customers
+      published_at: '2026-07-22'
+    - &id003
+      url: https://refreshmiami.com/news/ai-compliance-startup-plants-its-hq-here-plans-to-hire-20-to-start/
+      published_at: '2026-07-31'
+  - metric: named_customers
+    source_path: named_customers
+    relation: approximate
+    value: 900
+    evidence: 'Refresh Miami (Jul 31, 2026): ''zero to 900 customers''; the Jul 18 post said over 850.'
+    confidence: company_reported
+    sources:
+    - *id003
+    - url: https://www.arr.club/signal/comp-ai-hit-7m-arr-with-over-850-customers
+      published_at: '2026-07-22'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 23
+    evidence: 'Refresh Miami (Jul 31, 2026): the company ''currently has 23 employees globally'', seven of them in South
+      Florida. Read as all staff including the three founders.'
+    confidence: reported
+    sources:
+    - *id003
+- step: 18
+  evaluation_month: 2026-08
+  factors:
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 950
+    evidence: 'TechRound (Sep 1, 2026), likely from the company: more than 950 customers, describing the company at the
+      end of Aug 2026. Between the Jul 900 and the Sep 1,000+ figures.'
+    confidence: press_anonymous
+    sources:
+    - url: https://techround.co.uk/usa/19-comp-ai/
+      published_at: '2026-09-01'
+  - metric: unscored
+    source_path: unmapped.founder_site_arr
+    relation: reported
+    value: 7500000
+    evidence: The COO's personal site (per a search snippet) gave $7.5M ARR, 950+ customers and a team of 22, undated (placed
+      ~Aug 2026, between the Jul 23-employee and Sep 1,000-customer figures). The current page shows only 15x and 1,000+.
+    unscored_reason: undated and seen only in a search snippet; the live page no longer shows the figures
+    confidence: founder_reported
+    sources:
+    - url: https://www.claudfuen.com/
+      published_at: undated
+- step: 19
+  evaluation_month: 2026-09
+  factors:
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 1000
+    evidence: More than 1,000 customers at the Series A announcement (Sep 17, 2026); TechRound (Sep 1, 2026) said more than
+      950.
+    confidence: company_reported
+    sources:
+    - &id006
+      url: https://refreshmiami.com/news/comp-ai-turns-compliance-headaches-into-a-34m-series-a/
+      published_at: '2026-09-17'
+    - *id002
+    - &id004
+      url: https://techround.co.uk/usa/19-comp-ai/
+      published_at: '2026-09-01'
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 7000000
+    evidence: 'TechRound (Sep 1, 2026): around $7M ARR, likely from the company. The company''s 15x year-over-year ARR claim
+      is not a dollar figure and is unscored; the only scored bound is at least $7M.'
+    confidence: reported
+    sources:
+    - *id004
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 34000000
+    evidence: $34M Series A co-led by Roo Capital and Grand Ventures, announced Sep 17, 2026; close month not disclosed,
+      so it is scored against the latest round closed by Sep 2026. Valuation not disclosed in press; PitchBook's post-money
+      is scored below.
+    confidence: company_reported
+    sources:
+    - *id005
+    - *id006
+    - url: https://runtimewire.com/article/comp-ai-raises-34m-series-a-continuous-compliance
+      published_at: '2026-09-17'
+    source_sim_basis: latest_round
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: series_a
+    evidence: Announced as a Series A.
+    confidence: company_reported
+    sources:
+    - *id005
+    - *id006
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 120000000
+    evidence: 'PitchBook (deal dated Sep 17, 2026): $34M Series A, part debt, at a $96.22M pre-money, $120.0M post-money,
+      from its cap table (not marked as an estimate). Not disclosed in press. Close month not disclosed, so scored against
+      the latest round closed by Sep 2026.'
+    confidence: database_reported
+    sources:
+    - url: https://pitchbook.com/profiles/company/758405-26
+      published_at: '2026-10-26'
+    source_sim_basis: latest_round
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 36600000
+    evidence: 'SiliconANGLE (Sep 17, 2026): total funding $36.6M, including the $2.6M pre-seed of Aug 2025 (= $34M + $2.6M).
+      Previously approximate $37.5M from TechCrunch (Sep 17, 2026), which conflicts by $0.9M; scored as at least $36.6M,
+      which both sources satisfy.'
+    confidence: press_named
+    sources:
+    - url: https://siliconangle.com/2026/09/17/compliance-automation-startup-comp-ai-raises-34m-to-push-into-security/
+      published_at: '2026-09-17'
+    - *id005
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact
+    value: 3
+    evidence: Lewis Carhart (CEO), Claudio Fuentes (COO) and Mariano Fuentes (CTO) are all named as founders at the Series
+      A.
+    confidence: company_reported
+    sources:
+    - *id005
+    - *id006
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Operating and raising a Series A in Sep 2026.
+    confidence: company_reported
+    sources:
+    - *id005
+  - metric: unscored
+    source_path: unmapped.growth_multiples
+    relation: reported
+    value: ARR 15x, customers 10x, team 10x year over year
+    evidence: 'Company-reported multiples at the Series A (Refresh Miami, Papermark), not independently verified. A derived
+      Sep 2025 base (~100 customers, ~$0.47M ARR from $7M / 15x and 1,000 / 10x) is DERIVED and unscored: it conflicts with
+      the direct $1M ARR post of Sep 13, 2025 and the 4,000 users of Sep 2025.'
+    confidence: company_reported
+    sources:
+    - *id006
+    - *id002
+- step: 20
+  evaluation_month: 2026-10
+  factors: []
+- step: 21
+  evaluation_month: 2026-11
+  factors:
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Operating and hiring (recruiter role on the company careers page) as of Nov 2026. No new round, ARR or customer
+      signal, acquisition or layoffs found for Oct-Nov 2026 (ARR Club's last entry is Sep 18, 2026).
+    confidence: company_reported
+    sources:
+    - url: https://www.trycomp.ai/careers/recruiter
+      published_at: 2026-11
+    - url: https://www.arr.club/comp-ai
+      published_at: '2026-09-18'

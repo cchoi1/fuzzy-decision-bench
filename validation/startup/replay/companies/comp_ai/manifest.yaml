@@ -1,0 +1,266 @@
+schema_version: startup_replay_package_v1
+company: Comp AI
+split: test_after_cutoff
+opening_month: 2025-02
+opening_cutoff_date: '2025-02-28'
+rows: 21
+sector: ai_agents_and_applications (no compliance sector in the calendar; see source manifest)
+source_summary: 'Opening at the end of Feb 2025, company age 1 (founded Jan 2025), New York. The opening holds the three
+  co-founders and their pre-existing LeapAI careers, the open-source thesis (GitHub repository created 2025-01-15; waitlist
+  homepage archived 2025-02-11), a prototype product and four pre-opening competitors without figures. The April 2025 launch,
+  pricing, both rounds, ARR, customers and headcount are not in the opening. Scored checkpoints: Aug 2025 (pre-seed amount,
+  cumulative raised), Sep 2025 ($1M ARR), Apr/May/Jul 2026 (ARR and customers; headcount in Jul), Sep 2026 (customers, ARR
+  lower bound, Series A amount, cumulative raised, founders, status), Nov 2026 (status; tape extended to 2026-11 on 2026-11-12).'
+input_provenance:
+- field: financials.cash
+  tag: judgment
+  basis: $200K founder capital; nothing disclosed (declared range $50K-$500K)
+- field: people[*].annual_salary
+  tag: judgment
+  basis: $40K loaded founder pay (Applied Compute / AfterQuery convention); nothing disclosed
+- field: plan.founder_focus (opening) and tape rows 9, 12, 16, 17 founder_focus
+  tag: rule
+  basis: run share = 0.1 + 0.05 x floor(planned non-founders / 10) (stated rule, as periodic_labs); split among build/sell/raise/recruit
+    is judgment
+- field: plan.marketing_spend / plan.product_spend (opening $1K / $5K)
+  tag: judgment
+  basis: three-founder pre-launch company; nothing disclosed
+- field: tape row 2 budget (marketing $3K, product $8K)
+  tag: judgment
+  basis: launch month spend; nothing disclosed
+- field: tape row 2 set_offer Starter $199/month self_serve
+  tag: hindsight
+  basis: price first seen on the 2025-06-29 pricing snapshot; launch Apr 2025 (Pulse 2.0 2025-08-07); self-serve sign-up
+    on the 2025-04-04 homepage (contemporaneous)
+- field: tape row 4 set_offer Done For You $997/month sold
+  tag: contemporaneous
+  basis: 2025-06-29 pricing snapshot (row 4 = Jun 2025)
+- field: tape row 3 start_process safe amount $2.6M and timing (rows 3-5)
+  tag: hindsight
+  basis: realized pre-seed (Grand Ventures 2025-08-01, Pulse 2.0 2025-08-07, PitchBook deal date 2025-07-28); start month
+    judgment within rows 2-4
+- field: tape row 3 headcount_target 2/1/1
+  tag: hindsight
+  basis: 'linear path from ~3 people (Sep 2025, team-10x claim) to 23 (Jul 2026, Refresh Miami): 7 people for about Nov
+    2025, set ~3 months ahead; split judgment'
+- field: tape row 3 salary_offer $125K/$100K/$83.3K (loaded $150K/$120K/$100K)
+  tag: judgment
+  basis: unsourced New York early-stage pay; a 2026 founding-recruiter post lists $95-130K salary
+- field: tape row 3 marketing $10K / product $15K
+  tag: judgment
+  basis: post-pre-seed plan; nothing disclosed
+- field: tape row 12 headcount_target 9/5/6
+  tag: hindsight
+  basis: 23 employees in Jul 2026 (Refresh Miami 2026-07-31) minus 3 founders, set at the Feb 2026 HQ move (Refresh Miami),
+    about 5 months ahead of the Jul 2026 report (J3-2); split judgment
+- field: tape row 17 headcount_target 20/15/12
+  tag: contemporaneous
+  basis: published plan of about 50 people by end of 2026 (Refresh Miami 2026-07-31, row 17 = Jul 2026); split judgment
+- field: tape row 17 salary_offer $150K/$116.7K/$91.7K (loaded $180K/$140K/$110K)
+  tag: judgment
+  basis: unsourced Miami / New York growth-stage pay
+- field: tape row 9 marketing $24.5K / product $30K
+  tag: judgment
+  basis: principle 7 (POSTRUN-1, 2026-11-28). ARR went from about $1M (Sep 2025) to $5M+ (Apr 2026) and the Done For You
+    plan includes an audit per customer, so spend must have scaled before the row-17 Series A plan (ledger J3-3). Window
+    rows 5-13 (the pre-seed accept is row 5; the Apr 2026 ARR report is row 14), midpoint row 9. Each value is the geometric
+    mean of the package's row-3 and row-17 levels (marketing sqrt(10K x 60K), product sqrt(15K x 60K)).
+- field: tape row 17 marketing $60K / product $60K
+  tag: judgment
+  basis: Series A plan; nothing disclosed
+- field: tape row 16 start_process priced amount $34M with accept_at 0, and timing (row 16)
+  tag: hindsight
+  basis: realized Series A announced 2026-09-17 (TechCrunch, SiliconANGLE, Refresh Miami); start month judgment within rows
+    16-18
+- field: tape build_focus rows 1, 2, 19
+  tag: contemporaneous
+  basis: 2025-02-11 / 2025-04-04 / 2025-05-04 homepage snapshots; TechCrunch 2026-09-17 (row 19 = Sep 2026)
+- field: tape rows 20-21 (no decisions)
+  tag: judgment
+  basis: no dated management decision found for Oct-Nov 2026 (gt_updates/comp_ai.md)
+- field: tape row 9 headcount_target 5/2/3
+  tag: hindsight
+  basis: 'same linear path: 13 people for about Feb 2026, set ~3 months ahead (Nov 2025); split judgment'
+- field: products.compliance_platform.effective_hours
+  tag: rule
+  basis: readiness x difficulty_hours = 0.2 x 15,000 = 3,000 (LAT-1 values; engine recomputes readiness from it, updates/build.py:86)
+- field: _private.products_at_start, _private.build_hours
+  tag: rule
+  basis: mirrors of the public opening (readiness 0.2, quality 0.8, team.build_hours 147.9); rewritten by updates/build.py
+    snapshot each month
+- field: people[*].background and people[*].function
+  tag: hindsight
+  basis: TechCrunch 2026-09-17, describing pre-opening roles; prior company genericized. OA-1 adds the previous startup's
+    $1.4M seed (Jan 2024, led by Founders Inc.) and its customers (Heineken, Inflection, Live Nation, described generically)
+    from The SaaS News (updated 2024-01-10) [contemporaneous]
+- field: strategy.business_strategy and products[*].description
+  tag: contemporaneous
+  basis: waitlist homepage 2025-02-11 (web.archive.org); GitHub repository created 2025-01-15
+- field: market.competitor_summary
+  tag: contemporaneous
+  basis: pre-opening competitors (Vanta, Drata, Secureframe, Delve), approach text only, no figures
+- field: _private.holdings (0.3 x 3) and _private.pool_fraction 0.1
+  tag: judgment
+  basis: equal founder split and a 10% pool; no cap table disclosed
+- field: tape row 3 start_process kind safe
+  tag: judgment
+  basis: pre-seed instrument undisclosed in press
+- field: tape row 16 start_process kind priced
+  tag: hindsight
+  basis: announced as a Series A (TechCrunch, Refresh Miami 2026-09-17)
+- field: market.financing_climate / sector_heat and _private.tape (regimes, events, active_through)
+  tag: rule
+  basis: derived from replays/market_calendar.yaml (sector ai_agents_and_applications) by replays/tools/derive_market_tapes.py;
+    event sources and dates are in the calendar; CAL-1 and CAL-2 fixes applied (J3-5)
+- field: products.compliance_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 6000.0)'
+- field: products.compliance_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.3)'
+- field: products.compliance_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.15; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_coo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 6
+  metric: round_amount
+  input: row 3 pre-seed ask $2.6M = the realized $2.6M
+  kind: determined
+- step: 6
+  metric: cumulative_raised
+  input: opening cumulative raised 0 + row 3 ask $2.6M (at_least $2.6M)
+  kind: determined
+- step: 17
+  metric: total_headcount
+  input: row 12 headcount target 20 non-founders + 3 founders = 23
+  kind: input_capped
+- step: 19
+  metric: round_amount
+  input: row 16 Series A ask $34M = the realized $34M
+  kind: determined
+- step: 19
+  metric: cumulative_raised
+  input: asks $2.6M + $34M = $36.6M (the at_least bound)
+  kind: determined
+- step: 19
+  metric: active_founders
+  input: opening holds three founders and the tape never adds one; the value can only fall
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Feb 2025, company age 1 (founded Jan 2025 per TechCrunch, TechRound and Refresh Miami; GitHub organization
+  and repository created 2025-01-15), cutoff 2025-02-28. Three co-founders, their LeapAI careers, the open-source thesis
+  (waitlist homepage archived 2025-02-11), a prototype product and four competitors are in the opening.'
+- 'Founders: CEO go_to_market, COO operations_and_admin, CTO engineering_and_product; no other staff.'
+- Founder pay ASSUMED $40,000 loaded each (salary = loaded / 1.2).
+- founder_reputation 0.55 (frozen rubric, OA-LAT rerun 2026-11-27; supersedes the pre-audit 0.35 / port 0.3).
+- 'Founder focus {''build'': 0.45, ''sell'': 0.3, ''raise'': 0.05, ''recruit'': 0.1}: 0.1 left to run the company (rule
+  in source_assumptions; round 1, P5).'
+- Opening cash ASSUMED $200,000 of founder capital (declared range $50k-$500k); no round, cumulative raised 0.
+- 'Opening product: open-source compliance platform at prototype (readiness 0.2, quality 0.8, 15,000-hour product, all set
+  by the frozen rubric, ledger LAT-1); no offer, no revenue.'
+- Opening non-payroll spend $6k a month (product spend after overhead plus $1k marketing).
+- 'Competitor summary: Vanta, Drata, Secureframe, Delve with approach text only (no figures).'
+- Founder backgrounds name no prior company (the previous startup is described generically; round 1, P6).
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-02 + k (row 1 = 2025-03, row 21 = 2026-11); checkpoint k is that month.
+  The opening is end of Feb 2025, age 1, so the first public homepage (2025-02-11) is inside the evidence boundary.'
+- Opening cash $200,000 of founder capital, no round, cumulative raised 0 (ASSUMED; nothing disclosed; declared range $50K-$500K).
+  TechCrunch's $37.5M total leaves about $0.9M undated money beyond the two rounds; not put in the opening.
+- Founder loaded pay $40K a year each (Applied Compute / AfterQuery convention; nothing disclosed).
+- 'Founder functions: CEO go_to_market (head of growth at the founders'' previous startup), COO operations_and_admin (its
+  co-founder and CEO), CTO engineering_and_product (its senior full-stack engineer). Careers from TechCrunch (Sep 17, 2026),
+  published later but describing pre-opening roles. Model-facing backgrounds name no prior company (round 1, P6).'
+- founder_reputation 0.55, set by the frozen rubric (median of 3 blinded raters), OA-LAT rerun 2026-11-27 (supersedes the
+  pre-audit 0.35 / port 0.3 and its declared range 0.2-0.5).
+- Opening non-payroll spend $6K a month (research $3K, hosting $1K, G&A $1K, marketing $1K) assumed for a three-founder
+  pre-launch company.
+- 'Row 2 (Apr 2025) launch: Pulse 2.0 (Aug 7, 2025) says the company launched in April 2025; the Apr 4 and May 4, 2025 homepage
+  snapshots describe self-serve sign-up without sales calls or annual contracts. The Starter plan ($199 a month, self-serve,
+  DIY) is set here. Its price is first observed on the Jun 29, 2025 pricing-page snapshot; applying it from launch is an
+  assumption (declared row range 2-4).'
+- 'Row 4 (Jun 2025): Done For You plan, $997 a month, 12-month minimum, for companies up to 25 people, experts run SOC 2
+  / ISO 27001 / HIPAA with the third-party audit included (Jun 29, 2025 pricing-page snapshot). The month is the snapshot
+  month; the plan may have started earlier.'
+- 'Pre-seed (row 3 start, row 5 accept): ask $2.6M = the realized round (Grand Ventures 2025-08-01, Pulse 2.0 2025-08-07),
+  principle 1 (hindsight). Pulse 2.0 names OSS Capital and Grand Ventures as co-leads, with angels including the founder
+  of Sentry (opening audit OA-3; documentation only, no state field changes). It decides the step-6 round_amount and cumulative_raised
+  checkpoints (input_determined_checkpoints). Timing: Grand Ventures announced its investment Aug 1, 2025 (PitchBook dates
+  the deal Jul 28), so the round closed by end of July; start May (range rows 2-4), accept July.'
+- 'Hiring targets follow the reported headcount path (principle 1). Anchors: about 3 people in Sep 2025 (the company''s
+  "team 10x year over year" claim at the Series A, read against 23-30 people in 2026; weak, company multiple), 23 employees
+  in Jul 2026 (Refresh Miami 2026-07-31), team of 22 about Aug 2026 (COO site, undated, unscored), and the published plan
+  of about 50 people by end of 2026 (Refresh Miami 2026-07-31). Linear path from 3 (Sep 2025) to 23 (Jul 2026). Rows 3 and
+  9 are set about 3-4 months ahead of their path dates (round 2, J2-1); row 12 is set at the Feb 2026 HQ move, about 5 months
+  ahead of the Jul 2026 report (round 3, J3-2). Row 3 (pre-seed plan, held until the round closes at about row 5): 4 non-founders
+  (7 people, the path value for about Nov 2025), split 2 engineering / 1 go-to-market / 1 operations. Row 9 (Nov 2025):
+  10 non-founders (13 people, the path value for about Feb 2026), split 5 / 2 / 3. Row 12 (Feb 2026, the move of headquarters
+  to Aventura, Florida): 20 non-founders (23 people for Jul 2026), split 9 / 5 / 6. Splits are judgment: the sources list
+  engineering, operations and customer-facing roles; the Done For You plan is delivered by staff (operations) and is a sold
+  plan (go-to-market). Offers $150K / $120K / $100K loaded: ASSUMED (unsourced New York early-stage pay).'
+- 'Series A (row 16 start, accept_at 0): the hiring target is the plan the company published on Jul 31, 2026 (Refresh
+  Miami: about 20 more hires in Miami over 100 days and about 50 people globally by the end of 2026), so 50 including founders:
+  20 engineering, 15 go-to-market, 12 operations non-founders (split ASSUMED from the roles listed). Offers $180K / $140K
+  / $110K loaded ASSUMED. Ask $34M = the realized Series A announced Sep 17, 2026 (TechCrunch, SiliconANGLE, Refresh Miami),
+  principle 1 (hindsight); it decides the step-19 round_amount and, with the $2.6M pre-seed ask, the step-19 cumulative_raised
+  lower bound $36.6M. No source dates the start of the process; start Jun 2026 (range rows 16-18; the Jul 31, 2026 hiring
+  plan implies the round was committed by July), and the start signs the first term sheet the month it arrives (accept_at
+  0), so the tape has no separate accept.'
+- 'Founder focus follows a stated rule (round 1, P5; same rule as periodic_labs): the share left to run the company is 0.1
+  + 0.05 x floor(planned non-founders / 10). Opening (no staff planned) build 0.45 / sell 0.3 / raise 0.05 / recruit 0.1
+  (run 0.1); row 9 (10 planned) 0.35 / 0.3 / 0.05 / 0.15 (run 0.15; rows 3-8 keep the opening focus, 4 planned, run 0.1;
+  round 3, J3-1); row 12 (20 planned) 0.3 / 0.3 / 0.05 / 0.15 (run 0.2); rows 16-17 (47 planned) 0.2 / 0.25 / 0.1 / 0.15 (run
+  0.3). The split among build, sell, raise and recruit is judgment. run.py moves 0.4 to raising while a raise is open. Weekly
+  hours default.'
+- 'Row 19 build target: the continuous, agent-run monitoring described at the Series A (TechCrunch, Sep 17, 2026), as an
+  intention.'
+- 'Rows 20-21 (Oct-Nov 2026): tape extended to the ground-truth window (gt_update_20261112.window_extension_pending). No
+  dated management decision found for Oct-Nov 2026 (the careers page shows recruiter roles, consistent with the standing
+  Series A hiring plan), so both rows carry no decisions. The shared market calendar has no row past the derived key 20,
+  so the Sep 2026 regime carries over.'
+source_approximations:
+- ARR checkpoints are scored as financials.arr (subscription revenue).
+- Customer counts are scored as paying customers summed over offers (named_customers metric), across both plans.
+- '"Over $7M" (Jul 2026) and "around $7M" (Sep 2026) are scored as at least $7M.'
+- The 23 employees of Jul 31, 2026 are read as all staff including the three founders.
+- PitchBook marks the $34M Series A as partly debt; the split is undisclosed, so the tape raises it all as priced equity
+  (final decision F-2).
+- 'Pre-seed instrument: the tape opens a SAFE (judgment; press does not name the instrument). The engine records a SAFE''s
+  post-money cap as the round valuation and the scorer reads it as post-money, so the step-6 round_post_money ($29.0M, PitchBook)
+  stays a world-model output (final decision F-2).'
+source_not_encodable:
+- Free open-source self-hosting (the AGPL repository) has no state field; only paid plans are offers.
+- The 3,500+ pre-launch testers and 4,000 users (2025) are users, not paying customers; unscored.
+- The Feb 2026 relocation to Aventura, Florida, and the $200K office renovation have no state field.
+source_disputed:
+- 'Headquarters: San Francisco on the 2025 pricing page and a 2025 press release; New York at founding and Miami (Aventura)
+  from Feb 2026 per Refresh Miami. US-based either way.'
+- Pre-seed timing Aug 2025 (Grand Ventures, Pulse 2.0) vs Sep 2025 (Papermark).
+- 'ARR in Sep 2026: about $7M (TechRound) vs 15x year over year (company), which on the direct $1M of Sep 2025 would imply
+  about $15M. Only "at least $7M" is scored.'

@@ -1,0 +1,60 @@
+schema_version: startup_replay_tape_v1
+company: Vega Cloud
+opening_month: 2024-12
+last_evaluation_month: 2025-12
+rows:
+- month: 1
+  decisions: []
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 19
+        go_to_market: 13
+        operations_and_admin: 10
+- month: 2
+  decisions:
+  - name: start_process
+    args:
+      kind: safe
+      amount: 1250000.0
+      investment_case: Bridge financing from existing investors on convertible notes to fund operations while the
+        company grows platform revenue from enterprise customers and managed-service-provider partners.
+      accept_at: 0.0
+- month: 3
+  decisions: []
+- month: 4
+  decisions: []
+- month: 5
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  decisions:
+  - name: start_process
+    args:
+      kind: safe
+      amount: 1250000.0
+      investment_case: Bridge financing from existing investors on convertible notes to fund operations while the
+        company grows platform revenue from enterprise customers and managed-service-provider partners.
+      accept_at: 0.0
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 16
+        go_to_market: 10
+        operations_and_admin: 8
+- month: 8
+  decisions: []
+- month: 9
+  decisions: []
+- month: 10
+  decisions:
+  - name: start_process
+    args:
+      kind: sale
+      investment_case: A sale of the whole company to a strategic buyer that can carry its FinOps platform, enterprise
+        contracts and managed-service-provider partnerships forward.
+- month: 11
+  decisions: []
+- month: 12
+  decisions: []

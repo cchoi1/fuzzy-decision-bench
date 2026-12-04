@@ -1,0 +1,188 @@
+schema_version: startup_replay_ground_truth_v1
+company: Mirendil
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2026-01
+  factors: []
+- step: 2
+  evaluation_month: 2026-02
+  factors: []
+- step: 3
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.financing_talks
+    relation: reported
+    value: $175M at $1B (talks, not closed)
+    evidence: The Information (via The Decoder and TechStartups, Mar 2026) reported the founders were negotiating a $175M
+      round at a $1B valuation co-led by a16z and Kleiner Perkins; terms not final.
+    confidence: reported
+    sources:
+    - url: https://the-decoder.com/ex-anthropic-researchers-launch-ai-startup-mirendil-to-tackle-scientific-research/
+      published_at: '2026-03-14'
+    - url: https://techstartups.com/?p=132326
+      published_at: '2026-03-18'
+    unscored_reason: talks that had not closed; no scorer metric
+- step: 4
+  evaluation_month: 2026-04
+  factors: []
+- step: 5
+  evaluation_month: 2026-05
+  factors: []
+- step: 6
+  evaluation_month: 2026-06
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 200000000
+    evidence: Mirendil emerged from stealth on Jun 24, 2026 with a $200M seed led by a16z (Kleiner Perkins co-lead per TNW),
+      with Nvidia participating.
+    confidence: reported
+    sources:
+    - &id001
+      url: https://siliconangle.com/2026/06/25/mirendil-raises-200m-speed-scientific-research-ai/
+      published_at: '2026-06-25'
+    - &id002
+      url: https://thenextweb.com/news/mirendil-200m-seed-ai-research
+      published_at: '2026-06-29'
+    - url: https://a16z.com/announcement/investing-in-mirendil/
+      published_at: '2026-06-24'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1000000000
+    evidence: The seed was reported at a $1B valuation; no outlet states pre- or post-money.
+    confidence: reported
+    sources:
+    - *id001
+    - *id002
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 200000000
+    evidence: The seed was the first disclosed financing.
+    confidence: reported
+    sources:
+    - *id001
+    - *id002
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 20
+    evidence: 'TNW: about 20 researchers and engineers drawn from Anthropic, xAI, Google DeepMind and OpenAI. Tech Funding
+      News lists four founding members plus about 20 researchers and engineers, so the total is 20-24; 20 is used.'
+    confidence: reported
+    sources:
+    - *id002
+    - &id003
+      url: https://techfundingnews.com/ex-anthropic-researchers-raise-200m-just-weeks-after-quitting-to-build-ai-that-creates-better-ai/
+      published_at: '2026-06-26'
+  - metric: unscored
+    source_path: unmapped.product_shipped
+    relation: reported
+    value: false
+    evidence: No product had shipped at the seed announcement; a model and product were promised in the coming months.
+    confidence: reported
+    sources:
+    - *id002
+    - *id003
+    unscored_reason: no product-shipped metric
+- step: 7
+  evaluation_month: 2026-07
+  factors: []
+- step: 8
+  evaluation_month: 2026-08
+  factors: []
+- step: 9
+  evaluation_month: 2026-09
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: greater_than
+    value: 20
+    evidence: 'Bloomberg (via PYMNTS, Sep 22, 2026): the company has more than 20 staff.'
+    confidence: reported
+    sources:
+    - &id004
+      url: https://www.pymnts.com/?p=4220947
+      published_at: '2026-09-22'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 200000000
+    evidence: In Sep 2026 Bloomberg described the $200M seed as the latest round; the new round was in talks.
+    confidence: reported
+    sources:
+    - *id004
+    - &id005
+      url: https://dealroom.co/news/155841-ex-anthropic-founders-mirendil-eyes-5b-valuation-months-after-1b-seed/
+      published_at: '2026-09-22'
+  - metric: unscored
+    source_path: unmapped.financing_talks
+    relation: reported
+    value: up to $1B at $5B (talks)
+    evidence: 'Bloomberg (Sep 22, 2026): in talks to raise up to $1B at a $5B valuation, Kleiner Perkins in talks to lead;
+      plans a frontier model for engineering and research work by early 2027.'
+    confidence: reported
+    sources:
+    - *id004
+    - *id005
+    unscored_reason: talks that had not closed; no scorer metric
+- step: 10
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_shipped
+    relation: reported
+    value: Fern 0.1 early access; Lor private beta
+    evidence: 'Late Oct 2026: the company announced Fern 0.1, a long-context model (up to 10M tokens) available only through
+      an early-access request queue, and an invite-only private beta of Lor, its agent research environment (free during
+      the beta per one profile). No pricing.'
+    confidence: reported
+    sources:
+    - url: https://latenode.com/news/mirendil-launches-fern-0-1-with-10m-token-context-early-access-only
+      published_at: '2026-10-26'
+    - url: https://casrai.org/news/mirendil-billion-series-a-ai-research-2026
+    unscored_reason: no product-shipped metric
+- step: 11
+  evaluation_month: 2026-11
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 1000000000
+    evidence: 'Company release (Nov 12, 2026): $1B Series A co-led by Kleiner Perkins and Clearlake Capital, with Battery,
+      Doerr Capital, Gil & Co, Google, M13, Pear VC and S32.'
+    confidence: company_reported
+    sources:
+    - &id006
+      url: https://www.prnewswire.com/news-releases/mirendil-raises-1b-to-democratize-frontier-ai-rd-302937248.html
+      published_at: '2026-11-12'
+    - url: https://pulse2.com/mirendil-1-billion-series-a-funds-ai-research-and-development-tools
+      published_at: '2026-11-12'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 1200000000
+    evidence: Seed $200M plus Series A $1B.
+    confidence: reported
+    sources:
+    - &id007
+      url: https://valueaddvc.com/pulse/mirendil-1b-series-a-kleiner-clearlake-2026
+      published_at: '2026-11-13'
+    - *id006
+  - metric: unscored
+    source_path: unmapped.series_a_valuation
+    relation: reported
+    value: not disclosed
+    evidence: The release gives no valuation; $5B appears only in the Sep 2026 talks report and one headline.
+    confidence: company_reported
+    sources:
+    - *id006
+    - *id007
+    unscored_reason: no valuation was disclosed for the Series A; the amount is scored, not a valuation

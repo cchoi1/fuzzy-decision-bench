@@ -1,0 +1,130 @@
+schema_version: startup_replay_tape_v1
+company: Warp Sciences
+opening_month: 2026-04
+last_evaluation_month: 2026-10
+rows:
+- month: 1
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors
+        record each experiment as training data for the company's models and robots.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product: An automated chemistry lab, built for robots from the start, in which chemists run experiments whose
+        results and failures are recorded to train the company's own AI models for small-molecule chemistry.
+    bind:
+      product: m1
+- month: 2
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 15
+        go_to_market: 0
+        operations_and_admin: 1
+      salary_offer:
+        engineering_and_product: 250000.0
+        operations_and_admin: 166666.67
+      marketing_spend: 5000.0
+      product_spend: 400000.0
+    build_focus:
+    - product_id: <product:m1>
+      target: A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors
+        record each experiment as training data for the company's models and robots.
+      share: 1.0
+    founder_focus:
+      build: 0.45
+      sell: 0.05
+      raise: 0.1
+      recruit: 0.25
+  decisions: []
+- month: 3
+  plan:
+    budget:
+      marketing_spend: 5000.0
+      product_spend: 3750000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 150000000.0
+      investment_case: Fund automated US chemistry labs, robotics and compute, and a team of chemists and AI and
+        robotics engineers, so the company's own experiments become training data for AI for science.
+- month: 4
+  decisions: []
+- month: 5
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: set_strategy
+    args:
+      business_strategy: 'A US-based chemistry contract research organization for biotech and pharmaceutical drug-discovery
+        teams: start with lead-optimization analog synthesis, charged per compound delivered at prices close to
+        offshore suppliers, run by experienced chemists in labs built for automation, so that every experiment,
+        failures included, trains the company''s models and robots. The company does not develop drugs of its own.'
+  - name: set_offer
+    args:
+      product: A US-based chemistry service for biotech and pharmaceutical drug-discovery teams that makes the analogs
+        of a lead molecule the customer chooses, milligram to multi-gram, typically five to fifteen synthetic steps,
+        charged per compound delivered.
+      customer: Biotech and pharmaceutical companies with preclinical small-molecule drug-discovery programs
+      customer_unit: company
+      price: 20000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      product: m5
+      offer: m5|enterprise
+      group: enterprise
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m5|enterprise>
+      customer: a US biotech company with a preclinical small-molecule program in lead optimization
+      ask: contract
+      terms: 'Design-partner engagement: the company''s chemists work weekly with the customer''s chemists and make
+        the analogs the customer selects, charged per compound delivered, about $20,000 a month.'
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m5|enterprise>
+      customer: a pharmaceutical company's discovery chemistry group looking for a US alternative to an offshore
+        chemistry supplier
+      ask: contract
+      terms: 'Design-partner engagement: the company''s chemists work weekly with the customer''s chemists and make
+        the analogs the customer selects, charged per compound delivered, about $20,000 a month.'
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors
+        record each experiment as training data for the company's models and robots.
+      share: 0.7
+    - product_id: <product:m5>
+      target: Deliver the analogs design partners select on time and at quality, and record every synthesis, failures
+        included, as training data.
+      share: 0.3
+    founder_focus:
+      build: 0.4
+      sell: 0.1
+      raise: 0.1
+      recruit: 0.25
+- month: 6
+  decisions: []
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors
+        record each experiment as training data for the company's models and robots.
+      share: 0.7
+    - product_id: <product:m5>
+      target: Deliver the analogs design partners select on time and at quality, and record every synthesis, failures
+        included, as training data.
+      share: 0.3
+    founder_focus:
+      build: 0.45
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.25

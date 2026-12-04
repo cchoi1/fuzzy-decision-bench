@@ -1,0 +1,236 @@
+schema_version: startup_replay_tape_v1
+company: Harvey
+opening_month: 2024-12
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 159
+        go_to_market: 143
+        operations_and_admin: 36
+      salary_offer:
+        engineering_and_product: 210000.0
+        go_to_market: 170000.0
+        operations_and_admin: 140000.0
+      marketing_spend: 1600000.0
+      product_spend: 4000000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 300000000.0
+      ask_valuation: 2700000000.0
+      investment_case: Fund model and product development, agentic workflows and international expansion so more
+        large law firms, corporate legal departments and tax and advisory firms can run legal work on the platform.
+- month: 2
+  plan:
+    build_focus:
+    - product_id: legal_ai_platform
+      target: Agentic workflows carry out multi-step legal tasks end to end, and integrated enterprise use cases
+        run across practice areas inside customer firms.
+      share: 0.7
+    - product_id: legal_ai_platform
+      target: Maintain reliability, security and data controls for firm-wide deployments
+      share: 0.3
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 3
+  decisions: []
+- month: 4
+  decisions: []
+- month: 5
+  plan:
+    founder_focus:
+      build: 0.15
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 215
+        go_to_market: 194
+        operations_and_admin: 49
+      salary_offer:
+        engineering_and_product: 210000.0
+        go_to_market: 170000.0
+        operations_and_admin: 140000.0
+      marketing_spend: 2165000.0
+      product_spend: 5412000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 300000000.0
+      ask_valuation: 4700000000.0
+      investment_case: Fund agentic workflows, deeper integrations and global expansion for law firms and in-house
+        legal teams.
+- month: 6
+  plan:
+    build_focus:
+    - product_id: legal_ai_platform
+      target: Research answers grounded in authoritative US case law, statutes and citator checks, and multi-step
+        workflows that draft litigation motions such as summary-judgment motions.
+      share: 0.7
+    - product_id: legal_ai_platform
+      target: Maintain reliability, security and data controls for firm-wide deployments
+      share: 0.3
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: pursue_customer
+    args:
+      customer: a major legal-research publisher with US case law, statutes and a citator
+      ask: partnership
+      partnership_kind: data
+      terms: 'Propose a multi-year strategic alliance: license US case law, statutes and citator content and the
+        partner''s AI research answers inside the platform, and jointly develop litigation-drafting workflows, starting
+        with summary-judgment motions.'
+- month: 7
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 262
+        go_to_market: 236
+        operations_and_admin: 60
+      salary_offer:
+        engineering_and_product: 210000.0
+        go_to_market: 170000.0
+        operations_and_admin: 140000.0
+      marketing_spend: 2635000.0
+      product_spend: 6588000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 58390000.0
+      investment_case: Extend the current round with a growth investor whose global platform and portfolio help the
+        company expand internationally in Europe and Asia-Pacific.
+      accept_at: 0.0
+- month: 10
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 160000000.0
+      ask_valuation: 7840000000.0
+      investment_case: Fund agentic workflows, enterprise expansion inside large customers, and new offices in Europe,
+        Asia-Pacific and the Americas.
+      accept_at: 0.0
+- month: 11
+  plan:
+    founder_focus:
+      build: 0.1
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 356
+        go_to_market: 320
+        operations_and_admin: 82
+      salary_offer:
+        engineering_and_product: 210000.0
+        go_to_market: 170000.0
+        operations_and_admin: 140000.0
+      marketing_spend: 3576000.0
+      product_spend: 8941000.0
+  decisions: []
+- month: 12
+  decisions: []
+- month: 13
+  decisions: []
+- month: 14
+  plan:
+    founder_focus:
+      build: 0.1
+      sell: 0.25
+      raise: 0.05
+      recruit: 0.1
+    budget:
+      headcount_target:
+        engineering_and_product: 450
+        go_to_market: 405
+        operations_and_admin: 103
+      salary_offer:
+        engineering_and_product: 210000.0
+        go_to_market: 170000.0
+        operations_and_admin: 140000.0
+      marketing_spend: 4518000.0
+      product_spend: 11294000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 200000000.0
+      ask_valuation: 10800000000.0
+      investment_case: Fund AI agents for end-to-end legal work and the growth of legal engineering teams embedded
+        with customers worldwide.
+- month: 15
+  plan:
+    build_focus:
+    - product_id: legal_ai_platform
+      target: AI agents complete end-to-end legal tasks for law firms and in-house teams, deployed with embedded
+        legal engineering teams.
+      share: 0.7
+    - product_id: legal_ai_platform
+      target: Maintain reliability, security and data controls for firm-wide deployments
+      share: 0.3
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 16
+  decisions: []
+- month: 17
+  decisions: []
+- month: 18
+  plan:
+    founder_focus:
+      build: 0.1
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.1
+    budget:
+      headcount_target:
+        engineering_and_product: 704
+        go_to_market: 633
+        operations_and_admin: 161
+      salary_offer:
+        engineering_and_product: 210000.0
+        go_to_market: 170000.0
+        operations_and_admin: 140000.0
+      marketing_spend: 7059000.0
+      product_spend: 17647000.0
+  decisions: []
+- month: 19
+  decisions: []
+- month: 20
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 550000000.0
+      ask_valuation: 14950000000.0
+      investment_case: Fund AI agents, domain models and global go-to-market for law firms and in-house legal teams.
+- month: 21
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 22
+  decisions: []
+- month: 23
+  decisions: []

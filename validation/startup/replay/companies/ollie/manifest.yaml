@@ -1,0 +1,262 @@
+schema_version: startup_replay_package_v1
+company: Ollie
+split: shutdown
+opening_month: 2025-08
+opening_cutoff_date: '2025-08-31'
+rows: 13
+sector: consumer_ai (reasoning in source manifest evidence_boundary.market_conditioning)
+source_summary: 'Opening at the end of Aug 2025 (company age 27, counting from the May 2023 public launch of the first product),
+  when the Washington Post profiled the meal-planning app: >50,000 families, a $9.99 monthly subscription just introduced
+  for new sign-ups, $5M invested by Khosla Ventures. The opening holds the three co-founders, the meal app and its subscription,
+  the $5M seed SAFE and three pre-opening competitors without figures. The assistant pivot (Dec 2025), the June 2026 launch,
+  the seed extension, headcount, the September seed announcement and the shutdown are not in the opening. Scored checkpoints:
+  headcount and founder count (Aug 2026), cumulative raised and operating status (Sep 2026). No revenue or paying-customer
+  figure exists for any month.'
+input_provenance:
+- input: opening clock (age 27, Aug 2025)
+  tag: contemporaneous
+  basis: Product Hunt 2023-05-16; Washington Post / Inquirer 2025-08-21/28
+- input: opening cash $2.06M
+  tag: rule
+  basis: $5M invested by Aug 2025 (WaPo, contemporaneous) less 27 months at the opening net burn (DECISIONS_BRIEF rule 2);
+    burn history not reported
+- input: opening SAFE $5M at $25M cap, closed age 24
+  tag: judgment
+  basis: amount contemporaneous (WaPo Aug 2025); cap, instrument and date not reported
+- input: opening offer price $9.99
+  tag: contemporaneous
+  basis: WaPo / Inquirer 2025-08-28
+- input: opening paying families 800
+  tag: judgment
+  basis: '>50,000 users (WaPo), subscription new for new sign-ups; AppGoblin <$10k/month estimate'
+- input: founder_focus 0.45/0.25/0.1/0.1 (0.1 runs the company)
+  tag: rule
+  basis: AGENTS.md principle 6; roster convention for a small founder-led team (opening_assumptions.founder_focus)
+- input: meal_planner effective_hours 6,400
+  tag: rule
+  basis: readiness 0.8 (rubric, LAT-1) x difficulty_hours 8,000 (rubric); engine rule build.py:86
+- input: founder backgrounds (genericized)
+  tag: contemporaneous
+  basis: pre-opening careers per TechCrunch 2026-09-03 and Linq 2026-08-11; identifying names removed; CEO prior-company
+    sector, exit year and institute removed (J2-2)
+- input: founder and engineer pay
+  tag: judgment
+  basis: nothing disclosed
+- input: opening team 3 founders + 3 engineers
+  tag: judgment
+  basis: no 2025 headcount reported
+- input: hiring target 5 non-founders from row 1
+  tag: hindsight
+  basis: '''Ollie is eight people'' (Linq 2026-08-11); farewell page shows 8'
+- input: opening and launch spend
+  tag: judgment
+  basis: nothing disclosed
+- input: assistant created row 4
+  tag: hindsight
+  basis: CEO quote in Linq 2026-08-11 (end of 2025)
+- input: launch row 10
+  tag: hindsight
+  basis: CEO launch post on X 2026-06-02
+- input: assistant price $25
+  tag: hindsight
+  basis: pricing page at shutdown; launch price undated
+- input: seed extension $2.5M, rows 10/11
+  tag: hindsight
+  basis: TechCrunch 2026-09-03 $7.5M less WaPo 2025 $5M; timing judgment (closed before Sep 3)
+- input: follow-on $4.6M priced, row 13, accept_at 0
+  tag: rule
+  basis: 24 months of the row-13 plan's burn; occurrence from the CEO's 2026-10-30 statement; timing judgment
+- input: build_focus shares and targets (rows 1, 4, 5, 10; meal planner 1.0, then assistant 0.5 / meal planner 0.5)
+  tag: judgment
+  basis: targets restate sourced intentions (WaPo Aug 2025 subscription; CEO in Linq 2026-08-11 for the assistant; SOC 2
+    at launch); the shares are not sourced (split open as E8)
+- input: row-4 assistant product description (intent level)
+  tag: hindsight
+  basis: CEO quote in Linq 2026-08-11 (end of 2025, the full family assistant); launch-era implementation details removed
+    (J1-2)
+- input: row-4 business_strategy and rows 4-5 assistant build target (intent level)
+  tag: hindsight
+  basis: CEO quote in Linq 2026-08-11; launch-era bill-payment / appointment detail removed to match J1-2 (final, F-1)
+- input: salary_offer engineering_and_product $150K
+  tag: judgment
+  basis: matches the assumed engineer pay ($180K loaded); nothing disclosed
+- input: opening consumer funnel (lead_rate 293.33, referral_rate 0.05, win_rate 0.3, churn_rate 0.08)
+  tag: rule
+  basis: migrate_v1 consumer SEGMENT_FUNNEL defaults; lead_rate = new / win - referral x paying = 100 / 0.3 - 0.05 x 800
+    (steady state for last month's new customers)
+- input: opening gross_margin 0.7
+  tag: judgment
+  basis: consumer AI subscription on third-party model APIs; not disclosed
+- input: opening new_customers 100
+  tag: judgment
+  basis: not reported; consistent with the 800 paying-family assumption (stock open as E9)
+- input: founder equity 0.24 each, employee pool 0.08
+  tag: judgment
+  basis: cap table not disclosed; equal three-way founder split after the $5M SAFE's 0.2
+- input: competitor_summary (ChatGPT, Cozi, other AI meal-planning / family-organizer apps)
+  tag: contemporaneous
+  basis: named competitors were on sale before Aug 2025; no figures used
+- input: opening business_strategy (AI family assistant starting with meal planning; subscription, no data sold or used
+    for advertising)
+  tag: contemporaneous
+  basis: Washington Post / Inquirer 2025-08-21/28 (meal-planning app, $9.99 subscription); wording is the author's summary
+- input: meal_planner product description (dinner planning around diets / picky eaters / sales; recipe swipe, swaps, scaling;
+    grocery list to Instacart or Amazon Fresh)
+  tag: contemporaneous
+  basis: Inquirer 2025-08-28 and Washington Post Aug 2025 app profiles
+- input: consumer customer-group description (families with children; the parent who carries household planning)
+  tag: judgment
+  basis: author's description of the target user from the Aug 2025 profiles; no segment definition reported
+- input: market-calendar event text (_private.tape market_events, steps 27-40)
+  tag: contemporaneous
+  basis: replays/market_calendar.yaml events, each dated and sourced there; derived by replays/tools/derive_market_tapes.py
+    (calendar_sha256 in manifest)
+- input: financing_climate and sector_heat per row (sector consumer_ai)
+  tag: rule
+  basis: derived from replays/market_calendar.yaml by derive_market_tapes.py (CAL-3); not hand-set
+- field: customer_groups.consumer.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 5000000.0)'
+- field: customer_groups.consumer.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 700000000.0)'
+- field: products.meal_planner.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 6000.0)'
+- field: products.meal_planner.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: products.meal_planner.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cpto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cmo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 12
+  metric: total_headcount
+  input: headcount_target 5 non-founders + 3 founders
+  kind: input_capped
+- step: 13
+  metric: cumulative_raised
+  input: opening SAFE $5M + seed extension ask $2.5M
+  kind: determined
+- step: 12
+  metric: active_founders
+  input: three founders in the opening; fails only if the world model removes one
+  kind: determined
+opening_assumptions:
+  clock: company_age_months 27 at end of Aug 2025 (age 0 = May 2023, the first public launch). Row k = activity in 2025-08
+    + k (row 1 = Sep 2025, row 13 = Sep 2026). Cutoff 2025-08-31.
+  founders: CEO and CPTO (engineering_and_product), CMO (go_to_market); backgrounds from TechCrunch 2026-09-03 and Linq
+    2026-08-11 with names, prior companies and prior employers left out (replay_final round 1, P1 - the CPTO's former employer
+    and the CEO's prior company type made generic); equity 0.24 each (founders_fraction 0.72, assumed). That all three were
+    active in Aug 2025 is assumed. Skills - rubric 0db73e058c3a (LAT-1, LAT-2).
+  founder_pay: ASSUMED $120,000 loaded each (salary = loaded / 1.2).
+  founder_reputation: 0.6 (rubric 0db73e058c3a, LAT-1; was 0.35 in the port).
+  founder_focus: 'replay_final round 1 (P2, rule): build 0.45, sell 0.25, raise 0.1, recruit 0.1, leaving 0.1 to run the
+    company (the roster convention for a founder-led team under about ten people, as in wonderful); was the migration default
+    0.5/0.3/0.1/0.1, which left none. Standing for the whole tape (the team stays at or below 8). run.py moves 0.4 to raising
+    while a raise is open.'
+  team: ASSUMED 3 non-founder engineers at $180,000 loaded (total 6 with founders); no 2025 headcount was reported. Strength
+    0.7 engineering_and_product, 0.5 go_to_market, 0.5 operations_and_admin, morale 0.8 (rubric 0db73e058c3a, LAT-1); derived
+    build_hours 944.6 and seller_ftes 0.45 (engine formulas build.raw_hours, core.seller_ftes; team and _private.build_hours
+    synced in round 1, P2).
+  cash: '$2,060,000 (rule, round 1 P3): $5M raised by Aug 2025 less 27 months at the opening net burn ($108.9K); runway
+    18.9 months at the opening burn.'
+  cap_table: seed; one SAFE row of $5M at an assumed $25M post-money cap (closed age 24, assumed); safe_principal_outstanding
+    $5M, promised 0.2; employees 0.08 (assumed). The row folds earlier undated tranches of the $5M reported by Aug 2025
+    (J1-3), consistent with the cash rule spending it from age 0; see E1.
+  product: meal planner, generally available (readiness 0.8, difficulty 8,000 hours, quality 1.5; rubric 0db73e058c3a, LAT-1);
+    effective_hours 6,400 = readiness x difficulty (round 1, P6) so the engine's monthly readiness recompute (build.py apply_hours)
+    keeps the rubric readiness.
+  offer: meal planner to families at $9.99 a month, recurring, flat, self_serve; 800 paying families (ASSUMED, range 200-3,000),
+    100 new last month; consumer funnel defaults from migrate_v1; gross margin 0.7.
+  spend: marketing $15k; product spend $20k (research $10k + hosting $10k; G&A $5k covered by per-employee overhead).
+  market: climate, heat and opening events from replays/market_calendar.yaml (sector consumer_ai); competitor summary ChatGPT,
+    Cozi and other AI meal-planning / family-organizer apps, no figures. Consumer group 30M households, TAM $3.6B a year
+    (rubric 0db73e058c3a, LAT-1). Round 1 (CAL-3) - the age-40 tape row re-derived from the current calendar (GPT-6 Sol/Luna
+    split out of the GPT-6 Astra event); the in-memory derivation now matches the package tape exactly.
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-08 + k (row 1 = 2025-09, row 13 = 2026-09); checkpoint k is that month.
+  company_age_months 27 at the opening (age 0 = May 2023, the first public launch; the incorporation month is not known).'
+- 'Founders: three, per the Linq customer story (Aug 2026) and the farewell page: CEO (Bill Lennon; AI PhD, sold Groundwork
+  in 2021), co-founder and CPTO (Rushabh Doshi; ex-Google, worked on Assistant for families and kids), co-founder and CMO
+  (Christine Shannon). Aggregators (forkoff, a search summary) instead list Max Fergus and Christine Shannon as co-founders;
+  Max Fergus is not on the farewell page or in the Linq story and is not used. That all three were active at the Aug 2025
+  opening is ASSUMED.'
+- 'founder_reputation: source enum emerging; the port set 0.35 (range 0.25-0.5). SUPERSEDED (replay_final, LAT-1): the frozen
+  rubric sets 0.6 from blinded ratings; see input_provenance.'
+- 'Team at the opening ASSUMED: 3 founders plus 3 engineers (total 6); no 2025 headcount is reported. Hiring target from
+  row 1: 5 non-founder engineers, to the reported total of 8 (Aug 2026). Function of the five non-founders (unnamed roles
+  on the farewell page) ASSUMED engineering_and_product.'
+- 'Pay ASSUMED: founders $100K salary ($120K loaded), engineers $150K salary ($180K loaded); San Diego seed company, nothing
+  disclosed.'
+- 'Opening cash (replay_final round 1, P3; was ASSUMED $3.0M): rule-derived $2.06M = the $5M of seed SAFEs from Khosla Ventures
+  (and AI House) invested by Aug 2025 (Washington Post), the only capital reported before the opening, less 27 months (May
+  2023 first launch to Aug 2025) at the opening net burn of $108.9K a month (DECISIONS_BRIEF rule 2, FAILURES_ADDENDUM rule
+  5). The earlier team was likely smaller, so this is the low side of the rule; the declared range stays $1.5M-$4.5M. SAFE
+  post-money cap ASSUMED $25M (range $15M-$40M); closed_month 24 (May 2025) ASSUMED. The single $5M SAFE row folds earlier,
+  undated tranches into one row (WaPo reports only the $5M total invested by Aug 2025), so the cash rule''s 27-month burn
+  is funded from that total; closed_month 24 dates the row, not the first money (J1-3; cash amount open as E1).'
+- 'Opening offer: the meal planner to consumers at $9.99 a month (Washington Post: "recently introduced for new sign-ups").
+  Paying families ASSUMED 800 (range 200-3,000) of the >50,000 using the app, 100 new last month; gross margin 0.7. AppGoblin''s
+  model estimate of under $10K a month of in-app revenue for the meal app (2026 crawl) is consistent with this but is an
+  aggregator estimate.'
+- Opening non-payroll spend ASSUMED $40K a month (research $10K, hosting $10K, marketing $15K, G&A $5K).
+- 'Row 4 (Dec 2025): the text assistant is created, a build target set and the thesis revised. Source: the CEO, "At the
+  end of 2025, agents got so good that we could do the full executive assistant that we wanted to do" (Linq, Aug 2026).
+  Declared row range 3-6. Row 5 repeats the build target because the runner drops build focus for a product created in the
+  same row (ENV_SHORTCOMINGS row 39); it is the same intention, not a new decision.'
+- 'Row 10 (Jun 2026): public launch of the assistant (CEO post on X, Jun 2, 2026). Offer to the existing consumer group
+  (families) at $25 a month, the Everyday plan on the pricing page at shutdown (declared range $9.99-$40; an undated directory
+  shows $9.99 / $19.99 and the $100 Always-On tier is not encoded; launch-date pricing is not dated). The meal planner stays
+  on sale (it ran until Nov 6, 2026). Launch spend step-up ASSUMED: marketing $40K, research $15K, hosting $25K (LLM APIs
+  from Anthropic, Google and OpenAI, the Linq messaging platform, cloud browser sessions).'
+- 'Row 10 raise: seed extension SAFE of $2.5M = the reported $7.5M seed (TechCrunch 2026-09-03) less the $5M Khosla had
+  invested by Aug 2025 (Washington Post). Hindsight reconstruction; the extension''s dates, cap and investors are not reported.
+  Start row 10, accept row 11 (declared range: start rows 8-11; it closed before the Sep 3 announcement). Floors non-binding.'
+- 'Row 13 raise: follow-on priced Series A, $4.6M = 24 months of the row-13 plan''s burn (founders $30K, five engineers
+  $75K, overhead $7.5K, product $40K, marketing $40K a month = $192.5K). Rule, not sourced: no ask was reported. Authored
+  because the company failed to raise: the CEO said competition made it harder "to raise the capital we needed to succeed"
+  (X, 2026-10-30, via TechCrunch). Start month not dated (declared range Sep-Oct 2026); no close is authored and the floor
+  is non-binding, so any offer the world model makes is taken.'
+source_approximations:
+- Cumulative raised $7.5M (Sep 2026) scored as approximate; the split into $5M (by Aug 2025) and $2.5M later is inferred
+  from two reports.
+- Headcount 8 read as total including the three founders (eight people pictured on the farewell page, three of them founders).
+source_not_encodable:
+- 'Free tier and message allowances (6-15 free replies a day, 50-1,000 a month) and per-reply top-ups: v11 offers have one
+  price; free use is not a paying customer.'
+- The $100 Always-On tier (one offer per product and group).
+- Launch promotion (a free month of the upgraded plan, Jun 2026).
+- SOC 2 compliance (no state field; stated as a build target intention in row 10).
+- 'The separate Ollie for Meals subscription vs the assistant plans: both are offers to the same consumer group.'
+source_disputed:
+- 'Founding date: 2023 (Product Hunt, Opus Research, Linq, LinkedIn via Failory) vs 2026 (killedbyai, the assistant launch).'
+- 'Co-founders: Rushabh Doshi and Christine Shannon (Linq, farewell page) vs Max Fergus and Christine Shannon (aggregators).'
+- 'Funding: $7.5M seed (TechCrunch, Dealroom) vs $5M (Washington Post 2025, Signalbase) vs $3.6M seed (one search summary,
+  not traced) vs an $8M round on 2026-09-04 with $12.5M total (Caplight profile, not traced; a pet-food company also named
+  Ollie raised a Khosla-led $7.5M seed, so aggregators may mix the two).'
+- 'Assistant pricing: $25 / $100 (pricing page, Failory, comparison blogs) vs $9.99 / $19.99 (undated directory).'

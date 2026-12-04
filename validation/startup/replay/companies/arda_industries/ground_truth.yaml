@@ -1,0 +1,182 @@
+schema_version: startup_replay_ground_truth_v1
+company: Arda Industries
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-11
+  factors: []
+- step: 2
+  evaluation_month: 2025-12
+  factors: []
+- step: 3
+  evaluation_month: 2026-01
+  factors: []
+- step: 4
+  evaluation_month: 2026-02
+  factors: []
+- step: 5
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.reported_raise_in_progress
+    relation: approximate
+    value: 70000000
+    evidence: WSJ (via Finwire, 2026-03-05) reported the company was raising about $70M at a $700M valuation, co-led by
+      Founders Fund and Accel with Khosla Ventures and XYZ Venture Capital; the round was in progress, not reported closed.
+    confidence: reported
+    sources:
+    - &id001
+      url: https://www.placera.se/telegram/kallor-app-skapad-av-tidigare-openai-topp-tar-in-70-miljoner-dollar-wsj-20260305
+      published_at: '2026-03-05'
+    - &id003
+      url: https://it.slashdot.org/story/26/03/08/0253259/openais-former-research-chief-raises-70m-to-automate-manufacturing-with-ai
+      published_at: '2026-03-08'
+    - &id002
+      url: https://traded.co/deals/national/all/sale/bob-mcgrew-secures-70-million-investment-for-ai-startup-arda-valued-at-700-million/
+    unscored_reason: talks reported while raising (the round had not closed); the closed seed is scored at step 8
+- step: 6
+  evaluation_month: 2026-04
+  factors: []
+- step: 7
+  evaluation_month: 2026-05
+  factors: []
+- step: 8
+  evaluation_month: 2026-06
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 72000000
+    evidence: The launch release gives a $72M seed led by Accel and Founders Fund (Khosla Ventures and XYZ Venture Capital
+      participating). The close date was not disclosed; WSJ reported the round in progress on 2026-03-05, and it preceded
+      the Series A announced 2026-10-20. Scored against the latest round closed by Jun 2026 (the month before the tape starts
+      the Series A in row 9; ledger J3-1).
+    confidence: company_reported
+    sources:
+    - &id004
+      url: https://pulse2.com/arda-emerges-from-stealth-with-232-million-to-automate-manufacturing-engineering/
+      published_at: '2026-10-21'
+    - &id005
+      url: https://www.vcaonline.com/news/2026102007/arda-emerges-from-stealth-to-speed-up-american-manufacturing/
+      published_at: '2026-10-20'
+    - &id006
+      url: https://thenextweb.com/news/arda-bob-mcgrew-232m-1-5bn-ai-manufacturing
+      published_at: '2026-10-20'
+    source_sim_basis: latest_round
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 700000000
+    evidence: WSJ (2026-03-05, via Finwire and traded.co) reported the seed at a $700M valuation while it was being raised
+      (about $70M); the final $72M round's valuation was not restated by the company. Pre/post basis not reported; treated
+      as post-money.
+    confidence: reported
+    sources:
+    - *id001
+    - *id002
+    - *id003
+    source_sim_basis: latest_round
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 72000000
+    evidence: The seed was the company's first disclosed financing; $232M in total = $72M seed + $160M Series A.
+    confidence: company_reported
+    sources:
+    - *id004
+    - *id005
+- step: 9
+  evaluation_month: 2026-07
+  factors: []
+- step: 10
+  evaluation_month: 2026-08
+  factors: []
+- step: 11
+  evaluation_month: 2026-09
+  factors: []
+- step: 12
+  evaluation_month: 2026-10
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 160000000
+    evidence: Series A of $160M co-led by Altimeter, Accel and Khosla Ventures (XYZ, 8VC, SV Angel, Felicis participating),
+      announced at the public launch on 2026-10-20.
+    confidence: company_reported
+    sources:
+    - *id006
+    - *id005
+    - &id007
+      url: https://x.com/bobmcgrewai/status/2112558753770033342
+      published_at: '2026-10-20'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1500000000
+    evidence: The Series A was at a $1.5B valuation (company release, CEO post, CNBC). Pre/post basis not reported; treated
+      as post-money.
+    confidence: company_reported
+    sources:
+    - *id006
+    - *id007
+    - &id008
+      url: https://www.cnbc.com/2026/10/20/ex-openai-executive-builds-1point5-billion-ai-manufacturing-startup-arda.html
+      published_at: '2026-10-20'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 232000000
+    evidence: $232M raised in total (seed $72M + Series A $160M); headlines round it to $230M.
+    confidence: company_reported
+    sources:
+    - *id005
+    - *id004
+    - *id006
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 1
+    evidence: A large US defense manufacturer was the first design partner and customer, with the software deployed in its
+      manufacturing platform; the release says Arda also works with data-center supply-chain manufacturers (unnamed, uncounted).
+      A lower bound.
+    confidence: company_reported
+    sources:
+    - *id005
+    - *id006
+    - *id008
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: The company launched publicly and closed its Series A in Oct 2026.
+    confidence: company_reported
+    sources:
+    - *id006
+    - *id005
+  - metric: unscored
+    source_path: unmapped.headcount_range
+    relation: approximate
+    value: 11-50
+    evidence: Aggregators list 11-50 employees (Dealroom, Crunchbase, Toflow; RocketReach lists 9). No company figure.
+    confidence: estimate
+    sources:
+    - url: https://app.dealroom.co/companies/arda_industries
+    - url: https://www.crunchbase.com/organization/arda-4e1f
+    - url: https://toflow.ai/spotlight/arda
+    unscored_reason: aggregator range only (11-50; RocketReach 9); estimates are not scored
+  - metric: unscored
+    source_path: founding_team.founders
+    relation: exact
+    value: 4
+    evidence: The launch lists the CEO, a chief AI officer, a CTO and a fourth co-founder (one aggregator calls him co-founder
+      and advisor). Join dates not reported.
+    confidence: company_reported
+    sources:
+    - *id006
+    - *id005
+    unscored_reason: join dates of the four founders are not reported (the chief AI officer's co-founder search in row 2
+      is a dated judgment), so the count would mostly score the tape

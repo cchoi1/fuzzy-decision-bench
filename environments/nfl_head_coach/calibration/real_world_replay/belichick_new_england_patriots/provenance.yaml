@@ -1,0 +1,378 @@
+replay_id: belichick_new_england_patriots
+fixture_id: tenure_69c885f4
+team: New England Patriots
+coach: Bill Belichick
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2010
+  head_coach: Bill Belichick
+  offensive_coordinator: none titled
+  defensive_coordinator: none titled
+  notable_moves:
+  - Drafted CB Devin McCourty in round 1, No. 27 overall
+  - Drafted TE Rob Gronkowski (round 2, No. 42) and TE Aaron Hernandez (round 4, No. 113)
+  - Re-signed DT Vince Wilfork, 5 years / $40M with $25M guaranteed
+  - Signed TE Alge Crumpler as an unrestricted free agent
+  - Signed WR Torry Holt and DT Gerard Warren as free agents
+  - IN-SEASON, traded WR Randy Moss to Minnesota (Oct 6, 2010) and acquired WR Deion Branch from Seattle
+    (Oct 8, 2010)
+  notes: No titled offensive coordinator. Bill O'Brien's title was quarterbacks coach; he had been the
+    offensive play-caller since 2009, so the person running the offense did not change and oc_changed
+    is false. No titled defensive coordinator either. Dean Pees, the titled DC in 2009, departed after
+    that season and was not replaced, so dc_changed is true. Matt Patricia, then the linebackers coach,
+    took over defensive play-calling. ROUND 1 OF THE FOLLOWING (2011) DRAFT, full picture. New England's
+    OWN record-assigned slot was No. 28, and they traded it to New Orleans for New Orleans' 2011 second-rounder
+    (No. 56) and New Orleans' 2012 first-rounder. The pick they actually used, No. 17 on OT Nate Solder,
+    came from Oakland via the 2009 Richard Seymour trade and was not moved up or down within the draft,
+    hence traded_up_or_down none. A consumer reading next_draft_first_round_pick as "own record-assigned
+    slot" should substitute 28 and `down`. Belichick lost the divisional round at home to the Jets despite
+    the NFL's best record.
+  sources:
+  - name: Wikipedia 2010 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2010_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, coaching staff titles, 2010 draft picks,
+      offseason signings, in-season trade dates
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: Wikipedia Bill O'Brien (American football)
+    url: https://en.wikipedia.org/wiki/Bill_O%27Brien_(American_football)
+    covers: offensive_coordinator, oc_changed (title was quarterbacks coach in 2010, promoted to OC February
+      2011)
+  - name: Wikipedia Matt Patricia
+    url: https://en.wikipedia.org/wiki/Matt_Patricia
+    covers: defensive_coordinator, dc_changed (linebackers coach in 2010, calling defensive plays after
+      Pees left)
+  - name: Wikipedia 2011 NFL draft
+    url: https://en.wikipedia.org/wiki/2011_NFL_draft
+    covers: next_draft_first_round_pick, traded_up_or_down
+  - name: Wikipedia 2011 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2011_New_England_Patriots_season
+    covers: disposal of the own No. 28 pick to New Orleans, own_first_round_slot
+- season: 2011
+  head_coach: Bill Belichick
+  offensive_coordinator: Bill O'Brien
+  defensive_coordinator: none titled
+  notable_moves:
+  - Promoted QB coach Bill O'Brien to offensive coordinator (February 2011)
+  - Drafted OT Nate Solder in round 1, No. 17 overall
+  - Traded for WR Chad Ochocinco from Cincinnati (July 2011)
+  - Traded for DT Albert Haynesworth from Washington (July 2011)
+  - Signed DE Andre Carter and DE Shaun Ellis as free agents
+  - Signed DE Mark Anderson as a free agent
+  notes: Lost Super Bowl XLVI to the Giants 17-21. Bill O'Brien was promoted to titled offensive coordinator
+    in February 2011 but had already been the play-caller in 2009 and 2010, so the person running the
+    offense did not change and oc_changed is false under this file's convention. A consumer keying on
+    the title string would set it true. Still no titled defensive coordinator. Matt Patricia (safeties
+    coach in 2011) continued calling the defense. 2011 was the lockout year, so free agency did not open
+    until late July, which is why the veteran additions cluster in July rather than March. ROUND 1 OF
+    THE FOLLOWING (2012) DRAFT, full picture. New England went in holding TWO firsts, their own No. 31
+    (Super Bowl loser's slot) and New Orleans' No. 27 from the 2011 trade-down. They traded up with BOTH.
+    No. 27 plus No. 93 went to Cincinnati for No. 21 (DE Chandler Jones), and No. 31 plus No. 126 went
+    to Denver for No. 25 (LB Dont'a Hightower). Own record-assigned slot was 31.
+  sources:
+  - name: Wikipedia 2011 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2011_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, offensive_coordinator, 2011 draft
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: Wikipedia Matt Patricia
+    url: https://en.wikipedia.org/wiki/Matt_Patricia
+    covers: defensive_coordinator none titled in 2011 (safeties coach), promoted to DC in 2012
+  - name: NFL.com Patriots trade up for Chandler Jones, Dont'a Hightower
+    url: https://www.nfl.com/news/patriots-trade-up-for-chandler-jones-dont-a-hightower-09000d5d828a467d
+    covers: next_draft_first_round_pick, traded_up_or_down, both round-1 trade-ups, own_first_round_slot
+  - name: Wikipedia 2012 NFL draft
+    url: https://en.wikipedia.org/wiki/2012_NFL_draft
+    covers: round-1 pick numbers and originating teams
+- season: 2012
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: Matt Patricia
+  notable_moves:
+  - Hired Josh McDaniels as offensive coordinator after Bill O'Brien left for Penn State
+  - Promoted Matt Patricia to defensive coordinator
+  - Traded up twice in round 1 for DE Chandler Jones (No. 21) and LB Dont'a Hightower (No. 25)
+  - Signed WR Brandon Lloyd, 3 years / $12M (March 17, 2012)
+  - Applied the franchise tag to WR Wes Welker, who signed the 1-year, $9.5M tender (May 15, 2012)
+  - Signed S Steve Gregory (March 15, 2012)
+  - Released WR Chad Ochocinco (June 2012)
+  notes: Lost the AFC Championship Game at home to Baltimore 13-28. Genuine offensive coordinator change,
+    O'Brien to McDaniels. Matt Patricia received the DC title this year but had been calling the defense
+    since Pees left after 2009, so dc_changed is false under this file's convention; a consumer keying
+    on the title string would set it true. ROUND 1 OF THE FOLLOWING (2013) DRAFT. New England held no
+    first-round pick. Their own record-assigned slot was No. 29, traded to Minnesota for Minnesota's second-,
+    third-, fourth- and seventh-round picks, hence traded_up_or_down down.
+  sources:
+  - name: Wikipedia 2012 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2012_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, coordinators, offseason moves
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: Wikipedia 2013 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2013_New_England_Patriots_season
+    covers: next_draft_first_round_pick, traded_up_or_down (No. 29 traded to Minnesota), own_first_round_slot
+  - name: Patriots.com Patriots name WR Wes Welker as 2012 franchise player
+    url: https://www.patriots.com/news/patriots-name-wr-wes-welker-as-2012-franchise-player-179946
+    covers: Wes Welker franchise tag
+  - name: Wikipedia Matt Patricia
+    url: https://en.wikipedia.org/wiki/Matt_Patricia
+    covers: dc_changed, promotion to defensive coordinator in 2012
+- season: 2013
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: Matt Patricia
+  notable_moves:
+  - Signed WR Danny Amendola after WR Wes Welker left for Denver
+  - Traded for RB LeGarrette Blount from Tampa Bay
+  - Traded their own first-round pick (No. 29) to Minnesota for second-, third-, fourth- and seventh-round
+    picks
+  - Signed QB Tim Tebow (released before the season)
+  - Released TE Aaron Hernandez (June 26, 2013, following his arrest)
+  - RB Danny Woodhead departed for San Diego
+  notes: Lost the AFC Championship Game at Denver 16-26. No first-round pick in the 2013 draft, having
+    traded No. 29 to Minnesota. ROUND 1 OF THE FOLLOWING (2014) DRAFT. New England's own record-assigned
+    slot was No. 29 and they kept and used it on DT Dominique Easley, so the recorded value and the own-slot
+    reading agree and there was no round-1 movement.
+  sources:
+  - name: Wikipedia 2013 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2013_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, coordinators, offseason moves, 2013 first-round
+      trade
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: Wikipedia 2014 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2014_New_England_Patriots_season
+    covers: next_draft_first_round_pick (No. 29, Dominique Easley), traded_up_or_down, own_first_round_slot
+- season: 2014
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: Matt Patricia
+  notable_moves:
+  - Signed CB Darrelle Revis, 1 year / $12M with a second year that was never expected to be exercised
+    (March 12, 2014)
+  - Signed CB Brandon Browner
+  - Signed WR Brandon LaFell
+  - CB Aqib Talib departed for Denver
+  - Drafted DT Dominique Easley in round 1, No. 29 overall
+  - Traded G Logan Mankins to Tampa Bay for TE Tim Wright and a fourth-round pick (Aug 26, 2014, just
+    before the season opener)
+  notes: Won Super Bowl XLIX over Seattle 28-24. The Revis contract's inflated second year existed to
+    block the franchise tag and he left after one season. The Mankins trade landed in late August, i.e.
+    after training camp opened rather than in the March-to-May offseason proper. No archived Over The
+    Cap capture exists at the 2014 league-year open (Wayback's first OTC capture is Aug 2014), so both
+    cap fields are UNVERIFIED. ROUND 1 OF THE FOLLOWING (2015) DRAFT. Own record-assigned slot as Super
+    Bowl winner was No. 32, kept and used on DT Malcom Brown, no round-1 movement.
+  sources:
+  - name: Wikipedia 2014 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2014_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, coordinators, 2014 draft, offseason moves
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: ESPN Darrelle Revis agrees with Patriots
+    url: https://www.espn.com/boston/nfl/story/_/id/10597820/darrelle-revis-agrees-new-england-patriots
+    covers: Revis contract terms
+  - name: Wikipedia 2015 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2015_New_England_Patriots_season
+    covers: next_draft_first_round_pick (No. 32, Malcom Brown), traded_up_or_down, own_first_round_slot
+- season: 2015
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: Matt Patricia
+  notable_moves:
+  - Declined DT Vince Wilfork's option and released him after 11 seasons (March 2015)
+  - CB Darrelle Revis returned to the New York Jets in free agency
+  - Signed DE Jabaal Sheard
+  - Signed TE Scott Chandler
+  - Drafted DT Malcom Brown in round 1, No. 32 overall
+  - RB Shane Vereen and RB Stevan Ridley departed in free agency
+  notes: 'Lost the AFC Championship Game at Denver 18-20. IMPORTANT CAVEAT ON next_draft_first_round_pick.
+    New England had NO first-round pick in the 2016 draft, but it was FORFEITED as part of the Deflategate
+    penalty, not traded away, so next_draft_first_round_pick is NONE_FORFEITED rather than NONE_TRADED_AWAY.
+    traded_up_or_down is none because no trade occurred. own_first_round_slot is UNVERIFIED rather than
+    a number. This is the one season where the record-earned slot is not an observable fact: New England''s
+    row in the 2016 draft table reads "Selection forfeited" and round 1 ran only through No. 31, Seattle
+    taking OT Germain Ifedi last, so no selection anywhere in that draft corresponds to New England''s
+    would-be slot. Every OTHER traded slot in this file was actually exercised by the acquiring team and
+    is recorded as a number on that basis. Their 12-4 record would have earned roughly No. 29, but that
+    figure is a counterfactual reconstruction and is deliberately left out of the field. Cap figures read
+    from the Over The Cap capture of 2015-03-16, six days after the 2015 league year opened, from the
+    table labelled Base Salary Cap $143,280,000. Exact values, $12,798,687 cap space and $10,483,486 dead
+    money, against an adjusted team cap of $144,016,484 with 62 players under contract.'
+  sources:
+  - name: Wikipedia 2015 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2015_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, coordinators, 2015 draft, offseason moves
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: ESPN Vince Wilfork option declined by Patriots
+    url: https://www.espn.com/boston/nfl/story/_/id/12425466/vince-wilfork-option-declined-new-england-patriots
+    covers: Wilfork release
+  - name: Over The Cap salary cap space, Wayback capture 2015-03-16
+    url: https://web.archive.org/web/20150316194358/http://overthecap.com/salary-cap-space
+    covers: cap_space_usd_millions, dead_cap_usd_millions, cap_snapshot
+  - name: Wikipedia 2016 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2016_New_England_Patriots_season
+    covers: next_draft_first_round_pick, the forfeited 2016 first-round selection
+  - name: Wikipedia 2016 NFL draft
+    url: https://en.wikipedia.org/wiki/2016_NFL_draft
+    covers: own_first_round_slot UNVERIFIED (New England's row reads Selection forfeited and round 1 ended
+      at No. 31)
+- season: 2016
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: Matt Patricia
+  notable_moves:
+  - Traded DE Chandler Jones to Arizona for G Jonathan Cooper and a 2016 second-round pick
+  - Traded for TE Martellus Bennett from Chicago
+  - Signed DE Chris Long
+  - Signed LB Shea McClellin
+  - Signed WR Chris Hogan away from Buffalo
+  - Released WR Brandon LaFell and TE Scott Chandler
+  notes: Won Super Bowl LI over Atlanta 34-28 in overtime after trailing 28-3. Had no first-round pick
+    of their own in this draft either, forfeited for Deflategate. ROUND 1 OF THE FOLLOWING (2017) DRAFT.
+    Own record-assigned slot as Super Bowl winner was No. 32, and it was traded, together with a third-rounder,
+    to New Orleans for WR Brandin Cooks. traded_up_or_down is none because that was a pick-for-veteran
+    trade, not a move up or down the board. Cap figures read from the Over The Cap capture of 2016-03-13,
+    four days after the 2016 league year opened, from the table labelled Base Salary Cap $155,270,000.
+    Exact values, $18,264,799 cap space and $6,798,400 dead money, against an adjusted team cap of $159,080,851
+    with 62 players under contract.
+  sources:
+  - name: Wikipedia 2016 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2016_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, coordinators, forfeited first-round pick,
+      offseason moves
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: Over The Cap salary cap space, Wayback capture 2016-03-13
+    url: https://web.archive.org/web/20160313022811/http://overthecap.com/salary-cap-space
+    covers: cap_space_usd_millions, dead_cap_usd_millions, cap_snapshot
+  - name: Wikipedia 2017 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2017_New_England_Patriots_season
+    covers: next_draft_first_round_pick, the No. 32 pick traded to New Orleans for Brandin Cooks, own_first_round_slot
+- season: 2017
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: Matt Patricia
+  notable_moves:
+  - Traded first- and third-round picks to New Orleans for WR Brandin Cooks
+  - Signed CB Stephon Gilmore, 5 years / $65M
+  - Re-signed LB Dont'a Hightower, 4 years / $43.5M
+  - Traded for TE Dwayne Allen from Indianapolis
+  - Signed RB Rex Burkhead, 1 year / $3.15M
+  - TE Martellus Bennett, RB LeGarrette Blount and DE Chris Long all departed
+  notes: Lost Super Bowl LII to Philadelphia 33-41. ROUND 1 OF THE FOLLOWING (2018) DRAFT. New England
+    held TWO firsts and used both. No. 23 came from the Los Angeles Rams in the Brandin Cooks trade and
+    became OT Isaiah Wynn, and their OWN record-assigned slot as Super Bowl loser, No. 31, became RB Sony
+    Michel. The recorded value is the earlier of the two; a consumer wanting the own slot should substitute
+    31. Neither pick involved moving up or down the board. Cap figures read from the Over The Cap capture
+    of 2017-03-10, one day after the 2017 league year opened, from the table labelled Base Salary Cap
+    $167,000,000. Exact values, $48,699,479 cap space and $1,422,690 dead money, against an adjusted team
+    cap of $173,298,888 with 57 players under contract. This is by far the largest cap-space figure in
+    the tenure and is a genuine outlier, driven by a large carryover plus a very early capture (only 57
+    players on the books) rather than by a data error, but it is the least directly comparable of the
+    five verified readings.
+  sources:
+  - name: Wikipedia 2017 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2017_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, coordinators, offseason moves, Cooks trade
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: Over The Cap salary cap space, Wayback capture 2017-03-10
+    url: https://web.archive.org/web/20170310180119/http://overthecap.com/salary-cap-space
+    covers: cap_space_usd_millions, dead_cap_usd_millions, cap_snapshot
+  - name: Wikipedia 2018 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2018_New_England_Patriots_season
+    covers: next_draft_first_round_pick (No. 23 Isaiah Wynn and own No. 31 Sony Michel), own_first_round_slot
+- season: 2018
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: none titled
+  notable_moves:
+  - DC Matt Patricia left to become head coach of the Detroit Lions (Feb 5, 2018) and was not replaced
+  - Traded WR Brandin Cooks and a fourth-round pick to the Los Angeles Rams for the No. 23 and No. 198
+    picks
+  - OT Nate Solder departed for the New York Giants, 4 years / $62M
+  - Signed DE Adrian Clayborn, 2 years / $12M
+  - Re-signed RB Rex Burkhead, 3 years / $9.75M
+  - Drafted OT Isaiah Wynn (No. 23) and RB Sony Michel (No. 31)
+  - IN-SEASON, traded for WR Josh Gordon from Cleveland (Sept 17, 2018)
+  notes: Won Super Bowl LIII over the Los Angeles Rams 13-3. Real defensive coordinator change. Matt Patricia
+    left for Detroit and Belichick gave nobody the title. Linebackers coach Brian Flores called the defense
+    all season without the DC title, then left to become head coach of the Dolphins. ROUND 1 OF THE FOLLOWING
+    (2019) DRAFT. Own record-assigned slot as Super Bowl winner was No. 32, kept and used on WR N'Keal
+    Harry, no round-1 movement, so the recorded value and the own-slot reading agree. Cap figures read
+    from the Over The Cap capture of 2018-03-16, two days after the 2018 league year opened, from the
+    table labelled Base Salary Cap $177,200,000. Exact values, $15,627,917 cap space and $2,590,423 dead
+    money, with 65 players under contract.
+  sources:
+  - name: Wikipedia 2018 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2018_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, offensive_coordinator, 2018 draft, offseason
+      moves
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: ESPN Brian Flores to call Patriots defensive plays without DC title
+    url: https://www.espn.com/nfl/story/_/id/22677963/brian-flores-lead-new-england-patriots-defense-title
+    covers: defensive_coordinator none titled, dc_changed, de facto play-caller
+  - name: Over The Cap salary cap space, Wayback capture 2018-03-16
+    url: https://web.archive.org/web/20180316194335/https://overthecap.com/salary-cap-space
+    covers: cap_space_usd_millions, dead_cap_usd_millions, cap_snapshot
+  - name: Wikipedia 2019 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2019_New_England_Patriots_season
+    covers: next_draft_first_round_pick (No. 32, N'Keal Harry), own_first_round_slot
+- season: 2019
+  head_coach: Bill Belichick
+  offensive_coordinator: Josh McDaniels
+  defensive_coordinator: none titled
+  notable_moves:
+  - TE Rob Gronkowski announced his retirement (March 24, 2019)
+  - Incoming DC Greg Schiano resigned before officially starting (March 28, 2019) and was not replaced
+  - DE Trey Flowers departed for Detroit, OT Trent Brown for Oakland and DT Malcom Brown for New Orleans
+  - Re-signed CB Jason McCourty, 2 years / $10M
+  - Traded a 2020 fifth-round pick to Philadelphia for DE Michael Bennett (March 14, 2019)
+  - Drafted WR N'Keal Harry in round 1, No. 32 overall
+  - IN-SEASON, acquired WR Mohamed Sanu from Atlanta for a 2020 second-round pick (Oct 22, 2019)
+  notes: Lost at home in the wild-card round to Tennessee 13-20, Tom Brady's final game as a Patriot.
+    Belichick had hired Greg Schiano as defensive coordinator after Brian Flores left for Miami, but Schiano
+    resigned in March before the title was ever formally announced and no replacement was named, so the
+    team carried no titled DC. Belichick, Steve Belichick and Jerod Mayo ran the unit. dc_changed is true
+    because the person running the defense genuinely changed, Brian Flores having left for Miami, even
+    though the title string is `none titled` in both 2018 and 2019 and a consumer diffing that string
+    alone would read it as unchanged. ROUND 1 OF THE FOLLOWING (2020) DRAFT. New England held no first-round
+    pick. Their own record-assigned slot was No. 23, traded to the Los Angeles Chargers for the No. 37
+    and No. 71 picks, hence traded_up_or_down down. CAP CAVEAT. The Wayback record for Over The Cap jumps
+    from 2019-03-11, two days before the league year opened, straight to 2019-03-22, nine days after.
+    The later capture is used and labelled post_free_agency_wave rather than league_year_open, so this
+    reading is NOT directly comparable to 2015-2018. Exact values from the table labelled Base Salary
+    Cap $188,200,000 are $5,546,673 cap space and $2,706,368 dead money with 65 players under contract.
+    The rejected pre-league-year capture read $16,559,221 and $706,368 with 56 players.
+  sources:
+  - name: Wikipedia 2019 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2019_New_England_Patriots_season
+    covers: games_played, record, playoff_result, head_coach, offensive_coordinator, 2019 draft, offseason
+      moves
+  - name: Wikipedia List of New England Patriots seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_England_Patriots_seasons
+    covers: record and playoff_result cross-check
+  - name: ESPN Schiano abruptly resigns from Patriots staff
+    url: https://www.espn.com/nfl/story/_/id/26382138/schiano-abruptly-resigns-patriots-staff
+    covers: defensive_coordinator none titled, dc_changed
+  - name: NFL.com Patriots TE Rob Gronkowski announces retirement
+    url: https://www.nfl.com/news/patriots-te-rob-gronkowski-announces-retirement-0ap3000001024012
+    covers: Gronkowski retirement date
+  - name: Over The Cap salary cap space, Wayback capture 2019-03-22
+    url: https://web.archive.org/web/20190322154655/https://overthecap.com/salary-cap-space
+    covers: cap_space_usd_millions, dead_cap_usd_millions, cap_snapshot
+  - name: Wikipedia 2020 New England Patriots season
+    url: https://en.wikipedia.org/wiki/2020_New_England_Patriots_season
+    covers: next_draft_first_round_pick, traded_up_or_down (No. 23 traded to the Chargers), own_first_round_slot

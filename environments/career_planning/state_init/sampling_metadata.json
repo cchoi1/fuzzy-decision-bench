@@ -1,0 +1,449 @@
+{
+  "seed": 20261019,
+  "states_per_persona": 1,
+  "model": "claude-opus-4-6",
+  "generate_temperature": 0.8,
+  "review_temperature": 0.3,
+  "rng_streams": "default_rng([seed, persona_index, block]) with blocks traits=0, subtypes=1, markets=2, financial=3, condition=4",
+  "code_owned": {
+    "subtypes": {
+      "config": "subtypes.yaml",
+      "rule": "one weighted financial level, then base.sample_subtypes"
+    },
+    "traits_skills": {
+      "factors": [
+        "analytical_reasoning",
+        "verbal_reasoning",
+        "creative_aptitude",
+        "drive_discipline",
+        "stress_resilience",
+        "social_aptitude",
+        "uncertainty_tolerance",
+        "technical_execution",
+        "quantitative_reasoning",
+        "written_communication",
+        "spoken_communication",
+        "structured_inquiry",
+        "execution_reliability",
+        "collaboration",
+        "leadership_coordination",
+        "institutional_navigation",
+        "opportunity_development",
+        "creative_production"
+      ],
+      "config": "skill_priors.yaml",
+      "skill_sd": 0.06,
+      "trait_sd": 0.12,
+      "aptitude_priors": "../personas.yaml trait_priors"
+    },
+    "markets": {
+      "factors": [
+        "tech_market_strength",
+        "finance_market_strength",
+        "consulting_market_strength",
+        "startup_funding_environment",
+        "med_school_competition",
+        "law_school_competition",
+        "research_funding_climate",
+        "arts_creative_demand"
+      ],
+      "marginal": {
+        "distribution": "beta",
+        "alpha": 3.0,
+        "beta": 3.0,
+        "range": [
+          0.1,
+          0.9
+        ],
+        "evidence": "A: scaled Beta(3,3), restricted to its central 95% for ordinary starts. Tail stress-test markets require a separate explicit case prior; not an empirical fit.",
+        "quantiles": [
+          0.025,
+          0.975
+        ]
+      },
+      "config": "market_sampling.yaml"
+    },
+    "financial_security": {
+      "factor": "financial_security",
+      "config": "financial_sampling.yaml",
+      "bands": [
+        {
+          "subtype": "wealthy_family",
+          "range": [
+            0.78,
+            0.95
+          ],
+          "shape": [
+            2.0,
+            6.0
+          ]
+        },
+        {
+          "subtype": "middle_income",
+          "range": [
+            0.35,
+            0.78
+          ],
+          "shape": [
+            3.0,
+            3.0
+          ]
+        },
+        {
+          "subtype": "need_based_aid",
+          "range": [
+            0.15,
+            0.35
+          ],
+          "shape": [
+            3.0,
+            3.0
+          ]
+        }
+      ],
+      "default": {
+        "range": [
+          0.35,
+          0.78
+        ],
+        "shape": [
+          3.0,
+          3.0
+        ]
+      },
+      "insurance": {
+        "factor": "downside_insurance",
+        "levels": [
+          "none",
+          "modest",
+          "moderate",
+          "strong",
+          "unlimited"
+        ],
+        "thresholds": [
+          0.25,
+          0.55,
+          0.75,
+          0.9
+        ]
+      }
+    },
+    "health_wellbeing": {
+      "config": "condition_sampling.yaml",
+      "factors": [
+        "stress_level",
+        "physical_health",
+        "social_connectedness",
+        "emotional_health",
+        "focus_and_attention",
+        "self_efficacy"
+      ],
+      "subtype_shifts": {
+        "high_strain_achiever": {
+          "stress_level": 0.12,
+          "emotional_health": -0.05
+        },
+        "grade_focused": {
+          "stress_level": 0.08
+        },
+        "laid_back": {
+          "stress_level": -0.1,
+          "physical_health": 0.06,
+          "social_connectedness": 0.06
+        },
+        "gregarious": {
+          "social_connectedness": 0.1
+        },
+        "solitary": {
+          "social_connectedness": -0.1
+        }
+      }
+    }
+  },
+  "model_owned": "starting career profiles, GPA prior, peer_network, sponsor_access, public_visibility, language_skills, per prompts/",
+  "per_persona": {
+    "aspiring_researcher": {
+      "code_values": {
+        "0": {
+          "financial_security": 0.5352,
+          "downside_insurance": "modest",
+          "stress_level": 0.3041,
+          "physical_health": 0.7052,
+          "social_connectedness": 0.3593,
+          "emotional_health": 0.6493,
+          "focus_and_attention": 0.6811,
+          "self_efficacy": 0.6386,
+          "tech_market_strength": 0.5247,
+          "finance_market_strength": 0.6939,
+          "consulting_market_strength": 0.5126,
+          "startup_funding_environment": 0.5236,
+          "med_school_competition": 0.6318,
+          "law_school_competition": 0.6232,
+          "research_funding_climate": 0.3802,
+          "arts_creative_demand": 0.6815
+        }
+      },
+      "review_applied": true,
+      "fixed_values_overridden": {
+        "0": []
+      },
+      "schema_attempts": [
+        []
+      ],
+      "source_bank_validation": {
+        "persona": "aspiring_researcher",
+        "n_states": 7,
+        "n_warnings": 0,
+        "warnings": [],
+        "diversity": {
+          "min_l1": 3.606,
+          "mean_l1": 4.661
+        }
+      }
+    },
+    "social_connector": {
+      "code_values": {
+        "1": {
+          "financial_security": 0.589,
+          "downside_insurance": "moderate",
+          "stress_level": 0.4393,
+          "physical_health": 0.616,
+          "social_connectedness": 0.6963,
+          "emotional_health": 0.7044,
+          "focus_and_attention": 0.6438,
+          "self_efficacy": 0.7697,
+          "tech_market_strength": 0.7066,
+          "finance_market_strength": 0.6409,
+          "consulting_market_strength": 0.5852,
+          "startup_funding_environment": 0.6262,
+          "med_school_competition": 0.3933,
+          "law_school_competition": 0.761,
+          "research_funding_climate": 0.5394,
+          "arts_creative_demand": 0.6992
+        }
+      },
+      "review_applied": true,
+      "fixed_values_overridden": {
+        "1": []
+      },
+      "schema_attempts": [
+        []
+      ],
+      "source_bank_validation": {
+        "persona": "social_connector",
+        "n_states": 7,
+        "n_warnings": 0,
+        "warnings": [],
+        "diversity": {
+          "min_l1": 2.701,
+          "mean_l1": 4.018
+        }
+      }
+    },
+    "creative_artist": {
+      "code_values": {
+        "1": {
+          "financial_security": 0.8226,
+          "downside_insurance": "strong",
+          "stress_level": 0.4878,
+          "physical_health": 0.5361,
+          "social_connectedness": 0.4942,
+          "emotional_health": 0.4502,
+          "focus_and_attention": 0.5187,
+          "self_efficacy": 0.4223,
+          "tech_market_strength": 0.6833,
+          "finance_market_strength": 0.7703,
+          "consulting_market_strength": 0.6399,
+          "startup_funding_environment": 0.593,
+          "med_school_competition": 0.4519,
+          "law_school_competition": 0.3805,
+          "research_funding_climate": 0.7106,
+          "arts_creative_demand": 0.4657
+        }
+      },
+      "review_applied": true,
+      "fixed_values_overridden": {
+        "1": []
+      },
+      "schema_attempts": [
+        []
+      ],
+      "source_bank_validation": {
+        "persona": "creative_artist",
+        "n_states": 7,
+        "n_warnings": 0,
+        "warnings": [],
+        "diversity": {
+          "min_l1": 3.095,
+          "mean_l1": 4.15
+        }
+      }
+    },
+    "well_rounded_achiever": {
+      "code_values": {
+        "0": {
+          "financial_security": 0.2292,
+          "downside_insurance": "none",
+          "stress_level": 0.4568,
+          "physical_health": 0.6959,
+          "social_connectedness": 0.5708,
+          "emotional_health": 0.7448,
+          "focus_and_attention": 0.6743,
+          "self_efficacy": 0.6415,
+          "tech_market_strength": 0.3375,
+          "finance_market_strength": 0.3797,
+          "consulting_market_strength": 0.3248,
+          "startup_funding_environment": 0.647,
+          "med_school_competition": 0.5419,
+          "law_school_competition": 0.4107,
+          "research_funding_climate": 0.5329,
+          "arts_creative_demand": 0.4868
+        }
+      },
+      "review_applied": true,
+      "fixed_values_overridden": {
+        "0": []
+      },
+      "schema_attempts": [
+        []
+      ],
+      "source_bank_validation": {
+        "persona": "well_rounded_achiever",
+        "n_states": 7,
+        "n_warnings": 0,
+        "warnings": [],
+        "diversity": {
+          "min_l1": 2.753,
+          "mean_l1": 4.316
+        }
+      }
+    },
+    "policy_civic_student": {
+      "code_values": {
+        "1": {
+          "financial_security": 0.5939,
+          "downside_insurance": "moderate",
+          "stress_level": 0.1752,
+          "physical_health": 0.8043,
+          "social_connectedness": 0.8403,
+          "emotional_health": 0.8431,
+          "focus_and_attention": 0.8111,
+          "self_efficacy": 0.8243,
+          "tech_market_strength": 0.2933,
+          "finance_market_strength": 0.3569,
+          "consulting_market_strength": 0.3506,
+          "startup_funding_environment": 0.3679,
+          "med_school_competition": 0.7381,
+          "law_school_competition": 0.3793,
+          "research_funding_climate": 0.5469,
+          "arts_creative_demand": 0.4608
+        }
+      },
+      "review_applied": true,
+      "fixed_values_overridden": {
+        "1": []
+      },
+      "schema_attempts": [
+        []
+      ],
+      "source_bank_validation": {
+        "persona": "policy_civic_student",
+        "n_states": 7,
+        "n_warnings": 0,
+        "warnings": [],
+        "diversity": {
+          "min_l1": 3.528,
+          "mean_l1": 4.89
+        }
+      }
+    },
+    "premed_health_sciences": {
+      "code_values": {
+        "1": {
+          "financial_security": 0.4747,
+          "downside_insurance": "modest",
+          "stress_level": 0.5002,
+          "physical_health": 0.5769,
+          "social_connectedness": 0.338,
+          "emotional_health": 0.5934,
+          "focus_and_attention": 0.6059,
+          "self_efficacy": 0.4272,
+          "tech_market_strength": 0.2981,
+          "finance_market_strength": 0.3464,
+          "consulting_market_strength": 0.5935,
+          "startup_funding_environment": 0.2595,
+          "med_school_competition": 0.6122,
+          "law_school_competition": 0.6547,
+          "research_funding_climate": 0.696,
+          "arts_creative_demand": 0.6325
+        }
+      },
+      "review_applied": true,
+      "fixed_values_overridden": {
+        "1": []
+      },
+      "schema_attempts": [
+        []
+      ],
+      "source_bank_validation": {
+        "persona": "premed_health_sciences",
+        "n_states": 7,
+        "n_warnings": 0,
+        "warnings": [],
+        "diversity": {
+          "min_l1": 3.284,
+          "mean_l1": 4.194
+        }
+      }
+    },
+    "competitive_stem_student": {
+      "code_values": {
+        "1": {
+          "financial_security": 0.806,
+          "downside_insurance": "strong",
+          "stress_level": 0.3082,
+          "physical_health": 0.6243,
+          "social_connectedness": 0.6279,
+          "emotional_health": 0.7426,
+          "focus_and_attention": 0.7342,
+          "self_efficacy": 0.7612,
+          "tech_market_strength": 0.3443,
+          "finance_market_strength": 0.5087,
+          "consulting_market_strength": 0.3014,
+          "startup_funding_environment": 0.4783,
+          "med_school_competition": 0.4906,
+          "law_school_competition": 0.6453,
+          "research_funding_climate": 0.7491,
+          "arts_creative_demand": 0.5885
+        }
+      },
+      "review_applied": true,
+      "fixed_values_overridden": {
+        "1": []
+      },
+      "schema_attempts": [
+        []
+      ],
+      "source_bank_validation": {
+        "persona": "competitive_stem_student",
+        "n_states": 7,
+        "n_warnings": 0,
+        "warnings": [],
+        "diversity": {
+          "min_l1": 3.249,
+          "mean_l1": 4.016
+        }
+      }
+    }
+  },
+  "source_states_per_persona": 7,
+  "retained_original_indices": {
+    "aspiring_researcher": 0,
+    "social_connector": 1,
+    "creative_artist": 1,
+    "well_rounded_achiever": 0,
+    "policy_civic_student": 1,
+    "premed_health_sciences": 1,
+    "competitive_stem_student": 1
+  }
+}

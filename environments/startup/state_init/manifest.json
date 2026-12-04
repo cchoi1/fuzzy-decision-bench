@@ -1,0 +1,56 @@
+[
+ {
+  "index": 0,
+  "name": "research_lead_post_training",
+  "provenance": {
+   "source": "opening_lab/idx0_v2",
+   "lab_code": "startup_opening_lab_v3_20261106",
+   "round": 4
+  }
+ },
+ {
+  "index": 1,
+  "name": "voice_infra_founders",
+  "provenance": {
+   "source": "opening_lab/idx1_v3b",
+   "lab_code": "startup_opening_lab_v3_20261106",
+   "round": 4
+  }
+ },
+ {
+  "index": 2,
+  "name": "district_science_program",
+  "provenance": {
+   "source": "opening_lab/idx3_v3",
+   "lab_code": "startup_opening_lab_v3_20261106",
+   "round": 4
+  }
+ },
+ {
+  "index": 3,
+  "name": "open_source_maintainer_enterprise",
+  "provenance": {
+   "source": "opening_lab/idx4_v2",
+   "lab_code": "startup_opening_lab_v3_20261106",
+   "round": 4
+  }
+ },
+ {
+  "index": 4,
+  "name": "commerce_platform_squeeze",
+  "provenance": {
+   "source": "opening_lab/idx7r_v4b",
+   "lab_code": "startup_opening_lab_v3_20261106",
+   "round": 4
+  }
+ },
+ {
+  "index": 5,
+  "name": "simulation_founders",
+  "provenance": {
+   "source": "opening_lab/idx8_v4",
+   "lab_code": "startup_opening_lab_v3_20261106",
+   "round": 4
+  }
+ }
+]

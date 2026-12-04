@@ -1,0 +1,265 @@
+schema_version: startup_replay_ground_truth_v1
+company: Windsurf
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2024-11
+  factors: []
+- step: 2
+  evaluation_month: 2024-12
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 12000000
+    evidence: Sacra estimates about $12M ARR at the end of 2024 (single estimator). Scored by user decision (2026-11-12)
+      as an estimate.
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/codeium/
+      published_at: '2025'
+    - url: https://sacra.com/research/why-openai-wants-windsurf/
+      published_at: '2025'
+- step: 3
+  evaluation_month: 2025-01
+  factors: []
+- step: 4
+  evaluation_month: 2025-02
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 40000000
+    evidence: TechCrunch reported on Feb 19, 2025 that Codeium had reached about $40M in annualized recurring revenue while
+      in talks to raise at a $2.85B valuation.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/19/ai-coding-startup-codeium-in-talks-to-raise-at-an-almost-3b-valuation-sources-say/
+    - url: https://techcrunch.com/2025/04/16/openai-is-reportedly-in-talks-to-buy-windsurf-for-3b-with-news-expected-later-this-week/
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 2850000000
+    evidence: TechCrunch (Feb 19, 2025) reported Codeium in talks to raise at a $2.85B valuation, led by Kleiner Perkins.
+      No close was confirmed before the OpenAI and Cognition deals. Counted as the latest valuation by user decision (2026-11-12);
+      compared with the latest simulated round closed by Feb 2025. The 2026-11-12 update check found no source showing the
+      round closed; kept as scored by user decision.
+    confidence: reported_unclosed
+    sources:
+    - url: https://techcrunch.com/2025/02/19/ai-coding-startup-codeium-in-talks-to-raise-at-an-almost-3b-valuation-sources-say/
+    source_sim_basis: latest_round
+- step: 5
+  evaluation_month: 2025-03
+  factors: []
+- step: 6
+  evaluation_month: 2025-04
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 100000000
+    evidence: TechCrunch reported on Apr 22, 2025, citing a source, that Windsurf's ARR was about $100M, up from $40M in
+      February; the company's own July 2025 figure was $82M, so treat this press number as approximate.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/04/22/why-openai-wanted-to-buy-cursor-but-opted-for-the-fast-growing-windsurf/
+    - url: https://techcrunch.com/2025/07/11/windsurfs-ceo-goes-to-google-openais-acquisition-falls-apart/
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 173
+    evidence: The archived LinkedIn company page on Apr 13, 2025 showed 173 members listing Windsurf (size band 51-200);
+      a profile proxy, as no reported headcount exists between Aug 2024 (80) and Jul 2025 (~250).
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20250413211022/https://www.linkedin.com/company/windsurf/
+  - metric: unscored
+    source_path: unmapped.reported_developer_count
+    relation: at_least
+    value: 1000000
+    evidence: Lenny's Podcast (Apr 20, 2025, with CEO Varun Mohan) said the Windsurf editor had been used by over 1 million
+      developers in the four months since launch.
+    confidence: company_reported
+    sources:
+    - url: https://www.lennysnewsletter.com/p/the-untold-story-of-windsurf-varun-mohan
+- step: 7
+  evaluation_month: 2025-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.company_sale_agreement_equity_value_usd
+    relation: approximate
+    value: 3000000000
+    evidence: Bloomberg reported on May 6, 2025 that OpenAI had agreed to buy Windsurf for about $3B. The agreement lapsed
+      unclosed on Jul 11, 2025.
+    confidence: reported
+    sources:
+    - url: https://www.bloomberg.com/news/articles/2025-05-06/openai-reaches-agreement-to-buy-startup-windsurf-for-3-billion
+    - url: https://techcrunch.com/2025/07/11/windsurfs-ceo-goes-to-google-openais-acquisition-falls-apart/
+- step: 8
+  evaluation_month: 2025-06
+  factors: []
+- step: 9
+  evaluation_month: 2025-07
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: reported
+    value: 82000000
+    evidence: Cognition's Jul 14, 2025 acquisition post said Windsurf had $82M of ARR, with enterprise ARR doubling quarter-over-quarter.
+    confidence: company_reported
+    sources:
+    - url: https://cognition.com/blog/windsurf
+  - metric: unscored
+    source_path: unmapped.enterprise_customer_count
+    relation: at_least
+    value: 350
+    evidence: Cognition's Jul 14, 2025 post cited 350+ enterprise customers and hundreds of thousands of daily active users.
+    confidence: company_reported
+    sources:
+    - url: https://cognition.com/blog/windsurf
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 250
+    evidence: TechCrunch (Jul 11, 2025) said most of Windsurf's 250-person team was not going to Google DeepMind; The Information
+      (Jul 16) also put the remaining staff at about 250.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/07/11/windsurfs-ceo-goes-to-google-openais-acquisition-falls-apart/
+    - url: https://x.com/theinformation/status/1945608134623412252
+  - metric: unscored
+    source_path: unmapped.license_and_hiring_deal
+    relation: approximate
+    value: 2400000000
+    evidence: Google paid about $2.4B for a non-exclusive license and hired the CEO, a co-founder and about 40 staff (Jul
+      11, 2025); no equity stake. Roughly half (~$1.2B) went to investors per anonymous sources (TechCrunch, Aug 1, 2025).
+    confidence: press_named
+    sources:
+    - url: https://tr.tradingview.com/news/reuters.com,2025:newsml_L6N3T80R0:0-google-hires-windsurf-execs-in-2-4-billion-deal-to-advance-ai-coding-ambitions
+      published_at: '2025-07-11'
+    - url: https://techcrunch.com/2025/08/01/more-details-emerge-on-how-windsurfs-vcs-and-founders-got-paid-from-the-google-deal
+      published_at: '2025-08-01'
+    unscored_reason: no score.py metric for unmapped.license_and_hiring_deal (context)
+  - metric: unscored
+    source_path: unmapped.layoffs
+    relation: approximate
+    value: 30
+    evidence: Cognition laid off about 30 Windsurf staff in late Jul 2025 (The Information, relayed by Entrepreneur, Aug
+      6, 2025).
+    confidence: press_named
+    sources:
+    - url: https://www.entrepreneur.com/business-news/ai-windsurf-take-the-9-month-pay-buyout-or-work-6-days/495554
+      published_at: '2025-08-06'
+    unscored_reason: layoffs unscored by user decision (2026-11-12); no score.py metric
+- step: 10
+  evaluation_month: 2025-08
+  factors:
+  - metric: unscored
+    unscored_reason: 'beyond the scoring horizon for this company (user, 2026-11-12): the simulation is scored only through
+      the last month with an ARR or valuation checkpoint (step 9, Jul 2025 ARR).'
+    scored_metric: status
+    source_path: company_status.status
+    relation: equals
+    value: acquired
+    evidence: Cognition signed a definitive agreement to acquire Windsurf on July 14, 2025. Price undisclosed (an aggregator
+      "$250M" is the team size, not a price); vesting cliffs waived and vesting accelerated.
+    confidence: reported
+    sources:
+    - url: https://cognition.com/blog/windsurf
+    - url: https://techcrunch.com/2025/07/14/cognition-maker-of-the-ai-coding-agent-devin-acquires-windsurf/
+  - metric: unscored
+    source_path: unmapped.buyout_offer
+    relation: reported
+    value: 9 months' pay buyout offered to the ~200 remaining staff (deadline Aug 10, 2025)
+    evidence: After the layoffs Cognition offered buyouts to the remaining Windsurf staff (The Information via Entrepreneur,
+      Aug 6, 2025).
+    confidence: press_named
+    sources:
+    - url: https://www.entrepreneur.com/business-news/ai-windsurf-take-the-9-month-pay-buyout-or-work-6-days/495554
+      published_at: '2025-08-06'
+    unscored_reason: layoffs unscored by user decision (2026-11-12); no score.py metric
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: at_most
+    value: 200
+    evidence: About 200 or fewer after the layoffs (about 230 minus 30), before buyout take-up; the number who took buyouts
+      is not reported. Derived from press.
+    confidence: estimate
+    sources:
+    - url: https://www.entrepreneur.com/business-news/ai-windsurf-take-the-9-month-pay-buyout-or-work-6-days/495554
+      published_at: '2025-08-06'
+    unscored_reason: derived figure, single source relayed (scoring policy 2026-11-12); also beyond the scoring horizon
+- step: 11
+  evaluation_month: 2025-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.parent_round
+    relation: reported
+    value: Cognition $400M+ at $10.2B post-money
+    evidence: Cognition (parent after the acquisition) raised $400M+ at a $10.2B post-money led by Founders Fund; the CEO
+      said Windsurf more than doubled ARR and combined enterprise ARR rose 30%+ in the 7 weeks after the deal.
+    confidence: company_reported
+    sources:
+    - url: https://cognition.ai/blog/funding-growth-and-the-next-frontier-of-ai-coding-agents
+      published_at: '2025-09-08'
+    - url: https://siliconangle.com/2025/09/08/ai-coding-startup-cognition-raises-400m-10-2b-valuation/
+      published_at: '2025-09-08'
+    unscored_reason: parent-company (Cognition) figure after the acquisition, not Windsurf
+- step: 19
+  evaluation_month: 2026-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.parent_round
+    relation: reported
+    value: Cognition Series D >$1B at $26B; ~$492M combined run-rate revenue
+    evidence: Secondary reports relaying company figures put Cognition's Series D at over $1B at a $26B valuation and combined
+      run-rate revenue at about $492M.
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/cognition
+      published_at: '2026'
+    - url: https://letsdatascience.com/blog/cognition-1-billion-26-billion-devin-89-percent-code
+      published_at: 2026-05
+    unscored_reason: parent-company figure, secondary relay
+- step: 20
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.brand_status
+    relation: reported
+    value: Windsurf editor renamed Devin Desktop (2026-06-02); legacy Cascade agent sunset around Jul 2026
+    evidence: Cognition renamed the Windsurf editor "Devin Desktop" by an OTA update on Jun 2, 2026, carrying plans over;
+      the product continues under the parent's brand.
+    confidence: press_named
+    sources:
+    - url: https://runtimewire.com/article/cognition-turns-windsurf-into-devin-desktop-a-command-center-for-coding-agents
+      published_at: 2026-06
+    - url: https://dev.to/jovan_chan_9500711396d4e6/windsurf-is-now-devin-desktop-what-the-june-2-rebrand-agent-command-center-default-surface-and-5d0i
+      published_at: 2026-06
+    unscored_reason: no score.py metric for unmapped.brand_status; already acquired (step 10)
+- step: 23
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.parent_run_rate
+    relation: at_least
+    value: 1000000000
+    evidence: Sacra estimates Cognition's annualized revenue above $1B (Sep/Oct 2026).
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/cognition
+      published_at: '2026'
+    unscored_reason: parent-company third-party estimate
+  - metric: unscored
+    source_path: unmapped.parent_round
+    relation: reported
+    value: Cognition Series E at $48B (unverified)
+    evidence: Sacra lists a $48B Series E for Cognition; not verified elsewhere.
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/cognition
+      published_at: '2026'
+    unscored_reason: parent-company aggregator figure, unverified

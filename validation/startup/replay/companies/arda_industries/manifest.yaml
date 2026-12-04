@@ -1,0 +1,285 @@
+schema_version: startup_replay_package_v1
+company: Arda Industries
+split: test_after_cutoff
+opening_month: 2025-10
+opening_cutoff_date: '2025-10-31'
+rows: 12
+source_summary: Opening at the inferred founding, end of Oct 2025 ("We started Arda in 2025"; "we have spent the last year
+  building with [a defense manufacturer] as our design partner", CEO post 2026-10-20; the release says that customer began
+  working with Arda before it was incorporated). The company was in stealth until 2026-10-20; the first public sign was
+  the WSJ report of 2026-03-05. The opening holds three founders and their pre-cutoff careers, the founding thesis and assumed
+  founder capital. Both rounds are held out. No revenue, price or headcount was disclosed.
+input_provenance:
+- field: clock.company_age_months / opening month
+  location: init_states clock
+  value: 0 at end of Oct 2025
+  tag: hindsight
+  basis: '''We started Arda in 2025'' and ''spent the last year building with [the customer] as our design partner'' (https://x.com/bobmcgrewai/status/2112558753770033342
+    (2026-10-20)); the release says the customer worked with Arda before incorporation; month is judgment'
+- field: people (three founders at the opening)
+  location: init_states people
+  value: CEO, CTO, co-founder; engineering_and_product
+  tag: judgment
+  basis: the launch names four founders (https://www.vcaonline.com/news/2026102007/arda-emerges-from-stealth-to-speed-up-american-manufacturing/
+    (2026-10-20)); join dates unreported; the three alumni of the same software company placed at founding, the chief AI
+    officer later (row 2)
+- field: people[].background
+  location: init_states people[].background
+  value: genericized pre-opening careers
+  tag: contemporaneous
+  basis: 'careers before Oct 2025: CEO frontier-lab chief research officer to Sep 2024 and earlier Palantir product/engineering
+    lead, Army Reserve Detachment 201 (Jun 2025); CTO Palantir engineering lead and IRS Direct File (USDS); co-founder Palantir
+    engineer (TNW 2026-10-20, release). Employers and names removed. The co-founder''s ''SpaceXAI'' role is left out (date
+    unknown). Opening audit 2026-11-27 (ledger OA-1): CEO as Palantir''s second engineer who built its first intelligence-community
+    products (Joe Lonsdale, Palantir co-founder, blog.joelonsdale.com 2023-08-18)'
+- field: financials.cash
+  location: init_states financials.cash
+  value: 1000000
+  tag: judgment
+  basis: assumed founder capital (sibling convention); no pre-seed reported
+- field: people[].annual_salary
+  location: init_states people[].annual_salary
+  value: 125000 salary (150000 loaded) each
+  tag: judgment
+  basis: sibling convention; no source
+- field: plan.product_spend / plan.marketing_spend (opening and row 1)
+  location: init_states plan; tape row 1
+  value: $50k product, $5k marketing a month
+  tag: judgment
+  basis: no source; small pre-seed burn
+- field: _private.holdings / cap_table
+  location: init_states
+  value: founders 0.30 x3, pool 0.10
+  tag: judgment
+  basis: no cap table disclosed; equal split and 10% pool (package convention)
+- field: plan.founder_focus (opening)
+  location: init_states plan.founder_focus
+  value: build 0.45, sell 0.2, raise 0.05, recruit 0.2
+  tag: rule
+  basis: founder focus rule (running share 0.1 + 0.05 x floor(planned non-founders / 10)); sell 0.2 for founder-led work
+    with the design partner (the CEO's prior company's deployed-engineer model, release) is judgment
+- field: strategy.business_strategy
+  location: init_states strategy
+  value: design-to-assembly-line agent; defense manufacturers first; faster, less offshore-dependent US manufacturing
+  tag: hindsight
+  basis: launch materials (https://www.vcaonline.com/news/2026102007/arda-emerges-from-stealth-to-speed-up-american-manufacturing/
+    (2026-10-20); TNW) and the year-long design partnership; stated as intent with no results. Not public at the opening
+    (stealth)
+- field: market.competitor_summary
+  location: init_states market
+  value: PLM incumbents; CAD-to-work-instruction startups; in-house manufacturing engineering
+  tag: judgment
+  basis: category description (Siemens Teamcenter Easy Plan, CAD-to-instruction tools exist before the opening); no figures
+- field: row 1 product and offer (product text, segment, per-task usage pricing structure)
+  location: tape row 1 set_offer
+  value: manufacturing-engineering agent; usage pricing (per completed task); defense and aerospace hardware manufacturers
+  tag: hindsight
+  basis: product text from the launch (CAD to assembly order, work instructions, station layout; updates on design change);
+    usage pricing per task from https://www.i-scoop.eu/arda-industries/ (Oct 2026); segment from the first customer (release
+    2026-10-20) (ledger R10-2)
+- field: row 1 offer typical bill and sales motion
+  location: tape row 1 set_offer price, motion
+  value: $50,000 a month typical bill; sold
+  tag: judgment
+  basis: price level judgment (none published); founder-led sold motion to manufacturers is judgment (ledger R10-2)
+- field: row 1 design-partner pursuit
+  location: tape row 1 pursue_customer (ask partnership, co_development; sent in row 1, no offer binding)
+  value: co-development design partnership with no fee with a fast-growing US defense hardware manufacturer
+  tag: hindsight
+  basis: 'first design partner (release 2026-10-20; CEO post 2026-10-20: a year of building with it as design partner);
+    whether it paid from the start is unreported, so no fee (user resolution USER-1 of J1-4); the customer is not named'
+- field: row 1 headcount target and salary
+  location: tape row 1 budget
+  value: 2/0/0; $225k engineering salary ($270k loaded)
+  tag: judgment
+  basis: first hires before the seed from founder cash; salary near the top of an undated Arda manufacturing-engineer posting
+    ($150-250k, standout.work, now gone) and below frontier-lab research pay
+- field: row 2 chief AI officer co-founder search (role and month)
+  location: tape row 2 hire_key_person
+  value: cofounder, chief AI officer, Dec 2025
+  tag: hindsight
+  basis: named co-founder and chief AI officer at launch (TNW, i-scoop); announced leaving his previous lab ~2025-11-21
+    to start a venture (https://tbpn-digest.vercel.app/story/2025-11-21/meta-ai-head-augustus-odena-resigns-and-signals-new-ai-venture,
+    digest)
+- field: row 2 chief AI officer salary and equity
+  location: tape row 2 hire_key_person salary / equity
+  value: $125k salary, 0.10 equity
+  tag: judgment
+  basis: joining terms unreported; founder salary convention ($125k) and a below-equal-split grant for a later-joining co-founder
+- field: row 2 build target
+  location: tape row 2 plan.build_focus
+  value: CAD to a usable assembly sequence, instructions and station layout; carry a design change through
+  tag: hindsight
+  basis: launch product description, stated as a goal
+- field: seed amount and timing
+  location: tape row 4 start_process
+  value: priced $70M, Feb 2026, accept_at 0, no ask valuation
+  tag: hindsight
+  basis: $70M is the amount reported while raising (https://www.placera.se/telegram/kallor-app-skapad-av-tidigare-openai-topp-tar-in-70-miljoner-dollar-wsj-20260305
+    (WSJ via Finwire, 2026-03-05)); final $72M (release); start month judgment (leads in place by 2026-03-05). The $700M
+    valuation is not passed (an investor-set price, left to the world model)
+- field: seed plan budget
+  location: tape row 4 budget
+  value: 10/0/1 non-founders; $225k / $150k salaries; $500k product, $20k marketing a month
+  tag: judgment
+  basis: headcount inside the aggregator range (Dealroom / Crunchbase / Toflow 11-50 employees; RocketReach 9 (undated aggregators));
+    spend no source; set with the seed start so run.py holds it for the seed
+- field: row 5 product strategy
+  location: tape row 5 set_strategy
+  value: agent first, then a factory-video model that trains robots
+  tag: contemporaneous
+  basis: WSJ description of 2026-03-05 (https://www.placera.se/telegram/kallor-app-skapad-av-tidigare-openai-topp-tar-in-70-miljoner-dollar-wsj-20260305
+    (WSJ via Finwire, 2026-03-05); Slashdot 2026-03-08); intent only
+- field: row 8 headcount target
+  location: tape row 8 budget
+  value: 18/1/2 (25 with founders)
+  tag: judgment
+  basis: linear step inside the aggregator range (Dealroom / Crunchbase / Toflow 11-50 employees; RocketReach 9 (undated
+    aggregators))
+- field: Series A amount
+  location: tape row 9 start_process amount
+  value: priced $160M, no ask valuation
+  tag: hindsight
+  basis: the realized round (release https://www.vcaonline.com/news/2026102007/arda-emerges-from-stealth-to-speed-up-american-manufacturing/,
+    2026-10-20; CEO post) (ledger R10-2)
+- field: Series A start month and accept
+  location: tape row 9 start_process (row placement, accept_at)
+  value: Jul 2026, accept_at 0
+  tag: judgment
+  basis: 'Start month judgment: no source dates the process (searched press between the Mar 2026 seed report and the Oct
+    20 launch, investor posts, SEC EDGAR Form D under Arda names and founder names: none found). Comparables put a Series
+    A process at about 12 weeks kickoff to close (PitchBook 2025 median 84 days, as cited by fundraising guides) up to 4-9
+    months (https://valueaddvc.com/blog/how-long-does-it-take-to-close-a-series-a-in-2026-the-data-on-timelines, 2026-07-08);
+    the runner keeps a process open 3 months, so the start is set 3 months before the Oct 20 announcement (Jul 2026), the
+    longest window the runner allows that ends before the announcement. Post-run revision POSTRUN-1.'
+- field: Series A plan budget
+  location: tape row 11 budget
+  value: 26/2/3 non-founders (35 with founders); $2M product, $50k marketing a month
+  tag: judgment
+  basis: 'headcount inside the aggregator range (Dealroom / Crunchbase / Toflow 11-50 employees; RocketReach 9 (undated
+    aggregators)); stated use of funds (engineering and research, deployments, robotics models; release); amounts no source;
+    stays in row 11, two months after the Series A start (row 9): run.py holds it while the raise is open and scales it
+    by raised / asked after it ends'
+- field: founder focus steps
+  location: tape rows 4, 8, 11 plan.founder_focus
+  value: running share 0.15, 0.2, 0.25
+  tag: rule
+  basis: founder focus rule (sibling); sell 0.2 kept (judgment)
+- field: investment_case texts
+  location: tape rows 4, 9
+  value: use of funds
+  tag: hindsight
+  basis: release's stated use of funds (Series A); seed text adds the WSJ robot-training plan; intent only
+- field: row 11 data-center supply-chain pursuit
+  location: tape row 11 pursue_customer
+  value: a US maker of transformers and electrical equipment for data centers
+  tag: hindsight
+  basis: the release (2026-10-20, https://www.vcaonline.com/news/2026102007/arda-emerges-from-stealth-to-speed-up-american-manufacturing/)
+    says Arda already works with such manufacturers at launch; month is judgment, set with the row-11 Series A plan (the
+    investment case pitching the segment starts in row 9 since POSTRUN-1) (ledger J1-5)
+- field: market regime and events
+  location: init_states market (financing_climate, sector_heat, events) / _private.tape market_events
+  value: derived tape (active / in_favor at the opening; robotics frenzy from Jan 2026)
+  tag: rule
+  basis: derived from replays/market_calendar.yaml (calendar_sha256 4766af111026088a3445aee5a72ed539d8e2af3696470485b673d900d6c07d17)
+    by replays/tools/derive_market_tapes.derive; each event carries its own dated source there; regime categories mapped
+    by the derive tool
+- field: market sector
+  location: replays/arda_industries/calendar_entry.yaml
+  value: robotics
+  tag: judgment
+  basis: no manufacturing-software sector in the calendar; robotics fits the product (assembly-line automation) and the
+    robot-training plan (WSJ 2026-03-05, launch roadmap)
+- field: plan.budget.salary_offer.go_to_market
+  location: tape rows 8 and 11
+  value: 180000
+  tag: judgment
+  basis: assumed annual cash salary for an enterprise industrial-sales hire; no company compensation source
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cofounder.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 8
+  metric: round_amount
+  input: row 4 seed amount $70M (the amount reported while raising; realized $72M)
+  kind: determined
+- step: 8
+  metric: cumulative_raised
+  input: row 4 seed amount $70M; founder capital is not a round
+  kind: determined
+- step: 12
+  metric: round_amount
+  input: row 9 Series A amount $160M = the realized round
+  kind: determined
+- step: 12
+  metric: cumulative_raised
+  input: seed + Series A asks ($70M + $160M vs realized $232M)
+  kind: determined
+opening_assumptions:
+  clock: 'end of Oct 2025, company age 0. Founding month inferred: ''We started Arda in 2025'' and ''we have spent the last
+    year building with [the customer] as our design partner'' (CEO post 2026-10-20); the release says the customer worked
+    with Arda before it was incorporated. Not company-stated. Row k = 2025-10 + k.'
+  founders: 'three at the opening (CEO, CTO, co-founder), all engineering_and_product, equity 0.30 each (founders 0.9 split
+    evenly, 10% pool; unsourced). Backgrounds are pre-opening careers with employers genericized (frontier AI lab, data-analytics
+    and defense software company, federal tax-filing service, Army Reserve technology unit), no names. The fourth founder
+    (chief AI officer) joins by a row-2 co-founder search: he announced leaving his lab on about 2025-11-21 to start a venture
+    (digest source). The co-founder''s later ''SpaceXAI'' employer is left out (date unknown).'
+  founder_reputation: 0.85, set by the frozen rubric 0db73e058c3a from blinded ratings (ledger LAT-1); not a proposer input.
+  founder_pay: ASSUMED $150,000 loaded each (salary $125,000), the sibling convention. No source.
+  team: founders only, no staff. Strength (engineering 0.9, go-to-market 0.4, operations 0.3), morale 0.8 and founder skills
+    set by the frozen rubric 0db73e058c3a (ledger LAT-1, LAT-2; re-rated on the opening-audit dossier, OA-LAT, which supersedes
+    the earlier 0.8/0.35).
+  cash: ASSUMED $1.0M founder capital (sibling convention); no pre-seed reported.
+  spend: marketing $5k, product spend $50k a month (research $30k + hosting $10k + G&A $10k); judgment.
+  founder_focus: 'ASSUMED {''build'': 0.45, ''sell'': 0.2, ''raise'': 0.05, ''recruit'': 0.2}: build with the design partner,
+    selling time for the partner (engineers deployed at the customer, the CEO''s prior company''s model), hiring ahead;
+    0.1 left to run a three-person company (founder focus rule).'
+  product: none at the opening; the row-1 set_offer creates the manufacturing-engineering agent and its offer.
+  strategy: founding thesis (launch materials, stated as intent; no results).
+  market: 'derived from replays/market_calendar.yaml (sector robotics via calendar_entry.yaml): active / in_favor at the
+    opening, robotics frenzy from Jan 2026. Alias filter excluded nothing. Competitors: PLM and manufacturing-software incumbents,
+    CAD-to-work-instruction startups, in-house manufacturing engineering.'
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-10 + k (row 1 = 2025-11, row 12 = 2026-10).'
+- Founding month Oct 2025 is inferred (one year before the Oct 2026 launch post); not company-stated.
+- 'Founders at the opening: CEO, CTO and the third co-founder (the three alumni of the same software company). The chief
+  AI officer is hired as a co-founder in row 2 (Dec 2025): he announced leaving his previous lab on or about 2025-11-21
+  to start an independent venture (secondary digest). Join dates are not reported.'
+- Opening cash $1.0M founder capital, founder loaded cost $150k a year each, $55k a month non-payroll spend are assumed
+  (sibling convention).
+- founder_reputation 0.85 in the ported package, set by the frozen rubric 0db73e058c3a (ledger LAT-1); the source package's
+  'proven' (0.7) was the pre-rubric value.
+- 'Offer: usage (per completed task, i-scoop Oct 2026) sold to US defense hardware manufacturers; $50,000 a month typical
+  bill assumed (no price published).'
+- Seed start row 4 (Feb 2026), ask $70M (the amount reported while raising, 2026-03-05); no ask valuation passed.
+- Series A start row 9 (Jul 2026; start month judgment, POSTRUN-1), $160M (realized; no ask reported); no ask valuation
+  passed.
+- Hiring and spend plans are judgment within the aggregator headcount range (11-50).
+source_approximations:
+- Both valuations ($700M seed, WSJ; $1.5B Series A) have no stated pre/post basis; treated as post-money.
+- The $700M is the valuation reported while the seed was being raised at about $70M; the final $72M seed's valuation was
+  not restated.
+source_disputed:
+- Headline totals of $230M vs the company's $232M (rounding).
+- One aggregator calls the fourth founder "co-founder and advisor".

@@ -1,0 +1,118 @@
+schema_version: startup_replay_tape_v1
+company: Ollie
+opening_month: 2025-08
+last_evaluation_month: 2026-09
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 5
+        go_to_market: 0
+        operations_and_admin: 0
+      salary_offer:
+        engineering_and_product: 150000.0
+    build_focus:
+    - product_id: meal_planner
+      target: Make the weekly meal plan and grocery list more varied and dependable for families on the new subscription,
+        and keep converting free users to paid.
+      share: 1.0
+  decisions: []
+- month: 2
+  decisions: []
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    build_focus:
+    - product_id: <product:m4>
+      target: Build a text-message family assistant that joins the parents' group chat, reads school emails and
+        calendars, and takes on reminders, to-dos, meal plans and groceries, with privacy controls strong enough
+        for a household's email and accounts.
+      share: 0.5
+    - product_id: meal_planner
+      target: Make the weekly meal plan and grocery list more varied and dependable for families on the new subscription,
+        and keep converting free users to paid.
+      share: 0.5
+  decisions:
+  - name: set_offer
+    args:
+      product: A personal assistant for families that works over text message and can join the family group chat.
+        It connects to email and calendars to organize the week and handles reminders, to-dos, meal plans, groceries
+        and household errands, with privacy controls strong enough for a household's email and accounts.
+    bind:
+      product: m4
+  - name: set_strategy
+    args:
+      business_strategy: A family assistant that lives in the family group text and runs the household's logistics,
+        from school emails and calendars to meals, groceries and household errands. Paid by subscription so that
+        household data is never sold or used to train outside models.
+- month: 5
+  plan:
+    build_focus:
+    - product_id: <product:m4>
+      target: Build a text-message family assistant that joins the parents' group chat, reads school emails and
+        calendars, and takes on reminders, to-dos, meal plans and groceries, with privacy controls strong enough
+        for a household's email and accounts.
+      share: 0.5
+    - product_id: meal_planner
+      target: Make the weekly meal plan and grocery list more varied and dependable for families on the new subscription,
+        and keep converting free users to paid.
+      share: 0.5
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  decisions: []
+- month: 10
+  plan:
+    budget:
+      marketing_spend: 40000.0
+      product_spend: 40000.0
+    build_focus:
+    - product_id: <product:m4>
+      target: Open the family assistant to the public and make it dependable enough that a whole household relies
+        on it every day, and complete an independent SOC 2 audit of its data controls.
+      share: 0.5
+    - product_id: meal_planner
+      target: Make the weekly meal plan and grocery list more varied and dependable for families on the new subscription,
+        and keep converting free users to paid.
+      share: 0.5
+  decisions:
+  - name: set_offer
+    args:
+      product_id: <product:m4>
+      group_id: consumer
+      price: 25.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: self_serve
+    bind:
+      offer: <product:m4>|consumer
+  - name: start_process
+    args:
+      kind: safe
+      amount: 2500000.0
+      investment_case: Extend the seed to fund the public launch of the family assistant over text, its security
+        and privacy work, and growth in paying households.
+- month: 11
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 12
+  decisions: []
+- month: 13
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 4600000.0
+      investment_case: Fund two years of product work and paid growth for the family assistant so it can win households
+        as large technology companies and well-funded startups launch text-based personal agents.
+      accept_at: 0.0

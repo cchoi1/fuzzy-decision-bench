@@ -1,0 +1,631 @@
+schema_version: startup_replay_ground_truth_v1
+company: Yupp
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2024-11
+  factors: []
+- step: 2
+  evaluation_month: 2024-12
+  factors:
+  - metric: round_post_money
+    source_path: unmapped.financing_pre_money_valuation_usd
+    source_metric: financing_pre_money_valuation_usd
+    relation: approximate
+    value: 165000000.0
+    source_relation: exact_source_specific
+    source_value: 132360000.0
+    conversion: PitchBook pre-money $132.36M + $32.64M = $165M post-money
+    evidence: PitchBook records a $132.36M pre-money valuation. No public press source independently confirms it.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/864859-24/company/profile
+      title: PitchBook company profile
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.financing_close_year
+    source_metric: financing_close_year
+    relation: completed_by_calendar_year_end
+    value: 2024
+    evidence: The Block said in June 2025 that the round had closed last year; TechCrunch later described it as a 2024 seed.
+      Neither source identifies the exact 2024 close month.
+    confidence: reported
+    sources:
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+  - metric: round_amount
+    source_path: unmapped.completed_financing_amount_usd
+    source_metric: completed_financing_amount_usd
+    relation: approximate
+    value: 32820000.0
+    source_relation: range
+    source_value:
+    - 32640000.0
+    - 33000000.0
+    conversion: midpoint of the reported $32.64M (PitchBook) to $33M (press) range
+    evidence: Sources report the completed 2024 seed as $32.64M or rounded $33M. It is scored once and then carried only
+      in state history.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/864859-24/company/profile
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+- step: 3
+  evaluation_month: 2025-01
+  factors: []
+- step: 4
+  evaluation_month: 2025-02
+  factors: []
+- step: 5
+  evaluation_month: 2025-03
+  factors: []
+- step: 6
+  evaluation_month: 2025-04
+  factors: []
+- step: 7
+  evaluation_month: 2025-05
+  factors: []
+- step: 8
+  evaluation_month: 2025-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_release_status
+    source_metric: product_release_status
+    relation: public_general_availability
+    value: active
+    evidence: Yupp publicly launched the model-comparison product on June 13, 2025.
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/launch/
+      title: Yupp launch announcement
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.product_capability
+    source_metric: product_capability
+    relation: released_in_beta
+    value: VIBE leaderboard
+    evidence: Yupp introduced the VIBE leaderboard in beta at launch.
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/leaderboard/
+      title: Yupp VIBE announcement
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.available_model_count
+    source_metric: available_model_count
+    relation: at_least
+    value: 500
+    evidence: SiliconANGLE reported that Yupp said it had more than 500 models under the hood.
+    confidence: reported
+    sources:
+    - url: https://siliconangle.com/2025/06/13/yupp-launches-33m-build-crypto-incentivized-ai-evaluation-platform/
+      title: SiliconANGLE launch report
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.consumer_revenue_identity
+    source_metric: consumer_revenue_identity
+    relation: exact
+    value: free
+    evidence: The consumer comparison service was described as free. This does not imply zero company revenue.
+    confidence: reported
+    sources:
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+      title: The Block launch report
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.company_revenue_status
+    source_metric: company_revenue_status
+    relation: source_specific_category
+    value: generating_revenue
+    evidence: PitchBook classifies Yupp as generating revenue but supplies no dated amount, recurring share, or ARR.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/864859-24/company/profile
+      title: PitchBook company profile
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.company_thesis
+    source_metric: company_thesis
+    relation: publicly_described_two_sided_model
+    value: free consumer comparison plus preference-data evaluation for AI builders
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+  - metric: unscored
+    source_path: unmapped.available_capabilities
+    source_metric: available_capabilities
+    relation: released_or_at_least
+    value:
+      VIBE_leaderboard: beta
+      available_models_at_least: 500
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://siliconangle.com/2025/06/13/yupp-launches-33m-build-crypto-incentivized-ai-evaluation-platform/
+  - metric: unscored
+    source_path: unmapped.customer_groups
+    source_metric: customer_groups
+    relation: consumer_free_and_company_revenue_status_source_specific
+    value:
+      consumer_product: free
+      company_status: generating_revenue
+      revenue_amount: unobserved
+      arr: unobserved
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://my.pitchbook.com/profile/864859-24/company/profile
+- step: 9
+  evaluation_month: 2025-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.available_model_count
+    source_metric: available_model_count
+    relation: at_least
+    value: 600
+    evidence: The July profile said Yupp provided access to more than 600 models.
+    confidence: reported
+    sources:
+    - url: https://uwaterloo.ca/computer-science/news/professor-jimmy-lin-ai-researcher-and-yupp-chief-scientist-vital-importance-academic-entrepreneurship
+      title: University of Waterloo profile
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.key_person_role
+    source_metric: key_person_role
+    relation: observed_by_month
+    value:
+      person: Jimmy Lin
+      role: Chief Scientist
+    evidence: Lin was publicly identified as Yupp's Chief Scientist; the exact appointment month remains unobserved.
+    confidence: reported
+    sources:
+    - url: https://uwaterloo.ca/computer-science/news/professor-jimmy-lin-ai-researcher-and-yupp-chief-scientist-vital-importance-academic-entrepreneurship
+    - url: https://www.linkedin.com/posts/lintool_musings-about-the-future-of-search-a-return-activity-7339639727886614530-gxYG
+- step: 10
+  evaluation_month: 2025-08
+  factors:
+  - metric: unscored
+    source_path: unmapped.workforce_by_function
+    source_metric: workforce_by_function
+    relation: hiring_role_families_observed_headcount_unobserved
+    value:
+    - product design
+    - AI research
+    - engineering
+    - infrastructure
+    - operations
+    - business development
+    - product management
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://www.reddit.com/r/yupp_ai/comments/1mswap4/
+    - url: https://www.linkedin.com/posts/pankajatlinkedin_we-just-launched-our-jobs-page-since-the-activity-7362326423807672320-PntN
+- step: 11
+  evaluation_month: 2025-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_capability
+    source_metric: product_capability
+    relation: released
+    value: Cash Out
+    evidence: Yupp launched Cash Out on September 17, 2025.
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/cashout/
+      title: Yupp Cash Out announcement
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.available_model_count
+    source_metric: available_model_count
+    relation: at_least
+    value: 800
+    evidence: Yupp announced more than 800 available models on September 23, 2025.
+    confidence: reported
+    sources:
+    - url: https://www.reddit.com/r/yupp_ai/comments/1nou5by/
+      title: Yupp community announcement
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.product_capability
+    source_metric: product_capability
+    relation: released
+    value: Bringing Yupp to Life interaction update
+    evidence: Yupp published the interaction and presentation update on September 24, 2025.
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/design/
+      title: Yupp product announcement
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.available_capabilities
+    source_metric: available_capabilities
+    relation: released_or_at_least
+    value:
+      Cash_Out: released
+      Bringing_Yupp_to_Life: released
+      available_models_at_least: 800
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/design/
+    - url: https://www.reddit.com/r/yupp_ai/comments/1nou5by/
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    source_metric: employee_count
+    relation: approximate
+    value: 29
+    source_relation: approximate
+    source_value: 29
+    evidence: An Internet Archive capture of Yupp's LinkedIn page on September 28, 2025 showed 29 members listing the company
+      (self-declared band 11-50); no reported headcount exists nearby.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20250928201659/https://www.linkedin.com/company/yuppai/
+      title: Internet Archive capture of Yupp LinkedIn page
+      published_at: '2025-09-28'
+- step: 12
+  evaluation_month: 2025-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_capability
+    source_metric: product_capability
+    relation: released
+    value: Help Me Choose
+    evidence: Yupp released Help Me Choose on October 2, 2025.
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/hmc/
+    - url: https://www.linkedin.com/posts/gcmouli_sometimes-you-stare-into-the-two-yupp-responses-activity-7379715920266645505-hk0m
+  - metric: unscored
+    source_path: unmapped.available_capabilities
+    source_metric: available_capabilities
+    relation: released
+    value:
+      Help_Me_Choose: released
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/hmc/
+    - url: https://www.linkedin.com/posts/gcmouli_sometimes-you-stare-into-the-two-yupp-responses-activity-7379715920266645505-hk0m
+- step: 13
+  evaluation_month: 2025-11
+  factors: []
+- step: 14
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_capability
+    source_metric: product_capability
+    relation: released
+    value: SVG AI Leaderboard
+    evidence: Yupp introduced its SVG AI Leaderboard on December 4, 2025.
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/svg/
+    - url: https://www.linkedin.com/posts/yuppai_today-were-introducing-our-new-svg-ai-leaderboard-activity-7402465579909181441-_O0-
+  - metric: unscored
+    source_path: unmapped.available_capabilities
+    source_metric: available_capabilities
+    relation: released
+    value:
+      SVG_AI_Leaderboard: released
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/svg/
+    - url: https://www.linkedin.com/posts/yuppai_today-were-introducing-our-new-svg-ai-leaderboard-activity-7402465579909181441-_O0-
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    source_metric: employee_count
+    relation: approximate
+    value: 55
+    source_relation: approximate
+    source_value: 55
+    evidence: An Internet Archive capture of Yupp's LinkedIn page on December 14, 2025 showed 55 members listing the company
+      (self-declared band 11-50); no reported headcount exists nearby.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20251214032330/https://www.linkedin.com/company/yuppai/
+      title: Internet Archive capture of Yupp LinkedIn page
+      published_at: '2025-12-14'
+- step: 15
+  evaluation_month: 2026-01
+  factors: []
+- step: 16
+  evaluation_month: 2026-02
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_or_product_release
+    source_metric: research_or_product_release
+    relation: published
+    value: Jagged Intelligence, the BOOP Illusion
+    evidence: Yupp published the BOOP analysis during February 2026. A February 19 post called it the latest article, so
+      the exact publication day is left unscored.
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/boop/
+    - url: https://x.com/yupp_ai/status/2024567358371877322
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    source_metric: employee_count
+    relation: approximate
+    value: 59
+    source_relation: approximate
+    source_value: 59
+    evidence: An Internet Archive capture of Yupp's LinkedIn page on February 6, 2026 showed 59 members listing the company
+      (self-declared band 11-50); no reported headcount exists nearby. This precedes the March 31 wind-down announcement;
+      no pre-shutdown layoff was reported.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20260206131005/https://www.linkedin.com/company/yuppai/
+      title: Internet Archive capture of Yupp LinkedIn page
+      published_at: '2026-02-06'
+- step: 17
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_launched
+    source_metric: product_launched
+    relation: reported
+    value: true
+    evidence: Public launch 2025-06-13 (tape month 9; company age 12).
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: unscored
+    source_path: unmapped.launch_month
+    source_metric: launch_month
+    relation: reported
+    value: 12
+    evidence: Company age at the June 2025 public launch (elapsed tape month 9).
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: unscored
+    source_path: unmapped.pivoted
+    source_metric: pivoted
+    relation: reported
+    value: false
+    evidence: Free comparison and preference-data thesis held until the wind-down.
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: unscored
+    source_path: unmapped.num_funding_rounds
+    source_metric: num_funding_rounds
+    relation: reported
+    value: 1
+    evidence: One seed round announced 2025-06-13.
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: cumulative_raised
+    source_path: unmapped.total_raised_usd
+    source_metric: total_raised_usd
+    relation: approximate
+    value: 32820000.0
+    source_relation: range
+    source_value:
+    - 32640000
+    - 33000000
+    conversion: midpoint of $32.64M-$33M; the opening is founder-funded (PitchBook lists one round)
+    evidence: $33M announced; PitchBook $32.64M.
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: unscored
+    source_path: unmapped.last_round_series
+    source_metric: last_round_series
+    relation: reported
+    value: seed
+    evidence: Seed led by a16z crypto.
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: unscored
+    source_path: unmapped.last_round_valuation_usd
+    source_metric: last_round_valuation_usd
+    relation: reported
+    value: 165000000
+    evidence: Post-money = PitchBook pre-money $132.36M + $32.64M seed. Not stated in public press.
+    confidence: med
+    sources:
+    - &id001
+      url: https://my.pitchbook.com/profile/864859-24/company/profile
+      title: 'PitchBook: Yupp'
+  - metric: unscored
+    source_path: unmapped.final_valuation_usd
+    source_metric: final_valuation_usd
+    relation: reported
+    value: 165000000
+    evidence: Post-money = PitchBook pre-money $132.36M + $32.64M seed. Not stated in public press.
+    confidence: low
+    sources:
+    - *id001
+  - metric: unscored
+    source_path: unmapped.consumer_paid_customers
+    source_metric: consumer_paid_customers
+    relation: reported
+    value: 0
+    evidence: No paid consumer plans existed.
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: unscored
+    source_path: unmapped.bankrupt
+    source_metric: bankrupt
+    relation: reported
+    value: false
+    evidence: Voluntary wind-down with capital returned; not insolvency.
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+    - url: https://about.yupp.ai/
+    - url: https://about.yupp.ai/
+    - url: https://blog.yupp.ai/launch/
+    - url: https://www.theblock.co/post/358094/a16zcrypto-33-million-usd-seed-round-yupp-ai-model-evaluation
+    - url: https://blog.yupp.ai/leaderboard/
+    - url: https://blog.yupp.ai/cashout/
+    - url: https://blog.yupp.ai/hmc/
+  - metric: unscored
+    source_path: unmapped.status_at_endpoint
+    source_metric: status_at_endpoint
+    relation: equals
+    value: shut_down
+    source_relation: one_of
+    source_value:
+    - winding_down
+    - shut_down
+    conversion: one_of [winding_down, shut_down]; v11 has no winding_down status
+    unscored_reason: 'replay_final round 1 (ledger P2): the company operated through March and announced the wind-down on
+      its last day; the tape now shuts down in row 18 (April, when service ended and capital was returned), so shut_down
+      is scored at step 18. v11 has no winding_down status to score at step 17'
+    evidence: Yupp announced on March 31, 2026 that it was closing its business; it shut down in April.
+    confidence: high
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+      title: Yupp AI shuts down
+      published_at: '2026-03-31'
+  - metric: unscored
+    source_path: unmapped.registered_users_cumulative
+    source_metric: registered_users_cumulative
+    relation: approximate
+    value: 1300000
+    evidence: TechCrunch reported 1.3M users. This is cumulative registration context, not monthly active users.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+      title: TechCrunch wind-down retrospective
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.ai_lab_customer_count
+    source_metric: ai_lab_customer_count
+    relation: qualitative_positive
+    value: a_few
+    evidence: Yupp had a few AI-lab customers and generated revenue, but no amount or contract structure was disclosed.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+      title: TechCrunch wind-down retrospective
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.status
+    source_metric: status
+    relation: operating_at_month_open_shutdown_announced_month_end
+    value:
+      month_open_company: operating
+      month_end_transition: wind_down
+      new_conversations_after_March_31: false
+    evidence: null
+    confidence: reported
+    sources:
+    - url: https://blog.yupp.ai/winddown/
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+- step: 18
+  evaluation_month: 2026-04
+  factors:
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: shut_down
+    conversion: Tape-set (row 18 shut_down), so it checks the tape plays, not the world model (manifest input_determined_checkpoints)
+    evidence: Yupp announced the wind-down on March 31, 2026 and returned remaining capital to investors; the site stayed
+      up about 15 days for chat-data download, so service ended around mid-April 2026 (Chinese outlets give April 15). No
+      acquirer, restart or asset sale found.
+    confidence: company_reported
+    sources:
+    - url: https://blog.yupp.ai/winddown/
+      title: Yupp wind-down post
+      published_at: '2026-03-31'
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+      title: Yupp AI shuts down
+      published_at: '2026-03-31'
+    - url: https://www.36kr.com/p/3762067463864836
+      title: 36Kr
+      published_at: '2026-04-02'
+  - metric: unscored
+    source_path: unmapped.service_end_date
+    relation: approximate
+    value: '2026-04-15'
+    evidence: The site stayed accessible about 15 days after the announcement for chat-data download; Chinese outlets give
+      April 15.
+    unscored_reason: aggregator and relayed press only
+    confidence: estimate
+    sources:
+    - url: https://www.rootdata.com/news/598088
+      title: RootData
+      published_at: '2026-04-02'
+    - url: https://www.36kr.com/p/3762067463864836
+      title: 36Kr
+      published_at: '2026-04-02'
+  - metric: unscored
+    source_path: unmapped.workforce_released_fraction
+    relation: approximate
+    value: 1.0
+    evidence: All staff were let go; some joined an unnamed well-known AI company. No acqui-hire reported.
+    unscored_reason: no scored metric; layoff detail partly from an aggregator
+    confidence: press_named
+    sources:
+    - url: https://techcrunch.com/2026/03/31/yupp-ai-shuts-down-33m-a16z-crypto-chris-dixon/
+      title: Yupp AI shuts down
+      published_at: '2026-03-31'
+    - url: https://www.interviewpal.com/layoffs/yupp
+      title: InterviewPal layoffs tracker
+      published_at: null

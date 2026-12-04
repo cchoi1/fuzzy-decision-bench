@@ -1,0 +1,15 @@
+# Normalization bounds for fuzzy_bench/evaluation/run.py (lower-bound, upper-bound, score).
+# Cases, seeds, dynamics and trace names come from the run: section of manifest.yaml.
+out_root: traces/career_planning_bounds
+lower_bound:
+  method: run_episode_agent   # the evaluated run_episode command with a scripted agent
+  agent: scripted_reference   # environments/career_planning/scripted_reference.py
+  max_parallel: 8
+upper_bound:
+  method: codex_code_search   # Codex agent reads the env and plays reference_search.py (GPT-6 Astra)
+  model: gpt-6-astra          # `codex` must be logged in
+  effort: high
+  budget: 60                  # successful step-transitions across all branches (4 episodes of 15)
+  attempt_ceiling: 120        # step attempts, including rejected actions
+  real_names: false
+  max_parallel: 7

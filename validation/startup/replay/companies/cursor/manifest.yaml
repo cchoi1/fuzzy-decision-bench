@@ -1,0 +1,464 @@
+schema_version: startup_replay_package_v1
+company: Anysphere (Cursor)
+split: development
+opening_month: 2024-10
+rows: 23
+input_provenance:
+- field: customer_groups.consumer.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 7500000.0) (ledger LAT-1; not changed)'
+- field: customer_groups.consumer.decisions_per_seller
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 10.0) (ledger LAT-1; not changed)'
+- field: customer_groups.consumer.sales_cycle_months
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15) (ledger LAT-1; not changed)'
+- field: customer_groups.consumer.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 1800000000.0) (ledger LAT-1; not changed)'
+- field: customer_groups.enterprise.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 40000.0) (ledger LAT-1; not changed)'
+- field: customer_groups.enterprise.decisions_per_seller
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.5) (ledger LAT-1; not changed)'
+- field: customer_groups.enterprise.sales_cycle_months
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 3.0) (ledger LAT-1; not changed)'
+- field: customer_groups.enterprise.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 3200000000.0) (ledger LAT-1; not changed)'
+- field: customer_groups.small_business.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 500000.0) (ledger LAT-1; not changed)'
+- field: customer_groups.small_business.decisions_per_seller
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0) (ledger LAT-1; not changed)'
+- field: customer_groups.small_business.sales_cycle_months
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.25) (ledger LAT-1; not changed)'
+- field: customer_groups.small_business.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 1600000000.0) (ledger LAT-1; not changed)'
+- field: products.ai_code_editor.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 5000.0) (ledger LAT-1; not changed)'
+- field: products.ai_code_editor.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.4) (ledger LAT-1; not changed)'
+- field: products.ai_code_editor.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05) (ledger LAT-1; not changed)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.3) (ledger LAT-1; not changed)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05) (ledger LAT-1; not changed)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15) (ledger LAT-1; not changed)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0) (ledger LAT-1; not changed)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1) (ledger LAT-1; not changed)'
+- field: financials.cash 58.07M
+  tag: judgment
+  basis: age-32 history balance $60.0M (reconciled from $71M raised less reconstructed burn) less one month of opening net
+    burn $1.93M (J2-7 rule; burn recomputed after the F-2 product-spend change); dossier range $50-75M
+- field: financials.monthly_revenue 4.0M / arr 48M
+  tag: hindsight
+  basis: TechCrunch 2024-11-08 and 2024-12-19 ($4M/month in Oct 2024)
+- field: financial_history (revenue, headcount, cash)
+  tag: judgment
+  basis: geometric interpolation between TechCrunch 2023-10-11, Apr 2024 and Oct 2024 points; cash residual assumed
+- field: team.headcount 9/2/5 (+4 founders = 20)
+  tag: judgment
+  basis: migration content; dossier "roughly two dozen" by Q3-Q4 2024
+- field: team.average_salary and people[].annual_salary 150K
+  tag: judgment
+  basis: migration content; no 2024 pay source
+- field: offers price 20 / 40 / 40 and pricing structures
+  tag: contemporaneous
+  basis: published Pro $20, Business $40/seat pricing (2024)
+- field: offers paying_customers split 88,720 / 2,376 / 500
+  tag: judgment
+  basis: total reconciled to "over 40,000 customers" Aug 2024 (cursor.com/blog/series-a); split assumed
+- field: offers lead_rate, win_rate, churn_rate, expansion_rate, referral_rate, pipeline
+  tag: judgment
+  basis: seeded funnel reproducing pre-opening growth; referral 0.5 on "without any marketing spend" (Contrary, hindsight);
+    new_customers and lead_rate reconciled to the age-32 -> opening account step (J2-1)
+- field: offers gross_margin 0.2 (range -0.1 to 0.45)
+  tag: judgment
+  basis: source_assumptions gross-margin item
+- field: cap_table fractions and preference stack
+  tag: judgment
+  basis: compounded from sourced Series A 15% ($60M/$400M post); earlier rounds undisclosed
+- field: cap_table.rounds amounts
+  tag: contemporaneous
+  basis: pre-seed $3M, seed $8M, Series A $60M (cursor.com/blog/series-a 2024-08-22)
+- field: plan.product_spend 2.35M (opening)
+  tag: rule
+  basis: rebuilt-history Sep 2024 non-payroll residual re-derived at the 0.2 margin ($3.01M - 0.25 x $2.64M; J3-3, F-2)
+- field: plan.marketing_spend 0 (opening) and tape spend rows 2, 5, 12
+  tag: judgment
+  basis: bounded by Newcomer 2025-08-10 burn and Contrary no-marketing report (hindsight bounds)
+- field: plan.build_focus shares 0.6 / 0.3 / 0.1 (opening)
+  tag: judgment
+  basis: migration allocation (J3-2)
+- field: team.build_hours, team.seller_ftes, _private.build_hours
+  tag: rule
+  basis: engine-derived by updates/build.py snapshot each month, which recomputes the private copy before use (J3-2)
+- field: plan.founder_focus (opening, rows 1, 7, 13, 19)
+  tag: judgment
+  basis: principle 6; source_assumptions founder-focus item
+- field: tape row 1 start_process.amount 105M
+  tag: hindsight
+  basis: cursor.com/blog/series-b 2025-01-16
+- field: tape row 5 start_process.amount 900M
+  tag: hindsight
+  basis: cursor.com/blog/series-c 2025-06-06
+- field: tape row 12 start_process.amount 2.3B
+  tag: hindsight
+  basis: cursor.com/blog/series-d 2025-11-13
+- field: tape headcount_target rows 1, 4, 7, 10, 13, 16
+  tag: hindsight
+  basis: reported headcount path (source_assumptions hiring-plan item); row 13 400 from Forbes 2026-03-05 (F-3)
+- field: tape headcount_target rows 19, 20
+  tag: contemporaneous
+  basis: APAC plan (Business Insider 2026-05-15) and EMEA plan (resultsense 2026-06-09) on the reported ~800 base, each
+    phased to the window end (J3-4)
+- field: tape headcount_target function splits
+  tag: judgment
+  basis: within sourced anchors (functional-mix item)
+- field: tape salary_offer (all rows)
+  tag: judgment
+  basis: Levels.fyi (updated 2026-09, hindsight), RepVue, DOL LCA; loaded / 1.2
+- field: tape build_focus targets rows 1, 3, 8, 12, 16, 17, 18
+  tag: contemporaneous
+  basis: release notes published in each row month, restated as intentions
+- field: tape row 8 set_offer consumer usage pricing $20
+  tag: contemporaneous
+  basis: cursor.com pricing change 2025-06-16
+- field: tape row 12 part_ways founder_cto
+  tag: hindsight
+  basis: CTO departure Oct 2025 (Contrary; Forbes 2025-11-13; Wikipedia)
+- field: tape row 18 start_process sale, ask_valuation 60B
+  tag: contemporaneous
+  basis: SpaceX option to acquire for $60B, announced 2026-04-21 (CNBC, Bloomberg)
+- field: tape row 20 respond accept acquisition
+  tag: contemporaneous
+  basis: merger agreement signed 2026-06-16 (SpaceX 8-K)
+- field: _private.tape tam_growth
+  tag: hindsight
+  basis: data/analysis/replay_tam_growth_20261105/cursor_tam_growth.yaml (category demand excluding the company)
+- field: _private.tape climate, heat and market events
+  tag: contemporaneous
+  basis: shared market calendar (replays/market_calendar.yaml)
+- field: tape row 1 start_process timing (Nov 2024)
+  tag: hindsight
+  basis: talks/term-sheet reports dated 2024-12-19 (TechCrunch), after the row
+- field: tape row 2 accept (Dec 2024)
+  tag: hindsight
+  basis: Series B announced 2025-01-16; PitchBook deal 2025-01-14
+- field: tape row 5 start_process timing (Mar 2025)
+  tag: contemporaneous
+  basis: Bloomberg 2025-03-07 talks report
+- field: tape row 6 accept (Apr 2025)
+  tag: hindsight
+  basis: inferred from the close announced 2025-06-06
+- field: tape row 12 start_process timing (Oct 2025)
+  tag: contemporaneous
+  basis: The Information Oct 2025 talks report
+- field: tape row 13 accept (Nov 2025)
+  tag: contemporaneous
+  basis: Series D announced 2025-11-13
+- field: people[*].skills.product_design and recruiting_leadership (0.5 each)
+  tag: judgment
+  basis: template default; not rubric-set (not in LAT-1)
+- field: offers[offer_ai_code_editor_enterprise].motion self_serve, pipeline 0 (opening)
+  tag: judgment
+  basis: Business seats bought self-serve; no sales team before Feb 2025 (Contrary, hindsight) (J2-2)
+- field: tape row 4 set_offer enterprise motion sold
+  tag: hindsight
+  basis: 'Contrary: began assembling an enterprise sales team in Feb 2025 (J2-2)'
+- field: products[ai_code_editor].effective_hours 34000 and _private.products_at_start
+  tag: rule
+  basis: roster-wide rule effective_hours = readiness x difficulty_hours (0.85 x 40,000); products_at_start matches the
+    opening readiness and quality
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cpo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cofounder.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 3
+  metric: round_amount
+  input: row 1 ask $105M = realized Series B
+  kind: determined
+- step: 8
+  metric: round_amount
+  input: row 5 ask $900M = realized Series C
+  kind: determined
+- step: 13
+  metric: round_amount
+  input: row 12 ask $2.3B = realized Series D
+  kind: determined
+- step: 16
+  metric: total_headcount
+  input: row 16 headcount_target 800 total (797 non-founders + 3 founders); the row-13 target of 400 paced months 13-15
+  kind: input_capped
+- step: 22
+  metric: status
+  input: row 18 sale start ($60B ask) and row 20 acquisition accept; a bid and the close are world-model judgments
+  kind: input_capped
+source_assumptions:
+- 'replay_final round 1 (2026-11-12): Raise amounts follow the realized rounds (AGENTS.md principle 1; replaces the 2026-10-19
+  25x-ARR rule and the variant_20261106 Series C value). Row 1 (Nov 2024) asks $105M, the Series B Cursor announced 2025-01-16
+  (cursor.com/blog/series-b); row 5 (Mar 2025) asks $900M, the Series C announced 2025-06-06 (cursor.com/blog/series-c);
+  row 12 (Oct 2025) asks $2.3B, the Series D announced 2025-11-13 (cursor.com/blog/series-d). Tag hindsight: each amount
+  first appeared at or after the close. The start rows stay where contemporaneous talks reports put the raises (Series B:
+  inbound term sheets reported Nov-Dec 2024, TechCrunch 2024-12-19; Series C: Bloomberg 2025-03-07 talks; Series D: The
+  Information Oct 2025 talks). No row sets ask_valuation, so pre-money and post-money stay world-model judgments; the three
+  round_amount checkpoints (steps 3, 8, 13) are listed as determined in input_determined_checkpoints. Context kept: The
+  Information (Oct 2025) reported talks to raise "$1B at $27B"; the realized Series D was larger.'
+- 'financial_history revenue: three sourced run-rate points, interpolated geometrically month to month. October 2023 ARR
+  "already over $1 million" (TechCrunch 2023-10-11; taken at exactly $1M, $83.3K/month, a lower bound); April 2024 $4M ARR
+  ($333K/month) and October 2024 $4M/month (TechCrunch 2024-11-08 and 2024-12-19). That gives x1.26/month from October 2023
+  to April 2024 and x1.51/month from April to October 2024. Cross-check: Sacra puts the Series A at about $19M ARR; the
+  interpolated August 2024 value is $21M. arr = 12 x monthly revenue because the opening book is all recurring.'
+- 'financial_history headcount: 5 people in October 2023 (TechCrunch 2023-10-11), interpolated geometrically to the opening
+  team of 20 in September 2024. The opening team of 20 is migration content. The first independent headcount source after
+  the opening is 60 in March 2025 (Contrary).'
+- 'financial_history payroll = headcount x $227,750/yr, the blended loaded cost of the opening team. Gross profit = 45%
+  of revenue, the opening tiers'' gross_margin_fraction (see the gross-margin assumption below). monthly_delivery_spend,
+  expansion and churned revenue are recorded as 0 because none was disclosed. (replay_final round 1: the history was rebuilt
+  at the old 0.45 margin; the opening offers now carry 0.2, see the gross-margin item. The cash path is unchanged.)'
+- 'financial_history cash reconciles exactly to the $60M opening cash. Rounds are credited in the close month (seed October
+  2023, Series A August 2024). Cash at the end of September 2023 is ASSUMED to be $0.5M: $3M of pre-seed money less about
+  18 months of founder-stage operation. With $71M raised and $60M in hand, lifetime burn is $11M, so October 2023 to September
+  2024 must burn $8.5M. At the engine''s 45% margin this needs non-payroll spend of about 1.11x revenue each month in the
+  rebuilt history ($130K in October 2023, $3.01M in September 2024). That spend is a residual, not a sourced figure. The
+  likeliest reason it is so large is that the 45% margin understates what Cursor really paid model providers (see below).
+  (replay_final round 1: the history was rebuilt at the old 0.45 margin; the opening offers now carry 0.2, see the gross-margin
+  item. The cash path is unchanged.) (replay_final round 2 (2026-11-12): J2-7: the history ends at age 32 with $60.0M; the
+  opening (age 33, end Oct 2024) is that balance less one month of opening net burn, $60.0M - $2.58M = $57.42M; runway 22.3
+  months, engine formula.) (final decisions 2026-11-12, F-2: the opening product spend was re-derived at the 0.2 margin,
+  $3.0M -> $2.35M, so the opening net burn is $1.93M and cash $60.0M - $1.93M = $58.07M; runway 30.1 months.)'
+- 'Customer count reconciled to Cursor''s "over 40,000 customers" in August 2024 (cursor.com/blog/series-a), read as paying
+  accounts. Keeping the blended per-account revenue constant from August to October while revenue grows implies about 91,600
+  accounts at the opening. The tier prices the tape uses are unchanged ($20 consumer, $600 small-business account, $1,600
+  large-enterprise account), so the mix moved instead: consumer from 25,000 accounts / $0.5M to 88,720 / $1.774M, small
+  business from 4,500 orgs / $2.7M to 2,376 / $1.426M, large enterprise unchanged at 500 / $0.8M. Total revenue stays $4.0M.
+  The split is ASSUMED; no tier counts were disclosed. financial_history total_active_logos = revenue / $43.67, the blended
+  opening revenue per account, so August 2024 lands at 40,008. Enterprise representation (2026-10-19 audit, skill rule 6):
+  the enterprise offer is per_seat, so its price is now the $40 Business seat (was $1,600, the per-account bill); starting_revenue_per_customer
+  stays $1,600 (40 seats a month per account) and monthly_revenue stays $0.8M, the same per-seat-price-plus-seat-count form
+  the small-business offer already used ($40 seat, $600 per account = 15 seats). Revenue is unchanged. (replay_final round
+  2 (2026-11-12): J2-1: opening new_customers reconciled to the history: total 35,619 = 91,596 opening accounts - 60,536
+  at age 32 + 4,559 churned, split in the old tier proportions (consumer 34,515, small business 924, enterprise 180); consumer
+  and small-business lead_rate scaled by the same factor (0.691); enterprise lead_rate 900 = new / win_rate 0.2. J2-2: the
+  enterprise offer opens self_serve with pipeline 0, because the 40-seat Business accounts were bought on the self-serve
+  plan and there was no sales team before Feb 2025 (Contrary); row 4 (Feb 2025) switches it to sold.)'
+- Consumer active_free_users changed from 10,000 (template) to null. No free-user count was disclosed for October 2024;
+  TechCrunch reported "tens of thousands of people on the platform" a year earlier. largest_customer_revenue_fraction changed
+  from 0.4 (template) to null because no concentration was disclosed. With tens of thousands of accounts, 0.4 was implausible.
+- 'replay_final round 1 (2026-11-12): Founders: four co-founders from one US technical university; roles CEO, CPO, CTO and
+  co-founder (no title found). background = early_career for all; domain_depth = deep; prior_outcome_scale = none. Names
+  were removed from model-facing ids and roles (model_facing_identity). The CTO left in October 2025 (Contrary; Forbes 2025-11-13;
+  Wikipedia): encoded as part_ways founder_cto in row 12 (Oct 2025), tag hindsight. founder_reputation is rubric-set (ledger
+  LAT-1) and was not changed.'
+- 'Approach: pivot from CAD autocomplete to software development "by mid-2022" (Contrary), recorded as last_change_month
+  6 (July 2022, approximate). convergence changed from validating to validated on the sourced revenue ramp.'
+- 'Network: Neo (pre-seed lead), OpenAI Startup Fund (seed lead; named again as a Series A investor on cursor.com/blog/series-a),
+  a16z and Thrive (Series A co-leads), and one aggregated angel row of the named seed and Series A individuals. last_contact_month
+  is each investor''s last round. reserves_for_follow_on is null (not disclosed). Neo is tier_2, the rest tier_1, and intro-source
+  quality (strong) is ASSUMED. talent_brand = respected (set to unknown on 2026-09-22, restored with sources in analysis_fix_2026_09_23).
+  Template entries (inv_seedfund_a, inv_angel_b, inv_multistage_c, src_former_boss) removed.'
+- 'Commercial: template resolve segment and pipeline removed. The segments are the three existing customer streams, with
+  their published prices. commercial_pipeline is [] because no pipeline was disclosed. market_evidence cites Codeium''s
+  Series C (TechCrunch 2024-08-29) and GitHub Copilot as the incumbent. Competitor threat levels are ASSUMED. (replay_final
+  round 2 (2026-11-12): enterprise offer motion self_serve at the opening, sold from row 4; see the customer-count item.)'
+- 'Product: the template helpdesk goal was removed and active_goal set to null; no dated product milestone was announced
+  for after October 2024. distribution_channels changed from founder_led to self_serve and referral, consistent with growth
+  "without any marketing spend" (Contrary). execution_evidence now describes the published request metering and in-house
+  models instead of the template ticket-cost line.'
+- 'Team: candidate_pool_evidence and condition_evidence replaced with sourced or explicitly-undisclosed text. talent_quality
+  = strong and executive-bench quality = strong (CEO, CTO, CPO seats filled by founders) are ASSUMED. The opening headcount
+  of 20 and its function split (including 5 G&A) are unchanged migration content and unsourced.'
+- 'Cap table fractions ASSUMED: founders 0.57, employees 0.10, investors 0.33. That compounds about 10% sold at the pre-seed,
+  12% at the seed and the sourced 15% at the Series A ($60M / $400M post). The pre-seed and seed valuations and paper were
+  not disclosed, so those rounds are safe_or_note with null prices, treated as converted at the Series A. preference_stack_total
+  = $71M assumes standard 1x non-participating preferred.'
+- 'Non-payroll spend plan (opening plan, then tape rows 2, 5 and 12; held between rows). The dollar amounts are ASSUMED
+  and bounded by sources (unchanged). Opening (Oct 2024): product_and_research $3.0M, S&M $0. Row 2 (Dec 2024): $3.5M /
+  $0. Row 5 (Mar 2025, the Series C start row): $4.5M / $0.5M. Row 12 (Oct 2025, the Series D start row): $8.0M / $1.5M.
+  The 2026-10-19 audit moved the two step-ups from rows 8 and 13 (the months the historical Series C and D were announced)
+  to the rows that start those raises, so run.py FundingGate holds them until a simulated round closes (skill input rule
+  4) instead of the tape assuming the historical close (final decisions, J3-1: the row-5 step from $3.5M to $5.0M is 1.43x,
+  below the 1.5x FundingGate threshold, with no headcount rise, so it applies from March 2025, before the Series C closes;
+  affordable from ~$58M opening cash. The row-12 step, 1.9x, is held until the Series D closes). Row 1 is affordable from
+  opening cash: about $3.5M product spend plus about $0.6M payroll for the 33-seat row-1 plan is ~$4.1M/month gross, ~14
+  months of the $60M opening cash before any revenue. G&A non-payroll has no v11 budget field and is not encoded. (replay_final
+  round 1: the affordability sentence above refers to the old 33-seat row-1 plan; the new row-1 plan of 60 is held by FundingGate
+  until the Series B closes, and the opening plan is the opening team, ~$2.35M spend + ~$0.35M payroll a month.)'
+- 'product_and_research carries research and training compute, internal model usage and developer tooling. Cursor trained
+  its own models throughout: the Tab and apply models in 2024, and Composer in October 2025, which Cursor says scaled training
+  "to thousands of NVIDIA GPUs" and ran hundreds of thousands of concurrent RL sandboxes (cursor.com/blog/composer). No
+  dollar figure was published. The opening spend is the non-payroll residual of the rebuilt history in September 2024: $3.01M
+  at the old 0.45 margin, which also absorbed model costs; re-derived at the 0.2 margin the offers now carry, it is $3.01M
+  - 0.25 x $2.64M revenue = $2.35M (J3-3; final decisions F-2, rule 5 double-counted cost). Rows 2, 5 and 12 are bounded
+  judgments, not residuals, and are unchanged. The October 2025 step to $8M assumes roughly 2,000-4,000 rented GPUs at about
+  $2/GPU-hour, plus sandbox compute.'
+- 'Upper bound on mid-2025 spend: Newcomer (2025-08-10) reports about 150 employees, a "single digit monthly cash burn"
+  (read as under $10M/month), about $1B in cash, and negative gross margins. With cost of revenue at or above revenue, burn
+  is at least payroll plus non-payroll, so the two together were under about $10M/month. Payroll at 150 heads x about $290K/yr
+  is about $3.6M/month. That leaves at most about $6M/month of non-payroll spend; the row-5 plan (Mar 2025; below the FundingGate
+  step-up threshold, so it applies before the Series C closes) uses $5.0M ($4.5M product + $0.5M marketing). Contrary repeats
+  the single-digit burn and $1B cash for December 2025, but Composer had improved margins by then, so the bound is looser
+  for the October 2025 row.'
+- 'sales_and_marketing (marketing_spend) is $0 until the row-5 plan applies: Contrary reports Cursor reached $100M ARR (January
+  2025) "without any marketing spend". Row 5 (Mar 2025) sets $0.5M, which applies at once (the row-5 step is below the 1.5x
+  FundingGate threshold); row 12 (Oct 2025) sets $1.5M, held until the Series D closes. Both amounts, for events, community
+  and enterprise sales tooling, are ASSUMED. Sales headcount is payroll, not this line. (Rewritten in replay_final round
+  2 (2026-11-12): J2-4.)'
+- general_and_administrative non-payroll (about $2,500 per employee per month plus a $25K floor) was a v10 operating_plan
+  line; v11 budgets have only marketing_spend and product_spend, so it is not encoded. The old text sized it to the earlier
+  hiring targets.
+- 'hosting_and_delivery is $0 in every row. The engine already charges cost of revenue per stream as revenue x (1 - gross_margin_fraction),
+  which is the cost of serving paying customers: model API calls and serving infrastructure such as the AWS bills reported
+  for 2025 ($1.46M in January to $12.9M in September 2025, wheresyoured.at). Charging it again as hosting would double-count
+  it. The ledger also subtracts monthly_delivery_spend from gross margin in valuation, and the commercial prompt reads hosting
+  spend as delivery capacity. For both reasons research and training compute belongs in product_and_research, not here.
+  The v4-inherited plan ($9M/month from row 1 and $47M/month from row 7, including $15M-$40M of hosting) was unsourced and
+  has been removed.'
+- 'replay_final round 1 (2026-11-12): Gross margin: gross_margin = 0.2 on all three opening offers (was 0.45, unsourced
+  migration content). Tag judgment, plausible range -0.1 to 0.45. No 2024 disclosure exists. 2025 reporting points to negative
+  margins (an investor said Cursor spends "100% of its revenue on Anthropic", wheresyoured.at; Newcomer 2025-08-10 reports
+  negative gross margins); TechCrunch (2026-04-17, anonymous) says gross margin had recently turned slightly positive. 2024,
+  before agent usage grew, likely sat above the 2025 trough; 0.2 is a value between the 2025 trough and the engine anchor
+  for heavy-inference AI applications (0.5-0.65), which no source supports for Cursor. The world model re-judges the margin
+  monthly. Opening monthly_net_burn and runway were recomputed with the engine formula ($2.58M/month, 22.3 months on $57.42M
+  cash after J2-7; $1.93M/month, 30.1 months on $58.07M after final decisions F-2). The rebuilt financial_history cash path
+  is unchanged; at 0.2 the residual non-payroll spend implied in the pre-opening history is smaller than the 1.11x of revenue
+  stated in the cash item, which was derived at 0.45.'
+- 'replay_final round 1 (2026-11-12): Hiring plan follows the reported headcount path (AGENTS.md principle 1; replaces the
+  2026-10-19 13.4%/month cadence rule, which planned 219 people against 505 reported in Feb 2026). Each target is the next
+  reported total minus active founders (4, then 3 after the row-12 CTO departure), set about a quarter ahead on the quarterly
+  plan rows. Totals incl. founders: row 1 (Nov 2024) 60 <- 60 in Mar 2025 (Contrary; eWeek 2025-04-14; The Information 2025-03-28
+  "more than 50"); row 4 (Feb 2025) 100 <- "more than 100" by early Jun 2025 (Verdict 2025-06-06); row 7 (May 2025) 150
+  <- ~150 Aug 2025 (Newcomer 2025-08-10); row 10 (Aug 2025) 300 <- "over 300" Nov 2025 (cursor.com/blog/series-d); row 13
+  (Nov 2025) 400 <- 400 in Mar 2026 (Forbes 2026-03-05), with 245-300 in Dec 2025 (Contrary; Fortune/CNBC); the 505 LinkedIn
+  proxy (Feb 2026, ground truth step 16) is contradicted by both reports, so it is not the target (final decisions F-3,
+  rule 8; was 500); row 16 (Feb 2026) 800 <- ~800 May 2026 (Business Insider 2026-05-15); row 19 (May 2026) 933 = 800 +
+  the APAC plan of 200 (Business Insider 2026-05-15, contemporaneous) phased to the window end like EMEA (200 x 4/6 = 133;
+  J3-4), consistent with a GTM team of almost 500 in Jul 2026 (The Signal 2026-07-01); row 20 (Jun 2026) 987 = 933 + the
+  EMEA plan (about 75 -> 200 by end-2026, resultsense 2026-06-09) phased to the window end (125 x 3/7 = 54: eng +15, go_to_market
+  +36, ops +3). The PitchBook capture of 700 (Jun 2026) is below the path and was not used as a target. Headcount rises
+  set while a raise is open are held by run.py FundingGate until that round closes; row 1 is held for the Series B. Cash
+  check: the largest plan (row 20, ~1,050 people at ~$220K average) is about $19M/month of payroll against more than $3B
+  raised by then; row 1 is held until the Series B closes, and the opening plan is the opening team.'
+- 'Headcount reports (now the basis of the targets, see the hiring-plan item): ~50-60 in March 2025 (The Information 2025-03-28;
+  Contrary; eWeek 2025-04-14); 60 to 100+ April-June 2025 (Verdict 2025-06-06); ~150 in August 2025 (Newcomer 2025-08-10);
+  300+ in November 2025 (cursor.com/blog/series-d); 245-300 in December 2025 (Contrary; Fortune/CNBC); 505 in February 2026
+  (LinkedIn proxy, scored step 16); 400 in March 2026 (Forbes 2026-03-05); ~800 in May 2026 (Business Insider 2026-05-15);
+  700 in June 2026 (PitchBook); GTM almost 500 in July 2026 (The Signal).'
+- 'replay_final round 1 (2026-11-12): Functional mix (ASSUMED within sourced anchors). Go-to-market = sales + marketing
+  + customer success and operations. Anchors: no sales hiring before February 2025, when Cursor "began assembling an enterprise
+  sales team" (Contrary); GTM "dozens of employees" in July 2025 (TechCrunch 2025-07-18); half of staff GTM in March 2026
+  (Forbes); GTM almost 500 in July 2026 (The Signal); 2026 hiring mostly sales, field and deployment engineers (Business
+  Insider). GTM share of each plan total: row 1 8%, row 4 16%, row 7 24%, row 10 36%, row 13 49%, row 16 49%, row 19 54%
+  (APAC plan mostly GTM), row 20 57%. Operations: 7 -> 40. Engineering targets exclude founders. Field and deployment engineers
+  count as go_to_market, so v11 counts them as sellers; that overstates pure seller capacity somewhat from row 16 on (noted
+  for review).'
+- 'Loaded cost offers (cash only; equity is separate) are constant across rows: engineering_and_research $300K and product_and_design
+  $300K, sales $280K, marketing $240K, customer_success_and_operations $205K, general_and_administrative $215K. Engineering:
+  Levels.fyi median Cursor software-engineer package $1M/yr = $250K base + $750K/yr stock + $0 bonus (levels.fyi/companies/cursor/salaries/software-engineer,
+  updated 2026-09); base x 1.2 load = $300K. The 1.2 load (employer payroll tax with the Social Security wage cap, health
+  and retirement) is ASSUMED; BLS ECEC June 2026 puts benefits at 30% of private-industry compensation (bls.gov/news.release/ecec.nr0.htm,
+  a 1.43x load on wages), an upper bound for high earners. Product and design is ASSUMED at engineering parity (Cursor designers
+  are largely design engineers; no Cursor data). Sales: RepVue (42 Cursor reports, read from search snippets; the pages
+  returned 429) gives AE base $150-180K / OTE $200-350K and enterprise AE base $175-187K / OTE $300-375K (repvue.com/companies/cursor/salaries);
+  DOL LCA floors for field engineers are $191K base (visionarytalks.com/cursor-salary, FY2025-FY2026 LCA files). $280K is
+  a blended OTE of about $250K across SDRs, AEs, enterprise AEs and field engineers plus about $30K of load on base. Marketing
+  ($200K base), customer success and operations ($170K base; DOL floor for AI deployment managers $151K) and G&A ($180K
+  base; DOL floor for accountants $146K) are ASSUMED bases x 1.2. The DOL figures are prevailing-wage floors (82% of filings
+  sit at the floor), not offers. Cross-check: the Newcomer mid-2025 bound (150 people, single-digit monthly burn) is consistent
+  with a blended ~$280K per head. Date caveat (2026-10-19 audit): the Levels.fyi page was read as updated 2026-09, after
+  the replay window; no 2024-25 Cursor salary figure exists in the repos sources, so the $250K base is kept and flagged.
+  It sits just above the env anchor for senior Series B+ engineers ($180-240K); the opening team average is $209K. The go_to_market
+  salary blends were computed for the earlier function mixes and were not recomputed.'
+- 'equity_per_hire_fraction: not applicable in v11 (the tape budgets carry no equity field; J3-5). Historical note: rows
+  1 and 4 use the old row-1 fractions, rows 7 and 10 the old row-7 fractions, rows 13, 16 and 19 the old row-13 fractions;
+  marketing, absent from the old rows, takes the sales fraction. Cross-check only: the Levels.fyi $750K/yr stock (about
+  $3M over four years) at the $29.3B Series D post-money is about 1e-4 per engineer, twice the 5e-5 carried from row 13.'
+- 'replay_final round 1-2 (2026-11-12): Ground-truth coupling: the engine caps fills at target minus current headcount,
+  so each target is a ceiling. Under the tape month convention row 16 (Feb 2026) sets 800 total in the step-16 month, so
+  the scored February 2026 headcount (step 16, 505) is capped by 800; the row-13 target of 400 paced months 13-15 (J2-5).
+  Listed input_capped. Unscored headcount points: step 5 (>=50) vs row 1/4 plans 60/100; step 13 (>300) vs row 10 plan 300;
+  step 20 (~700) vs row 19/20 plans 933/987.'
+- 'Tape month convention (2026-09-22 audit): tape row k is management activity during calendar month opening_month + k,
+  and its resolved state is the checkpoint labelled that month (row 1 = 2024-11, row 22 = 2026-08). The opening state is
+  end of October 2024. Earlier assumptions in this list that date plan rows as "row 1 (Oct 2024)", "row 4 (Jan 2025)" etc.
+  use an off-by-one label; under this convention the hiring-plan rows 1, 4, 7, 10, 13, 16 fall in Nov 2024, Feb 2025, May
+  2025, Aug 2025, Nov 2025, Feb 2026, and the spend rows 2, 8, 13 in Dec 2024, Jun 2025, Nov 2025. The amounts were not
+  changed.'
+- 'Acquisitions: the tape contains no buy-side pursuits. Supermaven (Nov 2024), Koala, Resourcely and Clarity (2025), Graphite
+  (Nov 2025), Streamfold (Feb 2026) and Continue (May 2026) happened historically but the migrated source tape (cursor_simplified_106)
+  carried none, so the v11 port has none. The earlier text describing pursuits, accepts and max_price ceilings was inherited
+  from the v10 manifest and did not describe this tape (2026-10-19 audit).'
+- 'Pricing rows (rewritten 2026-10-19 to match the tape): row 8 (June 2025) sets the consumer Pro offer to pricing_structure
+  usage at $20 (included usage plus overages; Ultra folded in as expansion, see conversion.dropped). Row 10 (August 2025)
+  sets the small-business offer price to $40, a no-op since the opening already has the $40 seat. No row sets unit_cost
+  or gross margin, and no subscription or included-usage terms are encoded; the opening gross margin (0.2 since replay_final
+  round 1, judgment; item above) is the starting point the world model re-judges. Pro+, the Teams Premium seat and Cursor
+  Start for India are not encoded.'
+- 'replay_final round 2 (2026-11-12): April 2026 raise (J2-3): Cursor ran a $2B+ round at about $50B pre-money led by a16z
+  and Thrive (TechCrunch 2026-04-17, "already oversubscribed") and halted it hours before the SpaceX announcement on 2026-04-21
+  (TechCrunch 2026-04-22). It is not encoded: v11 has no action to cancel a process and allows one open process at a time,
+  so a start_process for it would block the row-18 sale. Listed under source_not_encodable.'
+- 'replay_final round 1 (2026-11-12): Sale: the whole-company sale process starts in row 18 (April 2026), when Cursor granted
+  SpaceX an option to acquire it for $60B alongside a compute agreement (announced 2026-04-21, CNBC/Bloomberg). The start
+  now carries ask_valuation $60B, the option price disclosed that month (contemporaneous). The definitive all-stock merger
+  agreement signed 2026-06-16 (SpaceX 8-K) is encoded as respond accept of <best_live_acquisition_offer> in row 20 (June);
+  the accept waits for a bid. The engine closes an accepted acquisition the month after acceptance and ends the episode,
+  so the August 2026 acquired checkpoint (step 22) is reachable; history closed on 2026-08-14. The option alternative ($10B
+  for the companies'' work together) and the compute terms have no v11 equivalent.'
+- 'replay_final round 1 (2026-11-12): Hiring plan, May-June 2026: the APAC plan (hire 200 in Singapore, Japan, Sydney, Melbourne
+  and India within six months, mostly go-to-market; Business Insider 2026-05-15) is added in row 19 (May) on the reported
+  ~800 base, phased to the window end (4 of 6 months, the EMEA rule; J3-4) -> 933 (eng +20, go_to_market +110, ops +3 over
+  the row-16 plan). The EMEA plan (2026-06-09) is added in row 20 (June), phased to the window end -> 987. Function splits
+  ASSUMED.'
+- October 2024 monthly revenue of about $4M comes from contemporaneous press reporting; the $48M annualized figure (arr
+  and run rate) is a proxy derived from it, not a company-reported ARR disclosure.
+- Pre-seed and seed notes are treated as converted into preferred at the Series A (conversion terms undisclosed); the state
+  text no longer says so.
+- '2026-11-05 tamg variant: exogenous tam_growth from data/analysis/replay_tam_growth_20261105/cursor_tam_growth.yaml (category
+  demand excluding cursor; method and sources there). Only change vs the base package.'
+- 'replay_final round 1 (2026-11-12): Founder focus (principle 6): the opening and row 1 split founder time 0.55 build,
+  0.10 sell, 0.05 raise, 0.15 recruit, leaving 0.15 to run the company (was 0.5/0.3/0.1/0.1, summing to 1). Four engineering
+  founders with a self-serve product and no sales team at the opening (dossier) put little time on selling. The running-the-company
+  share grows with headcount: row 7 (May 2025, ~100 people) 0.50/0.10/0.05/0.15; row 13 (Nov 2025, ~300) 0.45/0.10/0.05/0.10;
+  row 19 (May 2026, ~800) 0.40/0.10/0.05/0.10. run.py moves raise to 0.4 while a raise or sale process is open. Tag judgment;
+  no source gives founder time shares.'
+- 'replay_final round 1 (2026-11-12): Window extension: the tape now runs to row 23 (2026-09), the month the refreshed ground
+  truth reaches. Row 23 has no decisions. A trace that follows history ends at the acquisition (row 21-22), so row 23 plays
+  only if the simulated sale has not closed. The step 23 run_rate ($4.62B, recognized post-close revenue in the acquirer''s
+  books) stays unscored (see ground_truth unscored_reason). The market tape and tam_growth series in init_states end at
+  company age 55 (2026-08); no Sep 2026 row exists, so month 23 carries the August regime.'
+source_not_encodable:
+- 'Buy-side acquisitions: Supermaven (Nov 2024); Koala, Resourcely and Clarity (2025); Graphite (Nov 2025); Streamfold (Feb
+  2026); Continue (May 2026). No buy-side action in v11 (J3-5).'
+- 'SpaceX compute agreement (signed 2026-04-19, alongside the acquisition option): its compute terms have no v11 form; only
+  the option becomes the row-18 sale start (final decisions F-4).'
+- 'April 2026 $2B+ raise at ~$50B pre-money, started and halted in the same month (TechCrunch 2026-04-17, 2026-04-22): no
+  cancel action, and it would block the row-18 sale (J2-3).'

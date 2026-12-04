@@ -1,0 +1,327 @@
+schema_version: startup_replay_ground_truth_v1
+company: OpenRouter
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2024-11
+  factors: []
+- step: 2
+  evaluation_month: 2024-12
+  factors: []
+- step: 3
+  evaluation_month: 2025-01
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 5
+    evidence: LinkedIn company page listed 5 members in January 2025 (band 2-10); a profile proxy, not a reported headcount.
+      It ran about 25% above the investor-reported ~50 in May 2026 (63).
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20250121111322/https://www.linkedin.com/company/openrouter/
+- step: 4
+  evaluation_month: 2025-02
+  factors: []
+- step: 5
+  evaluation_month: 2025-03
+  factors: []
+- step: 6
+  evaluation_month: 2025-04
+  factors: []
+- step: 7
+  evaluation_month: 2025-05
+  factors:
+  - metric: unscored
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 5000000
+    evidence: Sacra's implied estimate, about $8M a month of customer spend at about a 5% take (about $400K a month of revenue).
+    unscored_reason: third-party estimate (Sacra)
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/openrouter/
+      title: Sacra OpenRouter profile
+      published_at: null
+    - url: https://sacra.com/research/openrouter-100m-gmv/
+      title: Sacra OpenRouter $100M GMV
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.annualized_gross_transaction_volume_usd
+    relation: at_least
+    value: 100000000
+    evidence: Annual run-rate inference spend exceeded $100M in May 2025.
+    confidence: reported
+    sources:
+    - url: https://www.globenewswire.com/news-release/2025/06/25/3105125/0/en/OpenRouter-raises-40-million-to-scale-up-multi-model-inference-for-enterprise.html
+- step: 8
+  evaluation_month: 2025-06
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 40500000
+    evidence: The $40M announced on 2025-06-25 was two rounds announced together, a $12.5M seed led by a16z (Feb 2025) and
+      a $28M Series A led by Menlo Ventures (Apr 2025) per Sacra, so no single round of $40M closed. Cumulative primary
+      capital is $40.5M; no earlier outside financing was disclosed (the assumed $5M pre-seed was removed 2026-11-12, DECISIONS
+      F-1). Replaces a financing_round_amount_usd = 40M factor (2026-09-22) that no single simulated round could match.
+    confidence: reported
+    sources:
+    - url: https://www.globenewswire.com/news-release/2025/06/25/3105125/0/en/OpenRouter-raises-40-million-to-scale-up-multi-model-inference-for-enterprise.html
+    - url: https://sacra.com/c/openrouter/
+  - metric: unscored
+    source_path: unmapped.developer_count
+    relation: at_least
+    value: 1000000
+    evidence: Used by more than one million developers.
+    confidence: reported
+    sources:
+    - url: https://www.globenewswire.com/news-release/2025/06/25/3105125/0/en/OpenRouter-raises-40-million-to-scale-up-multi-model-inference-for-enterprise.html
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 522972275
+    evidence: The WSJ reported a $500M valuation for the June 2025 seed plus Series A (via The Block, June 2025), and TechCrunch
+      (May 2026) put that round at about $547M post-money. A Moneywise/Yahoo piece said about $650M; it was not used.
+    confidence: reported
+    sources:
+    - url: https://www.theblock.co/post/360093/opensea-co-founder-alex-atallah-raises-40-million-for-ai-startup-openrouter
+    - url: https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
+    source_range:
+    - 500000000
+    - 547000000
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 10
+    evidence: LinkedIn company page listed 10 members in June 2025 (band 2-10); a profile proxy, not a reported headcount.
+      It ran about 25% above the investor-reported ~50 in May 2026 (63).
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20250609041348/https://www.linkedin.com/company/openrouter/
+- step: 9
+  evaluation_month: 2025-07
+  factors: []
+- step: 10
+  evaluation_month: 2025-08
+  factors: []
+- step: 11
+  evaluation_month: 2025-09
+  factors: []
+- step: 12
+  evaluation_month: 2025-10
+  factors: []
+- step: 13
+  evaluation_month: 2025-11
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 23
+    evidence: LinkedIn company page listed 23 members in November 2025 (band 11-50); a profile proxy, not a reported headcount.
+      It ran about 25% above the investor-reported ~50 in May 2026 (63).
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20251115052350/https://www.linkedin.com/company/openrouter/
+- step: 14
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 50000000
+    evidence: Sacra estimates about $50M ARR at end-2025; a secondary summary instead says $19M at end-2025 and $50M in
+      March 2026, so the series is inconsistent.
+    unscored_reason: third-party estimate (Sacra), conflicting
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/openrouter/
+      title: Sacra OpenRouter profile
+      published_at: null
+- step: 15
+  evaluation_month: 2026-01
+  factors: []
+- step: 16
+  evaluation_month: 2026-02
+  factors: []
+- step: 17
+  evaluation_month: 2026-03
+  factors: []
+- step: 18
+  evaluation_month: 2026-04
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 50000000
+    evidence: The Information reported on April 1, 2026 that OpenRouter was making over $50M in ARR (its own revenue, not
+      routed inference spend) while raising at $1.3B. PYMNTS's July 2026 recap of The Information describes $140M as a threefold
+      rise since April.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/articles/startup-helps-developers-pick-ai-models-nears-1-3-billion-valuation
+    - url: https://x.com/steph_palazzolo/status/2039370078722875777
+- step: 19
+  evaluation_month: 2026-05
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: reported
+    value: 113000000
+    evidence: $113M Series B led by CapitalG.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1300000000
+    evidence: Valued at about $1.3B.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 50
+    evidence: Investor Menlo Ventures described OpenRouter as a lean team of about 50 people when the Series B was announced
+      (May 26, 2026).
+    confidence: reported
+    sources:
+    - url: https://menlovc.com/perspective/openrouter-now-processes-more-than-a-quadrillion-tokens-a-year/
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 153000000
+    evidence: Announced primary rounds total $153M, the $40M seed plus Series A (June 2025) and the $113M Series B (May
+      2026); no other priced rounds were disclosed.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
+    - url: https://www.globenewswire.com/news-release/2025/06/25/3105125/0/en/OpenRouter-raises-40-million-to-scale-up-multi-model-inference-for-enterprise.html
+  - metric: unscored
+    source_path: unmapped.developer_count
+    relation: at_least
+    value: 8000000
+    evidence: Menlo Ventures cited more than 8M developers and TechCrunch cited 8M users at the Series B (May 26, 2026).
+    confidence: reported
+    sources:
+    - url: https://menlovc.com/perspective/openrouter-now-processes-more-than-a-quadrillion-tokens-a-year/
+    - url: https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
+- step: 20
+  evaluation_month: 2026-06
+  factors: []
+- step: 21
+  evaluation_month: 2026-07
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 140000000
+    evidence: The Information reported on July 29, 2026 that OpenRouter was recently generating about $140M in annualized
+      revenue (its own revenue, not routed spend), with serving costs at 28.5% of revenue.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/articles/openrouter-financials-suggest-steep-price-possible-acquirer-stripe
+    - url: https://www.pymnts.com/news/artificial-intelligence/2026/stripe-openrouter-bid-70-times-annual-revenue/
+- step: 22
+  evaluation_month: 2026-08
+  factors:
+  - metric: unscored
+    source_path: unmapped.company_sale_agreement_equity_value_usd
+    relation: at_least
+    value: 7000000000
+    evidence: Stripe agreed to acquire OpenRouter (confirmed by Stripe on 2026-08-19, price undisclosed); pending close.
+      Reported prices vary. NYT about $7.5B ($1.5B to founders, $6B to investors), Axios more than $8B mostly in stock,
+      Bloomberg more than $7B, WSJ earlier talks at about $10B. Previously ">$7B (reported)" from TechCrunch; the lower
+      bound is unchanged.
+    confidence: press_anonymous
+    sources:
+    - url: https://techcrunch.com/2026/08/16/stripe-will-reportedly-acquire-ai-gateway-startup-openrouter-for-7b/
+      title: TechCrunch
+      published_at: '2026-08-16'
+    - url: https://thenextweb.com/news/stripe-openrouter-acquisition-confirmed
+      title: The Next Web
+      published_at: '2026-08-19'
+    - url: https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter
+      title: Stripe newsroom
+      published_at: '2026-08-19'
+    - url: https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
+      title: OpenRouter is joining Stripe
+      published_at: '2026-08-19'
+  - metric: total_headcount
+    source_path: unmapped.total_employee_count
+    relation: approximate
+    value: 90
+    evidence: Described as a 90-person startup.
+    confidence: reported
+    sources:
+    - url: https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
+  - metric: unscored
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 160000000
+    evidence: Sacra estimates about $160M annualized revenue at the time of the deal.
+    unscored_reason: third-party estimate (Sacra)
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/openrouter/
+      title: Sacra OpenRouter profile
+      published_at: null
+  - metric: unscored
+    source_path: unmapped.usage_at_deal
+    relation: at_least
+    value:
+      tokens_per_day: 10000000000000
+      models: 400
+      providers: 80
+      developers_and_companies: 10000000
+    evidence: OpenRouter reported more than 10T tokens a day, more than 400 models from more than 80 providers, and more
+      than 10M developers and companies.
+    unscored_reason: no scored metric for usage
+    confidence: company_reported
+    sources:
+    - url: https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter
+      title: Stripe newsroom
+      published_at: '2026-08-19'
+    - url: https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
+      title: OpenRouter is joining Stripe
+      published_at: '2026-08-19'
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: acquired
+    evidence: Stripe signed and confirmed an agreement to acquire OpenRouter on 2026-08-19 (reports from 2026-08-16); OpenRouter
+      is to operate independently. Scored as acquired at signing, as for Windsurf; close not confirmed by either company.
+    confidence: company_reported
+    sources:
+    - url: https://stripe.com/newsroom/news/stripe-agrees-to-acquire-openrouter
+      title: Stripe newsroom
+      published_at: '2026-08-19'
+    - url: https://openrouter.ai/blog/announcements/openrouter-is-joining-stripe/
+      title: OpenRouter is joining Stripe
+      published_at: '2026-08-19'
+- step: 23
+  evaluation_month: 2026-09
+  factors: []
+- step: 24
+  evaluation_month: 2026-10
+  factors: []
+- step: 25
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.company_sale_closed
+    relation: reported
+    value: true
+    evidence: One aggregator reports the close on 2026-11-10 (OpenRouter "now part of Stripe"); no Stripe or OpenRouter
+      close post found. Outlets that called it completed in August meant the signing.
+    unscored_reason: single weak aggregator source
+    confidence: estimate
+    sources:
+    - url: https://toolnavs.com/article/3303-stripe%E3%81%8Copenrouter%E3%81%AE%E8%B2%B7%E5%8F%8E%E3%82%92%E5%AE%8C%E4%BA%8675%E5%84%84
+      title: toolnavs
+      published_at: '2026-11-10'

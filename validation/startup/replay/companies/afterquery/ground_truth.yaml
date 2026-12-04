@@ -1,0 +1,332 @@
+schema_version: startup_replay_ground_truth_v1
+company: AfterQuery
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.pre_seed_round_reported
+    relation: reported
+    value: 500000
+    evidence: Aggregators list a $500K pre-seed with BoxGroup and Y Combinator dated Mar 2025 (Caplight seed Mar 1, 2025).
+      Other versions put it at $3M or $4.5M (see the manifest's source_disputed).
+    unscored_reason: aggregator listing only, undated pages, conflicting amounts
+    confidence: estimate
+    sources:
+    - url: https://multiples.vc/private-comps/afterquery
+      published_at: undated
+    - url: https://www.caplight.com/company/afterquery
+      published_at: undated
+- step: 2
+  evaluation_month: 2025-04
+  factors: []
+- step: 3
+  evaluation_month: 2025-05
+  factors: []
+- step: 4
+  evaluation_month: 2025-06
+  factors: []
+- step: 5
+  evaluation_month: 2025-07
+  factors: []
+- step: 6
+  evaluation_month: 2025-08
+  factors: []
+- step: 7
+  evaluation_month: 2025-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.third_party_revenue_estimate
+    relation: approximate
+    value: 25000000
+    evidence: A profile chart puts the run rate at about $25M around Q3 2025 (labelled approximate). It conflicts with the
+      same site's $6.5M figure for 2025 revenue.
+    unscored_reason: single unsourced aggregator profile; conflicts with its own 2025 revenue figure
+    confidence: estimate
+    sources:
+    - url: https://yespress.io/afterquery
+      published_at: undated
+- step: 8
+  evaluation_month: 2025-10
+  factors: []
+- step: 9
+  evaluation_month: 2025-11
+  factors: []
+- step: 10
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.fiscal_year_total_revenue_usd
+    relation: reported
+    value: 6500000
+    evidence: An unsourced founder profile gives $6.5M of revenue in 2025 and 59 employees. It conflicts with the same site's
+      ~$25M Q3 2025 run-rate chart.
+    unscored_reason: single unsourced aggregator profile; annual revenue, not a run rate
+    confidence: estimate
+    sources:
+    - url: https://yespress.io/spencer-mateega
+      published_at: undated
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: reported
+    value: 59
+    evidence: The same unsourced profile lists 59 employees for 2025, above Forbes's 30 staff in Apr 2026; likely counts
+      contractors.
+    unscored_reason: single unsourced aggregator profile; conflicts with the scored Forbes figure
+    confidence: estimate
+    sources:
+    - url: https://yespress.io/spencer-mateega
+      published_at: undated
+- step: 11
+  evaluation_month: 2026-01
+  factors: []
+- step: 12
+  evaluation_month: 2026-02
+  factors: []
+- step: 13
+  evaluation_month: 2026-03
+  factors: []
+- step: 14
+  evaluation_month: 2026-04
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 100000000
+    evidence: 'The company said on Apr 9-10, 2026 that it had surpassed a $100M annual revenue run rate (SiliconANGLE: ARR
+      topped $100M shortly before the round), driven by demand from AI labs; about 14 months after founding. Data work is
+      billed per project, so the figure is read as total revenue x 12, not repeat revenue.'
+    confidence: company_reported
+    sources:
+    - url: https://www.forbes.com.au/news/innovation/this-23-year-olds-new-ai-data-company-has-already-hit-a-100-million-run-rate/
+      published_at: '2026-04-09'
+    - url: https://siliconangle.com/?p=738197
+      published_at: '2026-04-10'
+    - url: https://www.businesswire.com/news/home/20260409469482/en
+      published_at: '2026-04-09'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 30000000
+    evidence: $30M Series A led by Altos Ventures with The Raine Group, Y Combinator and BoxGroup, announced Apr 9, 2026.
+      Forbes (Apr 9) says it was raised 'several months ago', so the close month is not disclosed; scored against the latest
+      round closed by Apr 2026.
+    confidence: company_reported
+    sources:
+    - url: https://www.businesswire.com/news/home/20260409469482/en
+      published_at: '2026-04-09'
+    - url: https://www.forbes.com.au/news/innovation/this-23-year-olds-new-ai-data-company-has-already-hit-a-100-million-run-rate/
+      published_at: '2026-04-09'
+    - url: https://builtin.com/articles/afterquery-raises-30m-series-a-20260413
+      published_at: '2026-04-13'
+    - url: https://siliconangle.com/?p=738197
+      published_at: '2026-04-10'
+    source_sim_basis: latest_round
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 300000000
+    evidence: Series A at a $300M valuation; Seedtable lists a $270M pre-money, so $300M is post-money. Close month undisclosed
+      (see round amount).
+    confidence: company_reported
+    sources:
+    - url: https://www.businesswire.com/news/home/20260409469482/en
+      published_at: '2026-04-09'
+    - url: https://seedtable.com/companies/afterquery/funding-rounds/series-a-2026-04
+      published_at: '2026-04-09'
+    - url: https://www.forbes.com.au/news/innovation/this-23-year-olds-new-ai-data-company-has-already-hit-a-100-million-run-rate/
+      published_at: '2026-04-09'
+    source_sim_basis: latest_round
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: series_a
+    evidence: The round was announced as a Series A.
+    confidence: company_reported
+    sources:
+    - url: https://www.businesswire.com/news/home/20260409469482/en
+      published_at: '2026-04-09'
+    - url: https://builtin.com/articles/afterquery-raises-30m-series-a-20260413
+      published_at: '2026-04-13'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 30000000
+    evidence: At least the $30M Series A. Earlier money (the Y Combinator deal and a pre-seed with BoxGroup, reported variously
+      as $500K, $3M or $4.5M) is not consistently sourced, so only the lower bound is scored.
+    confidence: company_reported
+    sources:
+    - url: https://www.businesswire.com/news/home/20260409469482/en
+      published_at: '2026-04-09'
+    - url: https://builtin.com/articles/afterquery-raises-30m-series-a-20260413
+      published_at: '2026-04-13'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 30
+    evidence: Forbes (Apr 9, 2026) called it 'the San Francisco-based startup of 30'. Read as full-time staff including
+      founders; the ~100,000-expert network are contractors and are not counted. Disputed, aggregators list 126-167 staff
+      (unscored factor below); Forbes remains the only press figure.
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com.au/news/innovation/this-23-year-olds-new-ai-data-company-has-already-hit-a-100-million-run-rate/
+      published_at: '2026-04-09'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 2
+    evidence: 'Forbes (Apr 9, 2026): demand from AI labs including Anthropic and OpenAI drove the run rate; SiliconANGLE
+      says the customer base includes every leading AI lab. Two named lab customers is a lower bound.'
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com.au/news/innovation/this-23-year-olds-new-ai-data-company-has-already-hit-a-100-million-run-rate/
+      published_at: '2026-04-09'
+    - url: https://siliconangle.com/?p=738197
+      published_at: '2026-04-10'
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: reported
+    value: 126-167
+    evidence: 'Aggregators list far more staff than Forbes: ~126 (Tracxn, as of Apr 30, 2026), ~136-140 (LinkedIn, Jun 2026),
+      167 (Caplight, undated), compiled by rl-list (Oct 5, 2026). Likely counts contractors or expert-network staff on LinkedIn.'
+    unscored_reason: aggregator and LinkedIn counts (third-party estimates); Forbes's 30 stays the scored value
+    confidence: estimate
+    sources:
+    - url: https://www.rl-list.com/vendors/afterquery
+      published_at: '2026-10-05'
+    - url: https://www.caplight.com/company/afterquery
+      published_at: undated
+- step: 15
+  evaluation_month: 2026-05
+  factors: []
+- step: 16
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.named_customer
+    relation: reported
+    value: Nvidia
+    evidence: Nvidia's own Nemotron 3 Ultra technical report (Jun 9, 2026) confirms AfterQuery data, as cited by rl-list.
+      This dates the Nvidia relationship before the Sep 2026 customer checkpoint, which already counts Nvidia.
+    unscored_reason: relayed by a single compiler (rl-list); the Nvidia report itself was not fetched; no count change
+    confidence: company_reported
+    sources:
+    - url: https://www.rl-list.com/vendors/afterquery
+      published_at: '2026-10-05'
+- step: 17
+  evaluation_month: 2026-07
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 200000000
+    evidence: CEO Spencer Mateega posted on X in July 2026 that annual recurring revenue was in the 'hundreds of millions',
+      up from $100M in April (as reported by Forbes and Decrypt on Sep 1-2, 2026). 'Hundreds of millions' is read as at
+      least $200M; the post itself was not fetched.
+    confidence: reported
+    sources:
+    - url: https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator
+      published_at: '2026-09-02'
+    - url: https://www.forbes.com.au/news/innovation/afterquery-becomes-ycs-fastest-unicorn-at-us3-2-billion/
+      published_at: '2026-09-02'
+    - url: https://www.forbes.com/sites/annatong/2026/09/01/afterquery-becomes-ycs-fastest-unicorn-at-32-billion/
+      published_at: '2026-09-01'
+- step: 18
+  evaluation_month: 2026-08
+  factors:
+  - metric: unscored
+    source_path: unmapped.named_customer
+    relation: reported
+    value: Motif, Legora
+    evidence: Motif (AfterQuery blog, Aug 23, 2026) and Legora (BAR benchmark, Aug 30, 2026), as compiled by rl-list. Both
+      are already counted in the Sep 2026 customer checkpoint.
+    unscored_reason: company and customer pages relayed by a single compiler; no count change
+    confidence: company_reported
+    sources:
+    - url: https://www.rl-list.com/vendors/afterquery
+      published_at: '2026-10-05'
+- step: 19
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 3200000000
+    evidence: 'Forbes reported on Sep 1, 2026 (two people with direct knowledge) that AfterQuery had lined up a lead investor
+      for a round valuing it at $3.2B; the round had yet to close, the amount and lead were not disclosed, and the company
+      declined to comment. Talks, not a close: unscored. Update Nov 2026: Caplight calls it a closed $3.2B Series B (Sep
+      1, 2026; unsourced, its own news item says reportedly) and Multiples.vc gives $200-250M of primary capital naming
+      a16z and Sequoia (unsourced, internally inconsistent); Decrypt (Sep 2) and rl-list (Oct 5) still say not closed. No
+      company statement or named-source close: kept unscored.'
+    unscored_reason: talks reported by anonymous sources; closing claims are aggregator-only
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/annatong/2026/09/01/afterquery-becomes-ycs-fastest-unicorn-at-32-billion/
+      published_at: '2026-09-01'
+    - url: https://www.forbes.com.au/news/innovation/afterquery-becomes-ycs-fastest-unicorn-at-us3-2-billion/
+      published_at: '2026-09-02'
+    - url: https://techcrunch.com/?p=3159934
+      published_at: '2026-09-01'
+    - url: https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator
+      published_at: '2026-09-02'
+    - url: https://www.caplight.com/company/afterquery
+      published_at: undated
+    - url: https://multiples.vc/private-comps/afterquery
+      published_at: undated
+    - url: https://www.rl-list.com/vendors/afterquery
+      published_at: '2026-10-05'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 4
+    evidence: 'Named customers by Sep 2026: Nvidia (data used for Nemotron models), Thinking Machines Lab and Legora (Forbes,
+      Sep 1-2), and the Korean lab Motif Technologies (TechCrunch, Sep 1). A lower bound; the company says it works with
+      many of the largest labs.'
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com.au/news/innovation/afterquery-becomes-ycs-fastest-unicorn-at-us3-2-billion/
+      published_at: '2026-09-02'
+    - url: https://techcrunch.com/?p=3159934
+      published_at: '2026-09-01'
+    - url: https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator
+      published_at: '2026-09-02'
+  - metric: unscored
+    source_path: unmapped.profitability
+    relation: reported
+    value: true
+    evidence: One Forbes source said the company is profitable (Sep 2026). Single anonymous source; unscored.
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com.au/news/innovation/afterquery-becomes-ycs-fastest-unicorn-at-us3-2-billion/
+      published_at: '2026-09-02'
+    - url: https://decrypt.co/377231/afterquery-ai-tradining-data-unicorn-y-combinator
+      published_at: '2026-09-02'
+- step: 20
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.open_roles
+    relation: reported
+    value: 39
+    evidence: 39 open roles on the company careers page (rl-list, Oct 5, 2026). No new round, valuation, ARR, layoffs or
+      close announcement found for Oct-Nov 2026.
+    unscored_reason: job-listing count, no state field; relayed
+    confidence: company_reported
+    sources:
+    - url: https://www.rl-list.com/vendors/afterquery
+      published_at: '2026-10-05'
+  - metric: unscored
+    source_path: unmapped.status
+    relation: reported
+    value: operating
+    evidence: Operating through Oct 2026 (hiring on its careers page); no acquisition, shutdown or pivot found in searches
+      on 2026-11-12. The $3.2B round is still unconfirmed by the company.
+    unscored_reason: inferred from absence of news plus a relayed careers page; single relayed source
+    confidence: estimate
+    sources:
+    - url: https://www.rl-list.com/vendors/afterquery
+      published_at: '2026-10-05'

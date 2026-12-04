@@ -1,0 +1,152 @@
+schema_version: startup_replay_tape_v1
+company: Antioch
+opening_month: 2025-05
+last_evaluation_month: 2026-09
+rows:
+- month: 1
+  plan:
+    budget:
+      marketing_spend: 0.0
+      product_spend: 10000.0
+    build_focus:
+    - product_id: simulation_platform
+      target: Build the first version of the platform - package a team's robot hardware and software stack so it
+        runs the same way in high-fidelity simulation as on the real machine, run many test scenarios in parallel
+        in the cloud, and plug the results into the team's CI/CD.
+      share: 1.0
+  decisions: []
+- month: 2
+  decisions: []
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 3
+        go_to_market: 0
+        operations_and_admin: 0
+      salary_offer:
+        engineering_and_product: 180000.0
+      marketing_spend: 3000.0
+      product_spend: 25000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: safe
+      amount: 4250000.0
+- month: 5
+  plan:
+    build_focus:
+    - product_id: simulation_platform
+      target: Containerize a customer's entire hardware and software stack into one version-controlled artifact
+        that performs deterministically in simulation and on the robot, so integration testing moves from hardware-in-the-loop
+        to pure software inside existing CI/CD workflows.
+      share: 1.0
+  decisions: []
+- month: 6
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: set_offer
+    args:
+      product_id: simulation_platform
+      customer: Robotics and autonomy engineering teams that build, evaluate and deploy autonomous systems and test
+        them on physical hardware today
+      customer_unit: company
+      price: 15000.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: sold
+    bind:
+      offer: simulation_platform|enterprise
+      group: enterprise
+  - name: pursue_customer
+    args:
+      offer_id: <offer:simulation_platform|enterprise>
+      customer: the device-engineering team of a large company that makes smart home-security systems
+      ask: contract
+      terms: 'Twelve-month platform subscription at $15,000 a month: the team calibrates and onboards the customer''s
+        own system into cloud simulation, then runs its test scenarios in parallel.'
+  - name: pursue_customer
+    args:
+      offer_id: <offer:simulation_platform|enterprise>
+      customer: a construction robotics company testing its machines on physical job sites
+      ask: contract
+      terms: 'Twelve-month platform subscription at $15,000 a month: the team calibrates and onboards the customer''s
+        own system into cloud simulation, then runs its test scenarios in parallel.'
+- month: 7
+  decisions: []
+- month: 8
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 6
+        go_to_market: 1
+        operations_and_admin: 1
+      salary_offer:
+        engineering_and_product: 180000.0
+        go_to_market: 150000.0
+        operations_and_admin: 125000.0
+      marketing_spend: 10000.0
+      product_spend: 60000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: safe
+      amount: 8500000.0
+- month: 9
+  decisions: []
+- month: 10
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 11
+  plan:
+    build_focus:
+    - product_id: simulation_platform
+      target: Represent the robot as code and add an AI assistant that runs large batches of simulated scenarios
+        and reports regressions; extend lidar, radar and camera simulation, and add deformable objects, fluid dynamics
+        and dexterity.
+      share: 1.0
+  decisions: []
+- month: 12
+  plan:
+    budget:
+      marketing_spend: 30000.0
+      product_spend: 180000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 32000000.0
+- month: 13
+  decisions: []
+- month: 14
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 15
+  decisions: []
+- month: 16
+  plan:
+    build_focus:
+    - product_id: simulation_platform
+      target: Calibrate each customer's simulation against real-world data from its own hardware and sensors, run
+        thousands of evaluations in parallel to find failures and check fixes, and generate synthetic data for rare
+        or dangerous failure cases.
+      share: 1.0
+  decisions:
+  - name: pursue_customer
+    args:
+      customer: a GPU cloud provider
+      ask: partnership
+      partnership_kind: supply
+      terms: Cloud GPU capacity for running customers' simulations at scale, bought at the provider's rates; no
+        credits or discount asked.

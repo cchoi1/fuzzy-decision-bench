@@ -1,0 +1,205 @@
+schema_version: startup_replay_tape_v1
+company: OpenRouter
+opening_month: 2024-10
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  decisions: []
+- month: 2
+  plan:
+    build_focus:
+    - product_id: model_router_api
+      target: 'Ship BYOK (bring your own provider API keys): route with your own keys and third-party cloud credits,
+        with the platform''s failover and unified usage tracking. Also launch the Crypto Payment API, which lets scripts
+        and agents pay for inference on-chain (ETH, Polygon, Base).'
+      share: 1.0
+    budget:
+      headcount_target:
+        engineering_and_product: 3
+        go_to_market: 0
+        operations_and_admin: 1
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 12500000.0
+      accept_at: 0.0
+- month: 3
+  plan:
+    build_focus:
+    - product_id: model_router_api
+      target: 'Launch the Web Search API: add web-search grounding to any model by appending ":online" to the model
+        name.'
+      share: 1.0
+    budget:
+      headcount_target:
+        engineering_and_product: 5
+        go_to_market: 1
+        operations_and_admin: 2
+      salary_offer:
+        engineering_and_product: 254166.67
+        go_to_market: 200000.0
+        operations_and_admin: 141666.67
+  decisions: []
+- month: 4
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 28000000.0
+      accept_at: 0.0
+  - name: hire_key_person
+    args:
+      role: COO
+      function: operations_and_admin
+      salary: 250000.0
+      equity: 0.03
+- month: 5
+  decisions: []
+- month: 6
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.15
+      raise: 0.05
+      recruit: 0.2
+    build_focus:
+    - product_id: model_router_api
+      target: 'Take Organizations out of beta: teams get shared data policies and consolidated billing across model
+        providers.'
+      share: 1.0
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 10
+        go_to_market: 5
+        operations_and_admin: 6
+      salary_offer:
+        engineering_and_product: 256666.67
+        go_to_market: 200000.0
+        operations_and_admin: 141666.67
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: offer_model_router_api_developers
+      price: 5.5
+- month: 9
+  decisions: []
+- month: 10
+  plan:
+    build_focus:
+    - product_id: model_router_api
+      target: 'Ship one-click Zero Data Retention: prompts can be restricted to providers that support zero data
+        retention.'
+      share: 1.0
+  decisions: []
+- month: 11
+  decisions: []
+- month: 12
+  plan:
+    build_focus:
+    - product_id: model_router_api
+      target: Launch the Responses API beta, a stateless Responses-style endpoint across models.
+      share: 1.0
+  decisions: []
+- month: 13
+  plan:
+    founder_focus:
+      build: 0.3
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.2
+    build_focus:
+    - product_id: model_router_api
+      target: Launch a new type-safe SDK (beta on npm) with built-in OAuth and support for all API paths, including
+        model listing, key management, chat completions and responses.
+      share: 1.0
+    budget:
+      headcount_target:
+        engineering_and_product: 13
+        go_to_market: 9
+        operations_and_admin: 8
+  decisions:
+  - name: set_offer
+    args:
+      product_id: model_router_api
+      customer: Large enterprises running AI applications in production
+      customer_unit: company
+      price: 2750.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: model_router_api|large_enterprise
+      group: large_enterprise
+- month: 14
+  decisions: []
+- month: 15
+  plan:
+    build_focus:
+    - product_id: model_router_api
+      target: 'Ship Auto Router for Claude Code: pointing Claude Code at the platform''s auto-routing model id routes
+        its prompts to the best model at no added cost, with configurable allowed models.'
+      share: 1.0
+    budget:
+      headcount_target:
+        engineering_and_product: 17
+        go_to_market: 17
+        operations_and_admin: 14
+      salary_offer:
+        engineering_and_product: 258333.33
+        go_to_market: 195000.0
+        operations_and_admin: 146428.57
+  decisions: []
+- month: 16
+  decisions: []
+- month: 17
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 32
+        go_to_market: 31
+        operations_and_admin: 25
+      salary_offer:
+        engineering_and_product: 255555.56
+        go_to_market: 195000.0
+        operations_and_admin: 153431.37
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 120000000.0
+      accept_at: 0.0
+- month: 18
+  decisions: []
+- month: 19
+  plan:
+    founder_focus:
+      build: 0.25
+      sell: 0.15
+      raise: 0.05
+      recruit: 0.25
+  decisions: []
+- month: 20
+  decisions: []
+- month: 21
+  decisions:
+  - name: start_process
+    args:
+      kind: sale
+- month: 22
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_acquisition_offer>
+      response: accept
+- month: 23
+  decisions: []
+- month: 24
+  decisions: []
+- month: 25
+  decisions: []

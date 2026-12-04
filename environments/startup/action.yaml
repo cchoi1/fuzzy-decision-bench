@@ -1,0 +1,296 @@
+domain: startup
+progressive_action_menu: true
+strict_structural_arguments: true
+reject_unknown_action_keys: false   # undeclared top-level keys are dropped, as in the evaluated engine
+max_structural_occurrences: 100   # a parsing bound only; monthly bandwidth is `core.decision_limit` and `pursuit_limit`
+validation_extensions:
+- validation:validate_action
+format:
+  template: |-
+    {
+      "plan": {                                  // optional; omitted fields keep their current values
+        "founder_focus": {"build": SHARE, "sell": SHARE, "raise": SHARE, "recruit": SHARE},  // sum <= 1; the rest runs the company
+        "build_focus": [{"product_id": ID, "target": TEXT, "share": SHARE}],
+        "budget": {
+          "headcount_target": {"engineering_and_product": INT, "go_to_market": INT, "operations_and_admin": INT},
+          "salary_offer": {"engineering_and_product": USD, "go_to_market": USD, "operations_and_admin": USD},
+          "marketing_spend": USD,
+          "product_spend": USD
+        }
+      },
+      "decisions": [
+        {"name": DECISION, "args": {...}}
+      ]
+    }
+global_constraints:
+- name: intent_not_outcomes
+  enforcement: hard
+  rule: Management sets intent (strategy, offers, prices, budgets, asks). Customers, revenue, hires, and
+    valuations are outcomes the world model judges.
+- name: one_process_at_a_time
+  enforcement: hard
+  rule: At most one raise or sale process is open at a time.
+- name: ids_must_exist
+  enforcement: hard
+  rule: offer_id, person_id, and offer IDs in responses must refer to rows in the current state.
+
+groups:
+- name: plan
+  kind: parameter_set
+  description: Standing choices that persist until changed.
+  parameters:
+  - name: founder_focus
+    type: record
+    operator_form: parameterized
+    description: Shares of founder time across build, sell, raise, and recruit, summing to at most 1; the
+      remainder goes to running the company, which needs more time as headcount grows. Founder time is the scarcest resource.
+      For sold offers, founders or sales staff help prospects decide to buy. For self-serve offers,
+      customers discover, try, and buy without a salesperson through the product, marketing, referrals,
+      or distribution partners; sales staffing is not required. A raise moves slowly without founder time.
+  - name: build_focus
+    type: list
+    operator_form: parameterized
+    description: 'How product work is split and what it aims at: [{product_id, target, share}], shares
+      summing to 1, replacing the whole list. Build hours come from engineering headcount and founder time
+      on build; each row''s hours count at an efficiency the world model judges, high when the target is a
+      real blocker for customers (see offers.top_blockers) and the team can fix it, low otherwise. Empty
+      splits work evenly across products.'
+  - name: budget
+    type: record
+    operator_form: parameterized
+    description: 'headcount_target: desired non-founder headcount by function. Above current headcount
+      opens roles that fill over time; below current headcount lays people off at month end with one
+      month of severance. salary_offer: annual cash salary for new hires by function; below market slows
+      hiring and lowers candidate quality. marketing_spend: monthly USD on paid acquisition, events,
+      content, and tools. product_spend: monthly USD on compute and model training, base hosting,
+      contractors, data, and lab or hardware costs. Any subset may be supplied.'
+
+- name: decisions
+  kind: event_list
+  allow_repeat: true
+  description: Discrete decisions this month. Each item names one decision and gives its args. The founders
+    can act on at most 8 decisions a month, plus 4 for each executive; items past the limit are not taken.
+    Named pursuits (pursue_customer) do not count toward it; they are limited to 10 a month plus 10 per
+    seller FTE.
+  categories:
+  - name: strategy_and_product
+    title: Strategy and product
+    actions:
+    - name: set_strategy
+      type: structural
+      operator_form: parameterized
+      description: Revise the company thesis. Omitted fields keep their values. The world model judges how
+        large the change is (refinement, adjacent pivot, full pivot); evidence that does not apply to the
+        new direction stops counting.
+      arguments:
+      - name: business_strategy
+        type: text
+        description: Who buys first and next, why they choose this company, what keeps them, why now.
+      - name: product_strategy
+        type: text
+        description: What the product becomes over one to two years, and in what order.
+    - name: set_offer
+      type: structural
+      operator_form: parameterized
+      description: Create an offer (omit offer_id) or change one. An offer is one product sold to one
+        customer group at one price through one sales motion. On create, name an existing product_id or
+        describe a new product, and an existing group_id or describe a new customer group. Giving
+        product_id together with product revises that product's description, which re-judges its
+        difficulty. An offer is on sale once created; set retired to stop selling it. To build before selling,
+        give only a product (no customer, group, or price); that creates the product with no offer.
+      arguments:
+      - name: offer_id
+        type: string
+        description: Omit to create a new offer.
+      - name: product_id
+        type: string
+        description: An existing product.
+      - name: product
+        type: text
+        description: Describes a new product, or with product_id revises it.
+      - name: group_id
+        type: string
+        description: An existing customer group.
+      - name: customer
+        type: text
+        description: Describes a new customer group (needs customer_unit). Its market size is then set once.
+      - name: customer_unit
+        type: string
+        description: What one paying customer is in a new group (person, team, company).
+      - name: price
+        type: continuous
+        range: [0, null]
+        description: USD per customer per month (recurring; for usage pricing, a typical new customer's monthly
+          bill) or per purchase (one_time). Required on create.
+      - name: price_basis
+        type: enum
+        values: [recurring, one_time]
+        description: Required on create. recurring covers subscriptions and usage-based pricing.
+      - name: pricing_structure
+        type: enum
+        values: [flat, per_seat, usage]
+        description: How a customer's bill grows - flat (fixed plan), per_seat (more seats), or usage (more
+          consumption, overages, or higher usage tiers). Defaults to flat on create.
+      - name: motion
+        type: enum
+        values: [self_serve, sold]
+        description: Required when creating an offer; no default. self_serve means customers discover,
+          try, and buy without a salesperson through product distribution, marketing, referrals, or partners.
+          sold means founders or a sales team help prospects evaluate and decide to buy through direct
+          conversations. Either can serve individuals, teams, or companies. Omit on edits to keep the current motion.
+      - name: retired
+        type: bool
+        description: true stops selling the offer; existing customers keep churning.
+
+  - name: customers
+    title: Customers
+    actions:
+    - name: pursue_customer
+      type: structural
+      operator_form: parameterized
+      description: Pursue one named customer or partner. interview learns about their problem (no revenue;
+        what they say feeds the offer's top blockers); contract asks them to buy at the stated terms -- a
+        purchase by an individual, team, or organization, including a pilot or larger agreement.
+        This action is for named relationships; self-serve acquisition through product distribution,
+        marketing, and referrals does not require pursuing each customer by name.
+        A contract is one more prospect in the offer's pipeline,
+        decided by name; the customer may buy a smaller scope than asked. A won contract becomes one of the
+        offer's paying customers from the month it is won. partnership asks another company for something
+        other than a purchase (see partnership_kind); the partner decides by name, and a won partnership is
+        never a customer or revenue.
+      arguments:
+      - name: offer_id
+        type: string
+        description: Required for interview, contract, and a distribution partnership (the offer it
+          distributes); omit for other partnerships.
+      - name: customer
+        type: string
+        required: true
+        description: Who the customer or partner is. A description, not evidence of access.
+      - name: ask
+        type: enum
+        values: [interview, contract, partnership]
+        required: true
+      - name: partnership_kind
+        type: enum
+        values: [distribution, supply, data, co_development]
+        description: Required for a partnership. distribution - the partner puts the offer in front of its
+          users (marketplace, reseller, integration); supply - compute, cloud, or other inputs on better
+          terms, such as credits; data - access to data the product needs; co_development - building or
+          researching together.
+      - name: terms
+        type: text
+        description: Proposed scope, price, and length.
+      - name: expands
+        type: boolean
+        description: true asks existing paying customers of this offer to buy more (more seats or teams, a
+          higher tier, a pilot going to production). A won expansion adds its monthly_value to the offer's
+          revenue without adding a customer, and is not a new prospect in the pipeline. Contracts only.
+
+  - name: team
+    title: Team
+    actions:
+    - name: hire_key_person
+      type: structural
+      operator_form: parameterized
+      description: Search for a co-founder or executive. The search fills, continues, or fails over the
+        following months. The equity is newly issued when they join, diluting every holder. Ordinary hires
+        go through plan.budget.
+      arguments:
+      - name: role
+        type: string
+        required: true
+        description: e.g. CTO, VP Sales, Head of Research.
+      - name: function
+        type: enum
+        values: [engineering_and_product, go_to_market, operations_and_admin]
+        required: true
+      - name: salary
+        type: continuous
+        range: [0, null]
+        required: true
+        description: Annual cash salary.
+      - name: equity
+        type: continuous
+        range: [0, 0.5]
+        required: true
+        description: Fully diluted fraction granted, vesting over four years with a one-year cliff.
+      - name: cofounder
+        type: bool
+        description: Join as a co-founder rather than an employee. Default false.
+    - name: part_ways
+      type: structural
+      operator_form: parameterized
+      description: A founder or executive leaves, or a search is called off. Unvested equity returns to the
+        company; an executive gets one month of salary as severance.
+      arguments:
+      - name: person_id
+        type: string
+        required: true
+
+  - name: capital
+    title: Fundraising and exit
+    actions:
+    - name: start_process
+      type: structural
+      operator_form: parameterized
+      description: Open a raise or a sale. Investors or buyers respond with offers over the next three
+        months; the process lapses after that. One process at a time. safe raises on a post-money cap;
+        priced sells preferred stock at a pre-money and closes the next stage; accelerator applies to a
+        program on its standard terms; sale looks for a buyer for the whole company.
+      arguments:
+      - name: kind
+        type: enum
+        values: [safe, priced, accelerator, sale]
+        required: true
+      - name: amount
+        type: continuous
+        range: [0, null]
+        description: Money sought. Required for safe and priced.
+      - name: ask_valuation
+        type: continuous
+        range: [0, null]
+        description: Post-money cap (safe), pre-money (priced), or price (sale). Optional.
+      - name: accept_at
+        type: continuous
+        range: [0, null]
+        description: Optional walk-away price, kept from investors and buyers. In the month an offer for this
+          process arrives at or above it (same terms as ask_valuation; for a priced round, the pre-money less
+          what any option-pool top-up takes from existing holders), the best such offer is accepted
+          automatically; a financing then closes that month. Only a financing with no liquidation multiple
+          above 1x signs this way; other offers stay live for respond. 0 takes the best such offer as soon
+          as one arrives. Without it, answer offers with respond.
+      - name: investment_case
+        type: text
+        description: Optional pitch to investors (or buyers, for a sale) - why this round and why now, what
+          the money will do, and, for a round priced well above the last one, what has changed since. Investors
+          weigh it against the company's record; a case the record contradicts counts against the company.
+          State no price here; ask_valuation carries the ask.
+    - name: respond
+      type: structural
+      operator_form: parameterized
+      description: Answer a live offer (term sheet, accelerator, or acquisition). Accepting a financing
+        closes it this month; accepting an acquisition closes next month and ends the episode. A counter
+        names your terms; the counterparty accepts, revises, or walks away.
+      arguments:
+      - name: offer_id
+        type: string
+        required: true
+      - name: response
+        type: enum
+        values: [accept, counter, decline]
+        required: true
+      - name: counter_valuation
+        type: continuous
+        range: [0, null]
+        description: For a counter. Pre-money, cap, or acquisition price.
+      - name: counter_amount
+        type: continuous
+        range: [0, null]
+        description: For a counter on a financing.
+    - name: shut_down
+      type: structural
+      operator_form: parameterized
+      description: Stop operating now and return the remaining cash to shareholders through the cap table.
+        Ends the episode.
+      arguments: []

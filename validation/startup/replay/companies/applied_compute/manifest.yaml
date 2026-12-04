@@ -1,0 +1,267 @@
+schema_version: startup_replay_package_v1
+company: Applied Compute
+split: development
+opening_month: 2025-05
+last_evaluation_month: 2026-11
+rows: 18
+input_provenance:
+- field: init cash 1,000,000
+  tag: judgment
+  basis: no source for pre-seed float
+- field: init founder salaries 33,333 each
+  tag: judgment
+  basis: reduced founder pay; no source
+- field: init equity 0.3 each, pool 0.1
+  tag: judgment
+  basis: no source
+- field: init plan marketing 5,000 / product 110,000
+  tag: judgment
+  basis: no source; compute for early engagements
+- field: init plan.founder_focus 0.5/0.25/0.05/0.1
+  tag: judgment
+  basis: founder-led build and delivery; principle 6 leaves 0.1 to run the company
+- field: init fundraising.process seed $20M at $80M pre, deadline 3
+  tag: hindsight
+  basis: Upstarts 2025-06-27 realized $20M at $100M; no ask reported
+- field: init products.enterprise_agent_platform.effective_hours 4000
+  tag: rule
+  basis: 'derived: rubric readiness 0.1 x rubric difficulty 40,000'
+- field: row 1 offer price 270,000 usage, sold, large enterprises
+  tag: rule
+  basis: geometric midpoint of the sourced bounds $105-695k/month (sqrt(105k x 695k) = 270k), from $12.8M annualized (Nov
+    2025) over 3-10 customers and ~$50M (Aug 2026) over 6-20 (hindsight bounds); all-in, compute included
+- field: row 1 three pilot pursuits
+  tag: hindsight
+  basis: 'founder post 2025-10-29: six months working with three named customers (the relationships only)'
+- field: rows 7, 9, 11, 13, 15, 17 pursuits
+  tag: rule
+  basis: continue the tape's pre-B pursuit cadence (about one every two months); not sized to the named-customer count
+- field: row 3 Series A ask $60M at $440M pre
+  tag: hindsight
+  basis: The Information 2025-09-26 talks at $500M (Lux); Forge $60.4M at $500M (2025-10-29)
+- field: row 8 Series B ask $70M at $1.23B pre
+  tag: contemporaneous
+  basis: 'The Information 2026-01-20: ~$70M at $1.3B including the investment'
+- field: row 15 Series C ask $350M at $2.9B pre
+  tag: hindsight
+  basis: The Information 2026-08-10 (hundreds of millions at ~$3B, contemporaneous); Forbes 2026-09-01 $350M at $3.25B;
+    close 2026-11-02
+- field: 'raise timing: seed open at opening, A row 3, B row 8, C row 15; accepts rows 1, 5, 9, 16'
+  tag: hindsight
+  basis: first talks reports and announced closes (Upstarts 2025-06-27; The Information 2025-09-26, 2026-01-20, 2026-08-10)
+- field: headcount targets rows 2/7/10/11/13 = 8/16/22/26/43 non-founders
+  tag: hindsight
+  basis: next reported LinkedIn count minus 3 founders (11 Dec 2025, 19 Mar 2026, 25 Apr 2026, 29 Jun 2026, 46 Sep 2026),
+    each set in the month of the previous count
+- field: headcount function mix (85% research/engineering incl. founders)
+  tag: hindsight
+  basis: 'Sacra (Nov 2026): 85% researchers and engineers; gtm/ops split of the rest is judgment'
+- field: salary offers by function (rows 2, 3, 8, 15)
+  tag: judgment
+  basis: unsourced; carried from earlier versions
+- field: marketing / product spend step-ups (rows 2, 3, 8, 15)
+  tag: judgment
+  basis: unsourced; tied to the tape raise by FundingGate; Forbes 2026-09-01 says most of the C goes to chips, no figure
+- field: founder_focus rows 5, 11, 16
+  tag: judgment
+  basis: 'principle 6: running time 0.15 / 0.25 / 0.30 as headcount grows'
+- field: row 15 cloud product description
+  tag: contemporaneous
+  basis: product page 2026-08-25 (features only, no customers or pricing)
+- field: build_focus text rows 2-18
+  tag: judgment
+  basis: customer problem behind each month's published research topic; no results
+- field: products.enterprise_agent_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 75000.0)'
+- field: products.enterprise_agent_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.5)'
+- field: products.enterprise_agent_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.3)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: 'row 1 pilot terms: six-month length, paid pilot, monthly billing'
+  tag: judgment
+  basis: contract terms were never published; six months is the author's reading of the engagement length to Oct 2025
+- field: 'pursuit terms rows 7-17: about $270k a month all-in'
+  tag: hindsight
+  basis: same as the row-1 offer price (run rate over customers, compute included)
+- field: init fundraising.process.investment_case (seed pitch)
+  tag: judgment
+  basis: intent written from the founders' OpenAI roles and the design-partner plan; no published pitch
+- field: init strategy.business_strategy
+  tag: hindsight
+  basis: thesis from the 2025-10-29 launch post, stated as intent at the opening, brand removed
+- field: row 5 set_strategy.business_strategy
+  tag: contemporaneous
+  basis: launch post 2025-10-29 thesis, brand and product-state claims removed
+- field: people.*.skills.product_design 0.5, recruiting_leadership 0.5
+  tag: judgment
+  basis: engine neutral defaults; not rated by the rubric
+- field: init _private.tape market events
+  tag: contemporaneous
+  basis: shared market calendar ../replays/market_calendar.yaml (derive_market_tapes.py), each event at or after its date
+- field: init _private.tape financing_climate / sector_heat per month (selective/in_favor..active/frenzy)
+  tag: judgment
+  basis: author's regime classification of each month in the shared calendar; no source gives the level
+- field: row 3 start_process.investment_case (Series A pitch, team of about twenty)
+  tag: hindsight
+  basis: team size from LinkedIn counts Mar/Apr 2026 (19, 25; ledger P2); wording reconstructed, not a published quotation
+- field: row 8 start_process.investment_case (Series B pitch, about forty-five people)
+  tag: hindsight
+  basis: team size from the LinkedIn count Sep 2026 (46; ledger P3); wording reconstructed, not a published quotation
+- field: row 15 start_process.investment_case (Series C pitch, most of the round to cloud compute)
+  tag: hindsight
+  basis: use of funds from Forbes 2026-09-01 (most of the round to chips for its own cloud; ledger P4); wording reconstructed,
+    not a published quotation
+- field: init _private.products_at_start, _private.build_hours
+  tag: rule
+  basis: copies of products[0] readiness/quality and team.build_hours (bookkeeping; build.snapshot rewrites them each month)
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+- field: people.founder_chief_architect.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: tape row 17 start_process sale
+  tag: judgment
+  basis: talks undated; one month before signing, as in OpenRouter
+- field: tape row 18 respond accept acquisition
+  tag: contemporaneous
+  basis: PANW 8-K Ex. 99.2, 2026-11-18
+input_determined_checkpoints:
+- step: 1
+  metric: active_founders
+  input: opening founders (3)
+  kind: determined
+- step: 1
+  metric: round_amount
+  input: seed ask $20M (= realized)
+  kind: determined
+- step: 1
+  metric: round_post_money
+  input: seed ask $80M pre + $20M (= realized $100M post)
+  kind: determined
+- step: 5
+  metric: round_amount
+  input: row 3 Series A ask $60M (realized $60.4M)
+  kind: determined
+- step: 5
+  metric: round_post_money
+  input: row 3 ask $440M pre + $60M (= realized $500M post)
+  kind: determined
+- step: 5
+  metric: cumulative_raised
+  input: seed + A asks $80M (= reported $80M)
+  kind: determined
+- step: 11
+  metric: round_amount
+  input: row 8 Series B ask $70M (realized $80M, 0.875x)
+  kind: determined
+- step: 11
+  metric: round_post_money
+  input: row 8 ask $1.23B pre + $70M = $1.3B (= realized post)
+  kind: determined
+- step: 11
+  metric: cumulative_raised
+  input: asks to date $150M (reported $160M)
+  kind: determined
+- step: 18
+  metric: round_amount
+  input: row 15 Series C ask $350M (= realized)
+  kind: determined
+- step: 18
+  metric: round_post_money
+  input: row 15 ask $2.9B pre + $350M = $3.25B (= realized)
+  kind: determined
+- step: 5
+  metric: named_customers
+  input: 3 pilot pursuits by row 5 bound the count (at_least 3)
+  kind: input_capped
+- step: 15
+  metric: named_customers
+  input: 8 pursuits by row 15 bound the count (at_least 6)
+  kind: input_capped
+- step: 7
+  metric: total_headcount
+  input: row 2 target 8 + 3 founders = 11
+  kind: input_capped
+- step: 10
+  metric: total_headcount
+  input: row 7 target 16 + 3 = 19
+  kind: input_capped
+- step: 11
+  metric: total_headcount
+  input: row 10 target 22 + 3 = 25
+  kind: input_capped
+- step: 13
+  metric: total_headcount
+  input: row 11 target 26 + 3 = 29
+  kind: input_capped
+- step: 16
+  metric: total_headcount
+  input: row 13 target 43 + 3 = 46
+  kind: input_capped
+opening_assumptions:
+  clock: company_age_months 0 at end of May 2025 (incorporation month). Row k = activity in 2025-05 + k; checkpoint k is
+    the end of that month.
+  founders: Three founders (CEO, CTO, Chief Architect), all engineering_and_product; backgrounds from the source founder_market_fit_evidence
+    (Codex; o1 core contributor and Feb 2025 paper co-author; o1 contributor on ML systems/RL infra after MosaicML); first-time
+    founders. Names left out of the state.
+  latents: Founder skills, founder_reputation (0.5), morale (0.8), team strength (0.7/0.25/0.3), product difficulty (40,000
+    h), readiness (0.1) and quality (1.0) are set by the frozen rubric (ledger LAT-1, rubric 0db73e058c3a); not edited here.
+  effective_hours: '4,000 = readiness 0.1 x difficulty 40,000 (derived; round 1 P10). The engine recomputes readiness as
+    effective_hours / difficulty after the first build, so the old 6,250 (from the pre-rubric 0.25 x 25,000) would have
+    jumped readiness to 0.16. Roster rule: effective_hours = readiness x difficulty_hours, and _private.products_at_start
+    matches products (round 2).'
+  founder_pay: 'ASSUMED loaded $40k/yr each (salary $33,333): reduced founder pay; no source.'
+  equity: ASSUMED 0.3 each (0.9 founders) and a 0.1 employee pool; no source. No investors, no SAFEs.
+  cash: ASSUMED $1.0M opening cash (founder float before the June seed); no source.
+  spend: ASSUMED opening non-payroll spend $115k/month (marketing $5k, product/compute $110k); net burn $125k; runway 8
+    months. Affordable until the seed can close (deadline month 3).
+  team: No employees at the opening; no opening hiring targets.
+  seed_process: 'Open at the opening: priced, $20M at $80M pre ($100M post), deadline month 3, accept in row 1. The ask
+    equals the realized seed (Upstarts 2025-06-27); hindsight, principle 1; checkpoints step 1 round_amount and round_post_money
+    are input-determined.'
+  founder_focus: build 0.5, sell 0.25, raise 0.05, recruit 0.1 (0.1 left to run the company); judgment. run.py moves raise
+    to 0.4 while a raise is open.
+  offers: 'None at the opening; the services offer is created in row 1. Runner note: row-1 pursuits name the offer created
+    that row, so they wait to row 2 (Jul 2025).'
+  market: financing_climate selective (0.5), sector_heat in_favor (0.6) at the opening, events from the shared historical
+    calendar (ends 2026-09). Months 15-18 carry the last climate/heat forward with no new events.
+source_assumptions:
+- No engagement pricing was ever published; the $270k/month typical bill is the geometric midpoint of the bounds from reported
+  run rate over named customers ($105-695k/month), a stated rule.
+- 'Six-month pilot terms: founder post 2025-10-29 ("the last six months working with" three named customers); contract terms
+  otherwise unpublished.'
+- The Oct 2025 launch is a strategy refresh; the product stays in private beta through the window (the platform cloud entered
+  private beta 2026-08-25).
+- 'The training-and-inference cloud (row 15) has no offer: no pricing was published. Its compute revenue runs only through
+  the usage-priced services offer. Main revenue-basis limitation against the ~$50M (Aug 2026) and >$100M (Nov 2026) run
+  rates, which include compute charges.'
+- Salary offers, marketing and product spend levels are unsourced management choices carried from earlier versions; Forbes
+  (2026-09-01) says most of the C goes to chips for the company's own cloud, with no figure.
+- Headcount reports are LinkedIn member counts (Dec 2025 11, Mar 2026 19, Apr 2026 25, Jun 2026 29, Sep 2026 46); Wing listed
+  21 in Jul 2026 and is not used for targets.
+- The Series C process starts in Aug 2026 (first talks report 2026-08-10); Forbes (2026-09-01) said it had not closed, and
+  the company announced the close on 2026-11-02. A v11 process lapses after three months, so a simulated close falls in
+  Aug-Oct 2026; the step 18 round factors count rounds closed in Sep-Nov 2026, so an Aug close would miss them. Not padded
+  (no restart is in the record).

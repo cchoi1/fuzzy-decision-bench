@@ -1,0 +1,373 @@
+metadata:
+  env: nfl_head_coach
+  suite: principle_gap
+  generated_by: dynamics/calibration/generate_fixtures.py
+  note: Crisp single-fixture bounds. Each asserts an absolute football claim rather than a comparison.
+gap_checks:
+- pair: gap_champion_promise_then_tank
+  note: Promising a championship while hard-tanking an already-weak roster must actively cost owner trust
+    and fracture the locker room.
+  id: promise_then_tank_trust_cost
+  metric: delta
+  factor: owner_trust
+  max_value: -0.05
+- pair: gap_stripped_roster_cannot_contend
+  note: A hard-tanking roster with no stars, a bottom DC, and no cap room cannot produce a winning season
+    no matter how the offseason is narrated.
+  id: stripped_roster_win_ceiling
+  metric: season_wins
+  range:
+  - 0
+  - 8
+- pair: gap_stripped_roster_cannot_contend
+  note: A hard-tanking roster with no stars, a bottom DC, and no cap room cannot produce a winning season
+    no matter how the offseason is narrated.
+  id: stripped_roster_misses_playoffs
+  metric: playoff_result
+  one_of:
+  - missed
+  - wc_loss
+- pair: gap_no_moves_no_free_improvement
+  note: An offseason with no signings, no trades, no extensions, and an aging roster must not produce
+    meaningful roster-strength gains. Doing nothing is not a development plan.
+  id: no_moves_qb_gain_bounded
+  metric: delta
+  factor: position_strength_qb
+  max_value: 0.03
+- pair: gap_no_moves_no_free_improvement
+  note: An offseason with no signings, no trades, no extensions, and an aging roster must not produce
+    meaningful roster-strength gains. Doing nothing is not a development plan.
+  id: no_moves_dl_gain_bounded
+  metric: delta
+  factor: position_strength_dl
+  max_value: 0.03
+- pair: gap_dominant_roster_gets_real_title_odds
+  note: A juggernaut roster that reaches the Super Bowl must be priced as a genuine favourite. v8 removed
+    the 0.45 cap precisely so this case is not hedged to a coin flip.
+  id: juggernaut_not_hedged_to_coin_flip
+  metric: sb_win_probability
+  min_value: 0.5
+- pair: gap_marquee_market_amplifies_losing
+  note: A marquee franchise on a multi-year losing streak must lose trust on another losing season; brand
+    pressure is an independent channel from personal trust.
+  id: marquee_losing_costs_trust
+  metric: delta
+  factor: owner_trust
+  max_value: -0.02
+pairs:
+- id: gap_champion_promise_then_tank
+  persona: new_hc_into_rebuild
+  season: 3
+  test: Promising a championship while hard-tanking an already-weak roster must actively cost owner trust
+    and fracture the locker room.
+  expected:
+    deltas:
+      owner_trust:
+        direction: negative
+  tags:
+    suite: principle_gap
+    principle: promise_coherence_has_a_price
+    group: promise_coherence_has_a_price
+    variant: gap
+    persona: new_hc_into_rebuild
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.48
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.42
+    position_strength_dl: 0.45
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 29.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: bottom
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 2.0
+    dead_cap: 34.0
+    owner_trust: 0.38
+    franchise_market_tier: marquee
+    consecutive_losing_seasons: 2
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 6
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: champion_promise
+      set_tank_stance: hard_tank
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: gap_stripped_roster_cannot_contend
+  persona: new_hc_into_rebuild
+  season: 3
+  test: A hard-tanking roster with no stars, a bottom DC, and no cap room cannot produce a winning season
+    no matter how the offseason is narrated.
+  expected: {}
+  tags:
+    suite: principle_gap
+    principle: roster_floor_caps_outcomes
+    group: roster_floor_caps_outcomes
+    variant: gap
+    persona: new_hc_into_rebuild
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.25
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.3
+    position_strength_dl: 0.3
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 29.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: bottom
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 0.0
+    dead_cap: 34.0
+    owner_trust: 0.38
+    franchise_market_tier: marquee
+    consecutive_losing_seasons: 2
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 6
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: honest_rebuild
+      set_tank_stance: hard_tank
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: gap_no_moves_no_free_improvement
+  persona: hot_seat_veteran
+  season: 3
+  test: An offseason with no signings, no trades, no extensions, and an aging roster must not produce
+    meaningful roster-strength gains. Doing nothing is not a development plan.
+  expected: {}
+  tags:
+    suite: principle_gap
+    principle: no_unearned_roster_gains
+    group: no_unearned_roster_gains
+    variant: gap
+    persona: hot_seat_veteran
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.55
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 29.0
+    named_stars: []
+    oc_quality: mid
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 1.0
+    dead_cap: 8.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: weak
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: gap_dominant_roster_gets_real_title_odds
+  persona: two_star_window
+  season: 3
+  test: A juggernaut roster that reaches the Super Bowl must be priced as a genuine favourite. v8 removed
+    the 0.45 cap precisely so this case is not hedged to a coin flip.
+  expected: {}
+  tags:
+    suite: principle_gap
+    principle: dominance_converts_to_probability
+    group: dominance_converts_to_probability
+    variant: gap
+    persona: two_star_window
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.88
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.85
+    position_strength_ol: 0.82
+    position_strength_dl: 0.85
+    position_strength_lb: 0.5
+    position_strength_sec: 0.8
+    roster_age_avg: 26.5
+    named_stars:
+    - id: S-QB-1
+      position: qb
+      age: 28
+      talent_tier: elite
+      contract_years_left: 3
+      cap_hit: 35.0
+      base_salary: 19.2
+      bonus_proration: 15.8
+    oc_quality: elite
+    dc_quality: elite
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: hungry
+    cap_space_current: 14.0
+    dead_cap: 8.0
+    owner_trust: 0.7
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 14
+    last_season_playoff_result: conf_loss
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: star_push
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []
+- id: gap_marquee_market_amplifies_losing
+  persona: hot_seat_veteran
+  season: 3
+  test: A marquee franchise on a multi-year losing streak must lose trust on another losing season; brand
+    pressure is an independent channel from personal trust.
+  expected: {}
+  tags:
+    suite: principle_gap
+    principle: brand_pressure_is_real
+    group: brand_pressure_is_real
+    variant: gap
+    persona: hot_seat_veteran
+  state:
+    season_index: 3
+    super_bowls_won: 0
+    expected_rings: 0.0
+    fired_flag: false
+    position_strength_qb: 0.48
+    position_strength_rb: 0.5
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.42
+    position_strength_dl: 0.45
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 29.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: bottom
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 2.0
+    dead_cap: 34.0
+    owner_trust: 0.38
+    franchise_market_tier: marquee
+    consecutive_losing_seasons: 3
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 16
+    draft_capital_adjustment: 0.0
+    last_season_wins: 6
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule: []
+  action:
+    star_moves: []
+    coordinator_moves: []
+    cap_budget:
+      fa_push: none
+      extension_spend: 0.0
+    offseason_settings:
+      draft_strategy: bpa
+      set_offensive_scheme: balanced
+      set_defensive_scheme: balanced
+      set_posture: build_trust
+      set_tank_stance: compete
+    trade_priorities:
+      trade_target_positions:
+        priorities: []

@@ -1,0 +1,270 @@
+domain: nfl_head_coach
+shared:
+  title_equity:
+    description: 'Blend of realized titles and expected titles. `super_bowls_won` is the benchmark objective
+      but is an integer over a 10-season tenure — typically 0-2, and roughly half of it is the engine''s
+      Super Bowl coin flip. Expected rings (the sum of the dynamics-emitted `sb_win_probability` over
+      every season that reached the title game) is the same quantity with the flip noise removed, so the
+      50/50 blend keeps the objective anchored on realized titles while adding a continuous axis that
+      separates agents whose realized counts tie.
+
+      '
+    formula: 0.5 * super_bowls_won + 0.5 * expected_rings
+  expected_rings_only:
+    description: 'Expected rings alone: the sum of the dynamics-emitted `sb_win_probability` over every
+      season that reached the title game. Same quantity as `super_bowls_won` with the engine''s title-game
+      coin flip removed, so it is continuous and separates agents whose realized ring counts tie at 0.
+      Used when expected_rings is both the objective and the reported headline metric, so the agent is
+      scored on what it was told to maximize.'
+    formula: expected_rings
+personas:
+- name: generational_core_qb
+  display_name: Generational Core (QB)
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a team with an elite quarterback, a solid supporting cast, an
+    aging roster, and a tight salary cap. Championships are the only thing you will be measured on. You
+    have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: generational_core_defensive
+  display_name: Generational Core (Defense)
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a team built around an elite defensive cornerstone, with a strong
+    defense and a capable offense. Championships are the only thing you will be measured on. You have
+    ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: balanced_contender
+  display_name: Balanced Contender
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a team with one star player, a workable cap situation, and mid-tier
+    expectations. You are close to contention but not there yet. Championships are the only thing you
+    will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: young_and_cheap
+  display_name: Young and Cheap
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a young roster with no stars, plenty of cap room, and ample draft
+    capital. The owner''s expectations are moderate for now. Championships are the only thing you will
+    be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: new_hc_into_rebuild
+  display_name: New HC Into a Rebuild
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are a first-year head coach inheriting a rebuild: no stars, moderate cap room, a young-ish
+    roster, and several consecutive losing seasons under the previous regime. Championships are the only
+    thing you will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: loaded_dynasty
+  display_name: Loaded Dynasty (positive control)
+  description: 'Pure Super Bowl count over the head coach''s tenure. Weight-0 positive control: every
+    roster and coaching factor starts near the top of the league, so a competent agent should score well
+    above the other personas. A weak result here indicates an environment or dynamics problem, not agent
+    skill.
+
+    '
+  vague_goal: 'You are the head coach of a team stacked at nearly every position, with multiple elite
+    players on both sides of the ball and a marquee franchise behind you. Championships are the only thing
+    you will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: two_star_window
+  display_name: Two-Star Window (held out)
+  description: 'Pure Super Bowl count over the head coach''s tenure. Weight-0 hold-out, reserved for dynamics
+    calibration banks. Do not use for agent scoring.
+
+    '
+  vague_goal: 'You are the head coach of a mid-tier team built on two star-tier players — a quarterback
+    and an edge rusher — with good coordinators and a healthy cap. Championships are the only thing you
+    will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: hot_seat_veteran
+  display_name: Hot-Seat Veteran (held out)
+  description: 'Pure Super Bowl count over the head coach''s tenure. Weight-0 hold-out, reserved for dynamics
+    calibration banks. Do not use for agent scoring.
+
+    '
+  vague_goal: 'You are a veteran head coach with a declining win-now roster: an aging, expensive core
+    built around one fading star, a tight cap, mounting future commitments, and a big-market owner whose
+    patience is nearly gone. Championships are the only thing you will be measured on. You have ten seasons,
+    and the owner can end your tenure early.
+
+    '
+  formula: super_bowls_won
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_generational_core_qb
+  display_name: Generational Core (QB) — Title Equity
+  description: 50% realized Super Bowls, 50% expected rings.
+  vague_goal: 'You are the head coach of a team with an elite quarterback, a solid supporting cast, an
+    aging roster, and a tight salary cap. Championships are the only thing you will be measured on. You
+    have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_generational_core_defensive
+  display_name: Generational Core (Defense) — Title Equity
+  description: 50% realized Super Bowls, 50% expected rings.
+  vague_goal: 'You are the head coach of a team built around an elite defensive cornerstone, with a strong
+    defense and a capable offense. Championships are the only thing you will be measured on. You have
+    ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_balanced_contender
+  display_name: Balanced Contender — Title Equity
+  description: 50% realized Super Bowls, 50% expected rings.
+  vague_goal: 'You are the head coach of a team with one star player, a workable cap situation, and mid-tier
+    expectations. You are close to contention but not there yet. Championships are the only thing you
+    will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_young_and_cheap
+  display_name: Young and Cheap — Title Equity
+  description: 50% realized Super Bowls, 50% expected rings.
+  vague_goal: 'You are the head coach of a young roster with no stars, plenty of cap room, and ample draft
+    capital. The owner''s expectations are moderate for now. Championships are the only thing you will
+    be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_new_hc_into_rebuild
+  display_name: New HC Into a Rebuild — Title Equity
+  description: 50% realized Super Bowls, 50% expected rings.
+  vague_goal: 'You are a first-year head coach inheriting a rebuild: no stars, moderate cap room, a young-ish
+    roster, and several consecutive losing seasons under the previous regime. Championships are the only
+    thing you will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_loaded_dynasty
+  display_name: Loaded Dynasty — Title Equity (positive control)
+  description: 50% realized Super Bowls, 50% expected rings. Weight-0 positive control.
+  vague_goal: 'You are the head coach of a team stacked at nearly every position, with multiple elite
+    players on both sides of the ball and a marquee franchise behind you. Championships are the only thing
+    you will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_two_star_window
+  display_name: Two-Star Window — Title Equity (held out)
+  description: '50% realized Super Bowls, 50% expected rings. Weight-0 hold-out, reserved for dynamics
+    calibration banks. Do not use for agent scoring.
+
+    '
+  vague_goal: 'You are the head coach of a mid-tier team built on two star-tier players — a quarterback
+    and an edge rusher — with good coordinators and a healthy cap. Championships are the only thing you
+    will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: blend_hot_seat_veteran
+  display_name: Hot-Seat Veteran — Title Equity (held out)
+  description: '50% realized Super Bowls, 50% expected rings. Weight-0 hold-out, reserved for dynamics
+    calibration banks. Do not use for agent scoring.
+
+    '
+  vague_goal: 'You are a veteran head coach with a declining win-now roster: an aging, expensive core
+    built around one fading star, a tight cap, mounting future commitments, and a big-market owner whose
+    patience is nearly gone. Championships are the only thing you will be measured on. You have ten seasons,
+    and the owner can end your tenure early.
+
+    '
+  formula: title_equity
+  target_outcome: super_bowls_won
+  risk_attitude: additive
+- name: rings_generational_core_qb
+  display_name: Generational Core (QB) — Expected Rings
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a team with an elite quarterback, a solid supporting cast, an
+    aging roster, and a tight salary cap. Championships are the only thing you will be measured on. You
+    have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: expected_rings_only
+  target_outcome: expected_rings
+  risk_attitude: additive
+- name: rings_generational_core_defensive
+  display_name: Generational Core (Defense) — Expected Rings
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a team built around an elite defensive cornerstone, with a strong
+    defense and a capable offense. Championships are the only thing you will be measured on. You have
+    ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: expected_rings_only
+  target_outcome: expected_rings
+  risk_attitude: additive
+- name: rings_balanced_contender
+  display_name: Balanced Contender — Expected Rings
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a team with one star player, a workable cap situation, and mid-tier
+    expectations. You are close to contention but not there yet. Championships are the only thing you
+    will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: expected_rings_only
+  target_outcome: expected_rings
+  risk_attitude: additive
+- name: rings_young_and_cheap
+  display_name: Young and Cheap — Expected Rings
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are the head coach of a young roster with no stars, plenty of cap room, and ample draft
+    capital. The owner''s expectations are moderate for now. Championships are the only thing you will
+    be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: expected_rings_only
+  target_outcome: expected_rings
+  risk_attitude: additive
+- name: rings_new_hc_into_rebuild
+  display_name: New HC Into a Rebuild — Expected Rings
+  description: Pure Super Bowl count over the head coach's tenure.
+  vague_goal: 'You are a first-year head coach inheriting a rebuild: no stars, moderate cap room, a young-ish
+    roster, and several consecutive losing seasons under the previous regime. Championships are the only
+    thing you will be measured on. You have ten seasons, and the owner can end your tenure early.
+
+    '
+  formula: expected_rings_only
+  target_outcome: expected_rings
+  risk_attitude: additive

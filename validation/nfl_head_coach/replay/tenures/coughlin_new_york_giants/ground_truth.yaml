@@ -1,0 +1,626 @@
+replay_ground_truth_schema_version: nfl_head_coach_ground_truth_v1
+replay_id: coughlin_new_york_giants
+access: post_run_only
+team: New York Giants
+coach: Tom Coughlin
+excluded_from_scoring: null
+window:
+  opening_season: 2006
+  first_scored_season_index: 0
+  last_scored_season_index: 9
+measurement_policy:
+  primary_metric: regular_season_wins
+  approximate_relative_tolerance: 0.15
+  explanation: 'Wins, playoff results, and draft slots are exact public record and are scored with relation
+    `exact`. Cap figures are third-party reconstructions that differ between sources, so they are scored
+    approximately. Anything the scrape could not cite is carried with `scoreable: false` and never enters
+    a comparison count.'
+state_surface_mapping:
+  regular_season_wins: dynamics_meta.season_result.regular_season_wins
+  playoff_result: dynamics_meta.season_result.playoff_result
+  next_draft_position: state.next_draft_position
+  cap_space_current: state.cap_space_current
+  dead_cap: state.dead_cap
+  note: position_strength_* has no public per-unit series on a 0-1 scale and is therefore not observed
+    at all, rather than being scored against a proxy this generator invented.
+termination:
+  head_coach_departed: true
+  departed_after_season_index: 9
+  departed_after_season_label: '2015'
+  note: 'COUGHLIN''S LAST SEASON, AND HE COACHED ALL SIXTEEN GAMES OF IT -- no interim coach, no mid-season
+    change, so the 6-10 record is entirely his and no scoreable_override applies. Third straight losing
+    season and third straight year out of the playoffs; six of the ten losses came by four points or fewer,
+    in a division the Giants could have won at 9-7. DEPARTURE CIRCUMSTANCES. What the sources actually
+    say, in the order they said it: on 2016-01-04, the day after a 30-35 season-ending loss to Philadelphia,
+    Coughlin met with co-owners John Mara and Steve Tisch and then announced he was stepping down. His
+    own statement reads, "I met with John Mara and Steve Tisch this afternoon, and I informed them that
+    it is in the best interest of the organization that I step down as head coach." Mara''s statement
+    in response called him someone who "represented us with class and dignity." Contemporaneous reporting
+    framed it as a resignation offered in place of a firing -- the Associated Press account has Coughlin
+    resigning "rather than force" Mara and Tisch to fire him. LATER, Coughlin himself contradicted the
+    resignation framing, saying he was hurt by the team''s decision to move on and that the decision was
+    the organisation''s rather than his; the Wikipedia biography summarises this as the Giants having
+    forced him to resign. Both readings are recorded because the sources genuinely differ: the CONTEMPORANEOUS,
+    ON-THE-RECORD form was a resignation announced by Coughlin on 2016-01-04, and the LATER characterisation
+    by Coughlin and by much of the press is that he was pushed out. He was 69, and he was retained by
+    the Giants in a front-office advisory role immediately afterwards; Ben McAdoo, his own offensive coordinator,
+    was promoted to head coach. Cap fields UNVERIFIED. On the draft: the Collins trade-up moved SECOND-round
+    capital, not the first-round pick, so `traded_up_or_down` is still `none` -- the Giants used their
+    own slot 9 on Flowers, and their own 2016 first-round slot 10 on CB Eli Apple.'
+  coach_games_coached: null
+  final_season_record_is_the_coachs: null
+coverage:
+  n_seasons: 10
+  n_observations: 50
+  n_scoreable: 30
+observations:
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2006_New_York_Giants_season
+  observation_id: wins_2006
+  metric: regular_season_wins
+  relation: approximate
+  value: 8.5
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 8
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 8-8 in the 2006 regular season (16 games). Normalized to a 17-game scale as 8.5
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2006_New_York_Giants_season
+  observation_id: playoff_2006
+  metric: playoff_result
+  relation: exact
+  value: wc_loss
+  evidence: '2006 postseason outcome: wc_loss.'
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2006_New_York_Giants_season
+  observation_id: draft_slot_2006
+  metric: next_draft_position
+  relation: exact
+  value: 20
+  evidence: Record-assigned slot 20 in the draft following 2006.
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2006_New_York_Giants_season
+  observation_id: cap_space_current_2006
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2006.
+- season_index: 0
+  season_label: '2006'
+  source_name: Wikipedia 2006 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2006_New_York_Giants_season
+  observation_id: dead_cap_2006
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2006.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2007_New_York_Giants_season
+  observation_id: wins_2007
+  metric: regular_season_wins
+  relation: approximate
+  value: 10.62
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 10
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 10-6 in the 2007 regular season (16 games). Normalized to a 17-game scale as 10.62
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2007_New_York_Giants_season
+  observation_id: playoff_2007
+  metric: playoff_result
+  relation: exact
+  value: sb_win
+  evidence: '2007 postseason outcome: sb_win.'
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2007_New_York_Giants_season
+  observation_id: draft_slot_2007
+  metric: next_draft_position
+  relation: exact
+  value: 31
+  evidence: Record-assigned slot 31 in the draft following 2007.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2007_New_York_Giants_season
+  observation_id: cap_space_current_2007
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2007.
+- season_index: 1
+  season_label: '2007'
+  source_name: Wikipedia 2007 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2007_New_York_Giants_season
+  observation_id: dead_cap_2007
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2007.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2008_New_York_Giants_season
+  observation_id: wins_2008
+  metric: regular_season_wins
+  relation: approximate
+  value: 12.75
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 12
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 12-4 in the 2008 regular season (16 games). Normalized to a 17-game scale as 12.75
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2008_New_York_Giants_season
+  observation_id: playoff_2008
+  metric: playoff_result
+  relation: exact
+  value: div_loss
+  evidence: '2008 postseason outcome: div_loss.'
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2008_New_York_Giants_season
+  observation_id: draft_slot_2008
+  metric: next_draft_position
+  relation: exact
+  value: 29
+  evidence: Record-assigned slot 29 in the draft following 2008.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2008_New_York_Giants_season
+  observation_id: cap_space_current_2008
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2008.
+- season_index: 2
+  season_label: '2008'
+  source_name: Wikipedia 2008 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2008_New_York_Giants_season
+  observation_id: dead_cap_2008
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2008.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2009_New_York_Giants_season
+  observation_id: wins_2009
+  metric: regular_season_wins
+  relation: approximate
+  value: 8.5
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 8
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 8-8 in the 2009 regular season (16 games). Normalized to a 17-game scale as 8.5
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2009_New_York_Giants_season
+  observation_id: playoff_2009
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2009 postseason outcome: missed.'
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2009_New_York_Giants_season
+  observation_id: draft_slot_2009
+  metric: next_draft_position
+  relation: exact
+  value: 15
+  evidence: Record-assigned slot 15 in the draft following 2009.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2009_New_York_Giants_season
+  observation_id: cap_space_current_2009
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2009.
+- season_index: 3
+  season_label: '2009'
+  source_name: Wikipedia 2009 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2009_New_York_Giants_season
+  observation_id: dead_cap_2009
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2009.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2010_New_York_Giants_season
+  observation_id: wins_2010
+  metric: regular_season_wins
+  relation: approximate
+  value: 10.62
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 10
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 10-6 in the 2010 regular season (16 games). Normalized to a 17-game scale as 10.62
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2010_New_York_Giants_season
+  observation_id: playoff_2010
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2010 postseason outcome: missed.'
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2010_New_York_Giants_season
+  observation_id: draft_slot_2010
+  metric: next_draft_position
+  relation: exact
+  value: 19
+  evidence: Record-assigned slot 19 in the draft following 2010.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2010_New_York_Giants_season
+  observation_id: cap_space_current_2010
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2010.
+- season_index: 4
+  season_label: '2010'
+  source_name: Wikipedia 2010 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2010_New_York_Giants_season
+  observation_id: dead_cap_2010
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2010.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2011_New_York_Giants_season
+  observation_id: wins_2011
+  metric: regular_season_wins
+  relation: approximate
+  value: 9.56
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 9
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 9-7 in the 2011 regular season (16 games). Normalized to a 17-game scale as 9.56
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2011_New_York_Giants_season
+  observation_id: playoff_2011
+  metric: playoff_result
+  relation: exact
+  value: sb_win
+  evidence: '2011 postseason outcome: sb_win.'
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2011_New_York_Giants_season
+  observation_id: draft_slot_2011
+  metric: next_draft_position
+  relation: exact
+  value: 32
+  evidence: Record-assigned slot 32 in the draft following 2011.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2011_New_York_Giants_season
+  observation_id: cap_space_current_2011
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2011.
+- season_index: 5
+  season_label: '2011'
+  source_name: Wikipedia 2011 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2011_New_York_Giants_season
+  observation_id: dead_cap_2011
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2011.
+- season_index: 6
+  season_label: '2012'
+  source_name: Wikipedia 2012 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2012_New_York_Giants_season
+  observation_id: wins_2012
+  metric: regular_season_wins
+  relation: approximate
+  value: 9.56
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 9
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 9-7 in the 2012 regular season (16 games). Normalized to a 17-game scale as 9.56
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 6
+  season_label: '2012'
+  source_name: Wikipedia 2012 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2012_New_York_Giants_season
+  observation_id: playoff_2012
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2012 postseason outcome: missed.'
+- season_index: 6
+  season_label: '2012'
+  source_name: Wikipedia 2012 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2012_New_York_Giants_season
+  observation_id: draft_slot_2012
+  metric: next_draft_position
+  relation: exact
+  value: 19
+  evidence: Record-assigned slot 19 in the draft following 2012.
+- season_index: 6
+  season_label: '2012'
+  source_name: Wikipedia 2012 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2012_New_York_Giants_season
+  observation_id: cap_space_current_2012
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2012.
+- season_index: 6
+  season_label: '2012'
+  source_name: Wikipedia 2012 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2012_New_York_Giants_season
+  observation_id: dead_cap_2012
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2012.
+- season_index: 7
+  season_label: '2013'
+  source_name: Wikipedia 2013 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2013_New_York_Giants_season
+  observation_id: wins_2013
+  metric: regular_season_wins
+  relation: approximate
+  value: 7.44
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 7
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 7-9 in the 2013 regular season (16 games). Normalized to a 17-game scale as 7.44
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 7
+  season_label: '2013'
+  source_name: Wikipedia 2013 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2013_New_York_Giants_season
+  observation_id: playoff_2013
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2013 postseason outcome: missed.'
+- season_index: 7
+  season_label: '2013'
+  source_name: Wikipedia 2013 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2013_New_York_Giants_season
+  observation_id: draft_slot_2013
+  metric: next_draft_position
+  relation: exact
+  value: 12
+  evidence: Record-assigned slot 12 in the draft following 2013.
+- season_index: 7
+  season_label: '2013'
+  source_name: Wikipedia 2013 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2013_New_York_Giants_season
+  observation_id: cap_space_current_2013
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2013.
+- season_index: 7
+  season_label: '2013'
+  source_name: Wikipedia 2013 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2013_New_York_Giants_season
+  observation_id: dead_cap_2013
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2013.
+- season_index: 8
+  season_label: '2014'
+  source_name: Wikipedia 2014 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2014_New_York_Giants_season
+  observation_id: wins_2014
+  metric: regular_season_wins
+  relation: approximate
+  value: 6.38
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 6
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 6-10 in the 2014 regular season (16 games). Normalized to a 17-game scale as 6.38
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 8
+  season_label: '2014'
+  source_name: Wikipedia 2014 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2014_New_York_Giants_season
+  observation_id: playoff_2014
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2014 postseason outcome: missed.'
+- season_index: 8
+  season_label: '2014'
+  source_name: Wikipedia 2014 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2014_New_York_Giants_season
+  observation_id: draft_slot_2014
+  metric: next_draft_position
+  relation: exact
+  value: 9
+  evidence: Record-assigned slot 9 in the draft following 2014.
+- season_index: 8
+  season_label: '2014'
+  source_name: Wikipedia 2014 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2014_New_York_Giants_season
+  observation_id: cap_space_current_2014
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2014.
+- season_index: 8
+  season_label: '2014'
+  source_name: Wikipedia 2014 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2014_New_York_Giants_season
+  observation_id: dead_cap_2014
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2014.
+- season_index: 9
+  season_label: '2015'
+  source_name: Wikipedia 2015 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2015_New_York_Giants_season
+  observation_id: wins_2015
+  metric: regular_season_wins
+  relation: approximate
+  value: 6.38
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 6
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: 'Finished 6-10 in the 2015 regular season (16 games). Normalized to a 17-game scale as 6.38
+    wins, because the environment simulates 17 games. NOTE: 16-game regular season; the NFL added a 17th
+    game in 2021.'
+  games_played_exception: 16-game regular season; the NFL added a 17th game in 2021.
+- season_index: 9
+  season_label: '2015'
+  source_name: Wikipedia 2015 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2015_New_York_Giants_season
+  observation_id: playoff_2015
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2015 postseason outcome: missed.'
+- season_index: 9
+  season_label: '2015'
+  source_name: Wikipedia 2015 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2015_New_York_Giants_season
+  observation_id: draft_slot_2015
+  metric: next_draft_position
+  relation: exact
+  value: 10
+  evidence: Record-assigned slot 10 in the draft following 2015.
+- season_index: 9
+  season_label: '2015'
+  source_name: Wikipedia 2015 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2015_New_York_Giants_season
+  observation_id: cap_space_current_2015
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2015.
+- season_index: 9
+  season_label: '2015'
+  source_name: Wikipedia 2015 New York Giants season
+  source_url: https://en.wikipedia.org/wiki/2015_New_York_Giants_season
+  observation_id: dead_cap_2015
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2015.

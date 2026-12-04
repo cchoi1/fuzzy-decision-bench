@@ -1,0 +1,205 @@
+action_evidence_schema_version: nfl_head_coach_action_evidence_v1
+replay_id: rhule_carolina_panthers
+access: authoring_input
+note: 'The ONLY permitted authoring input for this replay''s action tape. Season outcomes are deliberately
+  absent: an action tape written with knowledge of what happened is a fit, not a validation. Do not read
+  ground_truth.yaml or provenance.yaml while authoring.'
+opening_identity:
+  offensive_scheme: null
+  defensive_scheme: null
+  caveat: Scheme labels are constrained judgment calls made from reporting on team identity, not sourced
+    facts. Several have a defensible alternative. Treat them as a starting point, not a constraint.
+cap_mechanics:
+  opening_cap_space_usd_millions: 11.0
+  opening_USABLE_room_usd_millions: 9.0
+  usable_room_note: BUDGET AGAINST THIS NUMBER IN EVERY SEASON, not the headline figure and not something
+    larger later. The engine holds $2.0M back as a safety floor, so a team showing $11.0M of cap space
+    can only commit $9.0M. Opening dead money is still charged in later seasons -- two runs aborted at
+    season 1 assuming it had rolled off -- so treat this as the ceiling throughout unless you have freed
+    a star's cap hit by cutting or trading them.
+  warning: This environment models only about $70M of discretionary room above a roster floor, NOT a full
+    NFL cap sheet. Real contract values are on a different scale and must not be copied into extension_spend.
+  reservation_costs:
+    fa_push=star_push: reserves $14.0M
+    fa_push=elite_push: reserves $28.0M
+    trade_push=star_push: reserves $14.0M per target, up to 2 targets ($28.0M max)
+    trade_push=elite_push: reserves $28.0M per target, up to 2 targets ($56.0M max)
+    extension_spend: 'an extension costs the star''s market hit: $28.0M elite, $14.0M star'
+  hard_rule: extension_spend + fa reservation + trade reservation must stay at or below the usable room,
+    or the run ABORTS at that season. Room is recomputed each season as $70M minus star cap hits minus
+    THAT season's dead money, so opening dead money rolls off and later seasons usually have MORE room.
+    Star cap hits are what carry forward. When unsure, take the lower tier.
+  roster_star_ids:
+  - star_id: S-RB-1
+    position: rb
+    tier: elite
+    extension_cost_usd_millions: 28.0
+    contract_years_left: 7
+    leaves_for_nothing_after_season: 6
+    dead_money_if_cut_usd_millions: 38.5
+  - star_id: S-OL-1
+    position: ol
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 3
+    leaves_for_nothing_after_season: 2
+    dead_money_if_cut_usd_millions: 8.1
+  - star_id: S-LB-1
+    position: lb
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 6
+    leaves_for_nothing_after_season: 5
+    dead_money_if_cut_usd_millions: 16.2
+  roster_expiry_note: '`leaves_for_nothing_after_season` is the last season each star is on the roster.
+    Extend before then or they walk and the engine replaces them only if a push happens to roll a hit.'
+  roster_note: These are the only ids star_moves may reference at season 0. Match a roster move to a star
+    by POSITION GROUP -- the evidence names real players, the roster uses opaque ids. A team with no star
+    at a position simply cannot express a star move there.
+seasons:
+- season: 2020
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: LB Luke Kuechly retired, January 14, 2020, aged 28 and coming off an AP second-team All-Pro
+        season
+      move_type: departure
+      position_group: lb
+    - text: Parted ways with TE Greg Olsen, January 30, after nine seasons; he signed with Seattle on
+        February 18
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Traded G Trai Turner to the Los Angeles Chargers for OT Russell Okung, agreed March 4, official
+        at the March 18 league-year open, straight one-for-one swap with no picks
+      move_type: trade_out
+      position_group: ol
+    - text: Signed QB Teddy Bridgewater, 3 years / $63M with $40M guaranteed over the first two seasons,
+        agreed March 17
+      move_type: fa_signing
+      position_group: qb
+    - text: Released S Eric Reid, March 18, and QB Cam Newton, March 24, ending Newton's nine seasons
+        in Carolina
+      move_type: cut
+      position_group: qb
+    - text: Signed WR Robby Anderson, 2 years / $20M, March 24; re-signed S Tre Boston, 3 years / $18M,
+        March 17
+      move_type: extend
+      position_group: wr_te
+    - text: Extended RB Christian McCaffrey, 4 years / $64M, signed April 16, making him the NFL's highest-paid
+        running back by average annual value
+      move_type: extend
+      position_group: rb
+    - text: Traded QB Kyle Allen to Washington for a 2020 fifth-round pick
+      move_type: trade_out
+      position_group: qb
+    - text: Drafted DT Derrick Brown 7th overall, DE Yetur Gross-Matos 38th and S Jeremy Chinn 64th --
+        all SEVEN 2020 picks were defensive players, the first team in the common-draft era to spend every
+        pick on defense
+      move_type: other
+      position_group: dl
+  cap_posture:
+    cap_space_usd_millions: 10.94
+    dead_cap_usd_millions: 34.47
+    snapshot: league_year_open
+- season: 2021
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Released S Tre Boston, informed February 19 and processed March 17 with a post-June-1 designation,
+        two years into his three-year deal
+      move_type: cut
+      position_group: sec
+    - text: Signed DE Haason Reddick, 1 year worth up to $8M with about $6M guaranteed, reuniting him
+        with Rhule, his college head coach at Temple
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed C Pat Elflein, 3 years / $13.5M, and OT Cameron Erving, 2 years / $10M with $8M guaranteed,
+        to rebuild the line
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed TE Dan Arnold, 2 years / $6M; signed CB A.J. Bouye, April 12 (contract terms not disclosed
+        by the club or ESPN, so not recorded)
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Traded for QB Sam Darnold from the New York Jets, April 5, sending a 2021 sixth-round pick
+        (226th overall), a 2022 second-round pick and a 2022 fourth-round pick
+      move_type: trade_in
+      position_group: qb
+    - text: Exercised QB Sam Darnold's fifth-year option for 2022, $18.858M fully guaranteed under the
+        2020 CBA
+      move_type: other
+      position_group: qb
+    - text: Traded QB Teddy Bridgewater to Denver, April 28, for a 2021 sixth-round pick (191st overall),
+        one year into his three-year deal
+      move_type: trade_out
+      position_group: qb
+    - text: Drafted CB Jaycee Horn 8th overall, WR Terrace Marshall Jr. 59th and OT Brady Christensen
+        70th
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: 32.39
+    dead_cap_usd_millions: 22.92
+    snapshot: league_year_open
+- season: 2022
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: up
+    roster_moves:
+    - text: Released CB A.J. Bouye and DE Morgan Fox, March 14, saving more than $6.5M of cap
+      move_type: cut
+      position_group: dl
+    - text: Signed G Austin Corbett from the Los Angeles Rams, 3 years / $26.25M with $19.6M guaranteed,
+        agreed March 14 and signed March 18
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed S Xavier Woods from Minnesota, 3 years / $15.75M, March 14
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed P Johnny Hekker from the Los Angeles Rams, 3 years / $7.62M, and C Bradley Bozeman
+        from Baltimore, 1 year / $2.8M, both March 18
+      move_type: fa_signing
+      position_group: ol
+    - text: Extended CB Donte Jackson, three years, March 19 (total value not verified, so no figure is
+        recorded)
+      move_type: extend
+      position_group: sec
+    - text: Traded for QB Baker Mayfield from Cleveland, July 6, for a conditional 2024 fifth-round pick
+        that upgrades to a fourth if he plays 70% of snaps
+      move_type: trade_in
+      position_group: qb
+    - text: Drafted OT Ikem Ekwonu 6th overall, the first offensive player taken in the draft, and traded
+        up with New England for QB Matt Corral at 94th
+      move_type: trade_in
+      position_group: qb
+    - text: (in-season) Traded WR Robbie Anderson to Arizona for draft picks, October 17, and RB Christian
+        McCaffrey to San Francisco for 2023 second-, third- and fourth-round picks plus a 2024 fifth,
+        October 20 -- both AFTER Rhule's dismissal
+      move_type: trade_out
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: 32.14
+    dead_cap_usd_millions: 22.09
+    snapshot: league_year_open
+inference_guidance:
+  observable:
+  - star_moves -- extensions, cuts and trades are public record
+  - coordinator_moves -- hires and firings are public record
+  - draft_strategy -- a first-round trade up or down is public record
+  - set_offensive_scheme / set_defensive_scheme -- reconstruct from identity
+  inferred:
+  - set_posture -- no team announces a posture; infer from public messaging
+  - set_tank_stance -- infer from behaviour, not from statements
+  - cap_budget.fa_push / trade_push -- infer the tier from actual spend
+  - cap_budget.extension_spend -- use the real first-year cap hit where known
+  rule: Classify every field in the inference report. A field you cannot infer above low confidence takes
+    the schema's neutral default and the report says so. A neutral default is honest; a confident guess
+    is not.

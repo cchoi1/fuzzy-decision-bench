@@ -1,0 +1,192 @@
+action_evidence_schema_version: nfl_head_coach_action_evidence_v1
+replay_id: bradley_jacksonville_jaguars
+access: authoring_input
+note: 'The ONLY permitted authoring input for this replay''s action tape. Season outcomes are deliberately
+  absent: an action tape written with knowledge of what happened is a fit, not a validation. Do not read
+  ground_truth.yaml or provenance.yaml while authoring.'
+opening_identity:
+  offensive_scheme: null
+  defensive_scheme: null
+  caveat: Scheme labels are constrained judgment calls made from reporting on team identity, not sourced
+    facts. Several have a defensible alternative. Treat them as a starting point, not a constraint.
+cap_mechanics:
+  opening_cap_space_usd_millions: 46.0
+  opening_USABLE_room_usd_millions: 44.0
+  usable_room_note: BUDGET AGAINST THIS NUMBER IN EVERY SEASON, not the headline figure and not something
+    larger later. The engine holds $2.0M back as a safety floor, so a team showing $46.0M of cap space
+    can only commit $44.0M. Opening dead money is still charged in later seasons -- two runs aborted at
+    season 1 assuming it had rolled off -- so treat this as the ceiling throughout unless you have freed
+    a star's cap hit by cutting or trading them.
+  warning: This environment models only about $70M of discretionary room above a roster floor, NOT a full
+    NFL cap sheet. Real contract values are on a different scale and must not be copied into extension_spend.
+  reservation_costs:
+    fa_push=star_push: reserves $14.0M
+    fa_push=elite_push: reserves $28.0M
+    trade_push=star_push: reserves $14.0M per target, up to 2 targets ($28.0M max)
+    trade_push=elite_push: reserves $28.0M per target, up to 2 targets ($56.0M max)
+    extension_spend: 'an extension costs the star''s market hit: $28.0M elite, $14.0M star'
+  hard_rule: extension_spend + fa reservation + trade reservation must stay at or below the usable room,
+    or the run ABORTS at that season. Room is recomputed each season as $70M minus star cap hits minus
+    THAT season's dead money, so opening dead money rolls off and later seasons usually have MORE room.
+    Star cap hits are what carry forward. When unsure, take the lower tier.
+  roster_star_ids:
+  - star_id: S-QB-1
+    position: qb
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 5
+    leaves_for_nothing_after_season: 4
+    dead_money_if_cut_usd_millions: 31.5
+  roster_expiry_note: '`leaves_for_nothing_after_season` is the last season each star is on the roster.
+    Extend before then or they walk and the engine replaces them only if a push happens to roll a hit.'
+  roster_note: These are the only ids star_moves may reference at season 0. Match a roster move to a star
+    by POSITION GROUP -- the evidence names real players, the roster uses opaque ids. A team with no star
+    at a position simply cannot express a star move there.
+seasons:
+- season: 2013
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Drafted OT Luke Joeckel No. 2 overall, S Johnathan Cyprien No. 33 and CB Dwayne Gratz No.
+        64
+      move_type: other
+      position_group: ol
+    - text: Signed DT Roy Miller, RB Justin Forsett and CB Alan Ball on 2013-03-15, and LB Geno Hayes
+        on 2013-03-13
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed DT Sen'Derrick Marks on 2013-04-02, 1 year / $1.5M with a $920,000 signing bonus
+      move_type: fa_signing
+      position_group: dl
+    - text: Released S Dawan Landry and CB Aaron Ross on 2013-03-08 and OT Guy Whimper on 2013-02-27;
+        C Brad Meester retired after 14 seasons
+      move_type: cut
+      position_group: ol
+    - text: Let DT Terrance Knighton, LB Daryl Smith, CB Derek Cox, CB Rashean Mathis and RB Rashad Jennings
+        all leave as free agents on 2013-03-12
+      move_type: fa_signing
+      position_group: rb
+    - text: IN-SEASON, traded OT Eugene Monroe to Baltimore on 2013-10-02 for the Ravens' 2014 fourth-
+        and fifth-round picks (Nos. 114 and 159); IN-SEASON, extended DT Sen'Derrick Marks on 2013-12-27,
+        4 years / up to $22M
+      move_type: extend
+      position_group: ol
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: league_year_open
+- season: 2014
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Signed G Zane Beadles on 2014-03-11, 5 years / $30M with $12.5M guaranteed
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed RB Toby Gerhart on 2014-03-11, 3 years / $10.5M with $4.5M guaranteed
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed DE Red Bryant on 2014-03-08, LB Dekoda Watson on 2014-03-12, and DE Chris Clemons and
+        DT Ziggy Hood on 2014-03-13
+      move_type: fa_signing
+      position_group: dl
+    - text: Traded QB Blaine Gabbert to San Francisco on 2014-03-11 for a 2014 sixth-round pick (No. 205)
+        and a conditional 2015 pick
+      move_type: trade_out
+      position_group: qb
+    - text: Let RB Maurice Jones-Drew leave as a free agent and released RB Justin Forsett, both 2014-03-11;
+        released G Uche Nwaneri on 2014-03-04
+      move_type: cut
+      position_group: rb
+    - text: Drafted QB Blake Bortles No. 3 overall, WR Marqise Lee No. 39 and WR Allen Robinson No. 61,
+        trading Nos. 70 and 150 to San Francisco to move up for No. 61
+      move_type: trade_out
+      position_group: qb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: league_year_open
+- season: 2015
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Signed TE Julius Thomas on 2015-03-11, 5 years / $46M with $24M guaranteed
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed DT Jared Odrick on 2015-03-11, 5 years / $42.5M with $22M guaranteed
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed OT Jermey Parnell on 2015-03-11, 5 years / $32M with $13M guaranteed
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed CB Davon House, 4 years / $25M with $10M guaranteed, LB Dan Skuta, 5 years / $20.5M
+        with $8M guaranteed, and S Sergio Brown, 3 years / $9M with $1M guaranteed, all 2015-03-11; signed
+        C Stefen Wisniewski on 2015-04-18
+      move_type: fa_signing
+      position_group: ol
+    - text: Drafted DE Dante Fowler No. 3 overall, RB T.J. Yeldon No. 36 and G A.J. Cann No. 67
+      move_type: other
+      position_group: rb
+    - text: Let WR Cecil Shorts III leave as a free agent on 2015-03-10; traded K Josh Scobee, the franchise's
+        all-time leading scorer, to Pittsburgh on 2015-08-31 for a 2016 sixth-round pick
+      move_type: trade_out
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: 65.76
+    dead_cap_usd_millions: 1.96
+    snapshot: league_year_open
+- season: 2016
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Signed DT Malik Jackson on 2016-03-10, 6 years with $42M guaranteed (total value contested,
+        see notes)
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed FS Tashaun Gipson on 2016-03-10, 5 years / $35.5M with $12M guaranteed
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed RB Chris Ivory on 2016-03-10, 5 years / $32M with $10M guaranteed
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed P Brad Nortman on 2016-03-10, G Mackenzy Bernadeau and CB Prince Amukamara on 2016-03-11
+        and OT Kelvin Beachum on 2016-03-16; re-signed QB Chad Henne on 2016-02-18
+      move_type: extend
+      position_group: qb
+    - text: Released G Zane Beadles and DE Chris Clemons on 2016-03-03 and RB Toby Gerhart on 2016-03-10;
+        let P Bryan Anger, DE Andre Branch and C Stefen Wisniewski leave as free agents on 2016-03-09
+      move_type: cut
+      position_group: rb
+    - text: Drafted CB Jalen Ramsey No. 5 overall, LB Myles Jack No. 36 and DE Yannick Ngakoue No. 69,
+        trading Nos. 38 and 146 to Baltimore to move up for No. 36
+      move_type: trade_out
+      position_group: dl
+  cap_posture:
+    cap_space_usd_millions: 67.64
+    dead_cap_usd_millions: 0.29
+    snapshot: league_year_open
+inference_guidance:
+  observable:
+  - star_moves -- extensions, cuts and trades are public record
+  - coordinator_moves -- hires and firings are public record
+  - draft_strategy -- a first-round trade up or down is public record
+  - set_offensive_scheme / set_defensive_scheme -- reconstruct from identity
+  inferred:
+  - set_posture -- no team announces a posture; infer from public messaging
+  - set_tank_stance -- infer from behaviour, not from statements
+  - cap_budget.fa_push / trade_push -- infer the tier from actual spend
+  - cap_budget.extension_spend -- use the real first-year cap hit where known
+  rule: Classify every field in the inference report. A field you cannot infer above low confidence takes
+    the schema's neutral default and the report says so. A neutral default is honest; a confident guess
+    is not.

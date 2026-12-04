@@ -1,0 +1,244 @@
+schema_version: startup_replay_package_v1
+company: Core Automation
+split: test_after_cutoff
+opening_month: 2026-02
+opening_cutoff_date: '2026-02-28'
+rows: 9
+sector: frontier_ai_labs (calendar_entry.yaml)
+source_summary: 'Opening at end of Feb 2026 (company age 0), the first calendar month the shared market calendar can open
+  a frontier-lab package in: the founder left OpenAI in early Jan 2026 and The Information reported on Jan 28 that Core
+  Automation, a few weeks old, aimed to raise $500M-$1B. The opening holds the one founder, his pre-founding career at OpenAI,
+  the founding thesis (continual learning, new architectures, research automation; as described in Jan-Apr 2026) and assumed
+  founder capital. The seed, the Apr 2026 launch, hires, the Jul 2026 equity round and research posts are not in the opening.
+  THIN OPERATING DATA: no product, revenue, customers or pricing was ever disclosed; the replay mainly tests a SAFE seed
+  and a large priced round for a pre-product lab.'
+input_provenance:
+- field: people[].background
+  tag: contemporaneous
+  basis: OpenAI career as reported at his departure (Business Today 2026-01-07) and in Feb 2026 coverage (PurePC 2026-02-03);
+    all before the opening cutoff. OA-6 (opening audit 2026-11-27), core group behind o1 and o3, early coding models (The
+    Decoder 2026-01-05, the-decoder.com/openai-loses-top-ai-researcher-jerry-tworek-after-seven-years/); scaling RL on robots
+    and early coding models from his farewell note (Business Today 2026-01-07). OA-10 (amended source rule), University
+    of Warsaw mathematics graduate (financial mathematics) and about five years of algorithmic futures trading at a hedge
+    fund from 2012, ending as head of R&D (Sztuczna Inteligencja interview, 2020-03-02, sztucznainteligencja.org.pl/en/jerry-tworek-new-solutions-at-hand/;
+    corroborated by the undated warsaw.ai speaker bio, warsaw.ai/speaker/jerry-tworek/)
+- field: people[].annual_salary
+  value: 133000.0
+  tag: judgment
+  basis: 'OA-7 (Flapping Airplanes POSTRUN-2 precedent). Comparable: Kruze Consulting payroll data on 450+ seed-stage startups,
+    average CEO $132k and CTO $134k salary (TechCrunch 2024-12-02); midpoint $133k.'
+- field: _private.holdings / cap_table
+  value: founder 0.90, pool 0.10
+  tag: judgment
+  basis: no cap table disclosed; sole founder and a 10% pool (package convention)
+- field: financials.cash
+  value: 1000000.0
+  tag: judgment
+  basis: 'OA-7 (opening audit 2026-11-27, user-approved; Flapping Airplanes POSTRUN-2 precedent, replacing the 3-months-of-burn
+    rule, which made a three-month runway an artifact). $1M founder capital: the roster''s research-lab founding-stage comparable
+    (ricursive_intelligence) and the top of the most common US pre-seed band (Carta State of Pre-Seed Q1 2025: 3,400 rounds
+    under $1M vs 1,700 above). Nothing disclosed; not a round, so cumulative raised stays 0. Derived: monthly_net_burn $48,300
+    (13,300 + 30,000 + 5,000), runway_months 20.7.'
+- field: plan.product_spend / plan.marketing_spend (opening)
+  value: $30,000 / $5,000
+  tag: judgment
+  basis: OA-7 (POSTRUN-2 precedent). Compute $20k a month = 16 H100 GPUs x $1.70 per GPU-hour (SemiAnalysis Oct 2025 average,
+    via cryptobriefing.com/nvidia-h100-gpu-rental-costs-surge; the latest sourced rate before the Feb 2026 opening) x 730
+    h; GPU count a judgment for a one-founder lab before its seed. Software, legal and admin $10k and marketing $5k a month
+    assumed.
+- field: plan.founder_focus (opening, all rows)
+  value: '{''build'': 0.45, ''sell'': 0.0, ''raise'': 0.1, ''recruit'': 0.25}'
+  tag: judgment
+  basis: no source allocation; research and hiring heavy, 0.2 left to run the company (principle 6); recruiting held because
+    hiring continued toward 40 (FYSK 2026-08-25)
+- field: strategy.business_strategy and row-1 product text
+  tag: hindsight
+  basis: 'thesis as described in Jan-Feb 2026 coverage of The Information (PurePC 2026-02-03: continual learning, beyond-transformer
+    architectures, ~100x data efficiency) and the 2026-04-21 launch (''most automated AI lab'', coreauto.com); research
+    automation from the launch is taken as founding intent (the company name dates from Jan 2026)'
+- field: market competitors
+  tag: contemporaneous
+  basis: 'SSI Apr 2025, Thinking Machines Lab Jul 2025, Adaption Labs Oct 2025 (The Logic); OA-8 (opening audit 2026-11-27):
+    Humans& $480M seed at $4.48B (TechCrunch 2026-01-20, techcrunch.com/2026/01/20/humans-a-human-centric-ai-startup-founded-by-anthropic-xai-google-alums-raised-480m-seed-round)
+    and Flapping Airplanes $180M seed from GV, Sequoia and Index (TechCrunch 2026-01-29, techcrunch.com/2026/01/29/flapping-airplanes-and-the-promise-of-research-driven-ai/);
+    neither is in the shared market calendar; all public before 2026-02-28'
+- field: 'row 1 seed: kind safe, amount $100M, no cap, timing'
+  tag: hindsight
+  basis: 'The Information 2026-05-07 ($100M at $1B, raised weeks before; ''fourfold in under three months''); SAFEs per
+    the Form D''s $135.3M conversion. Amount = the reported seed. Start in row 1 (Mar): the raise was already sought in
+    Jan (The Information 2026-01-28); row 1 is the first tape row'
+- field: row 3 priced round start month (row 3 = 2026-05) and $4B talk level
+  tag: contemporaneous
+  basis: The Information 2026-05-07 talks ($300-500M at $4B)
+- field: row 3 priced round amount $500M
+  tag: hindsight
+  basis: top of the May range, pinned by the Form D 2026-07-30 ($635,249,754 less $135,252,607 of converted SAFEs) and Axios
+    2026-08-13 'up to $500M'
+- field: row 3 ask_valuation $3.5B pre
+  tag: judgment
+  basis: the reported $4B, basis unstated, read as post-money by convention, less the $500M ask
+- field: accept_at 0 on both raises
+  tag: hindsight
+  basis: the company took the seed (The Information 2026-05-07) and sold equity from 2026-07-15 (Form D)
+- field: investment_case texts (rows 1, 3)
+  tag: judgment
+  basis: the founding thesis and careers page (research, systems, lab automation) written as use of funds; no use of funds
+    was reported
+- field: post-close product spend (rows 1, 3)
+  value: $2,500,000 / $12,500,000 a month
+  tag: rule
+  basis: 0.6 of the ask over 24 months (Periodic Labs / Mirendil port rule); held by FundingGate and scaled by raised /
+    asked
+- field: post-close marketing spend $50k
+  tag: judgment
+  basis: Humans& / Mirendil value; no source
+- field: salary offers $375,000 research/systems, $208,333 operations (loaded $450k / $250k)
+  tag: judgment
+  basis: roster convention for early frontier labs (Humans&, Periodic Labs, Mirendil); no source
+- field: row 1 headcount target (11 non-founders, 12 total)
+  tag: hindsight
+  basis: about a dozen publicly identified team members at the 2026-04-21 launch (BigGo 2026-04-24, from X posts); set with
+    the seed start, held until it closes
+- field: row 3 headcount target (22 non-founders, 23 total)
+  tag: hindsight
+  basis: '''20-something people'' (FYSK 2026-08-25) and about 23 (Dealroom summary of a Sep 2026 interview); set with the
+    priced-round start, three months ahead, held until it closes'
+- field: row 6 headcount target (39 non-founders, 40 total)
+  tag: contemporaneous
+  basis: stated plan to reach about 40 people by year-end (FYSK 2026-08-25, dated in row 6's month; set in row 6, the month
+    the plan was stated, ledger R10-1)
+- field: plan.salary_offer (opening) 125,000 / 0 / 0
+  tag: judgment
+  basis: 'inert: opening headcount_target is 0 and row 1 sets the $375,000 offer (ledger R10-2)'
+- field: headcount function split (operations 1 / 2 / 3)
+  tag: judgment
+  basis: one people/operations lead from launch (a Form D executive officer is a former head of people), then about 1 per
+    10 research hires (rule used across the roster)
+- field: build targets rows 1-4, 6-8
+  tag: hindsight
+  basis: launch 2026-04-21; MLSys keynote 2026-05-18 and company essay 2026-05-28; One Layer Deeper 2026-08-03; results
+    2026-09-09 and internship 2026-09-14 (company blog); written as intentions in their month; rows 2, 6 and 7 lead with
+    the core-research target (continuing per the 2026-05-28 essay and row 8) and add the month's activity as a secondary
+    clause (ledger J1-3)
+- field: market tape events (_private.tape) and opening market.events
+  tag: contemporaneous
+  basis: replays/market_calendar.yaml (sha256 4766af111026088a3445aee5a72ed539d8e2af3696470485b673d900d6c07d17) derived
+    by derive_market_tapes.derive with calendar_entry.yaml; each event is dated at or before its row (opening-month events
+    dated by the 2026-02-28 cutoff); calendar not edited
+- field: market.financing_climate / market.sector_heat (active / frenzy; numeric 0.65 / 0.95) and the tape's monthly regimes
+  tag: rule
+  basis: the calendar's market-wide financing_climate and frontier_ai_labs sector_heat for each month, mapped to numbers
+    by derive_market_tapes and port._finish (market.apply_tape)
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 3
+  metric: round_amount
+  input: row 1 SAFE amount $100M = the reported seed
+  kind: determined
+- step: 3
+  metric: cumulative_raised
+  input: seed ask; opening founder capital is not a round
+  kind: determined
+- step: 5
+  metric: round_amount
+  input: row 3 ask $500M >= the at_least target $296.9M (new money sold by 2026-07-30)
+  kind: determined
+- step: 5
+  metric: cumulative_raised
+  input: seed + priced asks ($600M) >= the at_least target $432.1M
+  kind: determined
+- step: 6
+  metric: total_headcount
+  input: row 3 headcount target 22 non-founders + 1 founder = 23 (row 6 raises it to 39 + 1 = 40) >= the at_least target
+    20
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Feb 2026, company age 0, cutoff 2026-02-28. The company existed by Jan 2026 (The Information, 2026-01-28:
+  founded ''in recent weeks'', seeking $500M-$1B); a Jan opening is blocked only because the shared calendar''s Jan 2026
+  frontier_ai_labs event thinking_machines_cofounders_return_to_openai has no day-level date (derive_market_tapes refuses
+  an undated opening-month event). Nothing else about the company was public until the Apr 21, 2026 launch.'
+- 'Founders: one (CEO), engineering_and_product. People some sources call co-founders (a Form D director who left Anthropic
+  a few weeks before the Apr 2026 launch, a Form D executive officer, a systems researcher) joined around Mar-Apr 2026 and
+  are row-1 hires, not founders.'
+- 'Founder background: pre-founding OpenAI career (RL for robotics, Codex, GPT-4 post-training, VP of research from 2022,
+  reasoning models; core group behind o1 and o3, added OA-6 in the opening audit 2026-11-27); name left out.'
+- 'Founder salary $133,000 (opening audit 2026-11-27, OA-7, Flapping Airplanes POSTRUN-2 precedent): Kruze Consulting seed-stage
+  founder averages (CEO $132k, CTO $134k; TechCrunch 2024-12-02).'
+- Opening latents (founder_reputation 0.85, morale, team strength) and the founder's eight skills are set by the frozen
+  rubric from blinded ratings (ledger LAT-1, LAT-2); not proposer inputs.
+- 'Founder focus ASSUMED {''build'': 0.45, ''sell'': 0.0, ''raise'': 0.1, ''recruit'': 0.25} (sums to 0.8; Humans& / Mirendil
+  opening value), held all window.'
+- 'Opening cash $1,000,000 of founder capital (opening audit 2026-11-27, OA-7, user-approved; replaces the 3-months-of-burn
+  rule, following the Flapping Airplanes POSTRUN-2 precedent; nothing disclosed), no round, cumulative raised 0: the roster''s
+  research-lab founding-stage comparable (ricursive_intelligence $1M) and the top of the most common US pre-seed band (Carta
+  Q1 2025: twice as many pre-seed rounds under $1M as above). Burn $48,300 a month (founder $13,300 loaded, product $30,000,
+  marketing $5,000); runway about 21 months. The row-1 hiring and compute plan is still held until the seed closes.'
+- 'Opening non-payroll spend (OA-7, POSTRUN-2 precedent): compute $20,000 a month (16 H100 GPUs full time at $1.70 per GPU-hour,
+  the Oct 2025 average rental rate, the latest sourced rate) plus $10,000 software, legal and admin as product spend; marketing
+  $5,000.'
+- No product at the opening; row 1 creates the continual-learning research models (product only, no offer; the company never
+  priced anything) and the world model judges difficulty.
+- 'Competitors (all public before 2026-02-28): OpenAI, Anthropic and Google DeepMind; Thinking Machines Lab ($2B seed at
+  $12B, Jul 2025) and Safe Superintelligence ($2B at $32B, Apr 2025); Adaption Labs (announced Oct 2025, models that adapt
+  in use); Humans& ($480M seed at $4.48B, 2026-01-20) and Flapping Airplanes ($180M seed, 2026-01-28), added OA-8 in the
+  opening audit 2026-11-27 (neither is in the shared market calendar).'
+source_assumptions:
+- 'Month convention: row k is calendar month 2026-02 + k (row 1 = 2026-03, row 7 = 2026-09); checkpoint k is that month.
+  The engine names a product created in row k product_m<k-1>, so row 1 creates product_m0.'
+- 'Opening month Feb 2026, not Jan 2026 (the first public report, Jan 28): the shared calendar''s Jan 2026 frontier_ai_labs
+  event thinking_machines_cofounders_return_to_openai has no day-level date, so derive_market_tapes refuses a Jan 2026 opening;
+  the calendar is a shared file and is not edited here. A Jan opening (row 1 = Feb) is possible once that event is dated.
+  The company also counts as founded by Jan 2026 (The Information, "founded in recent weeks", Jan 28); its later "founded
+  in March" is noted as disputed.'
+- One founder (CEO). Rohan Anil (Form D director), Mark Saroufim and Julia Villagra (Form D executive officer) are described
+  as co-founders by some sources but joined around Mar-Apr 2026 (Anil left Anthropic "a few weeks" before the Apr 21 launch);
+  they are counted as hires, not founders.
+- '[SUPERSEDED by OA-7, see opening_assumptions] Opening cash of founder capital is assumed (rule, see the port manifest);
+  no round, cumulative raised 0.'
+- '[SUPERSEDED by OA-7, see opening_assumptions] Founder loaded cost $150k/yr and opening non-payroll spend $105k/month
+  are assumed.'
+- 'Seed in row 1 (Mar 2026) as a SAFE: the Form D shows $135.3M of SAFEs converting into the Jul 2026 equity round, so the
+  early money was SAFEs. Amount $100M (The Information, May 7), no cap passed; standing accept (the company took the money).
+  Row 1 is the first row after the opening; the raise was already sought in Jan.'
+- 'Hiring (non-founder targets + 1 founder): row 1 targets 12 (about a dozen public team members at the Apr 2026 launch),
+  held until the seed closes; row 3 targets 23 ("20-something" in Aug 2026, about 23 in Sep), held until the priced round
+  closes; row 6 targets 40 (the plan to reach about 40 by year-end, stated by Aug 25, 2026; ledger R10-1). Offers $450k
+  loaded for research/systems, $250k for operations (roster convention).'
+- Post-close compute spend by rule, 0.6 of the ask over 24 months ($2.5M a month after the seed, $12.5M after the priced
+  round; Periodic Labs / Mirendil port rule); marketing $50k (Humans& value). No figure disclosed.
+source_approximations:
+- Seed valuation $1B is scored against post_money (the sim records a SAFE's cap as its post-money); no report states pre
+  or post.
+- The Jul 2026 priced round is scored one-sided (at least $296.9M new money; cumulative at least $432.1M) because the Form
+  D offering was still open with $203.1M unsold.
+- The Aug 2026 headcount ('20-something') is scored one-sided at 20.
+source_not_encodable:
+- Talks at $4B (May 2026) never confirmed as closed; the round's valuation was not disclosed (unscored).
+- Aggregator marks (Caplight $4B post, Forge) are not used.
+source_disputed:
+- 'Founding month: "recent weeks" before Jan 28, 2026 vs "March" (both The Information).'
+- 'Seed size: $100M reported vs $135.3M of SAFEs converted per the Form D (later SAFEs or rounding). $100M is used for the
+  ask and the score.'
+- 'Fundraising targets: $500M-$1B (Jan), $500M-$1B at >$5B (one profile, Apr), $300M-$500M at $4B (May); the May report
+  and the Form D agree on about $500M of new money.'
+- Aggregator headcounts disagree (10, 14 in Jun, 30 in Jul); only the Aug newsletter figure is scored.
+valuation_basis: 'Seed $1B (The Information, single outlet): pre/post not stated; the seed is a SAFE in the tape, whose
+  cap the simulator records as its post-money, so it is scored against post_money. Priced round: the Form D states no valuation;
+  the $4B is talks only (unscored); aggregator marks (Caplight $4B post, Forge) are not used.'

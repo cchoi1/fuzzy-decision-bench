@@ -1,0 +1,172 @@
+schema_version: startup_replay_ground_truth_v1
+company: Vega Cloud
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+  revenue_definition: No revenue figure falls inside the window; revenue is reported as context only (step 12, unscored).
+checkpoints:
+- step: 1
+  evaluation_month: 2025-01
+  factors: []
+- step: 2
+  evaluation_month: 2025-02
+  factors: []
+- step: 3
+  evaluation_month: 2025-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.reseller_partnership_announced
+    relation: reported
+    value: joint offering with an AWS managed-service partner announced 2025-03-04
+    evidence: 'Mission (a CDW company) and the company announced a partnership pairing Mission''s managed cloud services
+      with the company''s billing-anomaly detection and optimization tools. Context only: the Mission platform agreement
+      had run since July 2024 and is in the opening as the MSP offer.'
+    confidence: company_reported
+    sources:
+    - url: https://www.prnewswire.com/news-releases/mission-and-vega-cloud-partner-to-transform-enterprise-cloud-financial-management-302390996.html
+      published_at: '2025-03-04'
+    unscored_reason: no state metric for a partnership announcement; not a tape action
+- step: 4
+  evaluation_month: 2025-04
+  factors: []
+- step: 5
+  evaluation_month: 2025-05
+  factors: []
+- step: 6
+  evaluation_month: 2025-06
+  factors: []
+- step: 7
+  evaluation_month: 2025-07
+  factors: []
+- step: 8
+  evaluation_month: 2025-08
+  factors: []
+- step: 9
+  evaluation_month: 2025-09
+  factors: []
+- step: 10
+  evaluation_month: 2025-10
+  factors: []
+- step: 11
+  evaluation_month: 2025-11
+  factors: []
+- step: 12
+  evaluation_month: 2025-12
+  factors:
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: 'The company was still operating through December 2025: it was in the late stages of a strategic sale until
+      the CEO told clients on Jan 2, 2026 that the deal would not proceed; staff were told not to report from Jan 5, it
+      executed an assignment for the benefit of creditors on Jan 14 and the receivership order was entered on Jan 15, 2026.
+      Scored: the simulated company should be neither insolvent nor acquired at the end of December 2025.'
+    confidence: court_record_reported
+    sources:
+    - url: https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future
+      published_at: '2026-04-09'
+    - url: https://www.geekwire.com/2026/vega-cloud-enters-receivership-with-millions-in-debt-in-surprise-turn-for-spokane-tech-standout/
+      published_at: '2026-01-18'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 35
+    evidence: The company 'employed about 35 people as of earlier this month, down from about 65 two years ago, according
+      to LinkedIn' (GeekWire, Jan 18, 2026). Read as headcount at the end of Dec 2025, founder included.
+    confidence: press_citing_linkedin
+    sources:
+    - url: https://www.geekwire.com/2026/vega-cloud-enters-receivership-with-millions-in-debt-in-surprise-turn-for-spokane-tech-standout/
+      published_at: '2026-01-18'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 13800000
+    evidence: 'Rounds: $2.3M (closed Aug 2020; Spokane Journal 2020-09-24) and $9M equity and debt (Sept 2022; GeekWire,
+      Spokane Journal), plus convertible promissory notes of about $2.5M issued to investors throughout 2025 (court records
+      via GeekWire 2026-01-18): $13.8M. PitchBook''s total is $12.2M (GeekWire); the $9M includes an undisclosed debt share.
+      No priced round after 2022 is reported; the CEO''s March 2024 plan for a $20-30M round (GeekWire) did not happen.
+      Input-determined (asks equal the reported notes); reported apart from calibration evidence.'
+    confidence: court_record_reported
+    sources:
+    - url: https://www.geekwire.com/2026/vega-cloud-enters-receivership-with-millions-in-debt-in-surprise-turn-for-spokane-tech-standout/
+      published_at: '2026-01-18'
+    - url: https://www.spokanejournal.com/local-news/vega-cloud-secures-23-million-in-venture-capital
+      published_at: '2020-09-24'
+    - url: https://www.geekwire.com/2022/cloud-optimization-startup-led-by-2nd-watch-founder-lands-9m/
+      published_at: '2022-09-30'
+    - url: https://www.spokanejournal.com/articles/338-vega-cloud-completes-9m-funding-round
+      published_at: '2022-09-28'
+  - metric: unscored
+    source_path: unmapped.annual_revenue_usd
+    relation: reported
+    value: about $7M (2023); $50k a month MSP platform fee from Jul 2024; ~$264k receivables at Jan 2026
+    evidence: PitchBook (via GeekWire) puts annual revenue at about $7M as of 2023; court records show a $50k a month platform
+      fee from the Mission reseller agreement and about $264k of accounts receivable at the receivership. No 2024 or 2025
+      revenue figure is reported.
+    confidence: single_source
+    sources:
+    - url: https://www.geekwire.com/2026/vega-cloud-enters-receivership-with-millions-in-debt-in-surprise-turn-for-spokane-tech-standout/
+      published_at: '2026-01-18'
+    - url: https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future
+      published_at: '2026-04-09'
+    unscored_reason: no revenue figure dated inside the window; 2023 PitchBook figure is a single secondary source and before
+      the opening
+  - metric: unscored
+    source_path: unmapped.sale_process
+    relation: reported
+    value: late-stage strategic sale; collapsed 2026-01-02
+    evidence: In early January 2026 the company was in the late stages of a strategic sale to an unnamed buyer; on Jan 2
+      the CEO emailed clients that the deal would not move forward.
+    confidence: court_record_reported
+    sources:
+    - url: https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future
+      published_at: '2026-04-09'
+    unscored_reason: tape input (start_process sale) and no bid metric; no accept is authored, so a simulated sale cannot
+      close
+  - metric: unscored
+    source_path: unmapped.liabilities_usd
+    relation: at_least
+    value: 6000000
+    evidence: 'At the receivership: more than $6M of obligations, including $3.5M secured (Sun Mountain Private Credit Fund
+      I, on the IP), ~$830k owed to AWS, ~$2.5M of 2025 investor notes, unpaid commissions and bonuses (some from 2023)
+      and payroll taxes; $12k (SJ) or under $17k (GeekWire) in the bank.'
+    confidence: court_record_reported
+    sources:
+    - url: https://www.geekwire.com/2026/vega-cloud-enters-receivership-with-millions-in-debt-in-surprise-turn-for-spokane-tech-standout/
+      published_at: '2026-01-18'
+    - url: https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future
+      published_at: '2026-04-09'
+    unscored_reason: debt, payables and tax arrears are not in the environment state; cash has no score metric
+- step: 13
+  evaluation_month: 2026-01
+  factors:
+  - metric: unscored
+    scored_metric: status
+    source_path: company_status.status
+    relation: equals
+    value: insolvent
+    evidence: Assignment for the benefit of creditors executed Jan 14, 2026; King County Superior Court order appointing
+      a general receiver entered Jan 15, 2026; all employees terminated; no buyer for the business or assets reported as
+      of 2026-11-12.
+    confidence: court_record_reported
+    sources:
+    - url: https://www.geekwire.com/2026/vega-cloud-enters-receivership-with-millions-in-debt-in-surprise-turn-for-spokane-tech-standout/
+      published_at: '2026-01-18'
+    - url: https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future
+      published_at: '2026-04-09'
+    - url: https://www.cheneyfreepress.com/story/2026/02/19/legals/notice-of-receivership-davidson/42782.html
+      published_at: '2026-02-19'
+    unscored_reason: 'after the tape window (ends Dec 2025, before the ABC). Not proposed for scoring with a Jan 2026 row:
+      the ABC is a management decision taken with creditors, and the failure ran through debt, unpaid AWS bills and tax
+      arrears that the environment does not model, so a simulated insolvency would measure the assumed opening cash and burn.'
+  - metric: unscored
+    source_path: unmapped.workforce_released_fraction
+    relation: approximate
+    value: 1.0
+    evidence: Staff were told not to report from Jan 5, 2026; all employees were terminated.
+    confidence: court_record_reported
+    sources:
+    - url: https://www.spokanejournal.com/articles/18176-failed-sale-clouds-vegas-future
+      published_at: '2026-04-09'
+    unscored_reason: a forced decision after the window

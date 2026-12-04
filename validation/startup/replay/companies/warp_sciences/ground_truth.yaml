@@ -1,0 +1,136 @@
+schema_version: startup_replay_ground_truth_v1
+company: Warp Sciences
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2026-05
+  factors: []
+- step: 2
+  evaluation_month: 2026-06
+  factors: []
+- step: 3
+  evaluation_month: 2026-07
+  factors: []
+- step: 4
+  evaluation_month: 2026-08
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 150000000
+    evidence: Business Insider reported on Aug 11-12, 2026, citing three people with knowledge of the talks, that the former
+      OpenAI product chief was raising about $150M for a new AI-science startup at a valuation of at least $750M (basis
+      not stated); terms not final. Talks, not a close; unscored.
+    confidence: press_anonymous
+    sources:
+    - url: https://www.businessinsider.com/weil-valuation-750-million-for-ai-science-startup-2026-8
+      published_at: '2026-08-11'
+    - url: https://dealroom.co/news/144622-ex-openai-product-chief-kevin-weil-seeks-750m-valuation-for-ai-science-s/
+      published_at: '2026-08-12'
+    - url: https://americanbazaaronline.com/2026/08/12/former-openai-chief-product-officer-seeks-a-valuation-486261/
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.fundraising_talks_valuation
+    relation: at_least
+    value: 750000000
+    evidence: Same report; at least $750M sought, pre/post not stated. Talks; unscored.
+    confidence: press_anonymous
+    sources:
+    - url: https://dealroom.co/news/144622-ex-openai-product-chief-kevin-weil-seeks-750m-valuation-for-ai-science-s/
+      published_at: '2026-08-12'
+- step: 5
+  evaluation_month: 2026-09
+  factors: []
+- step: 6
+  evaluation_month: 2026-10
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 215000000
+    evidence: Warp Sciences came out of stealth on Oct 22, 2026 with a $215M Series A led by Lightspeed (IVP, Mayfield,
+      Lux, Premji Invest, Menlo Ventures and others). The Form D (filed Oct 26) reports $194.6M sold of a $218.5M offering,
+      first sale Oct 16, 2026.
+    confidence: company_reported
+    sources:
+    - url: https://thenextweb.com/news/warp-sciences-kevin-weil-215m-ai-drug-lab
+      published_at: '2026-10-22'
+    - url: https://siliconangle.com/2026/10/22/ex-openai-science-chief-kevin-weil-launches-warp-sciences-with-215m-for-drug-chemistry/
+      published_at: '2026-10-22'
+    - url: https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/
+      published_at: '2026-10-22'
+    - url: https://www.sec.gov/Archives/edgar/data/2160711/000216071126000001/xslFormDX01/primary_doc.xml
+      published_at: '2026-10-26'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 865000000
+    evidence: $865M including the new money (post-money), according to the company (The Next Web, first reported by Bloomberg);
+      TechCrunch gives $865M according to the CEO.
+    confidence: company_reported
+    sources:
+    - url: https://thenextweb.com/news/warp-sciences-kevin-weil-215m-ai-drug-lab
+      published_at: '2026-10-22'
+    - url: https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/
+      published_at: '2026-10-22'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 215000000
+    evidence: The $215M Series A is the only disclosed outside financing; the Form D lists no earlier offering.
+    confidence: company_reported
+    sources:
+    - url: https://thenextweb.com/news/warp-sciences-kevin-weil-215m-ai-drug-lab
+      published_at: '2026-10-22'
+    - url: https://www.sec.gov/Archives/edgar/data/2160711/000216071126000001/xslFormDX01/primary_doc.xml
+      published_at: '2026-10-26'
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: series_a
+    evidence: Announced as a Series A (company post and most coverage); one funding database lists it as a seed. Unscored.
+    confidence: company_reported
+    sources:
+    - url: https://www.unite.ai/warp-sciences-215m-ai-robotics-chemistry-labs
+      published_at: '2026-10-22'
+    - url: https://www.vcnewsdaily.com/Warp%20Sciences/venture-funding.php
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 20
+    evidence: About 20 people at launch (Bloomberg, via The Next Web, Oct 22, 2026).
+    confidence: press_reported
+    sources:
+    - url: https://thenextweb.com/news/warp-sciences-kevin-weil-215m-ai-drug-lab
+      published_at: '2026-10-22'
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact
+    value: 4
+    evidence: Four co-founders at launch (CEO, CTO, CSO, COO) on the company team page and in launch coverage.
+    confidence: company_reported
+    sources:
+    - url: https://warp.xyz/team
+    - url: https://www.signalfire.com/blog/warp-sciences-investor
+      published_at: '2026-10-22'
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Launched and operating in Oct 2026.
+    confidence: company_reported
+    sources:
+    - url: https://www.therobotreport.com/warp-sciences-emerges-stealth-apply-robotics-drug-research/
+      published_at: '2026-10-28'
+  - metric: unscored
+    source_path: unmapped.design_partners
+    relation: reported
+    value: small number
+    evidence: The company says it works with "a small number of design partners" (unnamed, uncounted); no revenue disclosed.
+      Unscored.
+    confidence: company_reported
+    sources:
+    - url: https://warp.xyz/working-with-warp

@@ -1,0 +1,179 @@
+schema_version: startup_replay_ground_truth_v1
+company: Proximal
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-11
+  factors: []
+- step: 2
+  evaluation_month: 2025-12
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 15000000
+    evidence: $15M seed led by General Catalyst (with SV Angel, Chemistry, Go Global Ventures, Scribble Ventures and angels).
+      Dealroom (summarizing The Information) says the round closed at the end of 2025 and was announced on Sep 29, 2026
+      when the company left stealth.
+    confidence: company_reported
+    sources:
+    - url: https://www.proximal.ai/blog/new-frontiers/
+      published_at: '2026-09-29'
+    - url: https://dealroom.co/news/157682-proximal-exits-stealth-with-15m-seed-as-revenue-tops-200m/
+      published_at: '2026-09-29'
+    - url: https://www.theinformation.com/newsletters/ai-agenda/general-catalyst-backs-coding-data-startup-proximal-reaches-revenue-milestone
+      published_at: '2026-09-29'
+    - url: https://sacra.com/c/proximal/
+      published_at: undated
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 300000000
+    evidence: The company says General Catalyst 'led our $15m at a $300m valuation'. No source says pre- or post-money;
+      scored as post-money (the convention for a headline seed valuation), recorded in the manifest as basis unknown. At
+      $300M pre-money the post would be $315M, 5% away.
+    confidence: company_reported
+    sources:
+    - url: https://www.proximal.ai/blog/new-frontiers/
+      published_at: '2026-09-29'
+    - url: https://dealroom.co/news/157682-proximal-exits-stealth-with-15m-seed-as-revenue-tops-200m/
+      published_at: '2026-09-29'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 15000000
+    evidence: At least the $15M seed. An earlier Scribble Ventures investment of undisclosed size is relayed by rl-list
+      (from a LinkedIn post), so only the lower bound is scored.
+    confidence: company_reported
+    sources:
+    - url: https://www.proximal.ai/blog/new-frontiers/
+      published_at: '2026-09-29'
+    - url: https://dealroom.co/news/157682-proximal-exits-stealth-with-15m-seed-as-revenue-tops-200m/
+      published_at: '2026-09-29'
+    - url: https://www.rl-list.com/vendors/proximal
+      published_at: '2026-10-05'
+  - metric: unscored
+    source_path: unmapped.revenue_at_seed_close
+    relation: reported
+    value: negligible
+    evidence: Per Dealroom's summary of The Information, CEO Calvin Chen said revenue was negligible when the seed closed
+      at the end of 2025. No figure is given, so no bound is scored.
+    confidence: company_reported
+    sources:
+    - url: https://dealroom.co/news/157682-proximal-exits-stealth-with-15m-seed-as-revenue-tops-200m/
+      published_at: '2026-09-29'
+    - url: https://www.theinformation.com/newsletters/ai-agenda/general-catalyst-backs-coding-data-startup-proximal-reaches-revenue-milestone
+      published_at: '2026-09-29'
+    unscored_reason: qualitative ('negligible'); no number to bound
+- step: 3
+  evaluation_month: 2026-01
+  factors: []
+- step: 4
+  evaluation_month: 2026-02
+  factors: []
+- step: 5
+  evaluation_month: 2026-03
+  factors: []
+- step: 6
+  evaluation_month: 2026-04
+  factors: []
+- step: 7
+  evaluation_month: 2026-05
+  factors: []
+- step: 8
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: reported
+    value: 25
+    evidence: rl-list (Oct 5, 2026) reports LinkedIn showing an 11-50 employee band with about 25 people mentioned as of
+      Jun 7, 2026; Built In lists 25 employees (undated). Aggregator and LinkedIn counts.
+    confidence: estimate
+    sources:
+    - url: https://www.rl-list.com/vendors/proximal
+      published_at: '2026-10-05'
+    - url: https://builtin.com/company/proximal
+      published_at: undated
+    unscored_reason: aggregator/LinkedIn band, not a company or press figure
+- step: 9
+  evaluation_month: 2026-07
+  factors: []
+- step: 10
+  evaluation_month: 2026-08
+  factors: []
+- step: 11
+  evaluation_month: 2026-09
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 200000000
+    evidence: 'The company said on Sep 29, 2026 that it had scaled to $200M in annualized revenue (The Information via Dealroom:
+      ''surpassed''), about ten months after it began operating. The company computes the figure as revenue in the quarter
+      so far (Q3 2026) times four, i.e. an average-month annualization over Jul-Sep 2026, not a September monthly figure
+      or contracted ARR. For a company growing through the quarter, September revenue x 12 is at or above that average,
+      so the scorer reads it as a lower bound on total revenue x 12 in Sep 2026. Data and environment work is billed per
+      project, so total revenue (run_rate), not repeat revenue.'
+    confidence: company_reported
+    sources:
+    - url: https://www.proximal.ai/blog/new-frontiers/
+      published_at: '2026-09-29'
+    - url: https://dealroom.co/news/157682-proximal-exits-stealth-with-15m-seed-as-revenue-tops-200m/
+      published_at: '2026-09-29'
+    - url: https://www.theinformation.com/newsletters/ai-agenda/general-catalyst-backs-coding-data-startup-proximal-reaches-revenue-milestone
+      published_at: '2026-09-29'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 40
+    evidence: Dealroom (summarizing The Information, Sep 29, 2026) gives 40 people; Digg's summary of the same report also
+      says 40. Read as full-time staff including founders. LinkedIn/Built In counts of about 25 are lower and older (step
+      8, unscored).
+    confidence: reported
+    sources:
+    - url: https://dealroom.co/news/157682-proximal-exits-stealth-with-15m-seed-as-revenue-tops-200m/
+      published_at: '2026-09-29'
+    - url: https://digg.com/world-business/xe5pefbs
+      published_at: '2026-09-29'
+  - metric: unscored
+    source_path: unmapped.india_team
+    relation: reported
+    value: 14
+    evidence: The CEO said in a General Catalyst interview (Sep 29, 2026) that the India team has 14 people, 'about to be
+      22'. A location split, which v11 does not model.
+    confidence: company_reported
+    sources:
+    - url: https://www.generalcatalyst.com/stories/the-data-that-makes-frontier-models-smarter
+      published_at: '2026-09-29'
+    unscored_reason: no location field in v11
+  - metric: unscored
+    source_path: unmapped.profitability
+    relation: reported
+    value: true
+    evidence: Digg's summary of The Information (Sep 2026) says the company is profitable, per the CEO. Not on the company
+      blog; the paywalled article itself was not read.
+    confidence: reported
+    sources:
+    - url: https://digg.com/world-business/xe5pefbs
+      published_at: '2026-09-29'
+    - url: https://www.theinformation.com/newsletters/ai-agenda/general-catalyst-backs-coding-data-startup-proximal-reaches-revenue-milestone
+      published_at: '2026-09-29'
+    unscored_reason: relayed summary of a paywalled article; not a v11 metric
+  - metric: unscored
+    source_path: unmapped.cofounders
+    relation: reported
+    value: 3
+    evidence: By Sep 2026 the company names three co-founders (the GC interview; a Scribble Ventures post relayed by rl-list).
+      The third co-founder's joining date is not disclosed, and an Oct 14, 2025 profile of him does not mention the company,
+      so the opening has two founders and he is counted inside the headcount.
+    confidence: company_reported
+    sources:
+    - url: https://www.generalcatalyst.com/stories/the-data-that-makes-frontier-models-smarter
+      published_at: '2026-09-29'
+    - url: https://www.rl-list.com/vendors/proximal
+      published_at: '2026-10-05'
+    unscored_reason: joining date unknown; the opening has two founders

@@ -1,0 +1,16 @@
+domain: yc_bench
+
+shared: {}
+
+personas:
+  - name: default
+    display_name: YC-Bench Operator
+    description: >
+      Upstream YC-Bench does not define a scalar utility. Evaluate runs using
+      the original YC-Bench final outcome fields: terminal reason, funds,
+      prestige, and task completion/failure/cancellation counts.
+    vague_goal: >
+      You run an AI startup. Keep the company alive, choose good clients and
+      tasks, assign employees wisely, and grow the business over one year.
+    formula: "0"
+    risk_attitude: balanced

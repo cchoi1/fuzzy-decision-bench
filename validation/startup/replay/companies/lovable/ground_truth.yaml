@@ -1,0 +1,682 @@
+schema_version: startup_replay_ground_truth_v1
+company: Lovable
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2024-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.financing_round_amount_eur
+    relation: approximate
+    value: 6800000.0
+    evidence: TechCrunch reported that the EUR6.8M pre-seed closed in October 2024. It remains contextual because state
+      carries USD only; the executable opening offer uses the contemporaneous approximate $7.5M USD translation and leaves
+      the undisclosed valuation null.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth/
+      title: TechCrunch retrospective founder interview
+      published_at: '2025-02-25'
+- step: 2
+  evaluation_month: 2024-11
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 1000000.0
+    evidence: Anton Osika posted on November 30, 2024 that Lovable had hit $1M ARR that day, eight days after its public
+      launch.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/antonosika/status/1862673248070037742
+      title: Anton Osika X post
+      published_at: '2024-11-30'
+- step: 3
+  evaluation_month: 2024-12
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 5300000.0
+    evidence: Anton Osika posted on December 27, 2024 that Lovable reached $5.3M ARR five weeks after launch, up from the
+      $4M ARR he posted on December 21.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/antonosika/status/1872678932279116047
+      title: Anton Osika X post
+      published_at: '2024-12-27'
+    - url: https://x.com/antonosika/status/1870554039462814013
+      title: Anton Osika X post ($4M ARR)
+      published_at: '2024-12-21'
+- step: 4
+  evaluation_month: 2025-01
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 10000000.0
+    evidence: Lovable reported reaching $10M ARR in two months.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/2025-01-29-zero-to-10m-arr-in-2-months
+      title: Lovable company growth report
+      published_at: '2025-01-28'
+- step: 5
+  evaluation_month: 2025-02
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 17000000.0
+    evidence: TechCrunch reported $17M ARR at the time of publication.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth/
+      title: TechCrunch
+      published_at: '2025-02-25'
+  - metric: named_customers
+    source_path: customer_book.tiers[].active_logos
+    relation: approximate
+    value: 30000
+    evidence: TechCrunch reported 30,000 paying customers.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth/
+      title: TechCrunch
+      published_at: '2025-02-25'
+  - metric: unscored
+    source_path: unmapped.reported_user_count
+    relation: approximate
+    value: 500000
+    evidence: TechCrunch reported 500,000 users; the article does not establish that all were monthly active users.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth/
+      title: TechCrunch
+      published_at: '2025-02-25'
+  - metric: unscored
+    source_path: unmapped.new_projects_per_day
+    relation: approximate
+    value: 25000
+    evidence: TechCrunch reported about 25,000 new products being built each day.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth/
+      title: TechCrunch
+      published_at: '2025-02-25'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 15000000.0
+    evidence: TechCrunch reported a $15M round led by Creandum. No public close valuation is asserted here.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/25/swedens-lovable-an-app-building-ai-platform-rakes-in-16m-after-spectacular-growth/
+      title: TechCrunch
+      published_at: '2025-02-25'
+- step: 6
+  evaluation_month: 2025-03
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 20000000.0
+    evidence: Lovable said it had grown from under $500K to $20M ARR and was adding more than $1M ARR per week.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/lovable-supabase-integration-mcp
+      title: Lovable Supabase MCP announcement
+      published_at: '2025-03-11'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 15
+    evidence: Lenny's Podcast (March 9, 2025) described Lovable as a team of just 15 people; Osika later said the company
+      grew from 20 to 150 people over the year to February 2026, so the March 2025 team is bracketed at 15-25.
+    confidence: company_reported
+    sources: &id001
+    - url: https://www.lennysnewsletter.com/p/building-lovable-anton-osika
+      title: Lenny's Podcast with Anton Osika
+      published_at: '2025-03-09'
+    - url: https://x.com/antonosika/status/2027399017454616684
+      title: Anton Osika X post (20 to 150 people)
+      published_at: '2026-02-27'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_most
+    value: 25
+    evidence: Lenny's Podcast (March 9, 2025) described Lovable as a team of just 15 people; Osika later said the company
+      grew from 20 to 150 people over the year to February 2026, so the March 2025 team is bracketed at 15-25.
+    confidence: company_reported
+    sources: *id001
+- step: 7
+  evaluation_month: 2025-04
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 40000000.0
+    evidence: Anton Osika posted on April 17, 2025 that Lovable had reached $40M ARR in five months.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/antonosika/status/1912923281012994553
+      title: Anton Osika X post
+      published_at: '2025-04-17'
+- step: 8
+  evaluation_month: 2025-05
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 60000000.0
+    evidence: Anton Osika posted on May 31, 2025 that Lovable had crossed $60M ARR, after posting $50M ARR on May 15.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/antonosika/status/1928809473251917923
+      title: Anton Osika X post
+      published_at: '2025-05-31'
+    - url: https://x.com/antonosika/status/1923064672586019291
+      title: Anton Osika X post ($50M ARR)
+      published_at: '2025-05-15'
+- step: 9
+  evaluation_month: 2025-06
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 75000000.0
+    evidence: Anton Osika posted on June 19, 2025 that Lovable reached $75M ARR seven months after launch; TechCrunch later
+      dated the $75M ARR report to June 2025.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/antonosika/status/1935760127300337691
+      title: Anton Osika X post
+      published_at: '2025-06-19'
+    - url: https://techcrunch.com/2025/07/23/eight-months-in-swedish-unicorn-lovable-crosses-the-100m-arr-milestone/
+      title: TechCrunch $100M ARR report
+      published_at: '2025-07-23'
+- step: 10
+  evaluation_month: 2025-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.active_user_count
+    relation: at_least
+    value: 2300000
+    evidence: TechCrunch reported more than 2.3M active users.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/07/17/lovable-becomes-a-unicorn-with-200m-series-a-just-8-months-after-launch/
+      title: TechCrunch Series A report
+      published_at: '2025-07-17'
+  - metric: named_customers
+    source_path: customer_book.tiers[].active_logos
+    relation: at_least
+    value: 180000
+    evidence: TechCrunch reported more than 180,000 paying subscribers.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/07/17/lovable-becomes-a-unicorn-with-200m-series-a-just-8-months-after-launch/
+      title: TechCrunch Series A report
+      published_at: '2025-07-17'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 45
+    evidence: TechCrunch reported a 45-person team.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/07/17/lovable-becomes-a-unicorn-with-200m-series-a-just-8-months-after-launch/
+      title: TechCrunch Series A report
+      published_at: '2025-07-17'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 200000000.0
+    evidence: Lovable raised a $200M Series A led by Accel.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/07/17/lovable-becomes-a-unicorn-with-200m-series-a-just-8-months-after-launch/
+      title: TechCrunch Series A report
+      published_at: '2025-07-17'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1800000000.0
+    evidence: The Series A valued Lovable at $1.8B.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/07/17/lovable-becomes-a-unicorn-with-200m-series-a-just-8-months-after-launch/
+      title: TechCrunch Series A report
+      published_at: '2025-07-17'
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 100000000.0
+    evidence: Lovable reported passing $100M ARR on July 23, 2025. TechCrunch's July 17 'more than $75M' figure restated
+      the June milestone and is recorded at the 2025-06 checkpoint.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/agent
+      title: Lovable Agent announcement
+      published_at: '2025-07-23'
+  - metric: unscored
+    source_path: unmapped.cumulative_project_count
+    relation: at_least
+    value: 10000000
+    evidence: Lovable reported more than 10M projects built.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/agent
+      title: Lovable Agent announcement
+      published_at: '2025-07-23'
+  - metric: unscored
+    source_path: unmapped.new_projects_per_day
+    relation: approximate
+    value: 100000
+    evidence: Lovable reported about 100,000 new projects per day.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/agent
+      title: Lovable Agent announcement
+      published_at: '2025-07-23'
+- step: 11
+  evaluation_month: 2025-08
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 120000000.0
+    evidence: Anton Osika, interviewed on 20VC (published August 18, 2025), said Lovable had scaled to $120M ARR.
+    confidence: company_reported
+    sources:
+    - url: https://thetwentyminutevc.libsyn.com/20vc-lovable-ceo-anton-osika-on-120m-in-arr-in-7-months-the-honest-truth-about-defensibility-and-unit-economics-for-ai-startups-the-state-of-foundation-models-long-grok-short-openai-why-replit-vs-lovable-vs-bolt-what-happens
+      title: 20VC with Anton Osika
+      published_at: '2025-08-18'
+- step: 12
+  evaluation_month: 2025-09
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 70
+    evidence: Anton Osika posted on September 15, 2025 that Lovable was a team of 70, up from fewer than 10 a year earlier.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/antonosika/status/1967604373271593046
+      title: Anton Osika X post
+      published_at: '2025-09-15'
+- step: 13
+  evaluation_month: 2025-10
+  factors: []
+- step: 14
+  evaluation_month: 2025-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.active_user_count
+    relation: at_least
+    value: 7900000
+    evidence: Lovable said it was nearing 8M active users; 7.9M is a conservative numeric lower-bound translation.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/11/10/lovable-says-its-nearing-8-million-users-as-the-year-old-ai-coding-startup-eyes-more-corporate-employees/
+      title: TechCrunch user-scale report
+      published_at: '2025-11-10'
+  - metric: unscored
+    source_path: unmapped.new_projects_per_day
+    relation: approximate
+    value: 100000
+    evidence: TechCrunch reported about 100,000 new products created each day.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/11/10/lovable-says-its-nearing-8-million-users-as-the-year-old-ai-coding-startup-eyes-more-corporate-employees/
+      title: TechCrunch user-scale report
+      published_at: '2025-11-10'
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 200000000.0
+    evidence: Lovable reported passing $200M ARR.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/one-year-of-lovable
+      title: Lovable one-year report
+      published_at: '2025-11-18'
+  - metric: unscored
+    source_path: unmapped.visits_to_customer_built_apps_per_day
+    relation: approximate
+    value: 5000000
+    evidence: Lovable reported 5M daily visits to applications built with Lovable; this is not traffic to Lovable itself.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/one-year-of-lovable
+      title: Lovable one-year report
+      published_at: '2025-11-18'
+  - metric: unscored
+    source_path: unmapped.acquisition_completed
+    relation: equals
+    value: true
+    evidence: Lovable announced that Molnett had joined Lovable to accelerate Lovable Cloud; transaction price was not disclosed.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/lovable-welcomes-molnett
+      title: Lovable Molnett announcement
+      published_at: '2025-11-25'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 100
+    evidence: TechCrunch reported on November 10, 2025 that Lovable had just passed the 100-employee mark.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/11/10/lovable-says-its-nearing-8-million-users-as-the-year-old-ai-coding-startup-eyes-more-corporate-employees/
+      title: TechCrunch user-scale report
+      published_at: '2025-11-10'
+- step: 15
+  evaluation_month: 2025-12
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 330000000.0
+    evidence: Lovable announced a $330M Series B.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/series-b
+      title: Lovable Series B announcement
+      published_at: '2025-12-18'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 6600000000.0
+    evidence: Lovable announced a $6.6B valuation, superseding the conflicting larger PitchBook row.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/series-b
+      title: Lovable Series B announcement
+      published_at: '2025-12-18'
+  - metric: unscored
+    source_path: unmapped.sacra_estimated_arr_end_2025
+    relation: approximate
+    value: 250000000.0
+    evidence: Sacra estimated Lovable ARR at about $250M at end-2025, between the reported $200M (Nov 2025) and $300M (Jan
+      2026).
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/research/replit-passes-500m-year/
+      title: Sacra research note
+      published_at: '2026-05-28'
+    unscored_reason: third-party estimate
+- step: 16
+  evaluation_month: 2026-01
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 300000000.0
+    evidence: TechCrunch reported that Lovable had previously disclosed $300M ARR in January 2026.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/
+      title: TechCrunch retrospective January report
+      published_at: '2026-03-11'
+- step: 17
+  evaluation_month: 2026-02
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 400000000.0
+    evidence: TechCrunch reported that Lovable crossed $400M ARR in February 2026.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/
+      title: TechCrunch retrospective February report
+      published_at: '2026-03-11'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 146
+    evidence: TechCrunch reported 146 employees.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/
+      title: TechCrunch retrospective February report
+      published_at: '2026-03-11'
+  - metric: unscored
+    source_path: unmapped.new_projects_per_day
+    relation: approximate
+    value: 200000
+    evidence: TechCrunch reported that users typically created about 200,000 new projects a day.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/11/lovable-says-it-added-100m-in-revenue-last-month-alone-with-just-146-employees/
+      title: TechCrunch retrospective February report
+      published_at: '2026-03-11'
+- step: 18
+  evaluation_month: 2026-03
+  factors: []
+- step: 19
+  evaluation_month: 2026-04
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 200
+    evidence: Anton Osika posted on April 30, 2026 that the Lovable team had just passed 200 people.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/antonosika/status/2049876858292891883
+      title: Anton Osika X post
+      published_at: '2026-04-30'
+- step: 20
+  evaluation_month: 2026-05
+  factors: []
+- step: 21
+  evaluation_month: 2026-06
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 500000000.0
+    evidence: Lovable said it had surpassed $500M in annualized revenue run rate. The source does not call this recurring
+      ARR.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/
+      title: TechCrunch annualized-revenue report
+      published_at: '2026-06-09'
+  - metric: unscored
+    source_path: unmapped.cumulative_project_count
+    relation: at_least
+    value: 50000000
+    evidence: TechCrunch reported more than 50M projects built.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/
+      title: TechCrunch annualized-revenue report
+      published_at: '2026-06-09'
+  - metric: unscored
+    source_path: unmapped.new_projects_per_week
+    relation: approximate
+    value: 1000000
+    evidence: Lovable reported one million new projects per week.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/
+      title: TechCrunch annualized-revenue report
+      published_at: '2026-06-09'
+- step: 22
+  evaluation_month: 2026-07
+  factors: []
+- step: 23
+  evaluation_month: 2026-08
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 400000000.0
+    evidence: Lovable announced a $400M Series C, replacing July reporting that it was discussing a $300M raise.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/series-c
+      title: Lovable Series C announcement
+      published_at: '2026-08-12'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 13300000000.0
+    evidence: Lovable announced a $13.3B valuation.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/series-c
+      title: Lovable Series C announcement
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.cumulative_project_count
+    relation: at_least
+    value: 60000000
+    evidence: Lovable reported more than 60M projects created.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/series-c
+      title: Lovable Series C announcement
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.visits_to_customer_built_apps_per_month
+    relation: approximate
+    value: 900000000
+    evidence: Lovable reported 900M monthly visits to applications built with Lovable; this is not traffic to Lovable itself.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/series-c
+      title: Lovable Series C announcement
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.fortune_500_customer_penetration_fraction
+    relation: approximate
+    value: 0.6667
+    evidence: Lovable said it had reached nearly two-thirds of the Fortune 500. The statement says reached, not necessarily
+      paying customer.
+    confidence: reported
+    sources:
+    - url: https://lovable.dev/blog/series-c
+      title: Lovable Series C announcement
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.arr_growth_multiple_8_months
+    relation: approximate
+    value: 3.0
+    evidence: At the Series C, Anton Osika said ARR had nearly tripled over eight months (about Dec 2025 to Aug 2026); no
+      level was given. Consistent with about $200M (Nov 2025) to about $600M.
+    confidence: founder_reported
+    sources:
+    - url: https://www.edtechinnovationhub.com/news/lovable-raises-400-million-at-133-billion-valuation-as-projects-reach-60-million
+      title: EdTech Innovation Hub Series C report
+      published_at: '2026-08-18'
+    unscored_reason: unitless growth multiple relayed by press; no level to score
+  - metric: unscored
+    source_path: unmapped.arr_projection_end_aug_2026_usd
+    relation: approximate
+    value: 600000000.0
+    evidence: Press reported Lovable expected about $600M ARR by the end of August 2026. A projection; the article returned
+      403 and was read via search snippets and secondary coverage.
+    confidence: estimate
+    sources:
+    - url: https://aimagazine.com/news/lovable-europes-vibe-coding-platform-crosses-us-600m-arr
+      title: AI Magazine
+      published_at: '2026-08-31'
+    unscored_reason: projection, single-source and relayed (page not fetchable)
+  - metric: unscored
+    source_path: unmapped.headcount_plan_end_2026
+    relation: approximate
+    value: 450
+    evidence: At the Series C Lovable said it planned to grow to about 450 employees by end-2026. A plan, not a count; aggregator
+      current-headcount figures conflict (about 300 to 1,100).
+    confidence: founder_reported
+    sources:
+    - url: https://www.edtechinnovationhub.com/news/lovable-raises-400-million-at-133-billion-valuation-as-projects-reach-60-million
+      title: EdTech Innovation Hub Series C report
+      published_at: '2026-08-18'
+    unscored_reason: hiring plan, not a headcount level
+- step: 24
+  evaluation_month: 2026-09
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 600000000.0
+    evidence: Co-founder Fabian Hedin said on stage at HumanX Amsterdam (Sep 24, 2026) that Lovable had passed $600M in
+      revenue; press reported it as annualized run-rate revenue. Up from $500M in June 2026.
+    confidence: founder_reported
+    sources: &id002
+    - url: https://thenextweb.com/news/lovable-fabian-hedin-fortune-500-600m-revenue-humanx
+      title: The Next Web
+      published_at: '2026-09-24'
+    - url: https://theaiinsider.tech/2026/09/25/lovable-passes-600m-in-annual-run-rate-revenue-as-enterprise-adoption-grows/
+      title: The AI Insider
+      published_at: '2026-09-25'
+  - metric: unscored
+    source_path: unmapped.new_projects_per_week
+    relation: at_least
+    value: 1000000
+    evidence: Hedin said Lovable users create more than 1M projects a week.
+    confidence: founder_reported
+    sources: *id002
+    unscored_reason: usage context; no state field
+  - metric: unscored
+    source_path: unmapped.visits_to_customer_built_apps_per_month
+    relation: approximate
+    value: 1000000000
+    evidence: Hedin said apps built with Lovable get nearly 1B monthly visits; this is not traffic to Lovable itself.
+    confidence: founder_reported
+    sources: *id002
+    unscored_reason: usage context; no state field
+  - metric: unscored
+    source_path: unmapped.fortune_500_customer_penetration_fraction
+    relation: approximate
+    value: 0.6667
+    evidence: Hedin said nearly two-thirds of the Fortune 500 use Lovable.
+    confidence: founder_reported
+    sources: *id002
+    unscored_reason: penetration share, not a paying-customer count
+  - metric: unscored
+    source_path: unmapped.acquisition_completed
+    relation: equals
+    value: true
+    evidence: Lovable announced it acquired Sutro (SLang), its founder plus three engineers, terms undisclosed.
+    confidence: company_reported
+    sources:
+    - url: https://lovable.dev/fr/blog/lovable-acquires-sutro-to-make-software-easier-to-explain-and-easier-to-trust
+      title: Lovable Sutro announcement
+      published_at: '2026-09-18'
+    unscored_reason: buy-side acquisition; no state field in v11
+  - metric: unscored
+    source_path: unmapped.partnership
+    relation: equals
+    value: salesforce
+    evidence: Lovable announced a Salesforce partnership letting Lovable-built apps and agents run inside Salesforce and
+      Slack.
+    confidence: company_reported
+    sources:
+    - url: https://lovable.dev/blog/salesforce-partnership
+      title: Lovable Salesforce partnership announcement
+      published_at: '2026-09-15'
+    unscored_reason: partnership context; no state field
+- step: 25
+  evaluation_month: 2026-10
+  factors: []
+- step: 26
+  evaluation_month: 2026-11
+  factors:
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: The 2026-11-12 ground-truth check found Lovable operating and independent, with no acquisition, layoffs, down
+      round or new financing reported from September to November 2026; latest dated activity is the September 2026 HumanX
+      statement.
+    confidence: press_named
+    sources: *id002

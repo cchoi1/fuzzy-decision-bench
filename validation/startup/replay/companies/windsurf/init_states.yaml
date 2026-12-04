@@ -1,0 +1,407 @@
+default:
+- clock:
+    company_age_months: 45
+  company_status:
+    status: operating
+  strategy:
+    business_strategy: 'AI coding assistant for developers: context-aware completion and chat across about 70 languages
+      as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including
+      self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large
+      defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is
+      also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.'
+    product_strategy: ''
+    last_change_kind: none
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing
+      the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize
+      GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company
+      as founder, no prior exit.
+    status: active
+    annual_salary: 200000.0
+    equity_fraction: 0.2
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.5
+      product_design: 0.65
+      sales: 0.55
+      marketing: 0.5
+      fundraising: 0.8
+      recruiting_leadership: 0.7
+      operations: 0.6
+  - person_id: founder_president
+    kind: founder
+    role: President
+    function: engineering_and_product
+    background: MIT graduate; previously built software tools for virtual-reality headsets at a large technology company.
+      Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.
+    status: active
+    annual_salary: 200000.0
+    equity_fraction: 0.2
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.4
+      product_design: 0.65
+      sales: 0.5
+      marketing: 0.45
+      fundraising: 0.55
+      recruiting_leadership: 0.6
+      operations: 0.5
+  team:
+    headcount:
+      engineering_and_product: 60
+      go_to_market: 15
+      operations_and_admin: 3
+    average_salary:
+      engineering_and_product: 261827.96
+      go_to_market: 179444.44
+      operations_and_admin: 175000.0
+    strength:
+      engineering_and_product: 0.8
+      go_to_market: 0.7
+      operations_and_admin: 0.5
+    morale: 0.8
+    founder_reputation: 0.85
+    build_hours: 16777.5
+    seller_ftes: 21.42
+  products:
+  - product_id: ide_assistant
+    description: AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.
+    difficulty_hours: 60000.0
+    effective_hours: 54000.0
+    readiness: 0.9
+    quality: 1.55
+  - product_id: agentic_ide
+    description: Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on
+      the company's own models and inference infrastructure.
+    difficulty_hours: 30000.0
+    effective_hours: 15000.0
+    readiness: 0.5
+    quality: 1.4
+  customer_groups:
+  - group_id: consumer
+    description: Individual developers
+    customer_unit: person
+    tam_annual_usd: 3000000000.0
+    sales_cycle_months: 0.1
+    decisions_per_seller: 40.0
+  - group_id: enterprise
+    description: Large enterprises
+    customer_unit: company
+    tam_annual_usd: 8000000000.0
+    sales_cycle_months: 6.0
+    decisions_per_seller: 4.0
+  offers:
+  - offer_id: offer_ide_assistant_consumer
+    product_id: ide_assistant
+    group_id: consumer
+    price: 10.0
+    price_basis: recurring
+    pricing_structure: flat
+    motion: self_serve
+    retired: false
+    lead_rate: 1000.0
+    referral_rate: 0.05
+    win_rate: 0.3
+    churn_rate: 0.08
+    pipeline: 0
+    paying_customers: 0
+    new_customers: 0
+    churned_customers: 0
+    starting_revenue_per_customer: 10.0
+    expansion_rate: 0.0
+    monthly_revenue: 0.0
+    gross_margin: 0.85
+    top_blockers: []
+  - offer_id: offer_ide_assistant_enterprise
+    product_id: ide_assistant
+    group_id: enterprise
+    price: 24.0
+    price_basis: recurring
+    pricing_structure: per_seat
+    motion: sold
+    retired: false
+    lead_rate: 365.0
+    referral_rate: 0.01
+    win_rate: 0.2
+    churn_rate: 0.008
+    pipeline: 562
+    paying_customers: 1000
+    new_customers: 75
+    churned_customers: 8
+    starting_revenue_per_customer: 833.33
+    expansion_rate: 0.015
+    monthly_revenue: 833333.33
+    gross_margin: 0.6
+    top_blockers: []
+  customer_deals: []
+  fundraising:
+    process: null
+    offers: []
+  plan:
+    founder_focus:
+      build: 0.35
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.1
+    build_focus:
+    - product_id: ide_assistant
+      target: Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers
+      share: 0.5
+    - product_id: agentic_ide
+      target: 'Prepare the agentic IDE and its agent (multi-file edits and terminal commands) for a public launch to
+        all developers: stability, onboarding and performance on large codebases'
+      share: 0.5
+    headcount_target:
+      engineering_and_product: 91
+      go_to_market: 24
+      operations_and_admin: 3
+    salary_offer:
+      engineering_and_product: 261827.96
+      go_to_market: 182638.89
+      operations_and_admin: 175000.0
+    marketing_spend: 500000.0
+    product_spend: 5500000.0
+  financials:
+    cash: 200000000.0
+    monthly_revenue: 833333.33
+    arr: 9999999.96
+    monthly_net_burn: 7549634.42
+    runway_months: 26.5
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  financial_history: []
+  cap_table:
+    stage: series_c
+    founders_fraction: 0.4
+    employees_fraction: 0.15
+    investors_fraction: 0.45
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 243000000.0
+    last_post_money: 1250000000.0
+    rounds:
+    - stage: seed
+      instrument: priced
+      closed_month: 6
+      amount: 3000000.0
+      valuation: null
+    - stage: series_a
+      instrument: priced
+      closed_month: 15
+      amount: 25000000.0
+      valuation: null
+    - stage: series_b
+      instrument: priced
+      closed_month: 36
+      amount: 65000000.0
+      valuation: 435000000.0
+    - stage: series_c
+      instrument: priced
+      closed_month: 43
+      amount: 150000000.0
+      valuation: 1100000000.0
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'GitHub Copilot: Coding assistant bundled with GitHub and Microsoft developer tools. Cursor (Anysphere):
+      AI-native fork of VS Code with agentic editing.'
+    events:
+    - On Oct 3, 2024 Poolside, which trains its own foundation models for software development, raised a $500M Series
+      B at a $3B valuation led by Bain Capital Ventures, before launching a commercial product; its total funding reached
+      $626M.
+    - On Oct 29, 2024 GitHub made Copilot multi-model, letting developers choose Anthropic's Claude 3.5 Sonnet, Google's
+      Gemini 1.5 Pro or OpenAI's o1-preview and o1-mini besides GPT-4o, rolling out first in Copilot Chat.
+    - Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%) at unchanged
+      price, plus a computer-use public beta.
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.2
+      founder_president: 0.2
+    pool_fraction: 0.15
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '45':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On Oct 3, 2024 Poolside, which trains its own foundation models for software development, raised
+            a $500M Series B at a $3B valuation led by Bain Capital Ventures, before launching a commercial product;
+            its total funding reached $626M.
+          active_through: 46
+        - event_type: competitive
+          description: On Oct 29, 2024 GitHub made Copilot multi-model, letting developers choose Anthropic's Claude
+            3.5 Sonnet, Google's Gemini 1.5 Pro or OpenAI's o1-preview and o1-mini besides GPT-4o, rolling out first
+            in Copilot Chat.
+          active_through: 46
+        - event_type: technology_shift
+          description: Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from
+            33.4%) at unchanged price, plus a computer-use public beta.
+          active_through: 47
+      '47':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released the full o1 reasoning model and launched ChatGPT Pro at $200/month with unlimited
+            o1 and o1 pro mode.
+          active_through: 49
+        - event_type: competitive
+          description: 'GitHub launched Copilot Free in VS Code: 2,000 code completions and 50 chat messages per month,
+            with Claude 3.5 Sonnet or GPT-4o.'
+          active_through: 48
+      '48':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Anysphere, maker of the Cursor AI code editor, announced a $105M Series B led by Thrive Capital
+            and Andreessen Horowitz with Benchmark, at a reported $2.6B valuation.
+          active_through: 49
+      '49':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: demand_shift
+          description: Andrej Karpathy coined 'vibe coding' in Feb 2025 for building software by prompting AI and accepting
+            its output.
+          active_through: 51
+        - event_type: competitive
+          description: GitHub previewed Copilot agent mode in VS Code, made Copilot Edits GA, and previewed Project Padawan,
+            an autonomous SWE agent due later in 2025.
+          active_through: 50
+        - event_type: technology_shift
+          description: Anthropic released Claude 3.7 Sonnet (63.7% SWE-bench Verified, 70.3% high-compute; $3/$15) and
+            a research preview of Claude Code, a terminal coding agent.
+          active_through: 51
+      '50':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: 'Google released Gemini 2.5 Pro Experimental: 1M-token context, 63.8% on SWE-bench Verified with
+            a custom agent, and #1 on LMArena.'
+          active_through: 52
+      '51':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 52
+        - event_type: technology_shift
+          description: 'OpenAI launched the API-only GPT-4.1 family: GPT-4.1 at $2/$8 per M tokens, plus mini and nano
+            ($0.10/$0.40).'
+          active_through: 53
+        - event_type: competitive
+          description: OpenAI released Codex CLI, an open-source coding agent that runs locally in the terminal, with
+            a $1M API-credit grant program in $25K blocks.
+          active_through: 52
+      '52':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: competitive
+          description: OpenAI launched Codex, a cloud coding agent in ChatGPT powered by codex-1 (an o3 variant) running
+            tasks in sandboxes; first for Pro, Team and Enterprise.
+          active_through: 53
+        - event_type: competitive
+          description: GitHub launched the Copilot coding agent for Enterprise and Pro+; it runs in GitHub Actions and
+            opens draft PRs, with each model request using a premium request from Jun 4.
+          active_through: 53
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15,
+            and made Claude Code generally available with VS Code/JetBrains integrations.
+          active_through: 54
+      '53':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: 'On June 3, 2025 this company said Anthropic had cut nearly all of its first-party capacity to Claude
+            3.x models with less than five days'' notice, and that it still had no direct access to the Claude 4 models
+            released in May; Anthropic said it was prioritizing capacity for sustainable partnerships and that Claude 4
+            stayed usable through customers'' own API keys.'
+          active_through: 55
+        - event_type: competitive
+          description: Cursor replaced Pro's 500-request limit with $20 of API-priced included usage on Jun 16, 2025.
+          active_through: 54
+        - event_type: macro_or_capital_markets
+          description: Anysphere, maker of the Cursor AI code editor, announced a $900M Series C at a $9.9B valuation
+            led by Thrive with Accel, Andreessen Horowitz and DST.
+          active_through: 54
+        - event_type: competitive
+          description: Google released Gemini CLI, an Apache-2.0 open-source terminal agent with free use of Gemini 2.5
+            Pro at 60 requests/minute and 1,000 requests/day.
+          active_through: 54
+      '54':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 55
+        - event_type: competitive
+          description: AWS launched Kiro, a spec-driven agentic IDE with specs and event hooks, free during preview with
+            limits, on Mac, Windows and Linux.
+          active_through: 55
+        - event_type: platform_or_supplier
+          description: Anthropic announced weekly Claude Code rate limits for Pro and Max plans from Aug 28, 2025 (e.g.
+            Pro 40-80 hrs Sonnet 4/week), estimating <5% of subscribers affected.
+          active_through: 56
+      '55':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the
+            API at $1.25/$10 per M input/output tokens, reporting 74.9% on SWE-bench Verified.
+          active_through: 57
+    next_id: 1
+    active_events:
+    - description: On Oct 3, 2024 Poolside, which trains its own foundation models for software development, raised a
+        $500M Series B at a $3B valuation led by Bain Capital Ventures, before launching a commercial product; its total
+        funding reached $626M.
+      through: 46
+    - description: On Oct 29, 2024 GitHub made Copilot multi-model, letting developers choose Anthropic's Claude 3.5
+        Sonnet, Google's Gemini 1.5 Pro or OpenAI's o1-preview and o1-mini besides GPT-4o, rolling out first in Copilot
+        Chat.
+      through: 46
+    - description: Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%)
+        at unchanged price, plus a computer-use public beta.
+      through: 47
+    market_changed_month: 45
+    tape_applied_through: 45
+    build_hours: 16777.5
+    build_allocation:
+    - product_id: ide_assistant
+      target: Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers
+      share: 0.5
+    - product_id: agentic_ide
+      target: 'Prepare the agentic IDE and its agent (multi-file edits and terminal commands) for a public launch to
+        all developers: stability, onboarding and performance on large codebases'
+      share: 0.5
+    products_at_start:
+      ide_assistant:
+        readiness: 0.9
+        quality: 1.55
+      agentic_ide:
+        readiness: 0.5
+        quality: 1.4
+    changed_products: []
+    group_accounts:
+      consumer: 25000000.0
+      enterprise: 50000.0

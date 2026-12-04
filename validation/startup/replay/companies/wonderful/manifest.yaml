@@ -1,0 +1,381 @@
+schema_version: startup_replay_package_v1
+company: Wonderful
+split: development
+opening_month: 2025-01
+opening_cutoff_date: '2025-01-31'
+rows: 20
+input_provenance:
+  opening:
+    cash_300k:
+      tag: judgment
+      basis: source assumption; nothing public at founding
+    founder_pay_50k_salary:
+      tag: judgment
+      basis: source assumption
+    founder_equity_0.45_each_pool_0.1:
+      tag: judgment
+      basis: source founders_fraction 0.9
+    founder_reputation_0.55:
+      tag: judgment
+      basis: rubric 0db73e058c3a (LAT-1; see rubric_latents), kept under decision rule 7 (F-2); one prior acquisition of
+        undisclosed size (Calcalist 2025-07-02, a pre-opening fact)
+    derived_build_hours_98.6_seller_ftes_0.5:
+      tag: rule
+      basis: engine formulas (build.raw_hours, core.seller_ftes) on the founders, rubric strengths and founder_focus
+    founder_focus_0.3_0.25_0.1_0.25:
+      tag: rule
+      basis: tape_assumptions.founder_focus
+    opening_spend_marketing_5k_product_22k:
+      tag: judgment
+      basis: source non-payroll assumptions
+    market_climate_heat_events:
+      tag: contemporaneous
+      basis: replays/market_calendar.yaml via derive_market_tapes
+    founder_backgrounds:
+      tag: hindsight
+      basis: pre-opening facts (prior procurement/payment-approval company acquired 2021; AI localization startup) first
+        reported by Calcalist 2025-07-02; genericized (round 2, J2-7)
+    opening_business_strategy:
+      tag: hindsight
+      basis: founding thesis as stated at the stealth exit (Calcalist / Index 2025-07-02; the CEO says work began at the
+        start of 2025); no source dated at the opening (round 2, J2-7)
+    competitor_summary:
+      tag: contemporaneous
+      basis: Sierra, Decagon, NICE, Genesys all public before 2025
+  tape:
+    row1_safe_4m:
+      tag: hindsight
+      basis: 'Calcalist 2025-07-02 CEO: "we had raised $4 million in Seed funding from angel investors" (round 2, J2-4);
+        may sit inside the $34M seed (source_assumptions caveat)'
+    row4_seed_30m_no_ask_valuation:
+      tag: hindsight
+      basis: realized seed $34M (Calcalist / Index 2025-07-02) less the $4M angel SAFE, which Globes' $284M total (= 34
+        + 100 + 150) places inside the seed (round 3, J3-3); no valuation reported, so no ask_valuation
+    process_start_timing:
+      tag: judgment
+      basis: each raise starts one to two months before its announcement (2025-07-02, 2025-11-11, 2026-03-12, 2026-09-02);
+        SAFE start row 1 assumed from the CEO's ~3.5-month remark (round 3, J3-2)
+    opening_no_product:
+      tag: hindsight
+      basis: work began at the start of 2025 (Calcalist 2025-07-02); no dated evidence of a deployable product before Jul
+        2025 (manifest wonderful_inp Task B) (round 3, J3-2)
+    row1_safe_instrument:
+      tag: judgment
+      basis: angel money raised as a SAFE (instrument not reported; the usual angel instrument) (round 3, J3-2)
+    row1_product_text:
+      tag: hindsight
+      basis: 'product as described at the stealth exit (Calcalist / Index 2025-07-02: voice, chat and email agents in local
+        languages; Hebrew-first customers Bezeq and Maccabi) (round 3, J3-2)'
+    row4_seed_timing:
+      tag: hindsight
+      basis: seed announced 2025-07-02; start two months earlier by the process_start_timing rule
+    row8_series_a_100m_no_ask_valuation:
+      tag: hindsight
+      basis: realized Series A $100M (Calcalist 2025-11-11); valuation left to investors (round 2, J2-2)
+    row12_series_b_150m_no_ask_valuation:
+      tag: hindsight
+      basis: realized Series B $150M (TechCrunch / Globes 2026-03-12); valuation left to investors (round 2, J2-2)
+    row19_series_c_500m_at_4.5b_pre:
+      tag: contemporaneous
+      basis: 'Globes 2026-08-12 (row 19 = Aug 2026): ''has set out to raise $500 million, and seeks a valuation of $5 billion''
+        (article text checked 2026-11-12, F-6); pre/post not stated, read as post-money (decision rule 1)'
+    raise_and_accept_timing:
+      tag: hindsight
+      basis: announcement dates 2025-07-02, 2025-11-11, 2026-03-12, 2026-09-02; start one to two months earlier assumed
+    offer_price_10k_usage:
+      tag: judgment
+      basis: 'tape_assumptions.offer_current: usage bound from Index 2025-07-02 interaction volume (hindsight) and pilot-scale
+        new customers; kept as judgment under decision rule 5 (F-4); usage structure (first picked by Stage 1 A2) kept under
+        rule 2 on the sector''s per-resolution pricing and the unit-based AWS Marketplace contract'
+    regional_offer_rows_6_9_10_14_17:
+      tag: contemporaneous
+      basis: dated market-entry sources listed in source_assumptions (wonderful_inp entries)
+    pursuits_rows_3_4_6_7_10:
+      tag: hindsight
+      basis: anonymized reported customers (Bezeq, Maccabi named Jul 2025) and markets (Calcalist 2025-07-02; CEE sources
+        Oct 2025); timing assumed
+    row2_headcount_6_eng:
+      tag: rule
+      basis: affordability on the $4M SAFE before the seed can close (principle 6)
+    row4_headcount_88:
+      tag: hindsight
+      basis: Aug 2025 ~90 total (Globes/LinkedIn) minus 2 founders; Jul 2025 50 engineers (Calcalist)
+    row8_headcount_118:
+      tag: hindsight
+      basis: Nov 2025 120 (Calcalist 2025-11-11) minus 2
+    row11_headcount_298:
+      tag: hindsight
+      basis: Mar 2026 300 (TechCrunch 2026-03-12) minus 2
+    row15_headcount_628:
+      tag: hindsight
+      basis: Aug 2026 ~630 (Globes/LinkedIn 2026-08-12) minus 2
+    row19_headcount_648:
+      tag: hindsight
+      basis: Sep 2026 ~650 (Calcalist 2026-09-02) minus 2
+    headcount_mix_62.5_31.25_6.25:
+      tag: judgment
+      basis: source plan Jul 2025 shares 50/25/5; Calcalist 2025-07-02 "engineering team of 50"; FDEs (Sep 2026, hindsight)
+        kept in engineering
+    target_timing_rule:
+      tag: rule
+      basis: tape_assumptions.hiring_current
+    salary_offers:
+      tag: judgment
+      basis: source loaded offers / 1.2 (source assumption)
+    marketing_and_product_spend_steps:
+      tag: judgment
+      basis: source non-payroll plan (assumed management choices), placed on raise/accept rows
+    founder_focus_rows_6_11_15:
+      tag: rule
+      basis: tape_assumptions.founder_focus
+    row15_consulting_distribution_partnership:
+      tag: contemporaneous
+      basis: McKinsey alliance announced Apr 2026 (wonderful.ai blog; row 15 = Apr 2026); partner anonymized. A distribution
+        partnership names one offer; it is anchored on m1|europe_north_west (Germany, Netherlands, Switzerland, Austria,
+        Nordics, Portugal), the largest European group by enterprise market (judgment, round 3 J3-4). The alliance is global,
+        so its reach to the other regional offers is not represented (documented limit)
+    row6_strategy_text:
+      tag: contemporaneous
+      basis: Calcalist 2025-07-02 (Greece, Italy, France; a local manager per country)
+    row10_product_strategy:
+      tag: contemporaneous
+      basis: Index Ventures 2025-11-11 dedicated deployment teams on the ground
+    row20_strategy_text:
+      tag: contemporaneous
+      basis: Series C coverage 2026-09-02 (row 20 = Sep 2026)
+    build_targets:
+      tag: judgment
+      note: round 2 (J2-1) written as conditional build goals, no operating premises
+      basis: source release timeline (assumed) reworded as customer problems; row 17 after Agent Builder 2026-01-23 and
+        McKinsey alliance Apr 2026
+  rubric_latents:
+  - field: team.founder_reputation
+    tag: judgment
+    basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+  - field: team.morale
+    tag: judgment
+    basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+  - field: team.strength.engineering_and_product
+    tag: judgment
+    basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+  - field: team.strength.go_to_market
+    tag: judgment
+    basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+  - field: team.strength.operations_and_admin
+    tag: judgment
+    basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+  - field: people.founder_ceo.skills
+    tag: judgment
+    basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+  - field: people.founder_cto.skills
+    tag: judgment
+    basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+input_determined_checkpoints:
+- step: 6
+  metric: active_founders
+  input: opening has 2 founders and the tape never parts ways
+  kind: determined
+- step: 6
+  metric: total_headcount
+  input: row-4 target 88 staff (at_least 50)
+  kind: input_capped
+- step: 7
+  metric: total_headcount
+  input: row-4 target 88 staff + 2 founders = 90
+  kind: input_capped
+- step: 10
+  metric: total_headcount
+  input: row-8 target 118 + 2 = 120
+  kind: input_capped
+- step: 14
+  metric: total_headcount
+  input: row-11 target 298 + 2 = 300
+  kind: input_capped
+- step: 19
+  metric: total_headcount
+  input: row-15 target 628 + 2 = 630 (row-19 648 held until the C closes)
+  kind: input_capped
+- step: 20
+  metric: total_headcount
+  input: row-19 target 648 + 2 = 650
+  kind: input_capped
+- step: 6
+  metric: round_amount
+  input: row-4 seed ask $30M; the sim books the $4M SAFE as a separate round, so the seed round itself is $30M vs the reported
+    $34M that includes it (ask fixes the value)
+  kind: determined
+- step: 10
+  metric: round_amount
+  input: row-8 Series A ask $100M = realized
+  kind: determined
+- step: 14
+  metric: round_amount
+  input: row-12 Series B ask $150M = realized
+  kind: determined
+- step: 10
+  metric: cumulative_raised
+  input: asks $4M SAFE + $30M + $100M = $134M (= reported)
+  kind: determined
+- step: 14
+  metric: cumulative_raised
+  input: asks to date $284M (= Globes total)
+  kind: determined
+- step: 20
+  metric: cumulative_raised
+  input: asks to date $784M vs at_least $800M
+  kind: determined
+- step: 20
+  metric: round_amount
+  input: row-19 ask $500M (0.91x of the realized $550M)
+  kind: determined
+- step: 20
+  metric: round_post_money
+  input: row-19 ask_valuation $4.5B pre + $500M = $5B post (= realized)
+  kind: determined
+opening_assumptions:
+  clock: company_age_months 0 at end of Jan 2025 (founding; source opening). Row k = activity in 2025-01 + k; checkpoint
+    k is that month (row 1 = Feb 2025, row 20 = Sep 2026).
+  founders: CEO (go_to_market) and CTO (engineering_and_product), source functional mapping. Backgrounds carry the source's
+    dated founder_market_fit_evidence in generic form (replay_final round 1 removed prior company, acquirer and city names;
+    a B2B procurement/payment-approval platform acquired by a larger fintech in 2021, and an AI localization startup); founder
+    names left out. Equity 0.45 each (source founders_fraction 0.9, pool 0.1).
+  founder_reputation: '0.55 (rubric 0db73e058c3a, LAT-1; kept under decision rule 7, F-2): repeat founders with one prior
+    acquisition of undisclosed size; anchors 0.5 prior venture-backed founders, 0.7 prior successful exit.'
+  founder_pay: ASSUMED $60,000 loaded each (source assumption), salary $50,000.
+  team: no staff; strength 0.65 engineering_and_product, 0.65 go_to_market, 0.5 operations_and_admin, morale 0.8 (rubric
+    0db73e058c3a, LAT-1); derived build_hours 98.6 and seller_ftes 0.5 (engine formulas; _private.build_hours synced in
+    F-3).
+  cash: ASSUMED $300k founder capital (source assumption; nothing public at founding).
+  product: none at the opening; row 1 creates it (set_offer with a product description only), and the world model judges
+    its difficulty in month 1.
+  plan: founder focus build 0.3 / sell 0.25 / raise 0.1 / recruit 0.25, leaving 0.1 to run the company (replay_final round
+    1 rule, tape_assumptions.founder_focus; was the Stage 1 A5 0.3/0.3/0.1/0.3, which left none); no hiring target; marketing
+    $5k; product spend $22k (product_and_research $20k + hosting $2k; source G&A $5k dropped as in port.py, the engine charges
+    per-employee overhead).
+  cap_table: pre_seed, no rounds, no SAFEs; last_post_money null.
+  market: climate selective, sector heat in_favor, events from replays/market_calendar.yaml via derive_market_tapes.derive
+    (sector ai_agents_and_applications); the opening month's OpenAI Operator launch (Jan 23, 2025) is active at the opening.
+    Competitor summary added (Sierra, Decagon, NICE, Genesys; all public before 2025), no figures.
+source_assumptions:
+- 'Month convention: row k is activity during calendar month 2025-01 + k (row 1 = Feb 2025, row 20 = Sep 2026); checkpoint
+  k is that same month. The opening state is end of Jan 2025. Product id is product_m0 (created in row 1; the engine names
+  products by the pre-step company age).'
+- Opening cash $300k founder capital and founder loaded cost $60k/yr each are assumed; nothing was public at founding.
+- 'Founder functional mapping assumed (CTO maps to engineering_and_product in v11): CEO -> sales (founder-led enterprise
+  selling), CTO -> engineering_and_research.'
+- 'founder_reputation emerging: prior company Approve.com acquired by Tipalti (2021), a retrospectively reported pre-opening
+  fact (Calcalist 2025-07-02). prior_outcome_scale small for the CEO (deal size undisclosed), none for the CTO (Kaps outcome
+  unknown). talent_brand unknown, talent_quality solid, exec quality adequate: neutral defaults, no pre-opening source.'
+- 'SUPERSEDED by tape_assumptions.raises_current (round 2; round 3 removed the angel double count by setting the seed ask
+  to $30M, so SAFE + seed = the reported $34M). Angel round (row 1, Feb 2025): safe_or_note pre_seed, ask ASSUMED $3M; Calcalist
+  quotes the CEO that "by then, we had raised $4 million in Seed funding from angel investors" with no date. Row 2 accepts
+  the best live sheet (SAFEs need an explicit response). Whether the $4M is part of the reported $34M seed is ambiguous:
+  Globes'' $284M total (Mar 2026) equals 34+100+150 exactly, TechCrunch says $286M. If it is inside the $34M, this row double-counts
+  up to ~$4M of cumulative capital.'
+- 'SUPERSEDED by tape_assumptions.raises_current (round 2; round 3 removed the angel double count by setting the seed ask
+  to $30M, so SAFE + seed = the reported $34M). Seed (row 4, May 2025): priced, ask ASSUMED $20M at $80M pre; announced
+  2025-07-02 at $34M (within the 2x mandate cap). Start month assumed. Row 5 follow-up accept is a harmless no-op if the
+  mandate already closed it.'
+- 'SUPERSEDED by tape_assumptions.raises_current (round 2; round 3 removed the angel double count by setting the seed ask
+  to $30M, so SAFE + seed = the reported $34M). Series A (row 8, Sep 2025): ask ASSUMED $60M at $400M pre (no talks report
+  found); announced 2025-11-11 at $100M led by Index. Row 9 follow-up accept.'
+- 'SUPERSEDED by tape_assumptions.raises_current (round 2; round 3 removed the angel double count by setting the seed ask
+  to $30M, so SAFE + seed = the reported $34M). Series B (row 12, Jan 2026): ask ASSUMED $100M at $1.5B pre (no talks report
+  found); announced 2026-03-12 at $150M / $2B led by Insight. Row 13 follow-up accept.'
+- 'SUPERSEDED by tape_assumptions.raises_current (round 2; round 3 removed the angel double count by setting the seed ask
+  to $30M, so SAFE + seed = the reported $34M). Series C (row 19, Aug 2026): ask is the REPORTED $500M at a $5B valuation
+  (Globes 2026-08-12), treated as post-money, so target_pre_money $4.5B. Announced 2026-09-02 at $550M / $5B. Row 20 follow-up
+  accept.'
+- 'Pricing ASSUMED (on the tape; see tape_assumptions.offer_current): enterprise subscription $10,000/month per customer,
+  12-month contracts, monthly billing; Wonderful published no pricing. Stream: large_enterprise, horizontal, custom_integration
+  (about 400 of 650 staff work at customer sites).'
+- 'Build-target timing (round 2) - release descriptions are now conditional build goals (tape_assumptions.build_focus_current).
+  Product stage timing ASSUMED: private beta Apr 2025 (row 3; Bezeq and Maccabi were live by Jul 2025), GA Jul 2025 at the
+  stealth exit (row 6). Launch timing is a tape input, not a measurement.'
+- Partly SUPERSEDED (round 1) - regional pursuits now sit on regional offers (tape_assumptions.pursuits_current). Customer
+  pursuits use anonymized descriptors of reported customers/markets (Israeli telecom, HMO, bank, insurer; Greece, Italy,
+  CEE); signing, timing and value are left to the world model.
+- Hiring-plan targets follow reported headcount (50 engineers Jul 2025, LinkedIn 90 Aug 2025, 120 Nov 2025, 300 Mar 2026,
+  630-650 Aug-Sep 2026) and stay at or below it (restored in replay_final round 1 under AGENTS.md principle 1; see tape_assumptions.hiring_current).
+  The plan of 900 reported in Mar 2026 is not encoded.
+- Non-payroll spend levels and commercial-initiative budgets are assumed management choices.
+- 'wonderful_inp (Task A, markets): set_offer on <product:m1> creating group europe_south / offer m1|europe_south: enterprise
+  customer-service operations in Greece, Italy and France at row 6 (Jul 2025). Value: customer_unit company, price $10,000/month,
+  recurring, usage, sold (same as row 3). Source: Calcalist (CTech) 2025-07-02, https://www.calcalistech.com/ctechnews/article/skluyjmblg:
+  the CEO says the company is ''in talks with companies in Greece, Italy, France, and other countries'' and will appoint
+  a local manager in each. Index Ventures 2025-07-02 (same day) frames the opportunity as Europe, Asia and the Middle East.
+  Not outcome-derived: the row is the month of the dated announcement, the text names only the markets that source names,
+  and price/unit/basis/structure/motion copy the existing row-3 offer; no TAM, customer count, revenue or country count
+  is stated, and the world model sizes the group itself.'
+- 'wonderful_inp (Task A, markets): set_offer creating group europe_cee_cis / offer m1|europe_cee_cis: Central and South-Eastern
+  Europe and the CIS (Romania, Poland, Czech Republic, Baltics, Adriatic countries, Moldova, Ukraine, Uzbekistan, Kazakhstan);
+  Greece left in europe_south at row 9 (Oct 2025). Value: customer_unit company, price $10,000/month, recurring, usage,
+  sold (same as row 3). Source: The Diplomat Bucharest 2025-10-13, https://www.thediplomat.ro/2025/10/13/global-ai-company-wonderful-enters-the-romanian-market-appoints-lucia-stoicescu-as-country-manager/
+  (enters Romania, country manager named); Outsourcing Today 2025-10-20, https://outsourcing-today.ro/?p=14274 (regional
+  GM over ''29 countries across Central and South-Eastern Europe and the CIS'', naming Poland, the Czech Republic, the Baltic
+  States, Romania, Greece, the Adriatic countries, Moldova, Ukraine, Uzbekistan, Kazakhstan). The ''29 countries'' count
+  is not put in the text. Not outcome-derived: the row is the month of the dated announcement, the text names only the markets
+  that source names, and price/unit/basis/structure/motion copy the existing row-3 offer; no TAM, customer count, revenue
+  or country count is stated, and the world model sizes the group itself.'
+- 'wonderful_inp (Task A, markets): set_offer creating group europe_north_west / offer m1|europe_north_west: the Netherlands,
+  Switzerland, Germany, Austria, the Nordic countries and Portugal at row 10 (Nov 2025). Value: customer_unit company, price
+  $10,000/month, recurring, usage, sold (same as row 3). Source: Company press release 2025-11-11, https://www.newswire.com/news/wonderful-secures-100m-to-drive-enterprise-adoption-of-ai-agents-globally:
+  already expanded into ''Italy, Switzerland, the Netherlands, Greece, Poland, Romania, the Baltics, the Adriatics, and
+  the UAE'' and ''preparing to launch in Germany, Austria, the Nordics, and Portugal''. Netherlands/Switzerland are named
+  as entered, the rest as announced targets (task rule: entered or announced). Not outcome-derived: the row is the month
+  of the dated announcement, the text names only the markets that source names, and price/unit/basis/structure/motion copy
+  the existing row-3 offer; no TAM, customer count, revenue or country count is stated, and the world model sizes the group
+  itself.'
+- 'wonderful_inp (Task A, markets): set_offer creating group middle_east_uae / offer m1|middle_east_uae: the United Arab
+  Emirates at row 10 (Nov 2025). Value: customer_unit company, price $10,000/month, recurring, usage, sold (same as row
+  3). Source: Same release 2025-11-11 (UAE listed among markets entered). No other Gulf country is named, so none is described.
+  Not outcome-derived: the row is the month of the dated announcement, the text names only the markets that source names,
+  and price/unit/basis/structure/motion copy the existing row-3 offer; no TAM, customer count, revenue or country count
+  is stated, and the world model sizes the group itself.'
+- 'wonderful_inp (Task A, markets): set_offer creating group apac / offer m1|apac: Asia-Pacific markets (no countries named)
+  at row 14 (Mar 2026). Value: customer_unit company, price $10,000/month, recurring, usage, sold (same as row 3). Source:
+  Wonderful blog ''Opening our offices across APAC'', visible byline 2026-03-09 (page metadata shows a later edit date),
+  https://www.wonderful.ai/blog-articles/wonderful-asia-pacific; company release 2026-03-12, https://www.bolsamania.com/nota-de-prensa/mercados/wonderful-raises-150m-series-b-to-accelerate-enterprise-ai-adoption-in-30-markets--22022060.html
+  (''Europe, the Middle East, Asia-Pacific, and Latin America''). APAC had been announced as a plan on 2025-11-11 (''plans
+  to expand to APAC in early 2026''); the group is created at the first dated office opening instead. Country names (Japan,
+  Korea, Australia, Hong Kong, Singapore) appear only in May-Jun 2026 sources and are not used. Not outcome-derived: the
+  row is the month of the dated announcement, the text names only the markets that source names, and price/unit/basis/structure/motion
+  copy the existing row-3 offer; no TAM, customer count, revenue or country count is stated, and the world model sizes the
+  group itself.'
+- 'wonderful_inp (Task A, markets): set_offer creating group latam / offer m1|latam: Latin America (no countries named)
+  at row 14 (Mar 2026). Value: customer_unit company, price $10,000/month, recurring, usage, sold (same as row 3). Source:
+  Company release 2026-03-12 (same URL as apac) lists Latin America among the regions it operates in. Index Ventures 2025-11-11
+  (https://www.indexventures.com/perspectives/wonderful-secures-100m-to-drive-adoption-of-ai-agents-globally/) gives ''LATAM
+  planned for early 2026'' but also says ''South America'' was already entered (self-contradictory), so the later, consistent
+  date is used. Brazil/Sao Paulo (Dealroom 2026-05-29) is not named in the text. Not outcome-derived: the row is the month
+  of the dated announcement, the text names only the markets that source names, and price/unit/basis/structure/motion copy
+  the existing row-3 offer; no TAM, customer count, revenue or country count is stated, and the world model sizes the group
+  itself.'
+- 'wonderful_inp (Task A, markets): set_offer creating group spain / offer m1|spain: Spain (Portugal is already in europe_north_west)
+  at row 17 (Jun 2026). Value: customer_unit company, price $10,000/month, recurring, usage, sold (same as row 3). Source:
+  Essential Business 2026-06-08, https://www.essential-business.pt/?p=36521: office opened on the Iberian peninsula, general
+  manager for Portugal and Spain. Not outcome-derived: the row is the month of the dated announcement, the text names only
+  the markets that source names, and price/unit/basis/structure/motion copy the existing row-3 offer; no TAM, customer count,
+  revenue or country count is stated, and the world model sizes the group itself.'
+- 'wonderful_inp (Task B, readiness): NO CHANGE. Product still created on row 1 (Feb 2025) by description, difficulty judged
+  by the world model, no opening product. Evidence: the company was founded and started work at the start of 2025 (Calcalist
+  2025-07-02: work began ''at the beginning of the year'', sales processes ''within just three and a half months''); the
+  earliest dated evidence of live deployments is 2025-07-02 (Index Ventures: ''already powering hundreds of thousands of
+  interactions for 15 market-leading enterprises''; Bezeq quoted). Nothing dated at or before the 2025-01 opening shows
+  a deployable product, so creating one at the opening with readiness would be backfilled from Jul 2025 evidence. The month-6
+  readiness of ~5% does contradict the Jul 2025 evidence, but readiness is engine-computed from hours vs judged difficulty
+  and is not a tape input mid-replay; recorded as a world-model / representation gap, not fitted.'
+- 'wonderful_inp (Task A, opening group): NO CHANGE to the row-3 enterprise group wording. The company was in stealth until
+  2025-07-02; no source dated at or before the opening or row 3 states the pitch, and the existing text already says non-English-speaking
+  markets.'
+- 'wonderful_inp caps: 8 offers / 8 customer groups after row 17 = MAX_LIVE_OFFERS and MAX_CUSTOMER_GROUPS (updates/core.py).
+  India (Mumbai office, CXOToday 2026-08-10, https://cxotoday.com/media-coverage/wonderful-launches-india-operations-appoints-bhavik-rathod-to-lead-expansion/)
+  would be a 9th and is left out.'
+source_approximations:
+- The $170M Series C secondary (employees and early angels) is not encoded; it is not primary capital.
+- Series A valuation is recorded only as a range ($650-800M) derived from Globes' "nearly triple" remark; secondary coverage
+  says ~$700M; no primary source states it.
+- Revenue checkpoints use the Globes ARR series (sources cited by Globes, not the company) and the company-provided $70M
+  run rate; both are self-reported/unaudited.
+- Series C announced 2026-09-02, so the window ends 2026-09; market_calendar.yaml coverage currently ends 2026-08, so the
+  derivation will need a 2026-09 row.

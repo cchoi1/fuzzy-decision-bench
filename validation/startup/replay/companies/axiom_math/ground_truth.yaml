@@ -1,0 +1,265 @@
+schema_version: startup_replay_ground_truth_v1
+company: Axiom Math
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-04
+  factors: []
+- step: 2
+  evaluation_month: 2025-05
+  factors: []
+- step: 3
+  evaluation_month: 2025-06
+  factors: []
+- step: 4
+  evaluation_month: 2025-07
+  factors: []
+- step: 5
+  evaluation_month: 2025-08
+  factors:
+  - metric: unscored
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 10
+    evidence: A company post on the Lean community Zulip put the team at about 10 people in Aug 2025 (seen through a search
+      summary; the post was not opened directly).
+    confidence: estimate
+    sources:
+    - url: https://leanprover-community.github.io/archive/stream/284757-job-postings/topic/Axiom.20Math.20Update.20-.20Thank.20You.html
+      published_at: 2025-08
+    unscored_reason: single-source and relayed (search summary of a community-forum post)
+- step: 6
+  evaluation_month: 2025-09
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 64000000
+    evidence: Forbes (Sep 30, 2025) and SiliconANGLE reported a $64M seed round led by B Capital with Greycroft, Madrona
+      and Menlo; the close date was not disclosed, so the latest closed round is compared. The company's fundraising page
+      dates the seed 'October 2025'; press broke it on Sep 30, 2025, so the announcement month 2025-09 is kept.
+    confidence: company_reported
+    sources:
+    - url: https://www.forbesargentina.com/innovacion/la-joven-dejo-stanford-capto-talento-clave-zuckerberg-crear-una-ia-capaz-revolucionar-matematicas-n79096
+      published_at: '2025-09-30'
+    - url: https://siliconangle.com/2025/10/02/ai-startup-axiom-gets-64m-develop-new-knowledge-advanced-mathematics/
+      published_at: '2025-10-02'
+    - url: https://axiommath.ai/fundraising/
+    source_sim_basis: latest_round
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 300000000
+    evidence: The seed valued the company at $300M (not stated as pre- or post-money; compared as post-money).
+    confidence: reported
+    sources:
+    - url: https://www.forbesargentina.com/innovacion/la-joven-dejo-stanford-capto-talento-clave-zuckerberg-crear-una-ia-capaz-revolucionar-matematicas-n79096
+      published_at: '2025-09-30'
+    - url: https://siliconangle.com/2025/10/02/ai-startup-axiom-gets-64m-develop-new-knowledge-advanced-mathematics/
+      published_at: '2025-10-02'
+    - url: https://axiommath.ai/fundraising/
+    source_sim_basis: latest_round
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 10
+    evidence: Forbes reported 10 full-time employees when the company came out of stealth (Sep 30, 2025).
+    confidence: reported
+    sources:
+    - url: https://www.forbesargentina.com/innovacion/la-joven-dejo-stanford-capto-talento-clave-zuckerberg-crear-una-ia-capaz-revolucionar-matematicas-n79096
+      published_at: '2025-09-30'
+  - metric: unscored
+    source_path: unmapped.product_launched
+    relation: reported
+    value: false
+    evidence: The company came out of stealth with no released product (Sep 30, 2025).
+    confidence: reported
+    sources:
+    - url: https://www.forbesargentina.com/innovacion/la-joven-dejo-stanford-capto-talento-clave-zuckerberg-crear-una-ia-capaz-revolucionar-matematicas-n79096
+      published_at: '2025-09-30'
+    - url: https://siliconangle.com/2025/10/02/ai-startup-axiom-gets-64m-develop-new-knowledge-advanced-mathematics/
+      published_at: '2025-10-02'
+- step: 7
+  evaluation_month: 2025-10
+  factors: []
+- step: 8
+  evaluation_month: 2025-11
+  factors: []
+- step: 9
+  evaluation_month: 2025-12
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 17
+    evidence: Business Insider and 36Kr reported 17 employees in December 2025, after mathematician Ken Ono joined as the
+      15th member.
+    confidence: reported
+    sources:
+    - url: https://www.businessinsider.com/axiom-math-stanford-dropout-meta-ai-researchers-startup-2025-12
+      published_at: 2025-12
+    - url: https://eu.36kr.com/en/p/3611624168731395
+      published_at: '2025-12-26'
+- step: 10
+  evaluation_month: 2026-01
+  factors: []
+- step: 11
+  evaluation_month: 2026-02
+  factors:
+  - metric: unscored
+    source_path: unmapped.aggregator_round_report
+    relation: reported
+    value: '>$100M at $1.5B, Feb 2026, led by Menlo'
+    evidence: Sacra reports a >$100M Feb 2026 round led by Menlo at $1.5B and >$164M raised in total, citing only an internal
+      Sacra chat; it conflicts with the company's $200M at $1.6B and is likely a stale pre-announcement figure. Not adopted.
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/axiom-math/
+    unscored_reason: aggregator estimate, unsourced, conflicts with the company-reported Series A (scored at step 12)
+- step: 12
+  evaluation_month: 2026-03
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 200000000
+    evidence: Axiom announced a $200M Series A led by Menlo Ventures (Greycroft, Madrona, B Capital, Toyota Ventures, Triatomic)
+      in March 2026.
+    confidence: company_reported
+    sources:
+    - url: https://axiommath.ai/fundraising/
+    - url: https://pulse2.com/axiom-200-million-series-a-at-1-6-billion-valuation-raised-for-verified-ai-technology/
+      published_at: '2026-03-13'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1600000000
+    evidence: Menlo Ventures, the Series A lead, states a '$1.6 billion post-money' valuation. Previously at_least $1.6B
+      from the company's '$1.6B+ post-money' wording on its fundraising page.
+    confidence: company_reported
+    sources:
+    - &id001
+      url: https://menlovc.com/perspective/ai-will-write-all-the-code-mathematics-will-prove-it-works/
+      title: Menlo Ventures (Series A lead)
+      published_at: '2026-03-12'
+    - url: https://axiommath.ai/fundraising/
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 264000000
+    evidence: Seed ($64M) plus Series A ($200M) as listed on the company's fundraising page.
+    confidence: company_reported
+    sources:
+    - url: https://axiommath.ai/fundraising/
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 30
+    evidence: Menlo Ventures, the Series A lead, wrote that the company 'has grown to over 30 employees' at the Mar 2026
+      announcement. Single source (lead investor's published statement).
+    confidence: company_reported
+    sources:
+    - *id001
+- step: 13
+  evaluation_month: 2026-04
+  factors: []
+- step: 14
+  evaluation_month: 2026-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_milestone
+    relation: reported
+    value: AxiomProver proofs accepted by 5 journals (company claim)
+    evidence: Axios, citing the company, reported that AxiomProver proofs had been accepted by five journals; Crypto Briefing
+      disputes that any acceptance was confirmed.
+    confidence: press_named
+    sources:
+    - url: https://www.axios.com/2026/05/26/axiom-ai-math-journal
+      published_at: '2026-05-26'
+    unscored_reason: qualitative research milestone; disputed; no v11 factor
+- step: 15
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 32
+    evidence: An aggregator profile lists about 32 employees in Jun 2026.
+    confidence: estimate
+    sources:
+    - url: https://yespress.io/axiom.md
+      published_at: '2026-06-16'
+    unscored_reason: third-party aggregator estimate
+- step: 16
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_milestone
+    relation: reported
+    value: AxiomProver 42/42 at IMO 2026
+    evidence: The company published AxiomProver's IMO 2026 solutions with a 42/42 score.
+    confidence: company_reported
+    sources:
+    - url: https://github.com/AxiomMath/IMO2026
+      published_at: 2026-07
+    unscored_reason: qualitative research milestone; no v11 factor
+- step: 17
+  evaluation_month: 2026-08
+  factors: []
+- step: 18
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: reported
+    value: series_a
+    evidence: No round after the March 2026 Series A was found through September 2026 (search coverage limited).
+    confidence: reported
+    sources:
+    - url: https://axiommath.ai/fundraising/
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: The company kept publishing research through October 2026.
+    confidence: company_reported
+    sources:
+    - url: https://axiommath.ai/research
+  - metric: unscored
+    source_path: financials.annualized_revenue_run_rate
+    relation: reported
+    value: no revenue figure disclosed
+    evidence: No revenue figure has been published; Sacra states 'no revenue' without a source.
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/axiom-math/
+    unscored_reason: no figure disclosed; aggregator 'no revenue' is unsourced, and unknown is not zero
+- step: 19
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_milestone
+    relation: reported
+    value: Classification of Finite Simple Groups formalized in Lean
+    evidence: Crypto Briefing, relaying the company, reported that AxiomProver finished the first full computer-checked
+      formalization of the Classification of Finite Simple Groups (about 43.1M lines of Lean, 24 days), announced Oct 26,
+      2026. No financial figures.
+    confidence: press_named
+    sources:
+    - url: https://cryptobriefing.com/axiom-ai-formalizes-enormous-theorem-24-days/
+      published_at: '2026-10-27'
+    unscored_reason: qualitative research milestone; no v11 factor
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: No round, layoff, acquisition or shutdown found through 2026-11-12; the company announced a research result
+      on Oct 26, 2026.
+    confidence: company_reported
+    sources:
+    - url: https://cryptobriefing.com/axiom-ai-formalizes-enormous-theorem-24-days/
+      published_at: '2026-10-27'
+    - url: https://axiommath.ai/fundraising/

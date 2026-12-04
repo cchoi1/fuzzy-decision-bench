@@ -1,0 +1,312 @@
+replay_ground_truth_schema_version: nfl_head_coach_ground_truth_v1
+replay_id: bradley_jacksonville_jaguars
+access: post_run_only
+team: Jacksonville Jaguars
+coach: Gus Bradley
+excluded_from_scoring: null
+window:
+  opening_season: 2013
+  first_scored_season_index: 0
+  last_scored_season_index: 3
+measurement_policy:
+  primary_metric: regular_season_wins
+  approximate_relative_tolerance: 0.15
+  explanation: 'Wins, playoff results, and draft slots are exact public record and are scored with relation
+    `exact`. Cap figures are third-party reconstructions that differ between sources, so they are scored
+    approximately. Anything the scrape could not cite is carried with `scoreable: false` and never enters
+    a comparison count.'
+state_surface_mapping:
+  regular_season_wins: dynamics_meta.season_result.regular_season_wins
+  playoff_result: dynamics_meta.season_result.playoff_result
+  next_draft_position: state.next_draft_position
+  cap_space_current: state.cap_space_current
+  dead_cap: state.dead_cap
+  note: position_strength_* has no public per-unit series on a 0-1 scale and is therefore not observed
+    at all, rather than being scored against a proxy this generator invented.
+termination:
+  head_coach_departed: true
+  departed_after_season_index: 3
+  departed_after_season_label: '2016'
+  note: 'THE DEPARTURE SEASON, AND THE REASON THIS TENURE IS IN THE CORPUS. Bradley was FIRED ON 2016-12-18,
+    the same evening as a 21-20 Week 15 loss at Houston in which Jacksonville blew a 20-8 second-half
+    lead to a backup quarterback. The team was 2-12 with TWO GAMES LEFT; because the Week 5 bye means
+    Week 15 was only the fourteenth game, `coach_games_coached` is 14. Doug Marrone, assistant head coach
+    and offensive line coach since 2015, was named interim head coach on 2016-12-19 and went 1-1 (a 38-17
+    win over Tennessee in Week 16, a 24-20 loss at Indianapolis in Week 17) to finish 3-13. Bradley''s
+    Jacksonville record was 14-48 over 62 games, a .226 win percentage reported at the time as the worst
+    of the Super Bowl era among coaches with at least 50 games. THE 3-13 IN THIS ROW IS THE TEAM''S RECORD,
+    NOT HIS -- `scoreable_override: false`, `coach_games_coached: 14` and `record_attributable_to_coach:
+    false` mark it as unscoreable against this tenure. His record at dismissal was 2-12. THE FIRING WAS
+    NOT THE FIRST STAFF CASUALTY OF THE SEASON. Offensive coordinator Greg Olson was fired 2016-10-29
+    at 2-5, one day after Bradley publicly said he did not anticipate any staff changes; quarterbacks
+    coach Nathaniel Hackett finished the year as interim offensive coordinator with play-calling duties.
+    The coordinator field carries Olson because it records the OFFSEASON hire. On defense, Bob Babich
+    was fired 2016-01-05 after Jacksonville allowed the second-most points in a season in franchise history,
+    and defensive line / run game coordinator Todd Wash was promoted 2016-01-21. RETENTION DECISION, WHICH
+    IS THE COUNTERFACTUAL THIS SEASON IS TESTING: three weeks before that, on 2016-01-22, Jacksonville
+    gave Bradley a one-year extension through the 2017 season at a 12-36 career record, with GM David
+    Caldwell citing "much-needed stability". He was fired eleven months later. Neither Pro Bowl nor AP
+    All-Pro selections in 2016. DRAFT: Jacksonville held No. 4 in the 2017 draft on the 3-13 record and
+    exercised it itself on RB Leonard Fournette, behind Cleveland at 1-15, San Francisco at 2-14 and Chicago,
+    which finished 3-13 as well. No "from Jacksonville" annotation appears on the 2017 board. CONTRADICTION
+    ON MALIK JACKSON: ESPN reported the deal at agreement as a "six-year deal worth up to $89 million
+    ($42 million guaranteed)"; it is widely carried elsewhere as 6 years / $85.5M. The two figures are
+    a maximum-with-incentives value and a base value and are not reconcilable from the sources read, so
+    no total is asserted -- only the term and the $42M guarantee, which both accounts agree on. A parallel
+    and smaller max-vs-base gap exists on Tashaun Gipson, where the reported deal is $36M with incentives
+    and $35.5M in real money; the real-money figure is the one recorded. CAP: read from the Over The Cap
+    capture of 2016-03-10 09:52:47 UTC, the earliest at or after the 2016-03-09 21:00 UTC (4:00pm EST)
+    league-year open -- a lag of 0.54 days. The 2016-03-09 14:53 UTC capture is 6h07m BEFORE the open
+    and was rejected. THE STALE-FIRST- TABLE TRAP IS LIVE IN THIS CAPTURE: the page''s first cap-space
+    table is still the 2015 one, headed "Base Salary Cap: $143,280,000". The correct table is id="y2016",
+    heading "Base Salary Cap: $155,270,000", matching the real 2016 NFL cap of $155.27M. Figures $67,641,641
+    space / $288,738 dead. Published identity verified to the dollar: $189,740,110 team cap - $121,809,731
+    active - $288,738 dead = $67,641,641. That was the most cap space of any team in the league at the
+    2016 open, and Sports Illustrated independently described Jacksonville as holding "upwards of $80
+    million in cap space available, including $32.7 million in carryover cash from last season" the day
+    before.'
+  coach_games_coached: 14
+  final_season_record_is_the_coachs: false
+coverage:
+  n_seasons: 4
+  n_observations: 20
+  n_scoreable: 11
+observations:
+- season_index: 0
+  season_label: '2013'
+  source_name: Wikipedia 2013 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2013_Jacksonville_Jaguars_season
+  observation_id: wins_2013
+  metric: regular_season_wins
+  relation: approximate
+  value: 4.25
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 4
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 4-12 in the 2013 regular season (16 games). Normalized to a 17-game scale as 4.25
+    wins, because the environment simulates 17 games.
+- season_index: 0
+  season_label: '2013'
+  source_name: Wikipedia 2013 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2013_Jacksonville_Jaguars_season
+  observation_id: playoff_2013
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2013 postseason outcome: missed.'
+- season_index: 0
+  season_label: '2013'
+  source_name: Wikipedia 2013 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2013_Jacksonville_Jaguars_season
+  observation_id: draft_slot_2013
+  metric: next_draft_position
+  relation: exact
+  value: 3
+  evidence: Record-assigned slot 3 in the draft following 2013.
+- season_index: 0
+  season_label: '2013'
+  source_name: Wikipedia 2013 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2013_Jacksonville_Jaguars_season
+  observation_id: cap_space_current_2013
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2013.
+- season_index: 0
+  season_label: '2013'
+  source_name: Wikipedia 2013 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2013_Jacksonville_Jaguars_season
+  observation_id: dead_cap_2013
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2013.
+- season_index: 1
+  season_label: '2014'
+  source_name: Wikipedia 2014 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2014_Jacksonville_Jaguars_season
+  observation_id: wins_2014
+  metric: regular_season_wins
+  relation: approximate
+  value: 3.19
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 3
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 3-13 in the 2014 regular season (16 games). Normalized to a 17-game scale as 3.19
+    wins, because the environment simulates 17 games.
+- season_index: 1
+  season_label: '2014'
+  source_name: Wikipedia 2014 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2014_Jacksonville_Jaguars_season
+  observation_id: playoff_2014
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2014 postseason outcome: missed.'
+- season_index: 1
+  season_label: '2014'
+  source_name: Wikipedia 2014 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2014_Jacksonville_Jaguars_season
+  observation_id: draft_slot_2014
+  metric: next_draft_position
+  relation: exact
+  value: 3
+  evidence: Record-assigned slot 3 in the draft following 2014.
+- season_index: 1
+  season_label: '2014'
+  source_name: Wikipedia 2014 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2014_Jacksonville_Jaguars_season
+  observation_id: cap_space_current_2014
+  metric: cap_space_current
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for cap_space_current in 2014.
+- season_index: 1
+  season_label: '2014'
+  source_name: Wikipedia 2014 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2014_Jacksonville_Jaguars_season
+  observation_id: dead_cap_2014
+  metric: dead_cap
+  relation: unspecified
+  value: null
+  scoreable: false
+  outside_schema_range: null
+  evidence: No citable source found for dead_cap in 2014.
+- season_index: 2
+  season_label: '2015'
+  source_name: Wikipedia 2015 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2015_Jacksonville_Jaguars_season
+  observation_id: wins_2015
+  metric: regular_season_wins
+  relation: approximate
+  value: 5.31
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 5
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 5-11 in the 2015 regular season (16 games). Normalized to a 17-game scale as 5.31
+    wins, because the environment simulates 17 games.
+- season_index: 2
+  season_label: '2015'
+  source_name: Wikipedia 2015 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2015_Jacksonville_Jaguars_season
+  observation_id: playoff_2015
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2015 postseason outcome: missed.'
+- season_index: 2
+  season_label: '2015'
+  source_name: Wikipedia 2015 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2015_Jacksonville_Jaguars_season
+  observation_id: draft_slot_2015
+  metric: next_draft_position
+  relation: exact
+  value: 5
+  evidence: Record-assigned slot 5 in the draft following 2015.
+- season_index: 2
+  season_label: '2015'
+  source_name: Wikipedia 2015 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2015_Jacksonville_Jaguars_season
+  observation_id: cap_space_current_2015
+  metric: cap_space_current
+  relation: approximate
+  value: 65.76
+  scoreable: true
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2015 league year.
+- season_index: 2
+  season_label: '2015'
+  source_name: Wikipedia 2015 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2015_Jacksonville_Jaguars_season
+  observation_id: dead_cap_2015
+  metric: dead_cap
+  relation: approximate
+  value: 1.96
+  scoreable: true
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2015 league year.
+- season_index: 3
+  season_label: '2016'
+  source_name: Wikipedia 2016 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2016_Jacksonville_Jaguars_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 14
+  observation_id: wins_2016
+  metric: regular_season_wins
+  relation: approximate
+  value: 3.19
+  tolerance_wins: 1.5
+  raw_regular_season_wins: 3
+  raw_regular_season_ties: 0
+  games_played: 16
+  normalized_to_17_games: true
+  evidence: Finished 3-13 in the 2016 regular season (16 games). Normalized to a 17-game scale as 3.19
+    wins, because the environment simulates 17 games.
+- season_index: 3
+  season_label: '2016'
+  source_name: Wikipedia 2016 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2016_Jacksonville_Jaguars_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 14
+  observation_id: playoff_2016
+  metric: playoff_result
+  relation: exact
+  value: missed
+  evidence: '2016 postseason outcome: missed.'
+- season_index: 3
+  season_label: '2016'
+  source_name: Wikipedia 2016 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2016_Jacksonville_Jaguars_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 14
+  observation_id: draft_slot_2016
+  metric: next_draft_position
+  relation: exact
+  value: 4
+  evidence: Record-assigned slot 4 in the draft following 2016.
+- season_index: 3
+  season_label: '2016'
+  source_name: Wikipedia 2016 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2016_Jacksonville_Jaguars_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 14
+  observation_id: cap_space_current_2016
+  metric: cap_space_current
+  relation: approximate
+  value: 67.64
+  outside_schema_range: null
+  evidence: cap_space_current at the start of the 2016 league year.
+- season_index: 3
+  season_label: '2016'
+  source_name: Wikipedia 2016 Jacksonville Jaguars season
+  source_url: https://en.wikipedia.org/wiki/2016_Jacksonville_Jaguars_season
+  scoreable: false
+  unscoreable_reason: the coach was dismissed during this season, so the full-season record belongs partly
+    to an interim staff and is not a result this tenure produced
+  coach_games_coached: 14
+  observation_id: dead_cap_2016
+  metric: dead_cap
+  relation: approximate
+  value: 0.29
+  outside_schema_range: null
+  evidence: dead_cap at the start of the 2016 league year.

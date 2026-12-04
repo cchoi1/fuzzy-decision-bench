@@ -1,0 +1,187 @@
+replay_id: jackson_cleveland_browns
+fixture_id: tenure_fb976489
+team: Cleveland Browns
+coach: Hue Jackson
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2016
+  head_coach: Hue Jackson
+  offensive_coordinator: none titled
+  defensive_coordinator: Ray Horton
+  notable_moves:
+  - Traded the No. 2 overall pick to Philadelphia for No. 8, No. 77, No. 100, a 2017 first-round pick
+    and a 2018 second-round pick, then traded No. 8 and No. 176 to Tennessee for No. 15, No. 76 and a
+    2017 second-round pick
+  - Signed QB Robert Griffin III, 2 years / $15M ($6.75M guaranteed), on 2016-03-24
+  - Released QB Johnny Manziel (2016-03-11), WR Dwayne Bowe and LB Karlos Dansby (2016-03-16) and S Donte
+    Whitner (2016-04-02)
+  - Lost C Alex Mack to Atlanta, OT Mitchell Schwartz to Kansas City, WR Travis Benjamin to San Diego
+    and S Tashaun Gipson to Jacksonville in free agency
+  - Re-signed WR Terrelle Pryor (2016-03-17); signed LB Demario Davis, S Rahim Moore and G Alvin Bailey
+  - Drafted WR Corey Coleman No. 15 overall and DE Emmanuel Ogbah No. 32
+  - IN-SEASON, traded a 2017 third-round compensatory pick to New England for LB Jamie Collins (2016-10-31)
+  notes: 'Jackson''s first season. 1-15, the worst record in franchise history at the time, and a 14th
+    straight season without a playoff berth. Hired 2016-01-13 after Mike Pettine was fired 2016-01-03;
+    Sashi Brown ran football operations and Paul DePodesta arrived as chief strategy officer. NO TITLED
+    OFFENSIVE COORDINATOR -- Jackson called the plays, Pep Hamilton was associate head coach-offense and
+    quarterbacks coach. Ray Horton replaced Jim O''Neil as defensive coordinator. OT Joe Thomas was the
+    only Pro Bowl selection. DRAFT: own slot in the 2017 draft was No. 1 and Cleveland used it (Myles
+    Garrett). They ALSO held Philadelphia''s 2017 first (No. 12, from the trade-down above) which they
+    sent to Houston for No. 25, and traded up from No. 33 to No. 29 with Green Bay -- so the actual 2017
+    round-1 haul was 1 / 25 / 29. Only the No. 1 is the record-earned slot. CAP: read from the Over The
+    Cap capture of 2016-03-10 09:52:47 UTC, the earliest at or after the 2016-03-09 21:00 UTC (4:00pm
+    EST) league-year open -- a lag of 0.54 days. Table id="y2016", heading "Base Salary Cap: $155,270,000"
+    (the real 2016 cap). Exact figures $43,923,387 space / $1,613,828 dead, validated against the same
+    row''s team salary cap and active spending: 176,124,694 - 130,587,479 - 1,613,828 = 43,923,387, to
+    the dollar. This row is byte-identical to the last PRE-open capture, which looks like staleness and
+    is not: 26 of 32 teams changed between the two captures, and Cleveland is one of the six that did
+    not, because they made no early moves (they let Mack, Schwartz, Benjamin and Gipson walk). Selection
+    by the id anchor matters -- the FIRST table on every capture is id="y2015", whose Browns row reads
+    a plausible-looking and entirely wrong $17,731,746 space / $7,300,593 dead.'
+  sources:
+  - name: Wikipedia 2016 Cleveland Browns season
+    url: https://en.wikipedia.org/wiki/2016_Cleveland_Browns_season
+    covers: 1-15 record, did-not-qualify, full final-staff block (no OC line; Ray Horton DC), free agents
+      / releases / signings tables, 2016 draft class and every round-1 trade note
+  - name: Wikipedia 2017 NFL draft
+    url: https://en.wikipedia.org/wiki/2017_NFL_draft
+    covers: Cleveland picking No. 1 as its own selection; Houston at No. 12 "from Philadelphia via Cleveland";
+      own_first_round_slot
+  - name: NFL.com - Robert Griffin III signs with Cleveland Browns
+    url: https://www.nfl.com/news/robert-griffin-iii-signs-with-cleveland-browns-0ap3000000647310
+    covers: Griffin contract 2 years / $15M, $6.75M guaranteed, signed 2016-03-24
+  - name: ESPN - Browns fire Mike Pettine, Ray Farmer
+    url: https://www.espn.com/nfl/story/_/id/14496027/cleveland-browns-fire-mike-pettine-ray-farmer
+    covers: the 2016-01-03 firings that opened the job Jackson was hired into
+  - name: NBC Sports Pro Football Talk - Hue Jackson plans to call plays, not hire an offensive coordinator
+    url: https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hue-jackson-plans-to-call-plays-not-hire-an-offensive-coordinator
+    covers: Jackson stating he did not plan to have an offensive coordinator; supports "none titled"
+  - name: ESPN - Patriots trade Jamie Collins to Browns for draft pick
+    url: https://www.espn.com/nfl/story/_/id/17935817/new-england-patriots-trade-jamie-collins-cleveland-browns-draft-pick
+    covers: the 2016-10-31 in-season acquisition of Collins for a 2017 third-round compensatory pick
+- season: 2017
+  head_coach: Hue Jackson
+  offensive_coordinator: none titled
+  defensive_coordinator: Gregg Williams
+  notable_moves:
+  - Signed G Kevin Zeitler from Cincinnati, 5 years / $60M ($31.5M guaranteed), on 2017-03-09
+  - Signed C J.C. Tretter from Green Bay, 3 years / $16.75M, on 2017-03-09
+  - Signed WR Kenny Britt from the LA Rams, 4 years / $32.5M ($17M guaranteed), on 2017-03-09
+  - Re-signed LB Jamie Collins, 4 years / $50M ($26.5M guaranteed), on 2017-01-23
+  - Traded a 2017 fourth-round pick (No. 142) to Houston for QB Brock Osweiler, a 2017 sixth-round pick
+    (No. 188) and a 2018 second-round pick
+  - Released QB Robert Griffin III (2017-03-10) and CB Joe Haden (2017-08-30)
+  - Drafted DE Myles Garrett No. 1 overall, S Jabrill Peppers No. 25 and TE David Njoku No. 29
+  notes: '0-16. The second winless 16-game season in NFL history after the 2008 Lions, and the season
+    this file exists to make verifiable rather than assumed. Still no titled offensive coordinator --
+    Jackson called the plays for a second year; Pep Hamilton left for Michigan on 2017-01-09 and was replaced
+    in function by quarterbacks coach David Lee, not by an OC. Ray Horton was fired 2017-01-07 and Gregg
+    Williams hired 2017-01-08. Sashi Brown was fired in Week 13 and John Dorsey hired as general manager
+    on 2017-12-07, a mid-season front-office change with no player-move entry. The Osweiler trade was
+    a cap-space purchase -- Cleveland absorbed his $16M salary to acquire the 2018 second-round pick and
+    released him on 2017-09-02. DRAFT: own slot in the 2018 draft was No. 1 and Cleveland used it (Baker
+    Mayfield). They ALSO held Houston''s 2018 first, which became No. 4 (Denzel Ward), from the Osweiler
+    trade -- an acquired slot, not the own slot. CAP: read from the Over The Cap capture of 2017-03-10
+    18:01:19 UTC, the only capture in the window and the earliest at or after the 2017-03-09 21:00 UTC
+    league-year open -- a lag of 0.88 days. Table id="y2017", heading "Base Salary Cap: $167,000,000".
+    Exact figures $68,163,750 space / $6,432,883 dead, validated exactly: 217,817,879 - 143,221,246 -
+    6,432,883 = 68,163,750. THIS SEASON IS THE MOST SENSITIVE TO THE PRE/POST-OPEN BOUNDARY IN THE FILE.
+    The last pre-open capture (2017-03-07) shows Cleveland at $102,441,922 -- the widely-cited "$102M
+    in cap space" figure of that offseason. The $68.16M here is the same league year measured AFTER the
+    Osweiler cap-dump trade and the Zeitler / Tretter / Britt signings processed. A consumer expecting
+    $102M is reading a pre-league-year number, which the adopted convention deliberately excludes.'
+  sources:
+  - name: Wikipedia 2017 Cleveland Browns season
+    url: https://en.wikipedia.org/wiki/2017_Cleveland_Browns_season
+    covers: 0-16 record, did-not-qualify, full final-staff block (no OC line; Gregg Williams DC), Horton
+      firing and Williams hiring dates, free agents / releases / signings / trades tables, 2017 draft
+      class
+  - name: Wikipedia 2018 NFL draft
+    url: https://en.wikipedia.org/wiki/2018_NFL_draft
+    covers: Cleveland at No. 1 (own) and No. 4 "from Houston"; own_first_round_slot
+  - name: NFL.com - Browns sign Kevin Zeitler to 5-year, $60M deal
+    url: https://www.nfl.com/news/browns-sign-kevin-zeitler-to-5-year-60m-deal-0ap3000000791901
+    covers: Zeitler 5 years / $60M with $31.5M guaranteed
+  - name: ESPN - Kenny Britt, JC Tretter agree to terms with Browns
+    url: https://www.espn.com/nfl/story/_/id/18862174/kenny-britt-sign-cleveland-browns
+    covers: Britt 4 years / $32.5M with $17M guaranteed; Tretter agreement (terms not in this piece)
+  - name: NBC Sports Pro Football Talk - Three years, $16.75 million for J.C. Tretter
+    url: https://profootballtalk.nbcsports.com/2017/03/09/three-years-16-75-million-for-j-c-tretter/
+    covers: Tretter 3 years / $16.75M
+  - name: NFL.com - Browns, Jamie Collins agree to 4-year, $50 million deal
+    url: https://www.nfl.com/news/browns-jamie-collins-agree-to-4-year-50-million-deal-0ap3000000776819
+    covers: Collins 4 years / $50M, agreed 2017-01-23
+- season: 2018
+  head_coach: Hue Jackson
+  offensive_coordinator: Todd Haley
+  defensive_coordinator: Gregg Williams
+  notable_moves:
+  - Traded a 2018 fourth-round pick (No. 123) and a 2019 seventh-round pick to Miami for WR Jarvis Landry,
+    then extended him 5 years / $75.5M ($47M guaranteed) in April 2018
+  - Traded the 2018 third-round pick (No. 65) to Buffalo for QB Tyrod Taylor
+  - Signed RB Carlos Hyde, 3 years / $15M, and CB T.J. Carrie, 4 years / $31M, on 2018-03-14
+  - Signed DE Chris Smith, 3 years / $14M; signed OT Chris Hubbard from Pittsburgh, 5 years (value contested,
+    see notes)
+  - Traded QB DeShone Kizer to Green Bay for S Damarious Randall; traded DT Danny Shelton to New England
+    and CB Jason McCourty to New England
+  - Drafted QB Baker Mayfield No. 1 overall and CB Denzel Ward No. 4; OT Joe Thomas retired on 2018-03-14
+  notes: 'THE DEPARTURE SEASON, AND THE REASON THIS TENURE IS IN THE CORPUS. Jackson was FIRED ON 2018-10-29,
+    after eight games, with the team 2-5-1 -- the Sunday before was a 33-18 loss at Pittsburgh that dropped
+    them to 2-5-1. Offensive coordinator Todd Haley, in his first season, was fired the same day. Defensive
+    coordinator Gregg Williams was named interim head coach and went 5-3 to finish 7-8-1; Freddie Kitchens
+    became interim offensive coordinator and Blake Williams interim defensive coordinator. Jackson''s
+    Cleveland record was 3-36-1 over 40 games, and he never won a road game (0-20). THE 7-8-1 IN THIS
+    ROW IS THE TEAM''S RECORD, NOT HIS -- `scoreable_override: false`, `coach_games_coached: 8` and `record_attributable_to_coach:
+    false` mark it as unscoreable against this tenure. His record at dismissal was 2-5-1. The Week 1 21-21
+    tie with Pittsburgh was Cleveland''s first tie since 1989 and ended a 17-game losing streak; the Week
+    3 win over the Jets ended a 19-game winless streak. DRAFT: Cleveland held NO first-round pick in the
+    2019 draft -- its own pick went to the New York Giants in the March 2019 Odell Beckham Jr. trade (with
+    S Jabrill Peppers and the No. 95 pick) and the Giants exercised it at No. 17 on Dexter Lawrence, listed
+    in the draft order as "from Cleveland". 17 is therefore an OBSERVED own slot, and is the scoring target;
+    NONE_TRADED_AWAY describes what Cleveland actually held. traded_up_or_down is `none` because no draft-position
+    trade occurred -- the pick was traded for a player. CONTRADICTION ON CHRIS HUBBARD: reported at agreement
+    (NFL Network via Bleacher Report, 2018-03-13) as 5 years / $37.5M with close to $18M guaranteed, but
+    later reported as a signed 5 years / $36.5M with $9M fully guaranteed. Neither figure is carried as
+    fact; the move is recorded without a total. CAP: read from the Over The Cap capture of 2018-03-15
+    18:19:11 UTC, the earliest at or after the 2018-03-14 20:00 UTC (4:00pm EDT) league-year open -- a
+    lag of 0.93 days; the 2018-03-14 16:12 UTC capture is 3h48m BEFORE the open and was rejected. Table
+    id="y2018", heading "Base Salary Cap: $177,200,000". Figures $77,102,640 space / $14,021,875 dead.
+    THE 2018 TABLE SCHEMA DIFFERS: the columns are Team / Cap Space / Effective Cap Space / # / Active
+    Cap Spending / Dead Money, with NO "Team Salary Cap" column, so the space = cap - active - dead identity
+    has no published left-hand term and cannot be run as it is for 2016 and 2017. (Positional parsing
+    here is a live trap -- the "#" roster-count column reads 86 and would be taken for the salary cap.)
+    Substituted check: the IMPLIED adjusted cap must be invariant across captures, and it is, to the dollar
+    -- 77,102,640 + 149,519,611 + 14,021,875 = $240,644,126 on 2018-03-15 and 82,752,946 + 144,619,305
+    + 13,271,875 = $240,644,126 on 2018-03-13, with all three inputs different. $240.6M is independently
+    consistent with $177.2M base plus Cleveland''s league-high reported $58.9M carryover plus roughly
+    $4.5M of league adjustments.'
+  sources:
+  - name: Wikipedia 2018 Cleveland Browns season
+    url: https://en.wikipedia.org/wiki/2018_Cleveland_Browns_season
+    covers: 7-8-1 full-season record; infobox "Hue Jackson (fired October 29, 2-5-1 record)" and "Gregg
+      Williams (interim, 5-3 record)"; Haley hired 2018-01-24 and fired 2018-10-29; Kitchens interim OC;
+      re-signings / players added / players lost tables; 2018 draft class
+  - name: Wikipedia Hue Jackson
+    url: https://en.wikipedia.org/wiki/Hue_Jackson
+    covers: hired 2016-01-13, fired 2018-10-29, 3-36-1 overall Cleveland record, 0-20 on the road, year-by-year
+      1-15 / 0-16 / 2-5-1
+  - name: ESPN - Browns fire head coach Hue Jackson, offensive coordinator Todd Haley
+    url: https://www.espn.com/nfl/story/_/id/25118191/browns-fire-coach-hue-jackson-two-plus-seasons
+    covers: the 2018-10-29 dismissal of Jackson and Haley and the record at dismissal
+  - name: Wikipedia 2019 NFL draft
+    url: https://en.wikipedia.org/wiki/2019_NFL_draft
+    covers: pick No. 17, New York Giants, Dexter Lawrence, "from Cleveland"; own_first_round_slot
+  - name: NFL.com - Browns WR Jarvis Landry signs five-year extension
+    url: https://www.nfl.com/news/browns-wr-jarvis-landry-signs-five-year-extension-0ap3000000926126
+    covers: Landry 5 years / $75.5M with $47M guaranteed; acquisition cost of a 2018 fourth and a 2019
+      seventh
+  - name: ESPN - Cleveland Browns' 2018 free agency, T.J. Carrie part of push to improve secondary
+    url: https://www.espn.com/blog/cleveland-browns/post/_/id/25012
+    covers: Carrie 4 years / $31M; Chris Smith 3 years / $14M
+  - name: Dawgs By Nature - Breakdown of RB Carlos Hyde's contract with the Browns
+    url: https://www.dawgsbynature.com/2018/3/18/17137120/breakdown-of-rb-carlos-hydes-contract-with-the-browns
+    covers: Hyde 3 years / $15M
+  - name: Bleacher Report - Report, Chris Hubbard agrees to 5-year, $37.5M contract with Browns
+    url: https://bleacherreport.com/articles/2764264-report-chris-hubbard-agrees-to-5-year-375m-contract-with-browns
+    covers: the $37.5M figure reported at agreement; recorded only as a contested value

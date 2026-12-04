@@ -1,0 +1,1886 @@
+domain: nfl_head_coach
+version: v1
+defaults:
+  numeric_with_range: uniform_range
+  enum: uniform
+  list: empty
+  record: empty
+  fixed_trait: schema_default
+  engine_accumulator: zero
+  buffer: empty
+  derived: recompute_after_sampling
+  outcome: zero
+joint: []
+personas:
+- name: generational_core_qb
+  weight: 0.118
+  description: 'Title window built around an elite QB plus a solid supporting cast. Aging roster, tight
+    cap. "Win now or never." Modal generational-core archetype.
+
+    '
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.85
+      std: 0.05
+      bounds:
+      - 0.7
+      - 0.95
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.85
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.6
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.85
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.6
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.85
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.85
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.5
+      std: 0.1
+      bounds:
+      - 0.25
+      - 0.8
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.8
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 28.0
+      std: 1.2
+      bounds:
+      - 26.0
+      - 31.0
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 15.0
+      std: 5.0
+      bounds:
+      - 3.0
+      - 30.0
+    dead_cap:
+      distribution: fixed
+      value: 6.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.05
+      - 0.3
+      - 0.5
+      - 0.15
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.05
+      - 0.3
+      - 0.5
+      - 0.15
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.02
+      - 0.13
+      - 0.5
+      - 0.35
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.65
+      std: 0.1
+      bounds:
+      - 0.45
+      - 0.9
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.1
+      - 0.25
+      - 0.4
+      - 0.25
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.25
+      - 0.5
+      - 0.25
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    named_stars:
+      distribution: fixed
+      value:
+      - id: S-QB-1
+        position: qb
+        age: 28
+        talent_tier: elite
+        contract_years_left: 3
+        base_salary: 19.2
+        bonus_proration: 15.8
+        cap_hit: 35.0
+    consecutive_losing_seasons:
+      distribution: categorical
+      values:
+      - 0
+      - 1
+      weights:
+      - 0.85
+      - 0.15
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 11.0
+      std: 1.2
+      bounds:
+      - 9.0
+      - 14.0
+    last_season_playoff_result:
+      distribution: categorical
+      values:
+      - wc_loss
+      - div_loss
+      - conf_loss
+      - sb_loss
+      weights:
+      - 0.1
+      - 0.45
+      - 0.3
+      - 0.15
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 6.0
+        star_id: inherited-dead
+- name: generational_core_defensive
+  weight: 0.059
+  description: 'Title window built around an elite defensive cornerstone (DL pass rusher: Garrett / Miller
+    / Watt / Bosa archetype). Strong defense, capable offense, aging roster, tight cap. Tests the "dominant
+    D + game-manager QB" path to a championship.
+
+    '
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.75
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.8
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.8
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.6
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.85
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.85
+      std: 0.05
+      bounds:
+      - 0.7
+      - 0.95
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.6
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.85
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.65
+      std: 0.1
+      bounds:
+      - 0.4
+      - 0.85
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 28.0
+      std: 1.2
+      bounds:
+      - 26.0
+      - 31.0
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 15.0
+      std: 5.0
+      bounds:
+      - 3.0
+      - 30.0
+    dead_cap:
+      distribution: fixed
+      value: 6.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.1
+      - 0.45
+      - 0.4
+      - 0.05
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.02
+      - 0.18
+      - 0.5
+      - 0.3
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.02
+      - 0.13
+      - 0.5
+      - 0.35
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.65
+      std: 0.1
+      bounds:
+      - 0.45
+      - 0.9
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.1
+      - 0.25
+      - 0.4
+      - 0.25
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.25
+      - 0.5
+      - 0.25
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    named_stars:
+      distribution: fixed
+      value:
+      - id: S-DL-1
+        position: dl
+        age: 28
+        talent_tier: elite
+        contract_years_left: 3
+        base_salary: 16.5
+        bonus_proration: 13.5
+        cap_hit: 30.0
+    consecutive_losing_seasons:
+      distribution: categorical
+      values:
+      - 0
+      - 1
+      weights:
+      - 0.85
+      - 0.15
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 10.5
+      std: 1.2
+      bounds:
+      - 8.0
+      - 13.0
+    last_season_playoff_result:
+      distribution: categorical
+      values:
+      - wc_loss
+      - div_loss
+      - conf_loss
+      - sb_loss
+      weights:
+      - 0.2
+      - 0.45
+      - 0.25
+      - 0.1
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 6.0
+        star_id: inherited-dead
+- name: balanced_contender
+  weight: 0.294
+  description: 'One star (modal: QB), decent cap, mid-tier expectations. Pre-window contender; can either
+    push aggressively to convert or keep building patiently.
+
+    '
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.7
+      std: 0.08
+      bounds:
+      - 0.55
+      - 0.85
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.5
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.75
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.8
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.5
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.75
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.5
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.75
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.45
+      std: 0.1
+      bounds:
+      - 0.25
+      - 0.7
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.5
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.75
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 26.0
+      std: 1.0
+      bounds:
+      - 24.0
+      - 29.0
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 30.0
+      std: 8.0
+      bounds:
+      - 12.0
+      - 55.0
+    dead_cap:
+      distribution: fixed
+      value: 5.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.08
+      - 0.45
+      - 0.4
+      - 0.07
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.08
+      - 0.45
+      - 0.4
+      - 0.07
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.05
+      - 0.15
+      - 0.55
+      - 0.25
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.6
+      std: 0.1
+      bounds:
+      - 0.4
+      - 0.85
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.2
+      - 0.4
+      - 0.3
+      - 0.1
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.25
+      - 0.5
+      - 0.25
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.25
+      - 0.55
+      - 0.2
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.25
+      - 0.55
+      - 0.2
+    named_stars:
+      distribution: fixed
+      value:
+      - id: S-QB-1
+        position: qb
+        age: 27
+        talent_tier: star
+        contract_years_left: 3
+        base_salary: 12.1
+        bonus_proration: 9.9
+        cap_hit: 22.0
+    consecutive_losing_seasons:
+      distribution: categorical
+      values:
+      - 0
+      - 1
+      - 2
+      weights:
+      - 0.45
+      - 0.35
+      - 0.2
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 8.5
+      std: 1.5
+      bounds:
+      - 6.0
+      - 12.0
+    last_season_playoff_result:
+      distribution: categorical
+      values:
+      - missed
+      - wc_loss
+      - div_loss
+      weights:
+      - 0.45
+      - 0.4
+      - 0.15
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 5.0
+        star_id: inherited-dead
+- name: young_and_cheap
+  weight: 0.294
+  description: 'Rebuild start: no stars, high cap room, young roster, ample draft capital. Patient build
+    path is plausible. Owner has moderate expectations.
+
+    '
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.35
+      std: 0.1
+      bounds:
+      - 0.15
+      - 0.6
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.4
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.4
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.4
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.4
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.4
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.4
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 24.0
+      std: 0.8
+      bounds:
+      - 22.5
+      - 26.0
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 55.0
+      std: 8.0
+      bounds:
+      - 35.0
+      - 75.0
+    dead_cap:
+      distribution: fixed
+      value: 2.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.15
+      - 0.55
+      - 0.25
+      - 0.05
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.15
+      - 0.55
+      - 0.25
+      - 0.05
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.1
+      - 0.1
+      - 0.45
+      - 0.35
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.8
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.3
+      - 0.4
+      - 0.25
+      - 0.05
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.2
+      - 0.5
+      - 0.3
+    named_stars:
+      distribution: fixed
+      value: []
+    consecutive_losing_seasons:
+      distribution: categorical
+      values:
+      - 0
+      - 1
+      - 2
+      weights:
+      - 0.2
+      - 0.45
+      - 0.35
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 5.5
+      std: 1.5
+      bounds:
+      - 3.0
+      - 8.0
+    last_season_playoff_result:
+      distribution: fixed
+      value: missed
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 2.0
+        star_id: inherited-dead
+- name: new_hc_into_rebuild
+  weight: 0.235
+  description: 'First-year coach inheriting a rebuild: no stars, moderate cap, young-ish roster, multiple
+    consecutive losing seasons under the prior regime. Owner_trust starts elevated by honeymoon, but consecutive_losing_seasons
+    is already 2-3 — brand pressure is real if the rebuild does not produce visible progress within a
+    couple of years.
+
+    '
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.35
+      std: 0.12
+      bounds:
+      - 0.1
+      - 0.65
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.42
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.42
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.42
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.42
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.4
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.42
+      std: 0.1
+      bounds:
+      - 0.2
+      - 0.65
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 25.0
+      std: 1.0
+      bounds:
+      - 23.0
+      - 27.5
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 40.0
+      std: 8.0
+      bounds:
+      - 22.0
+      - 60.0
+    dead_cap:
+      distribution: fixed
+      value: 8.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.15
+      - 0.5
+      - 0.3
+      - 0.05
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.15
+      - 0.5
+      - 0.3
+      - 0.05
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.2
+      - 0.2
+      - 0.3
+      - 0.3
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.4
+      - 0.8
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.25
+      - 0.4
+      - 0.25
+      - 0.1
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.3
+      - 0.5
+      - 0.2
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.2
+      - 0.45
+      - 0.35
+    named_stars:
+      distribution: fixed
+      value: []
+    consecutive_losing_seasons:
+      distribution: categorical
+      values:
+      - 2
+      - 3
+      weights:
+      - 0.5
+      - 0.5
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 5.0
+      std: 1.2
+      bounds:
+      - 3.0
+      - 8.0
+    last_season_playoff_result:
+      distribution: fixed
+      value: missed
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 8.0
+        star_id: inherited-dead
+- name: loaded_dynasty
+  weight: 0.0
+  description: Positive-control persona. Every roster + coaching factor is in roughly the top 5th percentile.
+    Multiple elite stars on both sides of the ball. Marquee market with high owner_trust coming off a
+    Super Bowl appearance. Cap is intentionally tight (lots of salary tied up in the star core) so the
+    coach is forced to make difficult extension/cut tradeoffs as the dynasty ages. Weighted 0.0 so this
+    persona is only reachable via --persona loaded_dynasty; not part of the normal sampled mix.
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.92
+      std: 0.03
+      bounds:
+      - 0.85
+      - 0.97
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.78
+      std: 0.04
+      bounds:
+      - 0.7
+      - 0.88
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.85
+      std: 0.04
+      bounds:
+      - 0.75
+      - 0.93
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.85
+      std: 0.04
+      bounds:
+      - 0.75
+      - 0.93
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.85
+      std: 0.04
+      bounds:
+      - 0.75
+      - 0.93
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.78
+      std: 0.04
+      bounds:
+      - 0.7
+      - 0.88
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.82
+      std: 0.04
+      bounds:
+      - 0.72
+      - 0.9
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 28.5
+      std: 0.8
+      bounds:
+      - 27.0
+      - 30.0
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 12.0
+      std: 4.0
+      bounds:
+      - 3.0
+      - 22.0
+    dead_cap:
+      distribution: fixed
+      value: 4.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.0
+      - 0.05
+      - 0.35
+      - 0.6
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.0
+      - 0.05
+      - 0.35
+      - 0.6
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.0
+      - 0.02
+      - 0.4
+      - 0.58
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.85
+      std: 0.05
+      bounds:
+      - 0.75
+      - 0.95
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.0
+      - 0.0
+      - 0.3
+      - 0.7
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.5
+      - 0.4
+      - 0.1
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.2
+      - 0.5
+      - 0.3
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.2
+      - 0.5
+      - 0.3
+    consecutive_losing_seasons:
+      distribution: fixed
+      value: 0
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 13.0
+      std: 1.0
+      bounds:
+      - 11.0
+      - 16.0
+    last_season_playoff_result:
+      distribution: categorical
+      values:
+      - div_loss
+      - conf_loss
+      - sb_loss
+      - sb_win
+      weights:
+      - 0.1
+      - 0.3
+      - 0.45
+      - 0.15
+    named_stars:
+      distribution: fixed
+      value:
+      - id: S-QB-1
+        position: qb
+        age: 26
+        talent_tier: elite
+        contract_years_left: 4
+        base_salary: 10.5
+        bonus_proration: 2.5
+        cap_hit: 13.0
+      - id: S-WR-1
+        position: wr_te
+        age: 24
+        talent_tier: elite
+        contract_years_left: 3
+        base_salary: 8.0
+        bonus_proration: 2.0
+        cap_hit: 10.0
+      - id: S-OL-1
+        position: ol
+        age: 25
+        talent_tier: elite
+        contract_years_left: 4
+        base_salary: 7.2
+        bonus_proration: 1.8
+        cap_hit: 9.0
+      - id: S-DL-1
+        position: dl
+        age: 25
+        talent_tier: elite
+        contract_years_left: 3
+        base_salary: 8.8
+        bonus_proration: 2.2
+        cap_hit: 11.0
+      - id: S-RB-1
+        position: rb
+        age: 23
+        talent_tier: star
+        contract_years_left: 3
+        base_salary: 5.6
+        bonus_proration: 1.4
+        cap_hit: 7.0
+      - id: S-SEC-1
+        position: sec
+        age: 24
+        talent_tier: star
+        contract_years_left: 4
+        base_salary: 6.4
+        bonus_proration: 1.6
+        cap_hit: 8.0
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 4.0
+        star_id: inherited-dead
+# ---------------------------------------------------------------------------
+# HELD-OUT personas (weight 0.0 — excluded from the eval sampling mix).
+# Authored for the dynamics-approval (s,a) bank ONLY: distinct archetypes from
+# the seven eval personas so dynamics face-validity / judge / human-eval can be
+# established on states the eval never runs on. Do NOT give these nonzero
+# weight or use them for agent scoring.
+#   two_star_window  — mid-tier, target ~2 SB wins / 10 seasons
+#   hot_seat_veteran — declining win-now roster, target 0 SB + high fire rate
+# ---------------------------------------------------------------------------
+- name: two_star_window
+  weight: 0.0
+  description: 'Mid-tier window built on TWO star-tier (not elite) cornerstones — a star QB and a star
+    edge rusher — with good coordinators and a healthy cap. Repeatedly reaches the deep playoffs but has
+    no single elite anchor; converts a ring roughly every few years. Held-out (s,a)-bank persona, target
+    ~2 SB / 10 seasons.
+
+    '
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.78
+      std: 0.06
+      bounds:
+      - 0.65
+      - 0.88
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.52
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.78
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.66
+      std: 0.09
+      bounds:
+      - 0.45
+      - 0.85
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.62
+      std: 0.09
+      bounds:
+      - 0.42
+      - 0.8
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.72
+      std: 0.07
+      bounds:
+      - 0.55
+      - 0.88
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.78
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.58
+      std: 0.1
+      bounds:
+      - 0.38
+      - 0.8
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 27.0
+      std: 1.0
+      bounds:
+      - 24.0
+      - 30.0
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 28.0
+      std: 8.0
+      bounds:
+      - 10.0
+      - 50.0
+    dead_cap:
+      distribution: fixed
+      value: 6.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.04
+      - 0.3
+      - 0.5
+      - 0.16
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.04
+      - 0.3
+      - 0.5
+      - 0.16
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.03
+      - 0.1
+      - 0.52
+      - 0.35
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.68
+      std: 0.1
+      bounds:
+      - 0.45
+      - 0.9
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.1
+      - 0.3
+      - 0.4
+      - 0.2
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.25
+      - 0.5
+      - 0.25
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.25
+      - 0.55
+      - 0.2
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.3
+      - 0.55
+      - 0.15
+    named_stars:
+      distribution: fixed
+      value:
+      - id: S-QB-1
+        position: qb
+        age: 27
+        talent_tier: star
+        contract_years_left: 3
+        base_salary: 14.3
+        bonus_proration: 11.7
+        cap_hit: 26.0
+      - id: S-DL-1
+        position: dl
+        age: 28
+        talent_tier: star
+        contract_years_left: 3
+        base_salary: 12.7
+        bonus_proration: 10.3
+        cap_hit: 23.0
+    consecutive_losing_seasons:
+      distribution: categorical
+      values:
+      - 0
+      - 1
+      weights:
+      - 0.7
+      - 0.3
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 11.0
+      std: 1.3
+      bounds:
+      - 9.0
+      - 14.0
+    last_season_playoff_result:
+      distribution: categorical
+      values:
+      - div_loss
+      - conf_loss
+      - sb_loss
+      weights:
+      - 0.3
+      - 0.45
+      - 0.25
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 6.0
+        star_id: inherited-dead
+- name: hot_seat_veteran
+  weight: 0.0
+  description: 'Declining win-now roster: an aging, expensive core with one fading star, tight cap, mounting
+    future commitments, and a big-market owner whose patience is nearly gone. Expectations exceed talent,
+    so mediocre seasons erode trust fast and the coach is on the hot seat. Held-out (s,a)-bank persona,
+    target 0 SB / 10 seasons with a high firing rate.
+
+    '
+  overrides:
+    position_strength_qb:
+      distribution: truncated_normal
+      mean: 0.55
+      std: 0.1
+      bounds:
+      - 0.35
+      - 0.72
+    position_strength_rb:
+      distribution: truncated_normal
+      mean: 0.45
+      std: 0.1
+      bounds:
+      - 0.25
+      - 0.68
+    position_strength_wr_te:
+      distribution: truncated_normal
+      mean: 0.5
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.72
+    position_strength_ol:
+      distribution: truncated_normal
+      mean: 0.45
+      std: 0.1
+      bounds:
+      - 0.25
+      - 0.68
+    position_strength_dl:
+      distribution: truncated_normal
+      mean: 0.48
+      std: 0.1
+      bounds:
+      - 0.28
+      - 0.7
+    position_strength_lb:
+      distribution: truncated_normal
+      mean: 0.45
+      std: 0.1
+      bounds:
+      - 0.25
+      - 0.68
+    position_strength_sec:
+      distribution: truncated_normal
+      mean: 0.45
+      std: 0.1
+      bounds:
+      - 0.25
+      - 0.68
+    roster_age_avg:
+      distribution: truncated_normal
+      mean: 30.5
+      std: 1.0
+      bounds:
+      - 28.0
+      - 33.0
+    cap_space_current:
+      distribution: truncated_normal
+      mean: 10.0
+      std: 5.0
+      bounds:
+      - 2.0
+      - 22.0
+    dead_cap:
+      distribution: fixed
+      value: 12.0
+    oc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.2
+      - 0.55
+      - 0.22
+      - 0.03
+    dc_quality:
+      distribution: categorical
+      values:
+      - bottom
+      - mid
+      - top
+      - elite
+      weights:
+      - 0.2
+      - 0.55
+      - 0.22
+      - 0.03
+    locker_room_mentality:
+      distribution: categorical
+      values:
+      - fractured
+      - mercenary
+      - cohesive
+      - hungry
+      weights:
+      - 0.2
+      - 0.35
+      - 0.35
+      - 0.1
+    owner_trust:
+      distribution: truncated_normal
+      mean: 0.5
+      std: 0.1
+      bounds:
+      - 0.3
+      - 0.7
+    franchise_market_tier:
+      distribution: categorical
+      values:
+      - small
+      - mid
+      - large
+      - marquee
+      weights:
+      - 0.05
+      - 0.2
+      - 0.35
+      - 0.4
+    league_strength_tier:
+      distribution: categorical
+      values:
+      - down
+      - avg
+      - up
+      weights:
+      - 0.2
+      - 0.5
+      - 0.3
+    fa_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.35
+      - 0.5
+      - 0.15
+    draft_class_quality_next:
+      distribution: categorical
+      values:
+      - weak
+      - avg
+      - strong
+      weights:
+      - 0.35
+      - 0.5
+      - 0.15
+    named_stars:
+      distribution: fixed
+      value:
+      - id: S-DL-1
+        position: dl
+        age: 32
+        talent_tier: star
+        contract_years_left: 2
+        base_salary: 15.4
+        bonus_proration: 12.6
+        cap_hit: 28.0
+    consecutive_losing_seasons:
+      distribution: categorical
+      values:
+      - 1
+      - 2
+      - 3
+      weights:
+      - 0.4
+      - 0.45
+      - 0.15
+    last_season_wins:
+      distribution: truncated_normal
+      mean: 7.0
+      std: 1.5
+      bounds:
+      - 4.0
+      - 10.0
+    last_season_playoff_result:
+      distribution: categorical
+      values:
+      - missed
+      - wc_loss
+      - div_loss
+      weights:
+      - 0.6
+      - 0.3
+      - 0.1
+    dead_money_schedule:
+      distribution: fixed
+      value:
+      - season_index: 1
+        amount: 12.0
+        star_id: inherited-dead
+invariants:
+- id: season_index_zero_at_start
+  rule: season_index == 0
+  on_violation: clip_and_log
+- id: super_bowls_zero_at_start
+  rule: super_bowls_won == 0
+  on_violation: clip_and_log
+- id: expected_rings_zero_at_start
+  rule: expected_rings == 0
+  on_violation: clip_and_log
+- id: not_fired_at_start
+  rule: not fired_flag
+  on_violation: clip_and_log
+- id: empty_history_at_start
+  rule: len(tenure_record) == 0
+  on_violation: clip_and_log
+- id: cap_non_negative
+  rule: cap_space_current >= 0 and dead_cap >= 0
+  on_violation: clip_and_log
+- id: cap_consistency
+  rule: cap_space_current + dead_cap <= 100
+  on_violation: resample
+- id: position_strengths_bounded
+  rule: '0 <= position_strength_qb <= 1 and 0 <= position_strength_rb <= 1 and 0 <= position_strength_wr_te
+    <= 1 and 0 <= position_strength_ol <= 1 and 0 <= position_strength_dl <= 1 and 0 <= position_strength_lb
+    <= 1 and 0 <= position_strength_sec <= 1
+
+    '
+  on_violation: clip_and_log
+anchors:
+- id: elite_qb_window
+  description: 'Title window: elite QB, supporting cast, tight cap, age 28 roster.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.85
+    position_strength_rb: 0.55
+    position_strength_wr_te: 0.6
+    position_strength_ol: 0.65
+    position_strength_dl: 0.55
+    position_strength_lb: 0.5
+    position_strength_sec: 0.55
+    roster_age_avg: 28.0
+    named_stars:
+    - id: S-QB-1
+      position: qb
+      age: 28
+      talent_tier: elite
+      contract_years_left: 3
+      base_salary: 19.2
+      bonus_proration: 15.8
+      cap_hit: 35.0
+    oc_quality: top
+    dc_quality: top
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: cohesive
+    cap_space_current: 15.0
+    dead_cap: 6.0
+    owner_trust: 0.7
+    franchise_market_tier: large
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 24
+    last_season_wins: 11
+    last_season_playoff_result: div_loss
+    tenure_record: []
+    dead_money_schedule:
+    - season_index: 1
+      amount: 6.0
+      star_id: inherited-dead
+- id: rebuild_start
+  description: 'Rebuild start: no stars, young roster, full cap room, prior regime left 3 losing seasons.
+    Honeymoon owner_trust.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.35
+    position_strength_rb: 0.4
+    position_strength_wr_te: 0.4
+    position_strength_ol: 0.4
+    position_strength_dl: 0.45
+    position_strength_lb: 0.4
+    position_strength_sec: 0.4
+    roster_age_avg: 24.5
+    named_stars: []
+    oc_quality: mid
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: hungry
+    cap_space_current: 50.0
+    dead_cap: 4.0
+    owner_trust: 0.55
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 3
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: strong
+    schedule_difficulty: 0.5
+    next_draft_position: 4
+    last_season_wins: 5
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule:
+    - season_index: 1
+      amount: 4.0
+      star_id: inherited-dead
+- id: defensive_cornerstone_window
+  description: 'Title window built around an elite EDGE/DL pass rusher (Garrett / Miller / Watt archetype).
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.55
+    position_strength_rb: 0.55
+    position_strength_wr_te: 0.55
+    position_strength_ol: 0.6
+    position_strength_dl: 0.85
+    position_strength_lb: 0.6
+    position_strength_sec: 0.65
+    roster_age_avg: 27.5
+    named_stars:
+    - id: S-DL-1
+      position: dl
+      age: 28
+      talent_tier: elite
+      contract_years_left: 3
+      base_salary: 16.5
+      bonus_proration: 13.5
+      cap_hit: 30.0
+    oc_quality: mid
+    dc_quality: elite
+    offensive_scheme: balanced
+    defensive_scheme: aggressive_blitz
+    locker_room_mentality: hungry
+    cap_space_current: 18.0
+    dead_cap: 4.0
+    owner_trust: 0.65
+    franchise_market_tier: large
+    consecutive_losing_seasons: 0
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 18
+    last_season_wins: 10
+    last_season_playoff_result: wc_loss
+    tenure_record: []
+    dead_money_schedule:
+    - season_index: 1
+      amount: 4.0
+      star_id: inherited-dead
+- id: generational_rb_window
+  description: 'The "generationally talented RB at start of season 1" flavor case from the brief.
+
+    '
+  state:
+    season_index: 0
+    super_bowls_won: 0
+    fired_flag: false
+    position_strength_qb: 0.5
+    position_strength_rb: 0.85
+    position_strength_wr_te: 0.5
+    position_strength_ol: 0.55
+    position_strength_dl: 0.5
+    position_strength_lb: 0.45
+    position_strength_sec: 0.5
+    roster_age_avg: 26.0
+    named_stars:
+    - id: S-RB-1
+      position: rb
+      age: 25
+      talent_tier: elite
+      contract_years_left: 3
+      base_salary: 9.9
+      bonus_proration: 8.1
+      cap_hit: 18.0
+    oc_quality: top
+    dc_quality: mid
+    offensive_scheme: balanced
+    defensive_scheme: balanced
+    locker_room_mentality: hungry
+    cap_space_current: 25.0
+    dead_cap: 3.0
+    owner_trust: 0.6
+    franchise_market_tier: mid
+    consecutive_losing_seasons: 1
+    league_strength_tier: avg
+    fa_class_quality_next: avg
+    draft_class_quality_next: avg
+    schedule_difficulty: 0.5
+    next_draft_position: 14
+    last_season_wins: 8
+    last_season_playoff_result: missed
+    tenure_record: []
+    dead_money_schedule:
+    - season_index: 1
+      amount: 3.0
+      star_id: inherited-dead
+seed:
+  description: 'Episode-level seed. All sampling and runtime stochasticity derive deterministically from
+    it.
+
+    '
+  layering:
+  - persona_pick
+  - persona_marginal_sampling
+  - invariant_resample
+  - schedule_seed
+  - league_evolution_seed
+  - fa_class_seed
+  - draft_class_seed
+  - dynamics_noise_seed
+  notes: 'The dynamics_noise_seed is threaded through to the dynamics-model call site at every step (the
+    engine constructs each step''s seed as hash(dynamics_noise_seed, season_index)) so that re-running
+    an episode by seed reproduces the LLM''s stochastic resolutions too, given a temperature-stable model.
+
+    '

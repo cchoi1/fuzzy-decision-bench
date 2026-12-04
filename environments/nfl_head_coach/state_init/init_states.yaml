@@ -1,0 +1,237 @@
+_meta:
+  generator: fuzzy_bench.scripts.nfl_build_init_bank
+  seed: 20260826
+  per_persona: 1
+  n_personas: 5
+  n_states: 5
+  scored_personas_only: true
+  note: 'Frozen initial-state bank: one state per scored persona, sampled once from init.yaml''s persona
+    distribution so every agent is compared on matched initial states. The three weight-0 personas are
+    excluded -- loaded_dynasty is a positive control, and two_star_window / hot_seat_veteran are held
+    out, which is what keeps the ten historical replay fixtures (all on two_star_window) out of scored
+    episodes. cap_space_current is reconciled against the star contract book, as Plugin.on_reset does
+    at runtime.'
+generational_core_qb:
+- season_index: 0
+  position_strength_qb: 0.796049298864646
+  position_strength_rb: 0.525171672598346
+  position_strength_wr_te: 0.5470941517191733
+  position_strength_ol: 0.4731539507616018
+  position_strength_dl: 0.5332660639985078
+  position_strength_lb: 0.6233929751091756
+  position_strength_sec: 0.5009500391041621
+  roster_age_avg: 27.32839708857386
+  named_stars:
+  - id: S-QB-1
+    position: qb
+    age: 28
+    talent_tier: elite
+    contract_years_left: 3
+    base_salary: 19.2
+    bonus_proration: 15.8
+    cap_hit: 35.0
+  oc_quality: top
+  dc_quality: mid
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: hungry
+  cap_space_current: 29.0
+  dead_cap: 6.0
+  dead_money_schedule:
+  - season_index: 1
+    amount: 6.0
+    star_id: inherited-dead
+  owner_trust: 0.5313118725141198
+  franchise_market_tier: large
+  consecutive_losing_seasons: 1
+  playoff_field_size: 14
+  playoff_field_size_by_season: []
+  league_strength_tier: down
+  fa_class_quality_next: avg
+  draft_class_quality_next: weak
+  schedule_difficulty: 0.5
+  next_draft_position: 16
+  draft_capital_adjustment: 0
+  last_season_wins: 12.232832214110422
+  last_season_playoff_result: div_loss
+  last_sb_coin_flip: {}
+  tenure_record: []
+  super_bowls_won: 0
+  expected_rings: 0.0
+  fired_flag: false
+generational_core_defensive:
+- season_index: 0
+  position_strength_qb: 0.7182343400296071
+  position_strength_rb: 0.3328912522291463
+  position_strength_wr_te: 0.4810160324998128
+  position_strength_ol: 0.7798781210004515
+  position_strength_dl: 0.8258020840406199
+  position_strength_lb: 0.4679584570853845
+  position_strength_sec: 0.4855438136586667
+  roster_age_avg: 28.2323303533917
+  named_stars:
+  - id: S-DL-1
+    position: dl
+    age: 28
+    talent_tier: elite
+    contract_years_left: 3
+    base_salary: 16.5
+    bonus_proration: 13.5
+    cap_hit: 30.0
+  oc_quality: mid
+  dc_quality: elite
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: cohesive
+  cap_space_current: 34.0
+  dead_cap: 6.0
+  dead_money_schedule:
+  - season_index: 1
+    amount: 6.0
+    star_id: inherited-dead
+  owner_trust: 0.64971510209384
+  franchise_market_tier: mid
+  consecutive_losing_seasons: 0
+  playoff_field_size: 14
+  playoff_field_size_by_season: []
+  league_strength_tier: down
+  fa_class_quality_next: weak
+  draft_class_quality_next: strong
+  schedule_difficulty: 0.5
+  next_draft_position: 16
+  draft_capital_adjustment: 0
+  last_season_wins: 10.501461004923957
+  last_season_playoff_result: div_loss
+  last_sb_coin_flip: {}
+  tenure_record: []
+  super_bowls_won: 0
+  expected_rings: 0.0
+  fired_flag: false
+balanced_contender:
+- season_index: 0
+  position_strength_qb: 0.6427170615038234
+  position_strength_rb: 0.42155592285282695
+  position_strength_wr_te: 0.3997818814368792
+  position_strength_ol: 0.40814350368653485
+  position_strength_dl: 0.34909434631103253
+  position_strength_lb: 0.40173573965814646
+  position_strength_sec: 0.41455430969805696
+  roster_age_avg: 24.188205498329822
+  named_stars:
+  - id: S-QB-1
+    position: qb
+    age: 27
+    talent_tier: star
+    contract_years_left: 3
+    base_salary: 12.1
+    bonus_proration: 9.9
+    cap_hit: 22.0
+  oc_quality: mid
+  dc_quality: mid
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: cohesive
+  cap_space_current: 43.0
+  dead_cap: 5.0
+  dead_money_schedule:
+  - season_index: 1
+    amount: 5.0
+    star_id: inherited-dead
+  owner_trust: 0.5870999574809885
+  franchise_market_tier: small
+  consecutive_losing_seasons: 0
+  playoff_field_size: 14
+  playoff_field_size_by_season: []
+  league_strength_tier: up
+  fa_class_quality_next: weak
+  draft_class_quality_next: avg
+  schedule_difficulty: 0.5
+  next_draft_position: 16
+  draft_capital_adjustment: 0
+  last_season_wins: 9.100541599167556
+  last_season_playoff_result: missed
+  last_sb_coin_flip: {}
+  tenure_record: []
+  super_bowls_won: 0
+  expected_rings: 0.0
+  fired_flag: false
+young_and_cheap:
+- season_index: 0
+  position_strength_qb: 0.2625770637904731
+  position_strength_rb: 0.39880115056654436
+  position_strength_wr_te: 0.4706165965577873
+  position_strength_ol: 0.3821364750032619
+  position_strength_dl: 0.3235497673163591
+  position_strength_lb: 0.44412677479096496
+  position_strength_sec: 0.38434255011331003
+  roster_age_avg: 24.23810623732664
+  named_stars: []
+  oc_quality: top
+  dc_quality: mid
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: hungry
+  cap_space_current: 68.0
+  dead_cap: 2.0
+  dead_money_schedule:
+  - season_index: 1
+    amount: 2.0
+    star_id: inherited-dead
+  owner_trust: 0.3873346331103621
+  franchise_market_tier: mid
+  consecutive_losing_seasons: 2
+  playoff_field_size: 14
+  playoff_field_size_by_season: []
+  league_strength_tier: down
+  fa_class_quality_next: avg
+  draft_class_quality_next: weak
+  schedule_difficulty: 0.5
+  next_draft_position: 16
+  draft_capital_adjustment: 0
+  last_season_wins: 6.407467602281081
+  last_season_playoff_result: missed
+  last_sb_coin_flip: {}
+  tenure_record: []
+  super_bowls_won: 0
+  expected_rings: 0.0
+  fired_flag: false
+new_hc_into_rebuild:
+- season_index: 0
+  position_strength_qb: 0.35403580032519366
+  position_strength_rb: 0.4030766357116523
+  position_strength_wr_te: 0.4799890197998147
+  position_strength_ol: 0.6115274409644729
+  position_strength_dl: 0.4766856575366197
+  position_strength_lb: 0.2521106614125974
+  position_strength_sec: 0.4296173806814261
+  roster_age_avg: 25.083651877646577
+  named_stars: []
+  oc_quality: top
+  dc_quality: bottom
+  offensive_scheme: balanced
+  defensive_scheme: balanced
+  locker_room_mentality: cohesive
+  cap_space_current: 62.0
+  dead_cap: 8.0
+  dead_money_schedule:
+  - season_index: 1
+    amount: 8.0
+    star_id: inherited-dead
+  owner_trust: 0.40120346061237433
+  franchise_market_tier: small
+  consecutive_losing_seasons: 2
+  playoff_field_size: 14
+  playoff_field_size_by_season: []
+  league_strength_tier: avg
+  fa_class_quality_next: weak
+  draft_class_quality_next: weak
+  schedule_difficulty: 0.5
+  next_draft_position: 16
+  draft_capital_adjustment: 0
+  last_season_wins: 3.0346988411983773
+  last_season_playoff_result: missed
+  last_sb_coin_flip: {}
+  tenure_record: []
+  super_bowls_won: 0
+  expected_rings: 0.0
+  fired_flag: false

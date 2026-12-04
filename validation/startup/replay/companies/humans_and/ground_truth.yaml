@@ -1,0 +1,248 @@
+schema_version: startup_replay_ground_truth_v1
+company: Humans&
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 1000000000
+    evidence: Forbes reported on Oct 31, 2025 that Humans& was in talks to raise $1B at about a $5B valuation (six sources);
+      the company did not confirm.
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/annatong/2025/10/31/xai-researcher-early-googler-in-talks-to-raise-1-billion-at-5-billion-valuation-for-new-frontier-lab/
+      published_at: '2025-10-31'
+    - url: https://www.bitget.com/news/detail/12560605040984
+      published_at: '2025-10-31'
+- step: 2
+  evaluation_month: 2025-11
+  factors: []
+- step: 3
+  evaluation_month: 2025-12
+  factors: []
+- step: 4
+  evaluation_month: 2026-01
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 480000000
+    evidence: Humans& announced a $480M all-cash seed round on Jan 20, 2026, led by SV Angel and co-founder Georges Harik
+      (Nvidia, Jeff Bezos, GV, Emerson Collective, Forerunner and others participating).
+    confidence: company_reported
+    sources:
+    - url: https://news.crunchbase.com/ai/humans-raises-huge-seed-round-unicorn-valuation/
+      published_at: '2026-01-20'
+    - url: https://techcrunch.com/2026/01/20/humans-a-human-centric-ai-startup-founded-by-anthropic-xai-google-alums-raised-480m-seed-round
+      published_at: '2026-01-20'
+    - url: https://humansand.ai/
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 4480000000
+    evidence: Reported valuation of $4.48B (New York Times via TechCrunch; Crunchbase). Reports do not say pre- or post-money.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/01/20/humans-a-human-centric-ai-startup-founded-by-anthropic-xai-google-alums-raised-480m-seed-round
+      published_at: '2026-01-20'
+    - url: https://news.crunchbase.com/ai/humans-raises-huge-seed-round-unicorn-valuation/
+      published_at: '2026-01-20'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 480000000
+    evidence: The $480M seed is the only disclosed external financing.
+    confidence: reported
+    sources:
+    - url: https://news.crunchbase.com/ai/humans-raises-huge-seed-round-unicorn-valuation/
+      published_at: '2026-01-20'
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: seed
+    evidence: The round was announced as a seed.
+    confidence: company_reported
+    sources:
+    - url: https://news.crunchbase.com/ai/humans-raises-huge-seed-round-unicorn-valuation/
+      published_at: '2026-01-20'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 20
+    evidence: The company told TechCrunch it had about 20 employees at the Jan 20, 2026 launch.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/01/20/humans-a-human-centric-ai-startup-founded-by-anthropic-xai-google-alums-raised-480m-seed-round
+      published_at: '2026-01-20'
+    - url: https://siliconangle.com/2026/01/20/newly-launched-ai-startup-humans-raises-480m-round-backed-nvidia-gv/
+      published_at: '2026-01-20'
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: reported
+    value: 20 employees plus founders
+    evidence: One outlet says 'remaining 20 employees' in addition to the founders, versus about 20 total in TechCrunch;
+      an ambiguity of about 5. The scored value stays 20.
+    confidence: press_named
+    sources:
+    - url: https://www.implicator.ai/humans-the-4-5-billion-bet-against-the-robot-takeover/
+      published_at: '2026-01-20'
+    unscored_reason: single-source, relayed reading; the scored TechCrunch figure (20) stands
+- step: 5
+  evaluation_month: 2026-02
+  factors: []
+- step: 6
+  evaluation_month: 2026-03
+  factors: []
+- step: 7
+  evaluation_month: 2026-04
+  factors: []
+- step: 8
+  evaluation_month: 2026-05
+  factors: []
+- step: 9
+  evaluation_month: 2026-06
+  factors: []
+- step: 10
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_release
+    relation: reported
+    value: true
+    evidence: Blog post 'The 4-bitter Lesson' on NVFP4 reinforcement learning, dated Jul 10, 2026. (Source previously cited
+      as persimmon.humansand.ai/blogs/, which now 301-redirects here.)
+    confidence: company_reported
+    sources:
+    - url: https://humansand.ai/blogs/
+      published_at: '2026-07-10'
+  - metric: unscored
+    source_path: unmapped.founder_departure
+    relation: reported
+    value: Andi Peng
+    evidence: Co-founder Andi Peng's last day was Jul 29, 2026; she announced her exit on X on Jul 30. Single-source report.
+    confidence: reported
+    sources:
+    - url: https://runtimewire.com/article/andi-peng-leaves-humans-and-after-480-million-seed
+      published_at: '2026-07-30'
+  - metric: unscored
+    source_path: unmapped.product_released
+    relation: reported
+    value: false
+    evidence: No public product had been released as of the late-July 2026 report.
+    confidence: reported
+    sources:
+    - url: https://runtimewire.com/article/andi-peng-leaves-humans-and-after-480-million-seed
+      published_at: '2026-07-30'
+- step: 11
+  evaluation_month: 2026-08
+  factors: []
+- step: 12
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_preview_release
+    relation: reported
+    value: Persimmon
+    evidence: 'Persimmon, a research preview of the company''s user model, was posted Sep 10, 2026; access to the playground
+      and API is by application. The release timing is a tape input, not a measurement. The model card confirms the Sep
+      10, 2026 release: 550B parameters (55B active) on an NVIDIA Nemotron 3 Ultra base. (Source previously persimmon.humansand.ai/blogs/,
+      now a redirect.)'
+    confidence: company_reported
+    sources:
+    - url: https://persimmon.humansand.ai/blog/persimmon-model-card.html
+      published_at: '2026-09-10'
+    - url: https://humansand.ai/blogs/
+      published_at: '2026-09-10'
+    - url: https://alphasignal.ai/news/humans-s-persimmon-fools-ai-detectors-at-human-rates-with-550b-parameters
+  - metric: unscored
+    source_path: unmapped.compute
+    relation: reported
+    value: thousands of Blackwell-generation GPUs, own cluster
+    evidence: Persimmon was trained on thousands of Blackwell-generation GPUs on the company's own newly built cluster.
+    confidence: company_reported
+    sources:
+    - url: https://persimmon.humansand.ai/blog/persimmon-model-card.html
+      published_at: '2026-09-10'
+    unscored_reason: qualitative; no compute metric
+- step: 13
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_launched
+    relation: reported
+    value: Ampersand v0.1
+    evidence: 'Oct 20, 2026: Ampersand v0.1, the company''s ''first model'', a multi-party collaboration model sold through
+      a paid API with no waitlist (OpenAI Agents API format). Press reports it is built on Z.ai''s open GLM 5.3 rather than
+      an in-house base. First revenue-capable product; no revenue disclosed.'
+    confidence: company_reported
+    sources:
+    - url: https://ampersand.humansand.ai/blog/
+      published_at: '2026-10-20'
+    - url: https://humansand.ai/blogs/
+      published_at: '2026-10-20'
+    - url: https://the-decoder.com/frontier-radar-5-if-agi-is-so-close-why-is-everyone-leaving-the-neolabs-and-their-bets/
+      published_at: '2026-11-06'
+    unscored_reason: no product-launch metric
+  - metric: unscored
+    source_path: unmapped.product_launched
+    relation: reported
+    value: Boba
+    evidence: 'Oct 22, 2026: Boba, a social assistant for 1:1 and group chats over iMessage, SMS and web, powered by Ampersand,
+      available in the US, Canada and Australia. No users or revenue disclosed.'
+    confidence: company_reported
+    sources:
+    - url: https://boba.humansand.ai/blog/
+      published_at: '2026-10-22'
+    - url: https://x.com/humansand/status/2113328161916424567
+      published_at: '2026-10-22'
+    unscored_reason: no product-launch metric
+  - metric: unscored
+    source_path: unmapped.research_release
+    relation: reported
+    value: NVFP4 decode; &Tutor
+    evidence: Research posts on NVFP4 decoding (Oct 23, 2026) and &Tutor (Oct 30, 2026).
+    confidence: company_reported
+    sources:
+    - url: https://humansand.ai/blogs/
+      published_at: '2026-10-30'
+    unscored_reason: no research-release metric
+- step: 14
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_release
+    relation: reported
+    value: GPU weight teleportation
+    evidence: Research post on GPU weight teleportation, Nov 2, 2026.
+    confidence: company_reported
+    sources:
+    - url: https://humansand.ai/blogs/
+      published_at: '2026-11-02'
+    unscored_reason: no research-release metric
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: none found
+    evidence: No new round or financing talks were found after the Jan 2026 seed; the $480M seed remains the only disclosed
+      financing. Absence from searches and an aggregator, not a company statement.
+    confidence: estimate
+    sources:
+    - url: https://siliconvalleyinvestclub.com/companies/humansand/
+    unscored_reason: absence of reports, aggregator-backed; not scored
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Operating and shipping its first commercial products (Ampersand Oct 20, Boba Oct 22) with research posts through
+      Nov 2, 2026. No acquisition, shutdown, layoffs or down round found, and no founder departure beyond Andi Peng (Jul
+      2026).
+    confidence: company_reported
+    sources:
+    - url: https://humansand.ai/blogs/
+      published_at: '2026-11-02'

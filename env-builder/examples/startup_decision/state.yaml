@@ -1,0 +1,89 @@
+domain:
+  name: startup_decision_layer0_example
+  episode_length: 6
+  step_unit: quarter
+
+groups:
+  - name: finance
+  - name: product
+  - name: market
+  - name: team
+  - name: fundraising
+  - name: buffers
+  - name: outcomes
+
+factors:
+  - name: cash_balance
+    group: finance
+    type: continuous
+    range: [0, 5000000]
+    description: Current cash on hand in dollars.
+    update: {mode: delta, owner: engine}
+
+  - name: runway_months
+    group: finance
+    type: continuous
+    range: [0, 36]
+    description: Months of runway after quarterly burn.
+    update: {mode: derived, owner: derived}
+
+  - name: product_quality
+    group: product
+    type: continuous
+    range: [0, 1]
+    description: Product capability and reliability.
+    update: {mode: delta, owner: llm, clamp: true}
+
+  - name: market_traction
+    group: market
+    type: continuous
+    range: [0, 1]
+    description: Validated customer demand and revenue evidence.
+    update: {mode: delta, owner: llm, clamp: true}
+
+  - name: team_quality
+    group: team
+    type: continuous
+    range: [0, 1]
+    description: Execution strength of the current team.
+    update: {mode: delta, owner: llm, clamp: true}
+
+  - name: team_morale
+    group: team
+    type: continuous
+    range: [0, 1]
+    description: Sustainability and willingness to keep pushing.
+    update: {mode: delta, owner: llm, clamp: true}
+
+  - name: investor_interest
+    group: fundraising
+    type: continuous
+    range: [0, 1]
+    description: Current willingness of investors to seriously engage.
+    update: {mode: delta, owner: llm, clamp: true}
+
+  - name: fundraising_stage
+    group: fundraising
+    type: enum
+    values: [bootstrapped, pre_seed, seed]
+    description: Highest accepted financing stage.
+    update: {mode: set, owner: engine}
+
+  - name: term_sheet_buffer
+    group: buffers
+    type: list
+    description: Pending term sheets materialized by the engine from prompt outputs.
+    update: {mode: append, owner: engine}
+    element_schema:
+      type: record
+      fields:
+        source: string
+        stage: string
+        quality: string
+
+  - name: company_value_terminal
+    group: outcomes
+    type: continuous
+    range: [0, 1]
+    description: Terminal quality / value score written by the engine from terminal-score rows.
+    update: {mode: set, owner: engine}

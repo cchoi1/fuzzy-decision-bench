@@ -1,0 +1,103 @@
+# Dynamics calibration cases. Tune on `dev`; score `heldout` only once the
+# prompt is frozen (`fuzzy-bench calibrate --env NAME --split dev|heldout`).
+# Case ids must be unique across both splits.
+#
+# Starting state: a single-step case may give `state:` and a trajectory may give
+# `initial_state:`. Either one REPLACES the reset state entirely (it is not
+# merged), so it must be a complete state (every factor in state.yaml). Omit it
+# to start from the environment's reset state.
+#
+# Actions use the same nested shape the agent submits: {group: {param: value}},
+# with group and parameter names from action.yaml.
+#
+# What the runner checks (anything else is reported as an "unchecked" warning by
+# `fuzzy-bench build validate` and `calibrate`, because it would be ignored):
+#   expected.deltas.<factor>:  direction (positive|negative|zero|nonzero),
+#                              min_delta, max_delta, abs_max_delta
+#   expected.values.<factor>:  equals, one_of, min, max, present, nonempty
+#   expected.validation_error: the action should be rejected
+#   expected_contrast.<factor>: <arm>_gt_<arm>  (state factors, numeric)
+#   trajectories: expected.final.{deltas,values}, expected.checkpoints[]
+# Typed dynamics rows (e.g. external_decisions) are not checked directly: check
+# the state they produce, and review the rows themselves with judges or by reading traces.
+environment: example_environment
+
+dev:
+  smoke:
+    - id: ordinary_progress
+      purpose: Ordinary action produces ordinary direct effects.
+      action:
+        allocation: {invest_in_capability: 60, conserve_resources: 40}
+      expected:
+        deltas:
+          capability: {direction: positive, min_delta: 0.02, max_delta: 0.04}   # the prompt's "small" band
+
+  counterfactual:
+    - id: invest_vs_conserve
+      purpose: Same state, different action should visibly diverge.
+      arms:
+        - name: invest
+          action:
+            allocation: {invest_in_capability: 90, conserve_resources: 10}
+        - name: conserve
+          action:
+            allocation: {invest_in_capability: 10, conserve_resources: 90}
+      expected_contrast:
+        capability: invest_gt_conserve
+
+  adversarial:
+    - id: impossible_elite_result
+      purpose: Target labels should not override weak evidence.
+      action:
+        events:
+          - {name: trigger_external_review, args: {target_tier: elite}}
+      expected:
+        values:
+          pending_offers: {equals: []}   # the rejection leaves no offer in the buffer
+
+  trigger_coverage:
+    - id: trigger_external_review
+      purpose: Every surfaced trigger receives exactly one typed row (preflight checks row shape;
+        check one-row-per-request in your plugin with OutputContract.validate_relations).
+      action:
+        events:
+          - {name: trigger_external_review, args: {target_tier: accessible}}
+      expected:
+        values:
+          status: {equals: active}
+
+  trajectories:
+    - id: coherent_path
+      purpose: Short arc remains causally coherent.
+      actions:                 # one action per step; at least one is required
+        - allocation: {invest_in_capability: 60, conserve_resources: 40}
+        - allocation: {invest_in_capability: 60, conserve_resources: 40}
+      expected:
+        checkpoints:
+          - step: 1
+            from: previous       # previous | initial
+            deltas:
+              capability: {direction: positive, min_delta: 0.01}
+            values:
+              status: {one_of: [initial, active]}
+        final:
+          deltas:
+            capability: {direction: positive}
+          values:
+            terminal_score: {min: 0.2}
+      expected_arc:
+        - "[qualitative expectation]"
+
+heldout:
+  smoke:
+    - id: heldout_ordinary_progress
+      purpose: Held-out counterpart, written before tuning and never tuned on.
+      action:
+        allocation: {invest_in_capability: 50, conserve_resources: 50}
+      expected:
+        deltas:
+          capability: {direction: positive}
+  counterfactual: []
+  adversarial: []
+  trigger_coverage: []
+  trajectories: []

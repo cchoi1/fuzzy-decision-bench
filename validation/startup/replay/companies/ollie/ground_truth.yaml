@@ -1,0 +1,210 @@
+schema_version: startup_replay_ground_truth_v1
+company: Ollie
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+  revenue_definition: 'No revenue, paying-customer or user figure was disclosed for any month of the window (the CEO declined
+    to give user or paid counts, TechCrunch 2026-09-03), so no revenue checkpoint is scored. Usage figures (families using
+    the meal app) are recorded unscored: they count free users and have no state field.'
+checkpoints:
+- step: 1
+  evaluation_month: 2025-09
+  factors: []
+- step: 2
+  evaluation_month: 2025-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.reported_new_funding
+    relation: reported
+    value: 5000000
+    evidence: 'A funding tracker lists "$5.0M new funding" for Ollie dated Oct 19, 2025, with no round type or investors;
+      the Washington Post had already reported in August 2025 that Khosla Ventures had invested $5M. Read as the same money
+      the opening already carries, not a new round. Unscored: aggregator only.'
+    confidence: aggregator
+    sources:
+    - url: https://www.trysignalbase.com/news/funding/ollie-ai-secures-5-million-to-build-intelligent-family-support
+      published_at: '2025-10-19'
+    unscored_reason: no score.py metric for unmapped.reported_new_funding (context or tape input)
+- step: 3
+  evaluation_month: 2025-11
+  factors: []
+- step: 4
+  evaluation_month: 2025-12
+  factors: []
+- step: 5
+  evaluation_month: 2026-01
+  factors: []
+- step: 6
+  evaluation_month: 2026-02
+  factors: []
+- step: 7
+  evaluation_month: 2026-03
+  factors: []
+- step: 8
+  evaluation_month: 2026-04
+  factors: []
+- step: 9
+  evaluation_month: 2026-05
+  factors: []
+- step: 10
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.assistant_public_launch
+    relation: reported
+    value: '2026-06-02'
+    evidence: 'The CEO introduced the text-based family assistant on X on June 2, 2026, offering a free month of the upgraded
+      plan. Unscored: launch timing is a tape input (row 10 puts the offer on sale).'
+    confidence: company_reported
+    sources:
+    - url: https://x.com/blennon_/status/2061868938443550842
+      published_at: '2026-06-02'
+    unscored_reason: no score.py metric for unmapped.assistant_public_launch (context or tape input)
+  - metric: unscored
+    source_path: unmapped.launch_post_views
+    relation: reported
+    value: 2028930
+    evidence: 'About 2.0M views and 2,117 likes on the launch post by June 29, 2026; the tracker judged the reach amplified
+      rather than organic. Unscored: no state field, aggregator only.'
+    confidence: aggregator
+    sources:
+    - url: https://forkoff.xyz/radar/ollie-launch
+      published_at: '2026-06-29'
+    unscored_reason: no score.py metric for unmapped.launch_post_views (context or tape input)
+- step: 11
+  evaluation_month: 2026-07
+  factors: []
+- step: 12
+  evaluation_month: 2026-08
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 8
+    evidence: '"Ollie is eight people" (Linq customer story, Aug 11, 2026), with the CEO, the chief product and technology
+      officer and the CMO named as co-founders. The farewell page (Nov 2026) pictures the same eight. Total headcount including
+      founders.'
+    confidence: company_reported
+    sources:
+    - url: https://linqapp.com/blog/how-ollie-became-a-member-of-the-family-group-chat
+      published_at: '2026-08-11'
+    - url: https://ollie.ai/farewell
+      published_at: '2026-10-30'
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact
+    value: 3
+    evidence: Three co-founders named in August 2026 (CEO, CPTO, CMO), all still pictured on the November 2026 farewell
+      page.
+    confidence: company_reported
+    sources:
+    - url: https://linqapp.com/blog/how-ollie-became-a-member-of-the-family-group-chat
+      published_at: '2026-08-11'
+    - url: https://ollie.ai/farewell
+      published_at: '2026-10-30'
+- step: 13
+  evaluation_month: 2026-09
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 7500000
+    evidence: TechCrunch (Sep 3, 2026) reported a $7.5M seed, largely from Khosla Ventures with AI House; no other round
+      is reported before or after. Scored as cumulative raised by the end of September 2026. The $5M Khosla had invested
+      by August 2025 (Washington Post) is read as part of this seed.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/09/03/ollie-is-betting-privacy-can-win-the-ai-assistant-race/
+      published_at: '2026-09-03'
+    - url: https://dealroom.co/news/149015-ollie-lands-7-5m-seed-to-build-a-privacy-first-family-ai-assistant/
+      published_at: '2026-09-05'
+    - url: https://www.inquirer.com/food/ai-apps-meal-planning-shopping-20250828.html
+      published_at: '2025-08-28'
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: The company was operating and announcing its seed in September 2026; it announced its shutdown only on October
+      30, 2026.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/09/03/ollie-is-betting-privacy-can-win-the-ai-assistant-race/
+      published_at: '2026-09-03'
+    - url: https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/
+      published_at: '2026-10-30'
+  - metric: unscored
+    source_path: unmapped.users_and_subscribers
+    relation: reported
+    value: undisclosed
+    evidence: 'The CEO declined to share user or paid-subscriber counts and said retention was consistent with leading AI
+      subscriptions. Unscored: no figure.'
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/09/03/ollie-is-betting-privacy-can-win-the-ai-assistant-race/
+      published_at: '2026-09-03'
+    unscored_reason: no score.py metric for unmapped.users_and_subscribers (context or tape input)
+  - metric: unscored
+    source_path: unmapped.meal_app_families
+    relation: at_least
+    value: 90000
+    evidence: 'Ollie''s meal-planning page claimed more than 90,000 families (undated; cited by Failory on Nov 5, 2026).
+      Unscored: counts free users and has no state field; undated.'
+    confidence: company_reported
+    sources:
+    - url: https://newsletter.failory.com/p/the-25-family-group-chat
+      published_at: '2026-11-05'
+    unscored_reason: no score.py metric for unmapped.meal_app_families (context or tape input)
+  - metric: unscored
+    source_path: unmapped.assistant_pricing
+    relation: reported
+    value: free; $25 a month Everyday (150 replies + 10 a day); $100 a month Always-On (1,000 replies + 15 a day)
+    evidence: 'Pricing page at shutdown; one subscription covers the family group chat; top-ups $0.30 / $0.25 per reply.
+      An undated directory listing shows $9.99 / $19.99 for the same plan names. Unscored: tape input.'
+    confidence: company_reported
+    sources:
+    - url: https://ollie.ai/pricing
+      published_at: '2026-10-30'
+    - url: https://stork.ai/en/ollie
+      published_at: null
+    unscored_reason: no score.py metric for unmapped.assistant_pricing (context or tape input)
+- step: 14
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    scored_metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_most
+    value: 7500000.0
+    evidence: 'No round after the $7.5M seed was reported. Announcing the shutdown on Oct 30, 2026, the CEO said that with
+      Muse, Instinct and others entering the space it became harder to stand out, grow, and raise the capital the company
+      needed. Scores the failure condition: the follow-on raise started in row 13 did not close.'
+    unscored_reason: after the tape window (market calendar ends 2026-09); scored once the tape is extended to 2026-10 with
+      an empty row 14 (no shut_down)
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/
+      title: Ollie, a privacy-focused AI assistant, is shutting down
+      published_at: '2026-10-30'
+    - url: https://startupfortune.com/ollie-shuts-down-its-privacy-first-ai-assistant-just-weeks-after-75m-raise/
+      title: Startup Fortune
+      published_at: '2026-10-31'
+- step: 15
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: company_status.status
+    relation: equals
+    value: shut_down
+    evidence: Service ended Nov 6, 2026; subscribers refunded for unused months and texted a data export. No acquirer, acqui-hire,
+      license or asset sale reported as of 2026-11-12.
+    unscored_reason: 'never scored: the shutdown is a management decision (failure brief rule 1); a tape that played it
+      would only check the tape'
+    confidence: company_reported
+    sources:
+    - url: https://ollie.ai/farewell
+      title: Ollie farewell
+      published_at: '2026-10-30'
+    - url: https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/
+      title: Ollie, a privacy-focused AI assistant, is shutting down
+      published_at: '2026-10-30'

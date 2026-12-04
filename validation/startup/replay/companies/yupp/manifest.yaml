@@ -1,0 +1,273 @@
+schema_version: startup_replay_package_v1
+company: Yupp
+split: test_before_cutoff
+opening_month: 2024-10
+rows: 18
+source_summary: 'Cutoff-honest at 2024-10-01: the company was in stealth. Public facts are the June 2024 founding, the two
+  co-founders and their backgrounds, and (retrospectively) the free consumer AI-comparison thesis. Cash, burn, headcount,
+  the closed test, product maturity, and the founder funding are calibration assumptions. Launch, features, and the March
+  2026 wind-down are NOT encoded in the opening. Model-facing text names no company, product, founder employer or acquirer
+  (replay_final round 1); competitors and market events keep their real names.'
+input_provenance:
+- field: financials.cash $1,000,000 (opening, founder-funded)
+  tag: judgment
+  basis: 'R10-3 (user decision 2026-11-27; Flapping Airplanes POSTRUN-2 / Core Automation OA-7 precedent, replacing the
+    V4-1 3-months-of-burn rule, which made a three-month runway an artifact). $1M founder capital: the roster''s founding-stage
+    comparable (ricursive_intelligence) and the top of the most common US pre-seed band (Carta State of Pre-Seed Q1 2025:
+    3,400 rounds under $1M vs 1,700 above). Nothing disclosed; PitchBook lists one round, so no pre-seed SAFE and cumulative
+    raised stays 0. Derived: monthly_net_burn $205,766.67, runway_months 4.9.'
+- field: cap_table (no SAFE, investors 0, preference 0; founders 0.944, pool 0.056)
+  tag: rule
+  basis: no financing before the seed is disclosed (PitchBook lists one round); founders = 1 - pool (final V4-1)
+- field: financial_history (Jul-Sep 2024)
+  tag: judgment
+  basis: v9 ASSUMED burn and headcount (company in stealth); cash re-derived backward from the $1,000,000 opening by that
+    burn (R10-3; earlier $620k, final V4-1)
+- field: 'team.headcount / average_salary (opening: 4 staff)'
+  tag: judgment
+  basis: v9 ASSUMED six-person team
+- field: people.*.annual_salary (founders $133,000 each)
+  tag: judgment
+  basis: 'R10-3 (POSTRUN-2 precedent). Comparable: Kruze Consulting payroll data on 450+ seed-stage startups, average CEO
+    $132k and CTO $134k salary (TechCrunch 2024-12-02); midpoint $133k. Replaces the v9 payroll values $100k / $175k.'
+- field: plan.product_spend $94,000 / plan.marketing_spend $10,000 (opening)
+  tag: judgment
+  basis: v9 migration values kept under R10-3; no sourced comparable for multi-model inference and hosting at a few-hundred-user
+    closed test
+- field: plan.founder_focus (opening)
+  tag: judgment
+  basis: 'stealth: build and recruit; 0.1 left to run a 6-person company'
+- field: tape row 1 start_process.amount $33M
+  tag: hindsight
+  basis: announced seed $33M (The Block 2025-06-13; PitchBook $32.64M); principle 1
+- field: tape rows 1-2 raise timing (start Nov 2024, accept Dec 2024)
+  tag: judgment
+  basis: sources say only that the seed closed in 2024
+- field: tape rows 1, 5, 8, 11, 14 headcount_target totals (12, 21, 27, 53, 57)
+  tag: hindsight
+  basis: LinkedIn member counts 29 / 55 / 59 (Internet Archive captures 2025-09-28, 2025-12-14, 2026-02-06) less 2 founders;
+    interpolation and 3-month lead are a stated rule (source_assumptions[1])
+- field: tape headcount_target function mix (~71/12/17)
+  tag: judgment
+  basis: v9 ASSUMED Aug 2025 plan ratio; role families sourced from the Aug 2025 jobs page
+- field: tape salary_offer (rows 1, 8, 11)
+  tag: judgment
+  basis: v9 loaded costs / 1.2
+- field: tape product_spend / marketing_spend (rows 1, 8, 11)
+  tag: judgment
+  basis: v9 ASSUMED, sized to the $33M seed; Yupp compute and research spend is not public
+- field: tape rows 8, 11 founder_focus
+  tag: judgment
+  basis: 'principle 6: time left to run the company grows with headcount'
+- field: tape row 18 shut_down, headcount 0, marketing 0
+  tag: contemporaneous
+  basis: wind-down announced 2026-03-31, service off ~2026-04-15, all staff let go, capital returned (TechCrunch, blog.yupp.ai/winddown,
+    36Kr)
+- field: products.comparison_app.effective_hours 4800
+  tag: rule
+  basis: LAT-1 readiness 0.4 x difficulty 12,000 hours (engine recomputes readiness from effective hours; J2-2)
+- field: plan (opening) headcount_target 6/0/0, salary_offer, product_spend $94k, marketing_spend $10k
+  tag: judgment
+  basis: v9 ASSUMED opening plan, via the migration
+- field: _private.tape financing_climate / sector_heat
+  tag: judgment
+  basis: v9 regime levels by month; not from the shared calendar (R10-6)
+- field: _private.tape market_events
+  tag: contemporaneous
+  basis: 'each event dated at or before its tape month (v9 sources) (R10-6). Flag, multi-date bundle: the age-21 (Mar 2026)
+    Mercor breach event joins the Mar 31 disclosure with the contractor lawsuits and the reported Meta pause, whose own
+    dates the event text does not give; they may fall after Mar 2026 (not checked against the calendar here).'
+- field: market.competitor_summary
+  tag: contemporaneous
+  basis: v9 pre-opening competitors (Chatbot Arena / LMSYS, first-party assistants, Poe and multi-model apps, preference-data
+    vendors), approach text only (R10-6)
+- field: tape rows 10 and 14 build_focus (row-11 0.7 target at share 1.0)
+  tag: judgment
+  basis: 'row 10: one-month lead before the Sep 17-24 releases (J2-5 rule; R10-5); row 14: after the SVG leaderboard shipped
+    (Dec 4), focus returns to the standing payout/catalog/readability target instead of carrying the SVG target through
+    rows 14-17 (R10-4)'
+- field: people.*.background
+  tag: contemporaneous
+  basis: 'TechCrunch 2017-07-12, Medianama 2021-04-21, UC Berkeley course bio 2012 (genericized). Opening audit 2026-11-27
+    (OA-1, OA-2): CEO adds the Indian online-lodging startup CTO role (TechCrunch / The News Minute 2017-07-12); second
+    founder rewritten from pre-opening records (UvA PhD thesis 2007-04-27, dare.uva.nl; alphaXiv career profile: Yahoo 2007-10,
+    Twitter director of search 2012-15, Color Genomics 2016-19, Google 2019-21, X moonshot lab 2021-23; a16z 2025-06-13
+    ''machine learning lead at GoogleX'' as later confirmation of a pre-opening role)'
+- field: people.founder_ceo.background (education, 2002 and 2008 startups, founder count)
+  tag: contemporaneous
+  basis: 'opening audit OA-5: his own Stanford bio page (undated, written while at the social network; yuba.stanford.edu/~pankaj/briefbio.html),
+    corroborated by the yespress.io profile and, for the 2002 acquisition, the acquirer''s FY2002 10-K (SEC, acquisition
+    of the network-search startup on 2002-02-28)'
+- field: people.founder_cto.role (Head of AI)
+  tag: hindsight
+  basis: 'opening audit 2026-11-27 (OA-3): launch coverage (PANews ~2025-06-16, startuphub) titles him co-founder and Head
+    of AI; alphaXiv lists AI Lead, Jun 2024-Mar 2026. person_id founder_cto kept for tape/manifest references'
+- field: strategy.business_strategy
+  tag: hindsight
+  basis: retrospective free consumer AI-comparison thesis (launch coverage 2025-06)
+- field: products.comparison_app.description (closed test, few hundred invited users)
+  tag: judgment
+  basis: v9 ASSUMED; company in stealth
+- field: tape row 1 build_focus target
+  tag: judgment
+  basis: v9 ASSUMED closed-test goal
+- field: tape row 8 consumer offer (price $0, self_serve, buyer text)
+  tag: contemporaneous
+  basis: The Block 2025-06-13 (free service)
+- field: tape row 8 enterprise offer buyer text
+  tag: contemporaneous
+  basis: 'The Block 2025-06-13: feedback data for AI builders'
+- field: tape row 8 enterprise offer price $41,666.67/month
+  tag: judgment
+  basis: v9 ASSUMED $500k/year; no published pricing
+- field: tape row 8/11 build_focus text
+  tag: contemporaneous
+  basis: launch 2025-06-13 (credits redeemable via crypto and fiat rails, The Block); Cash Out global rollout 2025-09-17,
+    catalog and redesign 2025-09-23/24
+- field: tape row 11 (0.3 share) and row 13 build_focus timing
+  tag: judgment
+  basis: 'one-month lead before dated releases: Help Me Choose 2025-10-02, SVG leaderboard 2025-12-04 (J2-5)'
+- field: products.comparison_app.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 9000.0)'
+- field: products.comparison_app.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: products.comparison_app.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.02)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 2
+  metric: round_amount
+  input: row 1 seed ask $33M = the announced round (midpoint target $32.82M)
+  kind: determined
+- step: 17
+  metric: cumulative_raised
+  input: seed ask $33M (opening founder-funded, no SAFE) against $32.82M
+  kind: determined
+- step: 18
+  metric: status
+  input: row 18 shut_down
+  kind: determined
+- step: 11
+  metric: total_headcount
+  input: row 8 target 27 non-founders + 2 founders = 29
+  kind: input_capped
+- step: 14
+  metric: total_headcount
+  input: row 11 target 53 non-founders + 2 founders = 55
+  kind: input_capped
+- step: 16
+  metric: total_headcount
+  input: row 14 target 57 non-founders + 2 founders = 59
+  kind: input_capped
+opening_assumptions:
+- 'SUPERSEDED by the rubric (LAT-1: 12,000 hours, readiness 0.4, quality 1.0); earlier text: ASSUMED product difficulty
+  20,000 effective hours (comparison app, credits and cash payouts, preference aggregation and leaderboard pipeline, abuse
+  controls; v9''s focused_workflow scale of 6,000 hours is three engineer-years) at readiness 0.2 (about 4,000 hours: four
+  to five engineers over the four months since founding; closed test on a small model set). Quality judged in month 1.'
+- 'Founder backgrounds carried from the v9 founder_market_fit_evidence (TechCrunch 2017-07-12, Medianama 2021-04-21, UC
+  Berkeley course bio 2012), genericized in replay_final round 1 (ledger P5): no prior employer, startup or acquirer is
+  named. Names left out. Opening audit 2026-11-27 (ledger OA-1..OA-3) completed both records from pre-opening sources (second
+  founder: PhD, director of search, data-science and ML leadership 2016-2023; role Head of AI; CEO: the lodging-startup
+  CTO role). Under the 2026-11-27 source amendment, OA-5 added the CEO''s IIT Delhi first rank, Stanford best-dissertation
+  award and two earlier acquired startups (2002, 2008), so he is a fourth-time founder (supersedes the OA-4 rejection).'
+- 'Founders'' functions: both engineering_and_product (records are engineering leadership); v9 counted the CEO in G&A. Founders''
+  skills judged in month 1.'
+- 'Founder salary $133,000 each (R10-3, user decision 2026-11-27; Flapping Airplanes POSTRUN-2 precedent): Kruze Consulting
+  seed-stage founder averages (CEO $132k, CTO $134k; TechCrunch 2024-12-02). Supersedes the v9 payroll values (CEO $100k
+  cash, CTO $175k cash).'
+- 'Opening cash $1,000,000 of founder capital (R10-3, user decision 2026-11-27; replaces the 3-months-of-burn rule of V4-1,
+  following the Flapping Airplanes POSTRUN-2 and Core Automation OA-7 precedents; nothing disclosed), no round, cumulative
+  raised 0: the roster''s founding-stage comparable (ricursive_intelligence $1M) and the top of the most common US pre-seed
+  band (Carta State of Pre-Seed Q1 2025: twice as many pre-seed rounds under $1M as above). Burn $205,767 a month (founders
+  $26,600 loaded, 4 staff $69,167, overhead $6,000, product $94,000, marketing $10,000); runway about 4.9 months. The raise
+  opens in row 1 and can be accepted from row 2; a financing closes in the month it is accepted (R10-2). Product and marketing
+  spend keep the v9 values: no sourced comparable prices multi-model inference for a few-hundred-user closed test, so they
+  stay judgment. Staff: 3 engineers and 1 product designer (v9: 6 people incl. founders), average loaded $207.5k.'
+- 'Cap table: founder-funded, no outside capital before the seed (final V4-1): founders 0.944 (0.472 each) and pool 0.056;
+  no SAFE, investors_fraction 0, preference 0.'
+- 'Opening plan: v9 opening hiring plan (6 engineering incl. CTO, 1 product, 1 G&A = CEO) -> 6 engineering_and_product staff,
+  0 go_to_market, 0 operations_and_admin; product spend from the migration (research + hosting + G&A less per-employee overhead),
+  reset by row 1.'
+- 'No offers at the opening: the closed test (ASSUMED a few hundred invited users, free) is described on the product; v11
+  has no private-release offer, so the free consumer offer and the data licence are created at the June 2025 launch (row
+  8).'
+- 'Financial history Jul-Sep 2024 (v9 ASSUMED; company in stealth) carried over: burn $140k -> $207k, cash $1.39M -> $1.0M
+  (re-derived from the R10-3 opening; was $1.01M -> $0.62M under V4-1), headcount 4 -> 6.'
+- 'Market: v9 exogenous tape unchanged (keyed by company age); the opening''s active o1-preview event (Sep 12, 2024) added
+  to the opening month''s entry, active through age 5. Competitor summary from v9 competitors.'
+- 'Opening latents are frozen-rubric medians: founder_reputation 0.8, morale, team strength and founder skills from the
+  opening-audit rerun (OA-LAT, 2026-11-27; go-to-market strength 0.2 -> 0.3), product readiness 0.4 / difficulty 12,000
+  / quality 1.0 kept at the pre-audit LAT-1 values by OA-LAT.'
+- 'Product id renamed yupp_comparison -> comparison_app and offer binds to comparison_app|consumer / comparison_app|enterprise
+  (ledger P5): ids reach the world model. Rubric values unchanged.'
+source_assumptions:
+- 'The $33M seed (a16z crypto) is started in tape row 1 (Nov 2024) with an ask of $33M, the announced round (principle 1:
+  no management-side ask was reported, and the realized round is the best evidence of what was raised), and the best live
+  term sheet is accepted from row 2 (Dec 2024). Sources say only that it closed in 2024 (The Block, June 2025: "closed last
+  year"); start and close months are assumed. No ask valuation: the PitchBook pre-money is an outcome the world model judges.
+  round_amount (step 2) and cumulative_raised (step 17) are listed as determined. [replay_final round 1, ledger P1; the
+  v11 Stage 1 ask of $20M is superseded]'
+- 'Hiring targets follow the reported headcount path (principle 1; ledger P3): LinkedIn member counts 29 (2025-09-28), 55
+  (2025-12-14), 59 (2026-02-06), against an opening of 6 (assumed). Rule: each target row sets the path value three months
+  ahead (hire lead time), linearly interpolated between reports and never above the next report, minus the 2 founders: row
+  1 (seed raise; held until it closes) 12, row 5 21, row 8 27 (Sep 29), row 11 53 (Dec 55), row 14 57 (Feb 59). The Apr
+  2026 LinkedIn count (61) is after the wind-down and not used. Function mix keeps the v9 ASSUMED Aug 2025 plan ratio (30
+  engineering/research/product/design : 5 BD and marketing : 7 operations and G&A, about 71/12/17); only the role families
+  are sourced (jobs page launched Aug 2025: product design, AI research, engineering, infrastructure, operations, business
+  development, product management). LinkedIn counts may include contractors and interns.'
+- '[SUPERSEDED by R10-3 (POSTRUN-2 rule), see opening_assumptions] Opening cash $620k, founder-funded (final V4-1, the rule
+  of openrouter F-1 / brief rule 2): three months of the $206,667 opening burn. The raise opens in row 1 (Nov 2024) and
+  acceptance is allowed from row 2 (Dec 2024); a financing closes in the month an eligible sheet is accepted; sources date
+  the historical close only to 2024 (R10-2). PitchBook lists one funding round, so no pre-seed SAFE, investor fraction or
+  preference is booked.'
+- 'Six people: 4 engineering_and_research (including the technical co-founder), 1 product_and_design, 1 general_and_administrative
+  (CEO).'
+- 'Product at private_beta: a closed test with a few hundred invited users (assumed) so that the June 2025 public launch
+  is a release_generally_available request; first_release_month 3 is assumed.'
+- _private.approach_fitness left 'unknown' and demand regimes empty so the replay tests whether the world model infers weak
+  fit from visible evidence rather than being told.
+- Enterprise preference-data licence priced at an ASSUMED $500k/year per AI-lab customer; Yupp published no licence pricing.
+- 'No pre-shutdown layoff, hiring freeze or spend cut is encoded: none is reported, and LinkedIn member counts rose (55
+  Dec 2025, 59 Feb 2026, 61 Apr 2026).'
+- 'Jimmy Lin''s Chief Scientist appointment (early 2025, month unknown) is not encoded: no source dates it within one or
+  two months, and salary, equity and scope are unsourced (final decision F-2, brief rule 6).'
+- 'Moved from state text (lean pass 2026-09-22): the ~300 invited free testers, the few-hundred-user closed test and its
+  Sep 2024 opening month, the five engineering requisitions opened in Jul 2024 and partly filled, the six-person team are
+  all assumed. v9''s assumed pre-seed SAFE ($3.0M at a $30M cap) was removed in final V4-1: PitchBook lists one funding
+  round, so the SAFE was unsourced.'
+- 'The monthly financial_history rows (Jul-Sep 2024: cash, burn, headcount) are assumed; the company was in stealth and
+  published nothing. Burn and headcount are kept; cash is re-derived backward from the founder-funded $1,000,000 opening
+  (R10-3; was $620k, final V4-1) by the stated burn.'
+- 'Wind-down (ledger P2): the company operated through March 2026 and announced on 2026-03-31 that it was closing; the site
+  stayed up about 15 days for chat-data download (service off about 2026-04-15), all staff were let go and remaining capital
+  was returned to investors (TechCrunch 2026-03-31, blog.yupp.ai/winddown, 36Kr 2026-04-02). Row 17 (Mar 2026) has no change:
+  no pre-announcement layoff, freeze or spend cut is reported (v9 removed an unsourced Feb 2026 cut). Row 18 (Apr 2026)
+  releases all staff (headcount_target 0), stops marketing, and calls shut_down, which returns the remaining cash through
+  the cap table. No sale or acqui-hire is reported, so no sale process is encoded.'
+month_convention: row k = activity in 2024-10 + k (row 1 = Nov 2024, row 18 = Apr 2026); checkpoint k is that month's end
+  state; opening = end of Oct 2024, company age 4.

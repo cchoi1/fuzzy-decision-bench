@@ -1,0 +1,69 @@
+# state.yaml: every state variable (factor), its type, and who updates it.
+# Field reference: env-builder/references/state-and-actions.md, section 3.
+#
+# - Key each factor by `name:`. The dynamics engine, the prompt reference and
+#   clipping all read `name`.
+# - Say who updates a factor with an `update: {mode, owner}` block (used here)
+#   or a `dynamics:` key (dynamic, exogenous, engine, fixed, outcome_resolver,
+#   as in environments/career_planning). Use one form per file.
+# - `update.spec` is not read by code: it tells the implementer what the
+#   engine-owned update must do.
+domain:
+  name: example_environment
+  display_name: Example Environment
+  episode_length: 12
+  step_unit: month
+
+groups:
+  - name: core
+    description: Main mutable state.
+  - name: buffers
+    description: Pending opportunities or events that the engine records.
+  - name: outcomes          # hidden from the agent by default
+    description: Terminal scores or terminal statuses.
+
+factors:
+  - name: capability
+    group: core
+    type: continuous
+    range: [0, 1]           # without a range a continuous factor is clamped to [0, 1]
+    init: {value: 0.2}
+    description: Example skill the agent builds. 0.2 is a beginner, 0.8 a strong professional.
+    update: {mode: delta, owner: llm}   # the dynamics LLM emits a change, not a level
+
+  - name: status
+    group: core
+    type: enum
+    values: [initial, active, terminal]
+    init: {value: initial}
+    description: Example lifecycle status set by engine code.
+    update:
+      mode: set
+      owner: engine         # the engine ignores LLM writes to this factor
+      spec: Move from initial to active when onboarding completes; move to terminal when the terminal condition fires.
+
+  - name: pending_offers
+    group: buffers
+    type: list
+    init: {value: []}
+    description: Example offer buffer the engine fills from typed dynamics rows.
+    update:
+      mode: append
+      owner: engine
+      spec: Append validated offer rows from the output contract; remove accepted or expired rows.
+    element_schema:
+      type: record
+      fields:
+        source: string
+        tier: string
+
+  - name: terminal_score
+    group: outcomes
+    type: continuous
+    range: [0, 1]
+    init: {value: 0.0}
+    description: Example terminal score the engine writes from the dynamics LLM's terminal judgment.
+    update:
+      mode: set
+      owner: engine
+      spec: Set from the accepted terminal-score row once the terminal trigger fires.

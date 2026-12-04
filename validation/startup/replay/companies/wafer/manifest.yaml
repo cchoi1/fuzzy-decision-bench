@@ -1,0 +1,391 @@
+schema_version: startup_replay_package_v1
+company: Wafer
+split: test_after_cutoff
+opening_month: 2025-07
+opening_cutoff_date: '2025-07-31'
+rows: 16
+sector: ai_infrastructure_and_chips
+source_summary: 'Opening at the end of Jul 2025, company age 2 (founded May 2025; GitHub organization created 2025-05-28),
+  San Francisco, inside Y Combinator S25 under the name Herdora. The opening holds the two co-founders and their pre-existing
+  careers, the GPU-performance-tools thesis (homepage archived 2025-07-03, manifesto 2025-07-16), an open-source AMD kernel
+  command-line tool (Product Hunt 2025-06-23), the YC standard deal and four competitors without figures. Not in the opening:
+  the seed, the rename, the Oct 2025 inference-runtime positioning, the Dec 2025 editor tools, the Mar-May 2026 rebuild
+  into an open-model inference cloud, revenue, headcount and the Series A. Scored checkpoints: Oct 2025 (seed amount), Dec
+  2025 / May / Aug / Oct / Nov 2026 (headcount), May 2026 (derived ARR), Aug 2026 (ARR), Sep 2026 (Series A amount and post-money
+  lower bound, cumulative raised, founders), Nov 2026 (founders, status).'
+input_provenance:
+- field: clock.company_age_months 2
+  tag: rule
+  basis: months from the sourced May 2025 founding (Sacra; GitHub org 2025-05-28) to the Jul 2025 opening
+- field: cap_table.safe_principal_outstanding / safe_promised_fraction (YC deal terms)
+  tag: rule
+  basis: YC standard deal ($125K for 7% + $375K uncapped MFN) for an S25 company; totals at the Series A fit
+- field: financials.cash $500K (deal funded by the cutoff, fully unspent)
+  tag: judgment
+  basis: funding date not reported (stage1 opening_cash)
+- field: people[*].annual_salary
+  tag: judgment
+  basis: '$90K salary ($108K loaded): midpoint of the seed-stage entry-level engineer range $75K-$105K, below the seed founder
+    average $132K-$134K (Kruze Consulting via TechCrunch 2024-12-02); recent-graduate founders before a seed (POSTRUN-2)'
+- field: plan.founder_focus run share (opening and tape rows 12, 14)
+  tag: rule
+  basis: run share = 0.1 + 0.05 x floor(planned non-founders / 10) (comp_ai / periodic_labs)
+- field: plan.founder_focus build/sell/raise/recruit split of the remainder
+  tag: judgment
+  basis: no source reports founder time allocation
+- field: plan.product_spend / marketing_spend (opening $3K / $0)
+  tag: judgment
+  basis: 'Opening product budget $3K a month (judgment, POSTRUN-2): about 600 GPU-hours of kernel development at ~$2 per
+    GPU-hour (~$1,200) plus ~$500 tooling account for ~$1,700; the remaining ~$1,300 is an unitemized allowance (more GPU
+    time, hosting, G&A), not a sourced expense. GPU rate: MI300X $1.99 at launch (DigitalOcean/AMD release 2025-06-12).'
+- field: people[*].background and people[*].function
+  tag: hindsight
+  basis: team pages (archived 2025-10-10 onward) and the seed post (2026-04-14), describing pre-opening roles. CEO record
+    narrowed to the sourced employers (OA-2), national lab, university security lab, one AI research-assistant startup (YC
+    company page lists Argonne, UChicago SAND Lab, Elicit)
+- field: strategy.business_strategy and products[*].description
+  tag: contemporaneous
+  basis: herdora.com homepage (2025-07-03) and manifesto (2025-07-16); Chisel CLI on Product Hunt (2025-06-23)
+- field: market.competitor_summary (Modular, Luminal, CentML descriptions)
+  tag: contemporaneous
+  basis: Modular (pre-opening); Luminal open-source compiler (GitHub luminal-ai/luminal, created 2023-07-18; YC S25 page);
+    CentML acquired by Nvidia (BetaKit / The Logic, 2025-06-27); approach text only (OA-1; split R10-1)
+- field: market.competitor_summary (GPU-vendor tooling and in-house kernel teams)
+  tag: judgment
+  basis: generic competitor classes, no dated source (OA-1; split R10-1)
+- field: _private.holdings (0.45 x 2) and _private.pool_fraction 0.1
+  tag: judgment
+  basis: equal founder split and a 10% pool; no cap table disclosed
+- field: tape row 1 start_process safe amount $4M
+  tag: hindsight
+  basis: realized seed (company blog 2026-04-14)
+- field: tape row 1 start_process kind safe
+  tag: judgment
+  basis: seed instrument not disclosed
+- field: tape rows 1-3 seed process timing (start Aug, accept Oct 2025)
+  tag: judgment
+  basis: close bracketed by homepage snapshots 2025-09-06 (no investors) and 2025-10-29 (investors listed); start month
+    judgment
+- field: tape row 1 headcount_target 1 engineer
+  tag: hindsight
+  basis: 1 non-founder on the 2025-12-24 team page
+- field: tape row 1 salary_offer $200K, product $20K / marketing $2K
+  tag: judgment
+  basis: SF early-stage pay and GPU sandbox spend; nothing disclosed
+- field: tape row 1 and row 6 build_focus targets
+  tag: contemporaneous
+  basis: homepage 2025-07-03 (row 1); wafer-ai CLI post 2026-01-20 (row 6)
+- field: tape row 3 set_strategy and build target (inference runtime for custom models)
+  tag: contemporaneous
+  basis: wafer.ai homepage archived 2025-10-27/29
+- field: tape row 5 set_strategy, build target and $0 self-serve editor-tools offer
+  tag: contemporaneous
+  basis: homepage 2025-12-12; launch post 2025-12-19 (free sign-up with $5 a month credits); Product Hunt 2025-12-22
+- field: tape row 6 headcount_target 3 engineers
+  tag: hindsight
+  basis: 5 people on the 2026-05-05 team page minus 2 founders, set about 4 months ahead
+- field: tape row 9 set_strategy, $43.33/month flat self-serve plan on the row-8 product; editor offer retired
+  tag: contemporaneous
+  basis: homepage 2026-04-08 ($10 a week plan) and 2026-04-15 (Qwen3.5-397B and GLM-5.1 listed); Product Hunt 2026-04-15;
+    Wing (Sep 2026) for the rebuild after the original product did not find traction
+- field: tape row 9 build target (weekly and yearly flat-rate plans per five-hour window)
+  tag: contemporaneous
+  basis: homepage 2026-04-21
+- field: 'tape row 10 serverless offer: introduction, group, usage pricing basis and self-serve motion'
+  tag: contemporaneous
+  basis: homepage 2026-05-05 (pay-per-token, no minimums; per-token prices)
+- field: 'tape row 10 serverless offer: typical bill $1,000/month'
+  tag: judgment
+  basis: no account sizes published
+- field: tape row 10 headcount_target 3/1/1
+  tag: hindsight
+  basis: 7 people on the 2026-08-08 team page (3 technical, 1 growth, 1 operations)
+- field: tape row 10 salary_offer $200K/$150K/$120K, product $60K / marketing $5K
+  tag: judgment
+  basis: nothing disclosed
+- field: 'tape row 11 dedicated offer: introduction, group and sold motion'
+  tag: contemporaneous
+  basis: homepage 2026-06-10 ("For Enterprise", dedicated endpoints)
+- field: 'tape row 11 dedicated offer: usage pricing structure and typical bill $20,000/month'
+  tag: judgment
+  basis: no published price or structure; usage structure assumed
+- field: tape row 12 start_process priced amount $40M
+  tag: hindsight
+  basis: realized Series A announced 2026-09-01 (Dealroom, Wing, Pulse 2.0)
+- field: tape row 12 start_process kind priced
+  tag: hindsight
+  basis: announced as a Series A
+- field: tape rows 12-13 Series A process timing (start Jul, accept Aug 2026)
+  tag: judgment
+  basis: start and close not disclosed; close placed before the 2026-09-01 announcement
+- field: tape row 12 headcount_target 7/2/3
+  tag: hindsight
+  basis: 14 people on the 2026-10-03 team page (7 technical, 2 growth, 3 operations/admin/chief of staff)
+- field: tape row 12 salary_offer engineering $250K
+  tag: hindsight
+  basis: $200K-$300K base for technical roles in the Series A listings (Superb Crew 2026-09-06)
+- field: tape row 12 salary_offer $150K/$120K, product $250K / marketing $30K
+  tag: judgment
+  basis: nothing disclosed; capacity spend tied to "demand outstripped GPU capacity" (Superb Crew)
+- field: tape row 12 distribution partnerships (two AI gateways, named generically)
+  tag: contemporaneous
+  basis: homepage 2026-07-17
+- field: tape row 14 headcount_target total 19 non-founders
+  tag: hindsight
+  basis: 21 people on the YC page (Nov 2026) minus 2 founders
+- field: tape row 14 headcount_target split 12/3/4
+  tag: judgment
+  basis: functional split not reported
+- field: tape row 14 build target (continual inference)
+  tag: contemporaneous
+  basis: homepage 2026-09-01
+- field: tape rows 15-16 (no decisions)
+  tag: judgment
+  basis: no dated management decision found for Oct-Nov 2026 beyond the standing hiring plan
+- field: market.financing_climate / sector_heat and _private.tape
+  tag: rule
+  basis: derived from replays/market_calendar.yaml (sector ai_infrastructure_and_chips) by replays/tools/derive_market_tapes.py
+- field: tape row 10 build target (pay-per-token API with no minimums alongside the weekly and yearly flat-rate plans)
+  tag: contemporaneous
+  basis: homepages 2026-04-21 (weekly or annual billing, $416 a year Starter) and 2026-05-05 (pay-per-token, no minimums);
+    R10-2
+- field: tape row 11 build target (dedicated endpoints within a day)
+  tag: contemporaneous
+  basis: homepage 2026-06-10
+- field: products.gpu_performance_tools.effective_hours
+  tag: rule
+  basis: readiness x difficulty_hours = 0.25 x 6,000 = 1,500 (replays_v1 values restored, R11-1; engine recomputes readiness
+    from it, updates/build.py)
+- field: tape row 6 salary_offer engineering $200K
+  tag: judgment
+  basis: carried from row 1; nothing disclosed
+- field: tape row 14 salary_offer engineering $250K
+  tag: hindsight
+  basis: $200K-$300K technical base in the Series A listings (Superb Crew 2026-09-06)
+- field: tape row 14 salary_offer go-to-market $150K / operations $120K
+  tag: judgment
+  basis: carried from row 12; nothing disclosed
+- field: 'tape row 3 set_offer runtime offer: customer group and sold motion'
+  tag: contemporaneous
+  basis: wafer.ai homepage archived 2025-10-27/29 (managed runtime, forward-deployed and white-label plans; "Talk to an
+    Engineer")
+- field: 'tape row 3 set_offer runtime offer: flat pricing structure'
+  tag: judgment
+  basis: no published price or billing terms
+- field: tape row 3 set_offer runtime offer price $6,667/month
+  tag: rule
+  basis: 0.5 x (2/3) x $20K (half the GPU cost saved at 3x on one eight-GPU node); chosen over the $5,000 proposal as the
+    rule-derived value at the 25% band edge (USER-1)
+- field: tape row 5 runtime offer retired
+  tag: contemporaneous
+  basis: homepage 2025-12-12 and launch post 2025-12-19 replace the runtime pitch with editor tools
+- field: 'tape row 8 product revision text: engine and hosted-model scope'
+  tag: contemporaneous
+  basis: homepage and available-models page archived 2026-03-07 (agent from kernels to inference pipelines; optimized models
+    hosted at hardware speed)
+- field: 'tape row 8 product revision text: OpenAI- and Anthropic-compatible API clause'
+  tag: hindsight
+  basis: Apr 2026 launch text (homepage 2026-04-15/21); recorded limitation J5-1
+- field: tape row 8 choice to revise the existing product rather than create one
+  tag: hindsight
+  basis: 'Evidence of reuse: the Oct-Nov 2025 homepage already sold hosted and customer-cloud inference on the company''s
+    own engine ("Wafer Inference Engine", "use our cloud, bring your own cloud", free DeepSeek-OCR endpoints; archived 2025-10-29
+    / 2025-11-07); the Mar 2026 site lists "optimized vision and language models hosted at hardware speed" (Qwen2.5-VL,
+    Qwen3-VL, Qwen3-235B; available-models page archived 2026-03-07) and describes the agent as working "from kernels to
+    models, runtimes, and entire inference pipelines" (homepage 2026-03-07); hosted Qwen3.5-397B (released 2026-02-16) was
+    on sale by 2026-04-08, about seven weeks later, with 4-5 people (team pages 2026-03-05, 2026-05-05); Wing (Sep 2026)
+    says the team "rebuilt quickly". The YC page and Wing give no separate start date for the cloud.'
+- field: tape row 8 build_focus target (hosted endpoints for the largest open-weight LLMs)
+  tag: hindsight
+  basis: hosted Qwen3.5-397B on sale by 2026-04-08; Wing Sep 2026 rebuild; month judgment
+- field: products.gpu_performance_tools.description and results (open-source CLI launched Jun 2025)
+  tag: contemporaneous
+  basis: Product Hunt launch 2025-06-23 (Chisel); homepage 2025-07-03; no pre-cutoff adoption figures found, none stated
+- field: 'strategy.business_strategy: YC backing and two-founder team'
+  tag: contemporaneous
+  basis: homepage 2025-07-03 ("backed by Y Combinator"); YC standard deal page; manifesto 2025-07-16
+- field: 'strategy.business_strategy: S25 Demo Day in September 2025'
+  tag: contemporaneous
+  basis: scheduled batch date (TechCrunch 2025-09-15 confirms, hindsight)
+- field: 'strategy.business_strategy: Demo Day as the seed-raise occasion'
+  tag: judgment
+  basis: author's call; the seed closed Sep-Oct 2025
+- field: products.gpu_performance_tools.difficulty_hours
+  tag: judgment
+  basis: replays_v1 value 6,000 restored (R11-1); the LAT-3 rubric median 30,000 (spread 30000.0) implied 7,500 built hours
+    at readiness 0.25, inconsistent with a two-month-old company that had shipped one small open-source CLI (Product Hunt
+    2025-06-23; GitHub organization 2025-05-28)
+- field: products.gpu_performance_tools.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: products.gpu_performance_tools.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.1)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 3
+  metric: round_amount
+  input: row 1 seed ask $4M = the realized $4M
+  kind: determined
+- step: 5
+  metric: total_headcount
+  input: row 1 target 1 non-founder + 2 founders = 3
+  kind: input_capped
+- step: 10
+  metric: total_headcount
+  input: row 10 target 5 non-founders + 2 founders = 7 (row 6 target of 3 set the earlier plan)
+  kind: input_capped
+- step: 13
+  metric: total_headcount
+  input: row 10 target 5 + 2 founders = 7 until the Series A accept in row 13 releases the row-12 target of 12 (= 14)
+  kind: input_capped
+- step: 14
+  metric: round_amount
+  input: row 12 Series A ask $40M = the realized $40M
+  kind: determined
+- step: 14
+  metric: cumulative_raised
+  input: asks $4M + $40M = $44M (opening YC $0.5M SAFE excluded by construction; reported totals $44M-$44.5M)
+  kind: determined
+- step: 14
+  metric: active_founders
+  input: opening holds two founders and the tape never adds one
+  kind: input_capped
+- step: 15
+  metric: total_headcount
+  input: row 14 target 19 non-founders + 2 founders = 21 (row 12 target of 12 set the earlier plan)
+  kind: input_capped
+- step: 16
+  metric: total_headcount
+  input: row 14 target 19 non-founders + 2 founders = 21
+  kind: input_capped
+- step: 16
+  metric: active_founders
+  input: opening holds two founders and the tape never adds one
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Jul 2025, company age 2 (founded May 2025 per Sacra; GitHub organization created 2025-05-28; YC S25),
+  cutoff 2025-07-31. Two co-founders, their pre-existing careers, the GPU-performance-tools thesis (homepage 2025-07-03,
+  manifesto 2025-07-16), the open-source AMD kernel CLI (Product Hunt 2025-06-23), the YC deal and four competitors are
+  in the opening.'
+- 'Founders: CEO go_to_market, CTO engineering_and_product; no other staff.'
+- Founder pay $108,000 loaded each (salary $90,000; Kruze comparables; POSTRUN-2).
+- founder_reputation 0.3 (frozen rubric 0db73e058c3a, ledger LAT-1).
+- 'Founder focus {''build'': 0.45, ''sell'': 0.3, ''raise'': 0.05, ''recruit'': 0.1}: 0.1 left to run the company (comp_ai
+  / periodic_labs rule).'
+- Opening cash ASSUMED $500,000 = the YC standard deal, as SAFE principal $500,000 with 7% promised (the $375K MFN tranche
+  is uncapped); no round row, so cumulative raised in the score starts at 0.
+- 'Opening product: GPU kernel performance tools at prototype; difficulty_hours 6,000, readiness 0.25 (effective_hours 1,500)
+  and quality 1.0 (quality under rubric 0db73e058c3a, ledger LAT-1/LAT-3; difficulty and effective hours restored to the
+  replays_v1 values in R11-1 because 7,500 built hours is about 46 months of the opening build rate for a company founded
+  in May 2025); no offer, no revenue.'
+- Opening non-payroll spend $3K a month (~$1,700 itemized GPU time and tooling, ~$1,300 unitemized allowance; no marketing;
+  POSTRUN-2).
+- 'Competitor summary: Modular, Luminal, CentML (acquired by Nvidia, Jun 2025) and GPU-vendor tooling / in-house kernel
+  teams, approach text only (no figures). Replaced the inference clouds Together AI, Fireworks AI and Baseten, which match
+  the 2026 rebuild rather than the Jul 2025 kernel-tooling thesis (opening audit OA-1).'
+- Founder backgrounds name no person or employer (described generically).
+- The opening records the open-source CLI (Jun 2025) as a public result, YC as holder of the opening SAFEs on standard terms,
+  the September 2025 Demo Day as the planned seed raise and two technical founders (POSTRUN-2).
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-07 + k (row 1 = 2025-08, row 16 = 2026-11); checkpoint k is that month.
+  No product is created after the opening: from row 8 every offer and build target is on gpu_performance_tools, revised
+  in row 8 (POSTRUN-1).'
+- Opening cash $500,000 = the YC standard deal ($125K for 7% on a post-money SAFE plus a $375K uncapped MFN SAFE), assumed
+  funded during the S25 batch; recorded as SAFE principal with 7% promised ownership, no priced round. Totals reported at
+  the Series A (about $44M-$44.5M) are consistent with $0.5M + $4M + $40M.
+- Founder loaded pay $108K a year each ($90K salary; Kruze seed-stage comparables via TechCrunch 2024-12-02; POSTRUN-2).
+  Supersedes the $40K convention.
+- 'Founder functions: CEO go_to_market, CTO engineering_and_product (titles from the Oct 2026 team page). Careers from the
+  company team pages (Oct 2025 onward) and the seed post (Apr 2026), published later but describing pre-opening roles; employers
+  described generically.'
+- founder_reputation 0.3, set by the frozen rubric (rubric 0db73e058c3a, ledger LAT-1; median of 3 blinded raters). The
+  port's 0.2 (declared range 0.1-0.3) is superseded.
+- 'Opening product budget $3K a month (judgment, POSTRUN-2): about 600 GPU-hours of kernel development at ~$2 per GPU-hour
+  (~$1,200) plus ~$500 tooling account for ~$1,700; the remaining ~$1,300 is an unitemized allowance (more GPU time, hosting,
+  G&A), not a sourced expense. Opening burn about $21K a month, runway about 24 months on $500K.'
+- 'Seed (row 1 start, row 3 accept): ask $4M = the realized seed (principle 1, hindsight). Instrument SAFE (judgment; not
+  disclosed). Timing: investors absent from the homepage on 2025-09-05/06 and listed from 2025-10-29, so the round closed
+  in Sep or Oct 2025; announced only on 2026-04-14. Start Aug 2025 (YC batch end), accept Oct 2025.'
+- 'Row 3 (Oct 2025) strategy and build target from the first wafer.ai homepage (archived 2025-10-27/29): an optimized inference
+  runtime for custom models, deployed in the customer''s cloud, with forward-deployed engineers ("Talk to an Engineer",
+  no published price). Sold runtime offer set in row 3 to "AI companies serving custom vision, audio and language models
+  in their own cloud" at $6,667 a month, flat, sold; retired in row 5 when the editor tools launch. Price ASSUMED by rule:
+  half of the GPU cost saved at the low end of the claimed 3x speedup on one dedicated eight-GPU node ($20K a month, the
+  row-11 anchor) = 0.5 x 2/3 x $20K. A second editor proposed $5,000; the proposals sit at the 25% band edge and the user
+  chose the rule-derived value (ledger USER-1).'
+- 'Row 5 (Dec 2025) editor tools and free self-serve offer: the company blog (2025-12-19) launched the VS Code / Cursor
+  extension with free sign-up and $5 a month of credits; Product Hunt launch 2025-12-22. Priced at $0 (no paid tier published).'
+- 'Row 8 (Mar 2026): the rebuild is a revision of the existing GPU-performance product (set_offer product_id + product),
+  not a new product, so its built hours carry over and the world model re-judges its difficulty (POSTRUN-1). Evidence of
+  reuse: the Oct-Nov 2025 homepage already sold hosted and customer-cloud inference on the company''s own engine ("Wafer
+  Inference Engine", "use our cloud, bring your own cloud", free DeepSeek-OCR endpoints; archived 2025-10-29 / 2025-11-07);
+  the Mar 2026 site lists "optimized vision and language models hosted at hardware speed" (Qwen2.5-VL, Qwen3-VL, Qwen3-235B;
+  available-models page archived 2026-03-07) and describes the agent as working "from kernels to models, runtimes, and entire
+  inference pipelines" (homepage 2026-03-07); hosted Qwen3.5-397B (released 2026-02-16) was on sale by 2026-04-08, about
+  seven weeks later, with 4-5 people (team pages 2026-03-05, 2026-05-05); Wing (Sep 2026) says the team "rebuilt quickly".
+  The YC page and Wing give no separate start date for the cloud. Row 9 (Apr 2026) rebuild, the dated product change: Wing
+  (Sep 2026) says the original product "did not find traction" and the team rebuilt it. The homepage moved from editor tools
+  (archived 2026-03-07/12) to hosted open-model inference with a $10-a-week flat-rate plan (archived 2026-04-08; Product
+  Hunt launch 2026-04-15). The editor-tools offer is retired the same month. Plan price $43.33 a month = $10 a week x 52
+  / 12.'
+- 'Row 10 (May 2026): pay-per-token serverless API first appears on the homepage archived 2026-05-05 (Qwen3.5-397B $0.60
+  / $3.60 and GLM-5.1 $1.50 / $4.50 per M input / output tokens, no minimums). The offer''s price field is a typical new
+  account''s monthly bill, ASSUMED $1,000 (about a billion tokens a month at a blended ~$1 per M tokens); nothing published.'
+- 'Row 11 (Jun 2026): dedicated endpoints for production workloads, sold ("For Enterprise", homepage archived 2026-06-10).
+  Price ASSUMED $20,000 a month (about one dedicated eight-GPU node at roughly $3.40 a GPU-hour); nothing published.'
+- 'Row 12 (Jul 2026): distribution through two AI gateways (homepage archived 2026-07-17: a model "live via Vercel AI Gateway
+  & OpenRouter"). Partnerships are added by the port (the legacy schema has no partnership action); model-facing text names
+  them generically (ledger J1-9).'
+- 'Series A (row 12 start, row 13 accept): ask $40M = the realized round (principle 1, hindsight), priced. Announced 2026-09-01;
+  close month not disclosed; start Jul, accept Aug so the round has closed by the announcement.'
+- 'Hiring targets follow the reported headcount path (team pages 3 / 4 / 5 / 6 / 7 / 10 / 14 people in Dec 2025 / Mar /
+  May / Jul / Aug / Sep / Oct 2026; YC 21 in Nov 2026). Non-founder targets: row 1 (seed plan, held until close) 1 engineer
+  (Dec 2025: 3 people); row 6 (Jan 2026) 3 engineers (May 2026: 5 people); row 10 (May 2026) 3 engineers, 1 go-to-market,
+  1 operations (Aug 2026: 7 people); row 12 (Series A plan, held until close) 7 / 2 / 3 (Oct 2026: 14 people, split from
+  the Oct team page); row 14 (Sep 2026) 12 / 3 / 4 (Nov 2026: 21 people; split judgment).'
+- 'Pay: engineering loaded $240K (salary $200K) through row 10 and $300K (salary $250K) from the Series A: the Series A
+  job listings quote $200K-$300K base for technical roles (Superb Crew, Sep 2026); the earlier figure is judgment. Go-to-market
+  $180K and operations $144K loaded: judgment (SF early-stage).'
+- 'Spend: rows 1 and 10 raise product spend for rented GPU sandboxes and then serving capacity (rows 1: $20K; 10: $60K incl.
+  $40K hosting); row 12 (Series A plan) $250K product incl. $200K GPU capacity ("demand outstripped GPU capacity", Superb
+  Crew) and $30K marketing. All judgment.'
+- 'Founder focus follows the comp_ai / periodic_labs rule: run share = 0.1 + 0.05 x floor(planned non-founders / 10); opening
+  build 0.45 / sell 0.3 / raise 0.05 / recruit 0.1; rows 12 and 14 (12 and 19 planned) 0.4 / 0.3 / 0.05 / 0.1. run.py moves
+  0.4 to raising while a raise is open. Weekly hours default.'
+- The free DeepSeek-OCR vision endpoints (Oct-Nov 2025) and the open-source CLI are omitted by judgment (no paid tier, no
+  usage figures); a $0 offer is encodable (cf. row 5). (R10-3; moved from source_not_encodable.)
+- The founder background keeps the Y Combinator Summer 2025 batch by design (hub consistency ruling 2026-11-20, AfterQuery
+  precedent; design_arena J1-5).
+source_approximations:
+- ARR checkpoints are scored as financials.arr; usage-billed inference counts as recurring.
+- Headcount checkpoints are total people including the two founders; team pages may omit interns and lag hires.
+- The Series A valuation (about $200M or higher, basis unknown) is scored as post-money at least $200M.
+source_not_encodable:
+- Hardware mix (AMD versus NVIDIA GPUs) and published benchmark results have no state field.
+source_disputed:
+- Founding year 2023 (StartupHub.ai) vs 2025 (YC, Sacra, GitHub organization); 2025 used.
+- Headcount at the Series A, under 10 (Superb Crew) vs 10 on the team page (2026-09-21); unscored.
+- Seed date 2025 (EveryDev.ai) vs announced Apr 2026 (company blog); the homepage dates the close to Sep-Oct 2025.
+valuation_basis: Series A valuation reported as about $200M or higher with no pre/post basis; scored as post-money at_least
+  $200M. Seed valuation undisclosed (unscored).

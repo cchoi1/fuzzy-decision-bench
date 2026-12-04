@@ -1,0 +1,129 @@
+schema_version: startup_replay_tape_v1
+company: AfterQuery
+opening_month: 2025-02
+last_evaluation_month: 2026-10
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 5
+        go_to_market: 0
+        operations_and_admin: 2
+      salary_offer:
+        engineering_and_product: 203125.0
+        operations_and_admin: 125000.0
+      marketing_spend: 5000.0
+      product_spend: 20000.0
+    build_focus:
+    - product_id: expert_data_platform
+      target: Build the expert-recruiting, task-design and quality-review pipeline that turns professionals' work into post-training,
+        RLHF and benchmark datasets for AI labs.
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: safe
+      amount: 3100000.0
+  - name: set_offer
+    args:
+      product_id: expert_data_platform
+      customer: AI labs and companies training foundation or domain-specific models (finance, law, consulting, healthcare)
+      customer_unit: company
+      price: 50000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: enterprise
+      group: enterprise
+- month: 2
+  decisions: []
+- month: 3
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 4
+  decisions: []
+- month: 5
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  plan:
+    founder_focus:
+      build: 0.25
+      sell: 0.3
+      raise: 0.05
+      recruit: 0.2
+    budget:
+      headcount_target:
+        engineering_and_product: 15
+        go_to_market: 4
+        operations_and_admin: 8
+      salary_offer:
+        engineering_and_product: 203125.0
+        go_to_market: 152777.77
+        operations_and_admin: 125000.0
+      marketing_spend: 20000.0
+      product_spend: 50000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 30000000.0
+- month: 10
+  decisions: []
+- month: 11
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 12
+  decisions: []
+- month: 13
+  decisions: []
+- month: 14
+  plan:
+    build_focus:
+    - product_id: expert_data_platform
+      target: Extend the expert-data pipeline to reinforcement-learning environments, evaluation suites, coding-agent development
+        environments and simulated workplace sandboxes, and grow the expert network and domain coverage.
+      share: 1.0
+  decisions: []
+- month: 15
+  decisions: []
+- month: 16
+  decisions: []
+- month: 17
+  decisions: []
+- month: 18
+  plan:
+    founder_focus:
+      build: 0.19
+      sell: 0.22
+      raise: 0.04
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 36
+        go_to_market: 10
+        operations_and_admin: 20
+      marketing_spend: 40000.0
+      product_spend: 100000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 200000000.0
+- month: 19
+  decisions: []
+- month: 20
+  decisions: []

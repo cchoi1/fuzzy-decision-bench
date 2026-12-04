@@ -1,0 +1,4 @@
+default:
+- - yc_bench_default_seed_1
+- - yc_bench_default_seed_2
+- - yc_bench_default_seed_3

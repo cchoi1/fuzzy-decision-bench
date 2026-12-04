@@ -1,0 +1,278 @@
+schema_version: startup_replay_package_v1
+company: Val Town
+split: shutdown
+opening_month: 2026-01
+opening_cutoff_date: '2026-01-31'
+rows: 8
+sector: ai_coding_tools (reasoning in source manifest evidence_boundary.market_conditioning; no developer-platform sector
+  exists)
+source_summary: 'Opening at the end of Jan 2026 (company age 41, counting from the Aug 2022 pre-seed), just before the first
+  public monthly investor update. The opening holds the two co-founders and three engineers, the hosted TypeScript platform
+  with its AI coding agent, MCP server and team workspaces, three recurring offers (Pro $10 a month to individual developers,
+  team plan $200 a month to startups, one enterprise contract), recurring revenue of about $10.8K a month (implied by the
+  company''s own March sales target, see assumptions), $7M raised ($1.5M pre-seed Aug 2022, $5.5M Accel-led seed Apr 2024)
+  and the Dec 2025 narrowing of its sales focus to lead-qualification automations for seed-stage technical founders. Scored
+  checkpoints: ARR (Apr and Jul 2026), headcount (Apr and Jul 2026), founder count (Jul 2026), cumulative raised at most
+  $7M and operating status (Sep 2026).'
+input_provenance:
+- input: opening clock (age 41, Jan 2026)
+  tag: contemporaneous
+  basis: blog.val.town/seed (pre-seed Aug 2022); blog index
+- input: opening recurring revenue $10.8k a month
+  tag: hindsight
+  basis: March goal of 11 x $200 for 20% growth (Feb update, 2026-03-17) / 1.02 Feb growth; Apr and May goals agree
+- input: revenue split Pro 300 / team 25 / enterprise 1 at $2,800
+  tag: judgment
+  basis: no counts disclosed; second enterprise sale in March implies one before; 5 Business lost in June
+- input: Pro price $10 a month at the opening
+  tag: contemporaneous
+  basis: Wayback snapshot of val.town/pricing, 2026-01-30 (Pro $8.33 a month billed yearly, $100 a year; $10 monthly per
+    the May 26, 2026 changelog's legacy price); same on 2025-12-19 and 2026-04-08
+- input: row 4 (May 2026) Pro price change to $25 a month for new users
+  tag: contemporaneous
+  basis: blog.val.town/changelog-05262026 (Pro to $25 a month or $250 a year for new users; existing users keep $10); the
+    2026-04-08 snapshot still shows $10 and the 2026-06-24 snapshot shows $25 ($21 a month yearly)
+- input: Pro opening customers 300 and 25 new last month (Pro revenue $3,000 kept)
+  tag: judgment
+  basis: revenue split unchanged; counts = $3,000 / $10; new-last-month scaled with the count (8% of base, the churn rate),
+    lead_rate by the migrate_v1 rule
+- input: team plan $167 a month billed yearly
+  tag: contemporaneous
+  basis: Jan 14, 2026 post (team plans from $167 a month yearly); val.town/pricing snapshot 2026-01-30
+- input: team plan $200 monthly price
+  tag: hindsight
+  basis: June 2026 update; Failory
+- input: use of $200 monthly at the Jan 2026 opening
+  tag: judgment
+  basis: assumes no team price change Jan-Jun 2026; the $167 yearly equivalent is consistent with ~$200 monthly
+- input: CEO function go_to_market
+  tag: judgment
+  basis: the CEO ran founder-led sales in 2026 (Feb-Apr updates)
+- input: three opening staff counted as engineering_and_product
+  tag: judgment
+  basis: About page titles (design-engineer, growth engineer, writer-engineer) are engineering roles; no go_to_market staff
+    reported
+- input: row 2 sold team-plan offer ($200, motion sold) and its row 3 retirement
+  tag: contemporaneous
+  basis: 'March update (blog.val.town/2026-mar): ~100 outreaches, dozens of meetings, goal of 11 team subscriptions; April
+    update (blog.val.town/2026-april): founder-led sales took too much time, shift to content'
+- input: opening cash $3.0M
+  tag: rule
+  basis: 'DECISIONS_BRIEF rule 2: $7M raised (seed post) less ~$4.0M spend to the opening; the staffing path behind the
+    burn (2 -> 4 -> 5-6 people, Newsletter 17 of 2024-05-29, CTO join Jan 2023) is judgment'
+- input: cap table (SAFE cap $12M, seed $22M pre)
+  tag: judgment
+  basis: amounts and dates contemporaneous (seed post); terms not disclosed
+- input: founder and staff pay
+  tag: judgment
+  basis: nothing disclosed
+- input: CTO joined_month 5 (Jan 2023, age 5 from the Aug 2022 origin)
+  tag: contemporaneous
+  basis: macwright.com/2023/01/27/valtown.html
+- input: opening business_strategy text (narrow lead-qualification focus for seed-stage B2B founders)
+  tag: contemporaneous
+  basis: 'source pitch statement, changed at age 40 (Dec 2025); the Jan 2026 blog posts (blog.val.town index: teams, MCP,
+    Townie v5, scoped databases) dated at or before the opening'
+- input: market tape (financing climate, sector heat, events)
+  tag: rule
+  basis: derived from replays/market_calendar.yaml (sector ai_coding_tools) by tools/derive_market_tapes.py
+- input: customer-group sales_cycle_months (0.3 / 1.0 / 6.0) and decisions_per_seller (0 / 25 / 3)
+  tag: rule
+  basis: replays_v1/migrate_v1.py defaults by segment (the source left sales_cycle_months null); nothing sourced
+- input: opening team 2 founders + 3 engineers
+  tag: hindsight
+  basis: '''Team size: 5'' (Feb 2026 update); About page roles'
+- input: row 3 COO search (hire_key_person, operations_and_admin)
+  tag: hindsight
+  basis: 'April update ''5 (+1 starting in June)''; May update: joined in June; About page lists a COO'
+- input: COO salary $150k and equity 0.01
+  tag: judgment
+  basis: nothing disclosed; salary as the earlier operations offer; ~1% is a common grant for a non-founder executive at
+    a seed company (comparables)
+- input: opening and window spend
+  tag: judgment
+  basis: nothing disclosed; hosting and AI inference $20k in product_spend is base hosting (mostly free-plan users), while
+    the offers' gross margins carry the variable cost of serving paying customers, as state.yaml defines the two fields,
+    so no cost is counted twice (F-4)
+- input: row 1 enterprise pursuit
+  tag: contemporaneous
+  basis: Feb 2026 update (one large enterprise opportunity, PE analyst agent)
+- input: row 2 founder focus sell 0.6
+  tag: judgment
+  basis: 'March update: ~100 outreaches, dozens of meetings; April: founder-led sales took too much time'
+- input: row 5 founder focus build 0.5, sell 0.3, recruit 0.1
+  tag: judgment
+  basis: 'judgment (agent), F-3: COO joined June (May update); the opening''s recruit 0.1 is the level for open engineering
+    roles without an executive search; the June update still lists one open infra-engineer role'
+- input: founder focus run share 0.1 (opening and rows 2-5); raise 0.0 at the opening
+  tag: rule
+  basis: principle 6, roster rule run = 0.1 + 0.05 x floor(planned non-founders / 10); raise 0 because no raise after Apr
+    2024 is reported; the build/sell/recruit split is judgment
+- input: offer funnel rates (lead, referral, win, churn, expansion) and gross margins 0.7 / 0.7 / 0.6
+  tag: rule
+  basis: migrate_v1 defaults from the source offers (new logos last month and win rate set lead_rate); the enterprise inbound
+    funnel is zeroed by the port (one contract before 2026, the second sold through the row-1 pursuit); nothing sourced
+- input: strategy and build-target text rows 1-8
+  tag: contemporaneous
+  basis: monthly investor updates Feb-Jul 2026; Access (2026-08-14), connectors (2026-09-02), changelog 2026-09-10
+- input: no raise
+  tag: contemporaneous
+  basis: no round or attempt reported after the Apr 2024 seed
+- field: customer_groups.consumer.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 3000000.0)'
+- field: customer_groups.consumer.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 900000000.0)'
+- field: customer_groups.enterprise.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 30000.0)'
+- field: customer_groups.enterprise.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 700000000.0)'
+- field: customer_groups.small_business.buyer_accounts
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 20000.0)'
+- field: customer_groups.small_business.tam_annual_usd
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 50000000.0)'
+- field: products.platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 7000.0)'
+- field: products.platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: products.platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.02)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+input_determined_checkpoints:
+- step: 3
+  metric: total_headcount
+  input: headcount_target 3 engineers + COO search (hire_key_person, row 3, Apr) + 2 founders = cap 6; join timing is the
+    world model's
+  kind: input_capped
+- step: 6
+  metric: total_headcount
+  input: headcount_target 3 engineers + COO search (row 3) + 2 founders = cap 6
+  kind: input_capped
+- step: 6
+  metric: active_founders
+  input: two founders in the opening; fails only if the world model removes one
+  kind: determined
+- step: 8
+  metric: cumulative_raised
+  input: opening rounds $7M and no raise in the tape; fails only if the world model brings in unsolicited capital
+  kind: determined
+- step: 8
+  metric: status
+  input: opening cash $3.0M at ~27 months runway, no shut_down row; fails only if the world model runs cash out or ends
+    the company
+  kind: determined
+opening_assumptions:
+  clock: company_age_months 41 at end of Jan 2026 (age 0 = Aug 2022, the pre-seed). Row k = activity in 2026-01 + k (row
+    1 = Feb 2026, row 8 = Sep 2026). Cutoff 2026-01-31.
+  founders: 'CEO (go_to_market: ran founder-led sales in 2026) and CTO (engineering_and_product), both listed as co-founders
+    on the About page; backgrounds from stevekrouse.com and macwright.com with names and employer names left out; equity
+    0.3 each (founders_fraction 0.6, assumed).'
+  founder_pay: ASSUMED $180,000 loaded each (salary = loaded / 1.2).
+  founder_reputation: 'rubric 0.6 (LAT-1): Accel-led $5.5M seed (Apr 2024) with angels who founded major developer platforms;
+    a known developer-tools community figure; no exit.'
+  founder_focus: opening build 0.5, sell 0.3, raise 0.0, recruit 0.1, leaving 0.1 to run the company (principle 6; roster
+    rule run share = 0.1 + 0.05 x floor(planned non-founders / 10) = 0.1 for 3-4 staff); raise 0 because no fundraising
+    attempt after the Apr 2024 seed is reported; row 2 build 0.2, sell 0.6 (March founder-led sales); row 3 build 0.4, sell
+    0.3, recruit 0.2 (switch to content; COO hire); row 5 build 0.5, sell 0.3, recruit 0.1 (COO joined). Run share 0.1 throughout.
+  team: 3 non-founder engineers at $216,000 loaded (assumed pay); total 5 with founders, the Feb 2026 update's team of 5.
+  cash: $3,000,000 by the raised-minus-burn rule (see source_assumptions; range $2.5M-$3.5M); never disclosed.
+  cap_table: seed; pre-seed SAFE $1.5M at an assumed $12M cap (age 0) and seed priced $5.5M at an assumed $22M pre-money
+    (age 20, Apr 2024); founders 0.6, employees 0.1 (assumed).
+  product: hosted TypeScript platform with AI coding agent, MCP server and team workspaces; generally available (rubric
+    LAT-1, readiness 0.8 of a 20,000-hour platform scope, quality 1.5; effective_hours 16,000 = 0.8 x 20,000 so the engine's
+    readiness = min(1, effective / difficulty) keeps 0.8).
+  offers: Pro $10 a month to individual developers (300 paying, 25 new last month, ASSUMED; lead_rate 68.33 = 25 / 0.3 win
+    - 0.05 referral x 300, the migrate_v1 rule); team plan $200 a month to startups (25 paying, 2 new last month, ASSUMED);
+    one enterprise contract at $2,800 a month (ASSUMED), inbound enterprise funnel zero. Recurring revenue $10,800 a month
+    = end-February MRR implied by the March target ($11,000) / 1.02.
+  spend: marketing $5k; product spend $25k (research $5k + hosting and AI inference $20k; G&A $5k covered by per-employee
+    overhead).
+  market: 'climate, heat and opening events from replays/market_calendar.yaml (sector ai_coding_tools); competitor summary:
+    deployment platforms, no-code tools, AI app builders and coding agents, no figures.'
+source_assumptions:
+- 'Month convention: row k is calendar month 2026-01 + k (row 1 = 2026-02, row 8 = 2026-09); checkpoint k is that month.
+  company_age_months 41 at the opening (age 0 = Aug 2022, the pre-seed; incorporation month not known).'
+- 'Founders: two. CEO and co-founder (Steve Krouse; founded the Future of Coding podcast and community and The Coding Space
+  after-school program, stevekrouse.com) and CTO and co-founder (Tom MacWright; joined Jan 2023; Mapbox 2009-2017, first
+  employee of Observable 2017-2019, Placemark; macwright.com). CEO function set to go_to_market (he ran founder-led sales
+  in 2026), CTO engineering_and_product.'
+- 'Team at the opening: 2 founders + 3 engineers = 5, the Feb 2026 investor update''s "Team size: 5" (published Mar 17,
+  2026; hindsight for the opening). The three are the About page''s design-engineer, growth engineer and writer-engineer.'
+- 'Recurring revenue at the opening ASSUMED $10,800 a month (range $9,500-$12,500): the March goal of 11 team subscriptions
+  at $200 "to hit 20% MoM growth" implies end-February MRR of 11 x 200 / 0.2 = $11,000; February grew 2%, so end-January
+  is about $10,800. The April goal (14 x $200 for 20% = $14,000 at end-March vs $11,000 x 1.21 = $13,310) and the May goal
+  (15 x $200 = $15,000 vs $14,375) agree within 5%.'
+- 'Split of that revenue ASSUMED (no counts disclosed): Pro 300 individuals x $10 = $3,000 (range 150-625); team plan 25
+  startups x $200 = $5,000 (range 12-40; five Business customers were lost in June 2026, so the base was well above five);
+  one enterprise contract at $2,800 a month (range $1,500-$4,500; the March 2026 enterprise sale was the "second", so one
+  existed before; the February opportunity was expected to add ~40% of revenue, about $4,300).'
+- 'Prices: Pro $10 a month ($100 a year, shown as $8.33 a month on yearly billing) at the opening: Wayback snapshots of
+  val.town/pricing of 2025-12-19, 2026-01-30 and 2026-04-08. The changelog of May 26, 2026 (blog.val.town/changelog-05262026)
+  raised Pro to $25 a month ($250 a year) for new users; existing Pro users keep the legacy $10 forever. Modelled as a set_offer
+  price change in row 4 (May 2026): the engine carries existing customers'' revenue and prices only new customers at the
+  new rate, which matches the grandfathering. Business/team $200 a month (June 2026 update; Failory); the Jan 2026 blog
+  and the pricing page say team plans start at $167 a month (yearly billing).'
+- 'Opening cash $3.0M by the raised-minus-burn rule (DECISIONS_BRIEF rule 2; range $2.5M-$3.5M): $7M raised less about $4.0M
+  of spend over 41 months. Staffing path (judgment from dated posts): about 2 people Aug 2022-Jan 2023 (~$35K a month, ~$0.2M),
+  about 4 from early 2023 (an early newsletter reports the team doubling from 2 to 4; CTO joined Jan 2023) at ~$80K a month
+  to Apr 2024 (~$1.2M), 5-6 from May 2024 (Newsletter 17, May 29, 2024: a founding design engineer full-time and a part-time
+  summer engineer joined) to the opening team of 5, at about the opening burn of ~$115-130K a month for 21 months (~$2.6M);
+  total ~$4.0M. No cash, burn or runway was ever disclosed.'
+- 'Cap table ASSUMED: pre-seed SAFE $1.5M at a $12M cap converted in the seed; seed priced at $22M pre / $27.5M post (closed
+  age 20, Apr 2024); founders 0.6, pool 0.1. No terms were disclosed.'
+- 'Pay ASSUMED: founders $150K salary ($180K loaded), engineers $180K salary ($216K loaded), COO hire $150K salary ($180K
+  loaded); Brooklyn seed company, nothing disclosed.'
+- 'Non-payroll spend ASSUMED: hosting and AI inference $20K a month, research $5K, marketing $5K, G&A $5K.'
+- 'founder_reputation: rubric value 0.6 (LAT-1, frozen rubric; the source enum said emerging): Accel-led seed with well-known
+  developer-tools angels (GitHub, Vercel, Heroku founders among them, blog.val.town/seed) but no prior venture exit.'
+- 'Rows 1-8 follow the monthly investor updates (Feb-Jul 2026) and the dated blog posts (Aug-Sep 2026): row 1 positioning
+  and the enterprise pursuit (Feb update); row 2 founder-led sales (about 100 outreaches and dozens of meetings in March:
+  founder focus sell 0.6, ASSUMED shares; a sold team-plan offer opened for that outreach) and onboarding work; row 3 the
+  Claude Code + MCP positioning and the switch from founder-led sales to content (Apr update: the sold team-plan offer is
+  retired) and the COO search (hire_key_person, April, when the update announced the hire; joined June); rows 4-8 product
+  work from the updates and changelogs.'
+- 'No raise is authored: no source reports a fundraising attempt after the Apr 2024 seed.'
+source_approximations:
+- ARR checkpoints chain company-reported monthly growth rates from an end-February MRR implied by the company's own sales
+  targets; the targets may have been rounded, so the level carries about +/-10%.
+- Feb-Apr growth was reported as revenue growth and May-Jul as ARR growth; both are read as recurring revenue.
+source_not_encodable:
+- Free plan (most users pay nothing; not a paying customer).
+- Annual billing of the team plan ($167 a month equivalent).
+- 14-day free trials (Sep 2026), the free-plan limit on private code (May 2026) and the cron-trigger limit (Sep 2026) are
+  packaging changes; they are stated as build-target intentions.
+- The redesign of team pricing toward per-seat (planned June 2026, not shipped by Sep 2026).
+- Consulting and custom builds for prospects (the Feb update calls consulting a distraction).
+- SOC 2 Type II audit (Jul 2026), stated as a build target.
+source_disputed:
+- 'Total raised: $7M (company seed post: $1.5M + $5.5M; Failory; HN) vs $5.5M (VCBacked lists the seed only).'
+- 'Co-founders: CEO and CTO (About page, macwright.com). An early engineer pictured in the 2024 seed post is described elsewhere
+  as the first employee, not a co-founder.'

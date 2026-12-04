@@ -1,0 +1,384 @@
+action_evidence_schema_version: nfl_head_coach_action_evidence_v1
+replay_id: coughlin_new_york_giants
+access: authoring_input
+note: 'The ONLY permitted authoring input for this replay''s action tape. Season outcomes are deliberately
+  absent: an action tape written with knowledge of what happened is a fit, not a validation. Do not read
+  ground_truth.yaml or provenance.yaml while authoring.'
+opening_identity:
+  offensive_scheme: null
+  defensive_scheme: null
+  caveat: Scheme labels are constrained judgment calls made from reporting on team identity, not sourced
+    facts. Several have a defensible alternative. Treat them as a starting point, not a constraint.
+cap_mechanics:
+  opening_cap_space_usd_millions: 20.0
+  opening_USABLE_room_usd_millions: 18.0
+  usable_room_note: BUDGET AGAINST THIS NUMBER IN EVERY SEASON, not the headline figure and not something
+    larger later. The engine holds $2.0M back as a safety floor, so a team showing $20.0M of cap space
+    can only commit $18.0M. Opening dead money is still charged in later seasons -- two runs aborted at
+    season 1 assuming it had rolled off -- so treat this as the ceiling throughout unless you have freed
+    a star's cap hit by cutting or trading them.
+  warning: This environment models only about $70M of discretionary room above a roster floor, NOT a full
+    NFL cap sheet. Real contract values are on a different scale and must not be copied into extension_spend.
+  reservation_costs:
+    fa_push=star_push: reserves $14.0M
+    fa_push=elite_push: reserves $28.0M
+    trade_push=star_push: reserves $14.0M per target, up to 2 targets ($28.0M max)
+    trade_push=elite_push: reserves $28.0M per target, up to 2 targets ($56.0M max)
+    extension_spend: 'an extension costs the star''s market hit: $28.0M elite, $14.0M star'
+  hard_rule: extension_spend + fa reservation + trade reservation must stay at or below the usable room,
+    or the run ABORTS at that season. Room is recomputed each season as $70M minus star cap hits minus
+    THAT season's dead money, so opening dead money rolls off and later seasons usually have MORE room.
+    Star cap hits are what carry forward. When unsure, take the lower tier.
+  roster_star_ids:
+  - star_id: S-RB-1
+    position: rb
+    tier: elite
+    extension_cost_usd_millions: 28.0
+    contract_years_left: 7
+    leaves_for_nothing_after_season: 6
+    dead_money_if_cut_usd_millions: 50.4
+  - star_id: S-WR_TE-1
+    position: wr_te
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 3
+    leaves_for_nothing_after_season: 2
+    dead_money_if_cut_usd_millions: 10.8
+  - star_id: S-DL-1
+    position: dl
+    tier: elite
+    extension_cost_usd_millions: 28.0
+    contract_years_left: 8
+    leaves_for_nothing_after_season: 7
+    dead_money_if_cut_usd_millions: 57.6
+  roster_expiry_note: '`leaves_for_nothing_after_season` is the last season each star is on the roster.
+    Extend before then or they walk and the engine replaces them only if a push happens to roll a hit.'
+  roster_note: These are the only ids star_moves may reference at season 0. Match a roster move to a star
+    by POSITION GROUP -- the evidence names real players, the roster uses opaque ids. A team with no star
+    at a position simply cannot express a star move there.
+seasons:
+- season: 2006
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Signed LB LaVar Arrington, a three-time Pro Bowler released by Washington
+      move_type: cut
+      position_group: lb
+    - text: Signed CB Sam Madison, a four-time Pro Bowler released by Miami
+      move_type: cut
+      position_group: sec
+    - text: Signed S Will Demps from Baltimore
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed CB R. W. McQuarters from Detroit
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed LB Brandon Short from Carolina
+      move_type: fa_signing
+      position_group: lb
+    - text: Drafted DE Mathias Kiwanuka 32nd overall, and WR Sinorice Moss in round 2
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2007
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Promoted QB coach Kevin Gilbride to offensive coordinator, replacing John Hufnagel
+      move_type: coaching_change
+      position_group: qb
+    - text: Hired DC Steve Spagnuolo, replacing Tim Lewis
+      move_type: coaching_change
+      position_group: null
+    - text: RB Tiki Barber retired to go into broadcasting
+      move_type: departure
+      position_group: rb
+    - text: TE Visanthe Shiancoe left in free agency for Minnesota
+      move_type: fa_signing
+      position_group: wr_te
+    - text: CB Frank Walker left in free agency for Green Bay
+      move_type: fa_signing
+      position_group: sec
+    - text: Drafted CB Aaron Ross 20th overall, and WR Steve Smith in round 2
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2008
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: DE Michael Strahan retired on June 9, 2008 after fifteen seasons
+      move_type: departure
+      position_group: dl
+    - text: LB Kawika Mitchell left in free agency
+      move_type: fa_signing
+      position_group: lb
+    - text: S Gibril Wilson left in free agency
+      move_type: fa_signing
+      position_group: sec
+    - text: LB Reggie Torbor left in free agency
+      move_type: fa_signing
+      position_group: lb
+    - text: DT William Joseph left in free agency for Oakland
+      move_type: fa_signing
+      position_group: dl
+    - text: Drafted S Kenny Phillips 31st overall
+      move_type: other
+      position_group: sec
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2009
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Promoted LB coach Bill Sheridan to defensive coordinator on January 19, 2009
+      move_type: coaching_change
+      position_group: lb
+    - text: Signed DE Chris Canty from Dallas, who moved inside to defensive tackle
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed QB David Carr
+      move_type: fa_signing
+      position_group: qb
+    - text: Released WR Plaxico Burress on April 3, 2009
+      move_type: cut
+      position_group: wr_te
+    - text: Drafted WR Hakeem Nicks 29th overall
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2010
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Hired DC Perry Fewell on January 14, 2010, replacing Bill Sheridan
+      move_type: coaching_change
+      position_group: null
+    - text: Signed S Antrel Rolle, 5 years / $37M, on March 5, 2010
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed QB Jim Sorgi on March 9, 2010
+      move_type: fa_signing
+      position_group: qb
+    - text: Signed S Deon Grant on April 1, 2010
+      move_type: fa_signing
+      position_group: sec
+    - text: Re-signed P Jeff Feagles on April 1, 2010 for his seventh Giants season
+      move_type: extend
+      position_group: null
+    - text: Released LB Antonio Pierce, who then retired
+      move_type: cut
+      position_group: lb
+    - text: Drafted DE Jason Pierre-Paul 15th overall, and DT Linval Joseph in round 2
+      move_type: other
+      position_group: dl
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: uncapped_league_year
+- season: 2011
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Extended RB D. J. Ware, 2 years, on March 2, 2011
+      move_type: extend
+      position_group: rb
+    - text: Extended WR Domenik Hixon, 1 year, on March 3, 2011
+      move_type: extend
+      position_group: wr_te
+    - text: Extended WR Darius Reynaud, 2 years, on March 3, 2011
+      move_type: extend
+      position_group: wr_te
+    - text: DT Barry Cofield left in free agency for Washington
+      move_type: fa_signing
+      position_group: dl
+    - text: TE Kevin Boss left in free agency for Oakland
+      move_type: fa_signing
+      position_group: wr_te
+    - text: WR Steve Smith left in free agency for Philadelphia
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Drafted CB Prince Amukamara 19th overall, and DT Marvin Austin in round 2
+      move_type: other
+      position_group: dl
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2012
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Re-signed CB Terrell Thomas to a four-year deal
+      move_type: extend
+      position_group: sec
+    - text: Re-signed P Steve Weatherford to a five-year deal
+      move_type: extend
+      position_group: null
+    - text: Re-signed LB Chase Blackburn
+      move_type: extend
+      position_group: lb
+    - text: Re-signed WR Domenik Hixon
+      move_type: extend
+      position_group: wr_te
+    - text: WR Mario Manningham left in free agency for San Francisco
+      move_type: fa_signing
+      position_group: wr_te
+    - text: RB Brandon Jacobs left in free agency for San Francisco
+      move_type: fa_signing
+      position_group: rb
+    - text: CB Aaron Ross left in free agency for Jacksonville
+      move_type: fa_signing
+      position_group: sec
+    - text: Drafted RB David Wilson 32nd overall
+      move_type: other
+      position_group: rb
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2013
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Re-signed OT Will Beatty, 5 years / $38.75M
+      move_type: extend
+      position_group: ol
+    - text: Signed DE Cullen Jenkins from Philadelphia, 3 years / $8M
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed TE Brandon Myers from Oakland
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed K Josh Brown from Cincinnati
+      move_type: fa_signing
+      position_group: null
+    - text: RB Ahmad Bradshaw left for Indianapolis and DE Osi Umenyiora left for Atlanta
+      move_type: departure
+      position_group: rb
+    - text: Drafted OT Justin Pugh 19th overall, and DT Johnathan Hankins in round 2
+      move_type: other
+      position_group: ol
+    - text: Extended WR Victor Cruz on July 9, 2013, through the 2018 season (in-summer, not March)
+      move_type: extend
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2014
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Hired OC Ben McAdoo on January 15, 2014, after Kevin Gilbride retired on January 2
+      move_type: departure
+      position_group: null
+    - text: Signed CB Dominique Rodgers-Cromartie, 5 years / $35M
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed G Geoff Schwartz, 4 years / $16.8M
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed RB Rashad Jennings, 4 years / $10M
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed LB Jameel McClain, 2 years / $4.5M
+      move_type: fa_signing
+      position_group: lb
+    - text: Signed DE Robert Ayers, 2 years / $3.75M
+      move_type: fa_signing
+      position_group: dl
+    - text: Drafted WR Odell Beckham Jr. 12th overall
+      move_type: other
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2015
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Fired DC Perry Fewell on January 7, 2015
+      move_type: coaching_change
+      position_group: null
+    - text: Hired DC Steve Spagnuolo on January 15, 2015, returning after his 2007-2008 stint
+      move_type: coaching_change
+      position_group: null
+    - text: Signed RB Shane Vereen from New England
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed WR Dwayne Harris from Dallas
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed LB Jonathan Casillas
+      move_type: fa_signing
+      position_group: lb
+    - text: Released DE Mathias Kiwanuka
+      move_type: cut
+      position_group: dl
+    - text: S Antrel Rolle left for Chicago and CB Walter Thurmond left for Philadelphia
+      move_type: departure
+      position_group: sec
+    - text: Drafted OT Ereck Flowers 9th overall, then traded up into pick 33 for S Landon Collins
+      move_type: trade_in
+      position_group: ol
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+inference_guidance:
+  observable:
+  - star_moves -- extensions, cuts and trades are public record
+  - coordinator_moves -- hires and firings are public record
+  - draft_strategy -- a first-round trade up or down is public record
+  - set_offensive_scheme / set_defensive_scheme -- reconstruct from identity
+  inferred:
+  - set_posture -- no team announces a posture; infer from public messaging
+  - set_tank_stance -- infer from behaviour, not from statements
+  - cap_budget.fa_push / trade_push -- infer the tier from actual spend
+  - cap_budget.extension_spend -- use the real first-year cap hit where known
+  rule: Classify every field in the inference report. A field you cannot infer above low confidence takes
+    the schema's neutral default and the report says so. A neutral default is honest; a confident guess
+    is not.

@@ -1,0 +1,166 @@
+schema_version: startup_replay_tape_v1
+company: Comp AI
+opening_month: 2025-02
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    build_focus:
+    - product_id: compliance_platform
+      target: Build the open-source platform toward a public launch - pre-mapped SOC 2, ISO 27001 and GDPR controls,
+        integrations that collect evidence automatically, continuous monitoring, and risk and vendor management.
+      share: 1.0
+  decisions: []
+- month: 2
+  plan:
+    budget:
+      marketing_spend: 3000.0
+      product_spend: 8000.0
+    build_focus:
+    - product_id: compliance_platform
+      target: Open sign-up to everyone - get started in minutes without sales calls or upfront annual contracts,
+        connect the tech stack for an instant overview, and collect evidence automatically for SOC 2, ISO 27001
+        and GDPR.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product_id: compliance_platform
+      customer: Startups and small software companies that set up SOC 2, ISO 27001 or GDPR compliance themselves
+      customer_unit: company
+      price: 199.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: self_serve
+    bind:
+      offer: compliance_platform|small_business
+      group: small_business
+- month: 3
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 2
+        go_to_market: 1
+        operations_and_admin: 1
+      salary_offer:
+        engineering_and_product: 125000.0
+        go_to_market: 100000.0
+        operations_and_admin: 83333.33
+      marketing_spend: 10000.0
+      product_spend: 15000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: safe
+      amount: 2600000.0
+- month: 4
+  decisions:
+  - name: set_offer
+    args:
+      product_id: compliance_platform
+      customer: Companies of up to 25 people that want experts to run SOC 2, ISO 27001 or HIPAA compliance for them,
+        with the third-party audit included, on a 12-month minimum term
+      customer_unit: company
+      price: 997.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: sold
+    bind:
+      offer: compliance_platform|mid_market
+      group: mid_market
+- month: 5
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  plan:
+    founder_focus:
+      build: 0.35
+      sell: 0.3
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 5
+        go_to_market: 2
+        operations_and_admin: 3
+      marketing_spend: 24500.0
+      product_spend: 30000.0
+  decisions: []
+- month: 10
+  decisions: []
+- month: 11
+  decisions: []
+- month: 12
+  plan:
+    founder_focus:
+      build: 0.3
+      sell: 0.3
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 9
+        go_to_market: 5
+        operations_and_admin: 6
+  decisions: []
+- month: 13
+  decisions: []
+- month: 14
+  decisions: []
+- month: 15
+  decisions: []
+- month: 16
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.25
+      raise: 0.1
+      recruit: 0.15
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 34000000.0
+      accept_at: 0.0
+- month: 17
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.25
+      raise: 0.1
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 20
+        go_to_market: 15
+        operations_and_admin: 12
+      salary_offer:
+        engineering_and_product: 150000.0
+        go_to_market: 116666.67
+        operations_and_admin: 91666.67
+      marketing_spend: 60000.0
+      product_spend: 60000.0
+  decisions: []
+- month: 18
+  decisions: []
+- month: 19
+  plan:
+    build_focus:
+    - product_id: compliance_platform
+      target: Build AI agents that monitor security and compliance continuously between audits, instead of preparing
+        evidence only once a year.
+      share: 1.0
+  decisions: []
+- month: 20
+  decisions: []
+- month: 21
+  decisions: []

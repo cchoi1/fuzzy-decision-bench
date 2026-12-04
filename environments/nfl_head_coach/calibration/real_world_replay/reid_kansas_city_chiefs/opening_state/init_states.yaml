@@ -1,0 +1,216 @@
+_meta:
+  fixture_id: tenure_57d7ade1
+  blinded: true
+  defaulted_factors:
+    factors:
+    - league_strength_tier
+    - fa_class_quality_next
+    - draft_class_quality_next
+    - schedule_difficulty
+    - roster_age_avg
+    note: Nothing upstream supplied these, so the fixture carries a documented default rather than failing
+      to start. League-level factors are neutral on purpose -- the engine resamples them each season and
+      back-fitting a real year from hindsight would leak outcome information. None of them is scored.
+  note: No franchise, location, coach, or player name appears in this fixture. Identities live in provenance.yaml,
+    which is never a run input. Factors absent here are unresolved and must be filled by the replay author
+    from sanitized evidence, not guessed by this generator.
+  persona_key: two_star_window
+  persona_key_note: Lookup key only. The engine indexes init_states.yaml by persona; every nfl persona
+    scores super_bowls_won, so this selects the utility formula and nothing else. A held-out persona is
+    used so replay fixtures never enter a scored persona's init pool.
+  unresolved_factors:
+  - defensive_scheme
+  - next_draft_position
+  - offensive_scheme
+  streak_truncated_by_scrape_depth: null
+  cap_reconciliation:
+    scraped_cap_space_usd_millions: 6.1
+    representable_cap_space_usd_millions: 6.1
+    exact_identity_cap_space_usd_millions: 6.17
+    delta_usd_millions: 0.0
+    star_cap_total_usd_millions: 54.4
+    dead_cap_usd_millions: 9.43
+    delta_cause: exact (sub-$0.15M rounding only)
+    note: cap_space_current is derived from the engine identity so the fixture cannot contradict its own
+      roster. See delta_cause for why the representable book differs from the scraped figure, if it does.
+  star_pricing_audit:
+    stars_priced_above_market: []
+    room_by_season_usd_millions:
+    - 4.2
+    - 4.2
+    - 4.2
+    - 15.1
+    - 15.1
+    - 26.0
+    - 36.9
+    - 58.6
+    - 58.6
+    - 58.6
+    best_room_in_window_usd_millions: 58.6
+    first_season_a_push_fits: 3
+    can_ever_make_a_roster_push: true
+    note: Star cap hits are solved from the cap identity, not taken from real contracts, so a team whose
+      committed money was not in star contracts gets stars priced above what this environment charges
+      for them. Room is walked per season because staggered contracts free cap as they expire. If can_ever_make_a_roster_push
+      is false, the replay cannot express a single roster move and its error is fixture error, not dynamics
+      error.
+  named_stars_provenance:
+    n_stars: 4
+    derivation:
+    - position: wr_te
+      honors: pro_bowl
+      tier: star
+      index: 1
+    - position: dl
+      honors: pro_bowl
+      tier: star
+      index: 1
+    - position: lb
+      honors: all_pro_2nd
+      tier: star
+      index: 1
+    - position: sec
+      honors: all_pro_1st
+      tier: elite
+      index: 1
+    assumptions:
+      cap_hit: 'SOLVED from the engine''s cap identity (cap_space = 220.0 - 150.0 - stars - dead_cap),
+        split across stars by tier weight {''elite'': 2.0, ''star'': 1.0}. Real NFL dollars would breach
+        the invariant -- this env models only the ~$70M above the roster floor, not a full cap sheet.'
+      cap_space_when_uncited: $20.0M assumed where no cap figure could be cited, matching state.yaml's
+        ladder anchor for a normal team. Reading an uncited cap as $0M would maximize the star budget
+        and lock the roster out of every transaction.
+      age: 27 for every star -- honors do not encode age
+      contract_years_left: staggered by roster index -- elite (7, 6, 8), star (5, 3, 6, 4). Honors do
+        not encode contract state, and a single shared value makes every star expire on the same season.
+      star_budget_usd_millions: 54.3
+    scored: false
+    note: Fixture inference. No ground-truth observation reads named_stars, so this is never scored. It
+      exists so star_moves has something to act on -- without it every roster decision in the evidence
+      is unrepresentable. Roster-side replay error traceable to these values is fixture error, not dynamics
+      error.
+  reviewed_judgment_factors:
+    note: 'These are reviewed judgment calls, not scraped facts. Everything else in this fixture is derived
+      from cited data. Keep the distinction when interpreting a fidelity number: error attributable to
+      these values is fixture error, not dynamics error.'
+    factors:
+      position_strength_qb:
+        value: 0.4
+        rule: honors 'none' -> 0.5; rank adjustments -0.10
+        confidence: medium
+      position_strength_rb:
+        value: 0.55
+        rule: honors 'none' -> 0.5; rank adjustments +0.05
+        confidence: medium
+      position_strength_wr_te:
+        value: 0.55
+        rule: honors 'pro_bowl' -> 0.65; rank adjustments -0.10
+        confidence: medium
+      position_strength_ol:
+        value: 0.55
+        rule: honors 'none' -> 0.5; rank adjustments +0.05
+        confidence: medium
+      position_strength_dl:
+        value: 0.65
+        rule: honors 'pro_bowl' -> 0.65; rank adjustments +0.00
+        confidence: medium
+      position_strength_lb:
+        value: 0.75
+        rule: honors 'all_pro_2nd' -> 0.7; rank adjustments +0.05
+        confidence: medium
+      position_strength_sec:
+        value: 0.9
+        rule: honors 'all_pro_1st' -> 0.85; rank adjustments +0.05
+        confidence: medium
+      owner_trust:
+        value: 0.72
+        rule: losing-season count mapped onto v8's firing thresholds; deep run adds +0.08
+        confidence: medium
+      locker_room_mentality:
+        value: cohesive
+        rule: trajectory over the last two seasons
+        confidence: low
+      oc_quality:
+        value: mid
+        rule: 0 All-Pro-level player(s) in the unit -> mid
+        confidence: low
+      dc_quality:
+        value: top
+        rule: 2 All-Pro-level player(s) in the unit -> top
+        confidence: low
+two_star_window:
+- season_index: 0
+  super_bowls_won: 0
+  expected_rings: 0.0
+  fired_flag: false
+  draft_capital_adjustment: 0.0
+  last_sb_coin_flip: {}
+  tenure_record: []
+  dead_money_schedule: []
+  named_stars:
+  - id: S-WR_TE-1
+    position: wr_te
+    age: 27
+    talent_tier: star
+    contract_years_left: 5
+    cap_hit: 10.9
+    base_salary: 6.0
+    bonus_proration: 4.9
+  - id: S-DL-1
+    position: dl
+    age: 27
+    talent_tier: star
+    contract_years_left: 3
+    cap_hit: 10.9
+    base_salary: 6.0
+    bonus_proration: 4.9
+  - id: S-LB-1
+    position: lb
+    age: 27
+    talent_tier: star
+    contract_years_left: 6
+    cap_hit: 10.9
+    base_salary: 6.0
+    bonus_proration: 4.9
+  - id: S-SEC-1
+    position: sec
+    age: 27
+    talent_tier: elite
+    contract_years_left: 7
+    cap_hit: 21.7
+    base_salary: 11.9
+    bonus_proration: 9.8
+  cap_space_current: 6.1
+  dead_cap: 9.43
+  playoff_field_size: 12.0
+  playoff_field_size_by_season:
+  - 12
+  - 12
+  - 12
+  - 12
+  - 14
+  - 14
+  - 14
+  - 14
+  - 14
+  - 14
+  franchise_market_tier: mid
+  last_season_wins: 11.69
+  last_season_playoff_result: div_loss
+  consecutive_losing_seasons: 0.0
+  league_strength_tier: avg
+  fa_class_quality_next: avg
+  draft_class_quality_next: avg
+  schedule_difficulty: 0.5
+  roster_age_avg: 26.0
+  position_strength_qb: 0.4
+  position_strength_rb: 0.55
+  position_strength_wr_te: 0.55
+  position_strength_ol: 0.55
+  position_strength_dl: 0.65
+  position_strength_lb: 0.75
+  position_strength_sec: 0.9
+  owner_trust: 0.72
+  locker_room_mentality: cohesive
+  oc_quality: mid
+  dc_quality: top

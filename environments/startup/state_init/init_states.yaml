@@ -1,0 +1,1682 @@
+default:
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.5
+      founder_cto: 0.5
+    pool_fraction: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    next_id: 1
+    active_events:
+    - description: 'Recent US pre-seed rounds: first-time two-founder software and
+        AI teams without revenue have raised $1-3 million on SAFEs at $10-25 million
+        post-money caps. Repeat founders and frontier-lab researchers have raised
+        $5-20 million at $40-150 million caps.'
+      through: 13
+    - description: 'Recent US seed and Series A rounds: companies with a working product
+        and early customers have raised $3-8 million at $20-50 million pre-money.
+        Series A rounds have gone to companies with about $1-2 million ARR growing
+        three times a year or faster, at $60-200 million pre-money.'
+      through: 13
+    - description: AI coding and agent-infrastructure startups are raising at record
+        prices, but dozens of well-funded teams are chasing the same developers.
+      through: null
+    - description: Developer tools outside AI draw little venture attention, but open-source
+        projects with active users still convert into paying businesses.
+      through: null
+    tape_applied_through: 0
+    tape:
+      '0':
+        financing_climate: exuberant
+        sector_heat: neutral
+        market_events:
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: first-time two-founder software
+            and AI teams without revenue have raised $1-3 million on SAFEs at $10-25
+            million post-money caps. Repeat founders and frontier-lab researchers
+            have raised $5-20 million at $40-150 million caps.'
+          active_through: 13
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: companies with a working
+            product and early customers have raised $3-8 million at $20-50 million
+            pre-money. Series A rounds have gone to companies with about $1-2 million
+            ARR growing three times a year or faster, at $60-200 million pre-money.'
+          active_through: 13
+        - event_type: sector_mood
+          description: AI coding and agent-infrastructure startups are raising at
+            record prices, but dozens of well-funded teams are chasing the same developers.
+          active_through: null
+        - event_type: sector_mood
+          description: Developer tools outside AI draw little venture attention, but
+            open-source projects with active users still convert into paying businesses.
+          active_through: null
+      '14':
+        financing_climate: closed
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A sharp repricing of venture-backed technology companies freezes
+            new financing; funds reserve capital for existing portfolios.
+          active_through: 22
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: almost no first-time teams without
+            revenue are being funded; the few rounds are $250,000-$750,000 from angels
+            at $3-6 million caps. Repeat founders still raise $1-3 million at $10-20
+            million caps, mostly from prior investors.'
+          active_through: 22
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: most funds have paused
+            new commitments. Insider-led seed extensions price flat or down; the rare
+            Series A needs several million in ARR and a short path to profitability.'
+          active_through: 22
+      '23':
+        financing_climate: constrained
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Funding partly reopens, but investors want revenue and a clear
+            path to efficiency.
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: few first-time teams without revenue
+            are funded; those that are raise $300,000-$1 million at $4-8 million post-money
+            caps. Teams with a prior exit or frontier-lab research background have
+            raised $1.5-4 million at $12-25 million caps.'
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: seed rounds of $1-3 million
+            at $8-15 million pre-money go mostly to companies with paying customers.
+            Series A rounds need about $2-4 million ARR with efficient growth, at
+            $25-50 million pre-money.'
+          active_through: null
+    build_hours: 0.0
+    build_allocation: []
+    products_at_start: {}
+    terminal:
+      company_equity_value: 0.0
+    pool_granted: 0.0
+    market_changed_month: 0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: 'Elif Kowalski was a research lead at the Peydris Institute, a frontier
+      AI lab, where she led post- training for its coding model and saw which training
+      data it lacked. Her weekend project, an agent that writes literature reviews,
+      has about 20,000 monthly users. She has not run a company. [researcher or phd;
+      domain depth: deep; prior outcome scale: none]'
+    status: active
+    annual_salary: 38000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: 'Yara Whitfield built training and inference systems at the Uldren
+      Research Centre and led eight infrastructure engineers; her serving system halved
+      the cost of running Uldren''s models, and parts of it are open source. Both
+      founders spent years building ways to evaluate models. [researcher or phd; domain
+      depth: deep; prior outcome scale: none]'
+    status: active
+    annual_salary: 38000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  strategy:
+    business_strategy: ''
+    product_strategy: ''
+    last_change_kind: none
+  products: []
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.7463
+      go_to_market: 0.4665
+      operations_and_admin: 0.5191
+    founder_reputation: 0.8494
+    morale: 0.8
+    build_hours: 0.0
+    seller_ftes: 0.0
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.0
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.0
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 0.0
+  financials:
+    cash: 500000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 7600.0
+    runway_months: 65.8
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 1.0
+    employees_fraction: 0.0
+    investors_fraction: 0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.95
+    sector_heat: 0.4
+    competitor_summary: 'The founders have not chosen a market yet. They are building
+      a US venture-style software or AI company: a software product, AI research,
+      or a service delivered digitally. Hardware, biotech, and marketplaces that must
+      recruit their own supply are out of scope.'
+    events:
+    - 'Recent US pre-seed rounds: first-time two-founder software and AI teams without
+      revenue have raised $1-3 million on SAFEs at $10-25 million post-money caps.
+      Repeat founders and frontier-lab researchers have raised $5-20 million at $40-150
+      million caps.'
+    - 'Recent US seed and Series A rounds: companies with a working product and early
+      customers have raised $3-8 million at $20-50 million pre-money. Series A rounds
+      have gone to companies with about $1-2 million ARR growing three times a year
+      or faster, at $60-200 million pre-money.'
+    - AI coding and agent-infrastructure startups are raising at record prices, but
+      dozens of well-funded teams are chasing the same developers.
+    - Developer tools outside AI draw little venture attention, but open-source projects
+      with active users still convert into paying businesses.
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    requests: []
+    holdings:
+      founder_1: 0.5
+      founder_2: 0.5
+    pool_fraction: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    next_id: 1
+    active_events:
+    - description: 'Recent US pre-seed rounds: first-time two-founder software teams
+        without revenue have raised $1-2.5 million on SAFEs at $8-18 million post-money
+        caps. Teams with paying customers or a product already in production use have
+        raised $3-6 million at $20-40 million caps.'
+      through: 11
+    - description: 'Recent US seed and Series A rounds: companies with paying customers
+        and fast revenue growth have raised $3-8 million at $20-50 million pre-money.
+        Series A rounds have gone to companies with about $1-3 million ARR growing
+        three times a year or faster, at $60-200 million pre-money; slower growth
+        or small contracts get seed terms.'
+      through: 11
+    - description: AI agent startups are raising at record prices and many are hiring
+        quickly.
+      through: null
+      active_through: 11
+    - description: Feedback and review tools for creative teams spread quickly through
+        client invitations; several have reached millions in ARR on free-to-paid plans.
+      through: null
+    tape_applied_through: 0
+    tape:
+      '0':
+        financing_climate: hot
+        sector_heat: neutral
+        market_events:
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: first-time two-founder software
+            teams without revenue have raised $1-2.5 million on SAFEs at $8-18 million
+            post-money caps. Teams with paying customers or a product already in production
+            use have raised $3-6 million at $20-40 million caps.'
+          active_through: 11
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: companies with paying
+            customers and fast revenue growth have raised $3-8 million at $20-50 million
+            pre-money. Series A rounds have gone to companies with about $1-3 million
+            ARR growing three times a year or faster, at $60-200 million pre-money;
+            slower growth or small contracts get seed terms.'
+          active_through: 11
+        - event_type: sector_mood
+          description: AI agent startups are raising at record prices and many are
+            hiring quickly.
+          active_through: 11
+        - event_type: sector_mood
+          description: Feedback and review tools for creative teams spread quickly
+            through client invitations; several have reached millions in ARR on free-to-paid
+            plans.
+          active_through: null
+      '12':
+        financing_climate: closed
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A sharp repricing of venture-backed technology companies freezes
+            most new financing; funds reserve capital for existing portfolios.
+          active_through: 16
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed and seed rounds: almost no first-time teams
+            without revenue are being funded; the few rounds are $250,000-$750,000
+            from angels at $3-6 million caps. Companies with growing revenue raise
+            mostly insider-led extensions at flat prices.'
+          active_through: 16
+        - event_type: financing_comparables
+          description: 'Recent US Series A rounds: most funds have paused new commitments;
+            the rare Series A needs several million in ARR growing quickly and a short
+            path to profitability, at $30-80 million pre-money.'
+          active_through: 16
+      '17':
+        financing_climate: constrained
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Funding partly reopens, but investors want revenue and a clear
+            path to efficiency.
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: seed rounds of $1-3 million
+            at $8-15 million pre-money go mostly to companies with paying customers.
+            Series A rounds need about $2-4 million ARR with efficient growth, at
+            $25-60 million pre-money.'
+          active_through: null
+    build_hours: 0.0
+    build_allocation: []
+    products_at_start: {}
+    terminal:
+      company_equity_value: 0.0
+    pool_granted: 0.0
+    market_changed_month: 0
+  people:
+  - person_id: founder_1
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: 'Alex Moreau joined Tessel, a browser-based collaboration company,
+      just after university and spent four years there as it grew from twelve employees
+      to about sixty. He built much of its shared editor: live cursors, undo history
+      and merging edits from several people at once. He answered support tickets and
+      watched customers use new releases. Last year he built Markup, a side project
+      that lets small design and marketing agencies collect client comments on drafts,
+      videos and web pages in one place; 35 agencies use the free beta every week,
+      12 have asked how much a paid plan would cost, and two have offered to pay $50
+      a month now. He has shipped software used by paying customers but has never
+      hired a team or run a company.'
+    status: active
+    annual_salary: 60000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  - person_id: founder_2
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Sam Okafor joined Tessel a year after Alex. She built its voice chat
+      and call recording, then ran the media servers behind them, which carried up
+      to 40,000 simultaneous calls; she kept calls reliable through traffic spikes
+      and cut the audio hosting bill by about 60%. She maintains a small open-source
+      library for relaying live audio between browsers and servers, with a few hundred
+      users; lately several of its new issues ask how to connect it to phone lines
+      and speech models. A former Tessel engineer now works on infrastructure at a
+      company building AI phone agents. The founders have no established audience
+      and know a few investors through Tessel and university alumni. Tessel retains
+      its software and customers.
+    status: active
+    annual_salary: 60000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  strategy:
+    business_strategy: ''
+    product_strategy: ''
+    last_change_kind: none
+  products: []
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.6
+      go_to_market: 0.2
+      operations_and_admin: 0.2
+    founder_reputation: 0.3
+    morale: 0.8
+    build_hours: 0.0
+    seller_ftes: 0.0
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.0
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.0
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 0.0
+  financials:
+    cash: 500000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 12000.0
+    runway_months: 41.7
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 1.0
+    employees_fraction: 0.0
+    investors_fraction: 0.0
+    safe_principal_outstanding: 500000.0
+    safe_promised_fraction: 0.1
+    preference_stack: 0.0
+    last_post_money: null
+    rounds:
+    - stage: pre_seed
+      instrument: safe
+      closed_month: 0
+      amount: 500000.0
+      valuation: 5000000.0
+  market:
+    financing_climate: 0.8
+    sector_heat: 0.4
+    competitor_summary: 'The founders have not chosen a market yet. They are building
+      a US venture-style software or AI company: a software product, AI research,
+      or a service delivered digitally. Hardware, biotech, and marketplaces that must
+      recruit their own supply are out of scope.'
+    events:
+    - 'Recent US pre-seed rounds: first-time two-founder software teams without revenue
+      have raised $1-2.5 million on SAFEs at $8-18 million post-money caps. Teams
+      with paying customers or a product already in production use have raised $3-6
+      million at $20-40 million caps.'
+    - 'Recent US seed and Series A rounds: companies with paying customers and fast
+      revenue growth have raised $3-8 million at $20-50 million pre-money. Series
+      A rounds have gone to companies with about $1-3 million ARR growing three times
+      a year or faster, at $60-200 million pre-money; slower growth or small contracts
+      get seed terms.'
+    - AI agent startups are raising at record prices and many are hiring quickly.
+    - Feedback and review tools for creative teams spread quickly through client invitations;
+      several have reached millions in ARR on free-to-paid plans.
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.5
+      founder_cto: 0.5
+    pool_fraction: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    next_id: 1
+    active_events:
+    - description: 'Recent US pre-seed rounds: first-time two-founder software teams
+        without revenue have raised $500,000-$1.5 million on SAFEs at $6-12 million
+        post-money caps. Teams with a prior exit or frontier-lab research background
+        have raised $2-6 million at $15-40 million caps.'
+      through: null
+    - description: 'Recent US seed and Series A rounds: software companies with a
+        working product and early paying customers have raised $1.5-4 million at $10-20
+        million pre-money. Series A rounds have gone to companies with about $1.5-3
+        million ARR growing two to three times a year, at $30-70 million pre-money.
+        Consumer subscription apps have raised seed rounds of $1-3 million at $8-15
+        million with 10,000 or more paying subscribers.'
+      through: null
+    - description: Creator-led consumer apps launch every week; a typical members
+        app keeps a few thousand paying fans at $5-10 a month.
+      through: null
+    - description: Education and public-sector software is out of favor with investors
+        after slow sales cycles, while school districts hold unspent technology budgets
+        and choose programs for the next school year in the spring.
+      through: 8
+    tape_applied_through: 0
+    tape:
+      '0':
+        financing_climate: selective
+        sector_heat: neutral
+        market_events:
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: first-time two-founder software
+            teams without revenue have raised $500,000-$1.5 million on SAFEs at $6-12
+            million post-money caps. Teams with a prior exit or frontier-lab research
+            background have raised $2-6 million at $15-40 million caps.'
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: software companies with
+            a working product and early paying customers have raised $1.5-4 million
+            at $10-20 million pre-money. Series A rounds have gone to companies with
+            about $1.5-3 million ARR growing two to three times a year, at $30-70
+            million pre-money. Consumer subscription apps have raised seed rounds
+            of $1-3 million at $8-15 million with 10,000 or more paying subscribers.'
+          active_through: null
+        - event_type: sector_mood
+          description: Creator-led consumer apps launch every week; a typical members
+            app keeps a few thousand paying fans at $5-10 a month.
+          active_through: null
+        - event_type: sector_mood
+          description: Education and public-sector software is out of favor with investors
+            after slow sales cycles, while school districts hold unspent technology
+            budgets and choose programs for the next school year in the spring.
+          active_through: 8
+      '9':
+        financing_climate: selective
+        market_events:
+        - event_type: sector_mood
+          description: Several large states adopt new science tests built around hands-on
+            investigation. Districts are rushing to buy digital lab programs for the
+            coming school year, and some sign multi-year contracts.
+          active_through: 16
+        - event_type: financing_comparables
+          description: 'Recent US education rounds: investors have returned to education
+            companies with multi-district contracts. Companies with $1-2 million in
+            district revenue raised seed and Series A rounds of $6-15 million at $30-60
+            million pre-money; those with $2-4 million raised at $50-90 million. Consumer
+            education apps still draw little interest.'
+          active_through: 16
+      '17':
+        financing_climate: constrained
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: State budget shortfalls slow new district purchases, and venture
+            investors ask for efficient growth and a clear path to profitability.
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: seed rounds of $1-3 million
+            at $8-15 million pre-money go mostly to companies with paying customers.
+            Series A rounds need about $2-4 million ARR with efficient growth, at
+            $25-50 million pre-money.'
+          active_through: null
+    build_hours: 0.0
+    build_allocation: []
+    products_at_start: {}
+    terminal:
+      company_equity_value: 0.0
+    pool_granted: 0.0
+    market_changed_month: 0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Tessa Morgan taught science at a public middle school for five years
+      before making videos full time. Over the following six years her channel grew
+      to 1.1 million subscribers; about 70% of viewers are under 18. She explains
+      science by building and testing things, often showing what went wrong as well
+      as the finished result. A book based on the series sold about 35,000 copies.
+      Advertising and sponsors pay most of the bills, and she employs a part-time
+      editor. Fans regularly ask for a members' app with early videos and build guides.
+      Teachers use her videos in lessons, and about 9,000 of them subscribe to a monthly
+      email listing which videos fit which topics. Two district science offices have
+      asked whether they could buy the series for their schools. She is starting a
+      separate company with Ben and will continue owning the channel.
+    status: active
+    annual_salary: 55000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Ben Adler co-founded a three-person games studio after several years
+      as a game developer. Its building and puzzle games reached about two million
+      downloads, earning money from paid releases and optional extra content. Ben
+      built the level editor, the physics sandbox players used to build and test machines,
+      the player-created worlds and the multiplayer systems; some teachers ran class
+      competitions in one game's editor. A publisher acquired the studio in 2021;
+      he stayed for the handover and has since helped two small studios finish their
+      releases. He met Tessa while helping with a video about how games are made.
+      The acquired games and their code remain with the publisher.
+    status: active
+    annual_salary: 55000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  strategy:
+    business_strategy: ''
+    product_strategy: ''
+    last_change_kind: none
+  products: []
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.8379
+      go_to_market: 0.6272
+      operations_and_admin: 0.6379
+    founder_reputation: 0.6589
+    morale: 0.8
+    build_hours: 0.0
+    seller_ftes: 0.0
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.0
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.0
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 0.0
+  financials:
+    cash: 500000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 11000.0
+    runway_months: 45.5
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 1.0
+    employees_fraction: 0.0
+    investors_fraction: 0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.4
+    competitor_summary: 'The founders have not chosen a market yet. They are building
+      a US venture-style software or AI company: a software product, AI research,
+      or a service delivered digitally. Hardware, biotech, and marketplaces that must
+      recruit their own supply are out of scope.'
+    events:
+    - 'Recent US pre-seed rounds: first-time two-founder software teams without revenue
+      have raised $500,000-$1.5 million on SAFEs at $6-12 million post-money caps.
+      Teams with a prior exit or frontier-lab research background have raised $2-6
+      million at $15-40 million caps.'
+    - 'Recent US seed and Series A rounds: software companies with a working product
+      and early paying customers have raised $1.5-4 million at $10-20 million pre-money.
+      Series A rounds have gone to companies with about $1.5-3 million ARR growing
+      two to three times a year, at $30-70 million pre-money. Consumer subscription
+      apps have raised seed rounds of $1-3 million at $8-15 million with 10,000 or
+      more paying subscribers.'
+    - Creator-led consumer apps launch every week; a typical members app keeps a few
+      thousand paying fans at $5-10 a month.
+    - Education and public-sector software is out of favor with investors after slow
+      sales cycles, while school districts hold unspent technology budgets and choose
+      programs for the next school year in the spring.
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.5
+      founder_cto: 0.5
+    pool_fraction: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    next_id: 1
+    active_events:
+    - description: 'Recent US pre-seed rounds: first-time two-founder software and
+        AI teams without revenue have raised $1-2.5 million on SAFEs at $10-20 million
+        post-money caps. Repeat founders and frontier-lab researchers have raised
+        $4-10 million at $30-80 million caps.'
+      through: 11
+    - description: 'Recent US seed and Series A rounds: software companies with early
+        self-serve revenue have raised $2-4 million at $12-25 million pre-money; those
+        with several signed contracts worth $100,000 a year or more have raised $6-15
+        million at $40-90 million pre-money. Series A rounds have gone to companies
+        with about $1.5-3 million ARR growing three times a year, at $80-200 million
+        pre-money.'
+      through: 11
+    - description: Investors are funding AI document-ingestion and retrieval infrastructure
+        at high prices as banks, insurers and law firms move contracts, filings and
+        claims into language-model pipelines; several well-funded startups now sell
+        document-parsing APIs.
+      through: null
+    - description: Writing and creator tools with paying subscribers still raise seed
+        rounds, though AI writing features are now common in major word processors.
+      through: null
+    tape_applied_through: 0
+    tape:
+      '0':
+        financing_climate: hot
+        sector_heat: in_favor
+        market_events:
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: first-time two-founder software
+            and AI teams without revenue have raised $1-2.5 million on SAFEs at $10-20
+            million post-money caps. Repeat founders and frontier-lab researchers
+            have raised $4-10 million at $30-80 million caps.'
+          active_through: 11
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: software companies with
+            early self-serve revenue have raised $2-4 million at $12-25 million pre-money;
+            those with several signed contracts worth $100,000 a year or more have
+            raised $6-15 million at $40-90 million pre-money. Series A rounds have
+            gone to companies with about $1.5-3 million ARR growing three times a
+            year, at $80-200 million pre-money.'
+          active_through: 11
+        - event_type: sector_mood
+          description: Investors are funding AI document-ingestion and retrieval infrastructure
+            at high prices as banks, insurers and law firms move contracts, filings
+            and claims into language-model pipelines; several well-funded startups
+            now sell document-parsing APIs.
+          active_through: null
+        - event_type: sector_mood
+          description: Writing and creator tools with paying subscribers still raise
+            seed rounds, though AI writing features are now common in major word processors.
+          active_through: null
+      '12':
+        financing_climate: closed
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A sharp repricing of venture-backed technology companies freezes
+            new financing; funds reserve capital for existing portfolios.
+          active_through: 20
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: almost no first-time teams without
+            revenue are being funded; the few rounds are $250,000-$750,000 from angels
+            at $3-6 million caps.'
+          active_through: 20
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: most funds have paused
+            new commitments. Insider-led extensions price flat or down; the rare Series
+            A needs several million in ARR and a short path to profitability.'
+          active_through: 20
+      '21':
+        financing_climate: constrained
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Funding partly reopens, but investors want revenue and a clear
+            path to efficiency.
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: few first-time teams without revenue
+            are funded; those that are raise $300,000-$1 million at $4-8 million post-money
+            caps.'
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: seed rounds of $1-3 million
+            at $8-15 million pre-money go mostly to companies with paying customers.
+            Series A rounds need about $2-4 million ARR with efficient growth, at
+            $25-50 million pre-money.'
+          active_through: null
+    build_hours: 0.0
+    build_allocation: []
+    products_at_start: {}
+    terminal:
+      company_equity_value: 0.0
+    pool_granted: 0.0
+    market_changed_month: 0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: Grace Liu spent seven years building search tools for publishers and
+      research organizations, working with librarians, researchers and editors who
+      had to find and compare material across large document collections. For eight
+      years alongside her job she has maintained a family of open-source libraries
+      that read, render and compare PDF and Word files and keep their annotations
+      and tracked changes intact. The projects have about 11,000 GitHub stars and
+      are downloaded about 3 million times a month. Grace does not know most of the
+      organizations that use them; bug reports tend to come from engineers at loan
+      servicers, insurers, law firms and contract-software vendors, and lately from
+      teams converting documents into text for language models. Several regular contributors
+      help maintain releases. GitHub Sponsors brings in about $700 a month, and most
+      users have never paid her. Grace has never sold software. She is leaving her
+      job to start a company with Marcus.
+    status: active
+    annual_salary: 36000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Marcus Bell spent six years at a company making a browser-based writing
+      and publishing application used by independent writers, editorial teams and
+      small publishers. He built offline editing, shared drafts and the tools that
+      turned finished manuscripts into web and print editions, worked with writers
+      and editors during testing, and later led a team of four engineers. Last month
+      he posted a prototype of a simpler tool for drafting and self-publishing books
+      and newsletters; about 2,500 writers joined its waitlist, and dozens wrote that
+      they would pay $10-15 a month for it. He met Grace while contributing to the
+      file-import libraries the application relied on and has co-maintained them for
+      three years. His former employer keeps its application and customers. He and
+      Grace have not chosen a product, and no one has committed to buy anything from
+      them.
+    status: active
+    annual_salary: 36000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  strategy:
+    business_strategy: ''
+    product_strategy: ''
+    last_change_kind: none
+  products: []
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.8195
+      go_to_market: 0.3168
+      operations_and_admin: 0.4517
+    founder_reputation: 0.3727
+    morale: 0.8
+    build_hours: 0.0
+    seller_ftes: 0.0
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.0
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.0
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 0.0
+  financials:
+    cash: 500000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 7200.0
+    runway_months: 69.4
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 1.0
+    employees_fraction: 0.0
+    investors_fraction: 0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.8
+    sector_heat: 0.6
+    competitor_summary: 'The founders have not chosen a market yet. They are building
+      a US venture-style software or AI company: a software product, AI research,
+      or a service delivered digitally. Hardware, biotech, and marketplaces that must
+      recruit their own supply are out of scope.'
+    events:
+    - 'Recent US pre-seed rounds: first-time two-founder software and AI teams without
+      revenue have raised $1-2.5 million on SAFEs at $10-20 million post-money caps.
+      Repeat founders and frontier-lab researchers have raised $4-10 million at $30-80
+      million caps.'
+    - 'Recent US seed and Series A rounds: software companies with early self-serve
+      revenue have raised $2-4 million at $12-25 million pre-money; those with several
+      signed contracts worth $100,000 a year or more have raised $6-15 million at
+      $40-90 million pre-money. Series A rounds have gone to companies with about
+      $1.5-3 million ARR growing three times a year, at $80-200 million pre-money.'
+    - Investors are funding AI document-ingestion and retrieval infrastructure at
+      high prices as banks, insurers and law firms move contracts, filings and claims
+      into language-model pipelines; several well-funded startups now sell document-parsing
+      APIs.
+    - Writing and creator tools with paying subscribers still raise seed rounds, though
+      AI writing features are now common in major word processors.
+- clock:
+    company_age_months: 34
+  company_status:
+    status: operating
+  strategy:
+    business_strategy: 'Replenly sells subscription and repeat-order software to consumer
+      brands on Brightcart through Brightcart''s app store: self-serve plans for small
+      merchants and Plus brands, plus direct contracts for two brands that run Replenly
+      Engine outside Brightcart.'
+    product_strategy: Keep improving the Brightcart app (retention flows, analytics,
+      AI product recommendations) and maintain Replenly Engine for its two customers.
+    last_change_kind: none
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO (Dana Okafor)
+    function: go_to_market
+    background: 'Dana Okafor co-founded Replenly after five years running e-commerce
+      operations at a mid-size coffee roaster, where she grew its subscription program
+      to about 40% of online revenue on Brightcart, the hosted storefront platform
+      most US direct-to-consumer brands use. Replenly''s app lets brands on Brightcart
+      sell subscriptions and repeat orders: widgets, a customer portal, failed-payment
+      recovery, and cancellation flows. About 2,100 small merchants pay $39 a month
+      and 140 brands on Brightcart''s Plus tier pay $499 a month plus 1% of the subscription
+      revenue they process; both are billed through Brightcart''s app store. Plus
+      brands are the fastest-growing part of the business, and dozens of them have
+      asked for bundles and custom discount rules. A year ago the founders built a
+      version of the subscription engine that runs outside Brightcart for a pet-food
+      brand that moved its store to its own headless site and also sells in retail
+      stores and on a large online marketplace; a household-goods brand with a similar
+      setup signed four months later. Each pays $9,000 a month on a direct contract,
+      and each deployment took Marcus and two engineers about four months. The pet-food
+      brand has asked about adding its retail-store pickup orders and a second brand
+      it owns. Dana has done all of Replenly''s selling herself; the company has no
+      account executives.'
+    status: active
+    annual_salary: 160000.0
+    equity_fraction: 0.32
+    joined_month: 0
+    skills: null
+  - person_id: founder_cto
+    kind: founder
+    role: CTO (Marcus Lindqvist)
+    function: engineering_and_product
+    background: Marcus Lindqvist was a senior engineer for six years at a Brightcart
+      partner agency that built custom storefronts and integrations for Plus brands,
+      including subscription and order-routing systems for brands that later moved
+      off Brightcart; those projects were billed at $150,000-300,000 each. At Replenly
+      he wrote the subscription engine and leads the nine-person engineering team.
+      Most of the team's time goes to the Brightcart app; two engineers maintain Replenly
+      Engine, its order-scheduling API and the two connectors built for the Engine
+      customers (an order-management system and an ERP). He has hired every engineer
+      at the company.
+    status: active
+    annual_salary: 160000.0
+    equity_fraction: 0.29
+    joined_month: 0
+    skills: null
+  team:
+    headcount:
+      engineering_and_product: 9
+      go_to_market: 4
+      operations_and_admin: 2
+    average_salary:
+      engineering_and_product: 170000.0
+      go_to_market: 115000.0
+      operations_and_admin: 105000.0
+    strength:
+      engineering_and_product: 0.62
+      go_to_market: 0.5
+      operations_and_admin: 0.55
+    morale: 0.7
+    founder_reputation: 0.5
+    build_hours: 1500.0
+    seller_ftes: 0.6
+  products:
+  - product_id: replenly_app
+    description: 'Replenly''s subscription and repeat-order app for brands on Brightcart:
+      subscribe-and-save widgets, a customer self-service portal, failed-payment recovery,
+      cancellation and win-back flows, and subscription analytics, running on Brightcart''s
+      checkout and billed through Brightcart''s app store.'
+    difficulty_hours: 14000.0
+    effective_hours: 13300.0
+    readiness: 0.95
+    quality: 1.6
+  - product_id: replenly_engine
+    description: 'Replenly Engine: a platform-independent subscription and replenishment
+      engine with APIs for brands that sell through their own headless storefronts,
+      retail stores and online marketplaces: subscription and order scheduling, inventory-aware
+      shipment timing, payment retries, a customer portal, and connectors to order-management
+      and ERP systems (two built).'
+    difficulty_hours: 20000.0
+    effective_hours: 11000.0
+    readiness: 0.55
+    quality: 1.4
+  customer_groups:
+  - group_id: smb_merchants
+    description: Small merchants on Brightcart (under $2 million a year in online
+      sales) selling consumables and repeat-purchase goods
+    customer_unit: company
+    parent_group_id: null
+    tam_annual_usd: null
+    sales_cycle_months: null
+    decisions_per_seller: null
+  - group_id: plus_brands
+    description: Mid-size brands on Brightcart's Plus tier ($2-50 million a year in
+      online sales) selling repeat-purchase goods
+    customer_unit: company
+    parent_group_id: null
+    tam_annual_usd: null
+    sales_cycle_months: null
+    decisions_per_seller: null
+  - group_id: multichannel_brands
+    description: Consumer brands selling repeat-purchase goods through their own storefronts,
+      retail stores and online marketplaces rather than on Brightcart alone
+    customer_unit: company
+    parent_group_id: null
+    tam_annual_usd: null
+    sales_cycle_months: null
+    decisions_per_seller: null
+  offers:
+  - retired: false
+    pipeline: 0
+    new_customers: 95
+    churned_customers: 94
+    expansion_rate: 0.0
+    top_blockers:
+    - Brightcart's announced free native subscriptions
+    - price-sensitive merchants comparing free alternatives
+    offer_id: offer_app_smb
+    product_id: replenly_app
+    group_id: smb_merchants
+    price: 39.0
+    price_basis: recurring
+    pricing_structure: flat
+    motion: self_serve
+    lead_rate: 380.0
+    referral_rate: 0.02
+    win_rate: 0.25
+    churn_rate: 0.045
+    paying_customers: 2100
+    starting_revenue_per_customer: 39.0
+    gross_margin: 0.82
+    monthly_revenue: 81900.0
+  - retired: false
+    pipeline: 0
+    new_customers: 7
+    churned_customers: 3
+    expansion_rate: 0.01
+    top_blockers:
+    - bundles and custom discount rules
+    - migration effort from other apps
+    offer_id: offer_app_plus
+    product_id: replenly_app
+    group_id: plus_brands
+    price: 610.0
+    price_basis: recurring
+    pricing_structure: usage
+    motion: self_serve
+    lead_rate: 22.0
+    referral_rate: 0.01
+    win_rate: 0.33
+    churn_rate: 0.02
+    paying_customers: 140
+    starting_revenue_per_customer: 610.0
+    gross_margin: 0.82
+    monthly_revenue: 85400.0
+  - retired: false
+    pipeline: 2
+    new_customers: 0
+    churned_customers: 0
+    expansion_rate: 0.01
+    top_blockers:
+    - only two system connectors built
+    - each deployment takes months of engineering
+    offer_id: offer_engine_direct
+    product_id: replenly_engine
+    group_id: multichannel_brands
+    price: 9000.0
+    price_basis: recurring
+    pricing_structure: usage
+    motion: sold
+    lead_rate: 1.5
+    referral_rate: 0.01
+    win_rate: 0.3
+    churn_rate: 0.005
+    paying_customers: 2
+    starting_revenue_per_customer: 9000.0
+    gross_margin: 0.85
+    monthly_revenue: 18000.0
+  customer_deals: []
+  fundraising:
+    process: null
+    offers: []
+  plan:
+    founder_focus:
+      build: 0.3
+      sell: 0.3
+      raise: 0.0
+      recruit: 0.1
+    build_focus:
+    - product_id: replenly_app
+      target: Retention flows, analytics and AI product recommendations
+      share: 0.8
+    - product_id: replenly_engine
+      target: Maintain the two Engine customers' integrations
+      share: 0.2
+    headcount_target:
+      engineering_and_product: 9
+      go_to_market: 4
+      operations_and_admin: 2
+    salary_offer:
+      engineering_and_product: 170000.0
+      go_to_market: 115000.0
+      operations_and_admin: 105000.0
+    marketing_spend: 12000.0
+    product_spend: 28000.0
+  financials:
+    cash: 2600000.0
+    monthly_revenue: 185300.0
+    arr: 2223600.0
+    monthly_net_burn: 162014.0
+    runway_months: 16.0
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  financial_history:
+  - company_age_months: 22
+    monthly_revenue: 149304.0
+    arr: 1791648.0
+    monthly_net_burn: 159467.39
+    cash: 4354120.93
+    total_headcount: 15
+    paying_customers: 2193
+  - company_age_months: 23
+    monthly_revenue: 152056.0
+    arr: 1824672.0
+    monthly_net_burn: 157210.75
+    cash: 4196910.18
+    total_headcount: 15
+    paying_customers: 2205
+  - company_age_months: 24
+    monthly_revenue: 154808.0
+    arr: 1857696.0
+    monthly_net_burn: 154954.11
+    cash: 4041956.07
+    total_headcount: 15
+    paying_customers: 2217
+  - company_age_months: 25
+    monthly_revenue: 156624.0
+    arr: 1879488.0
+    monthly_net_burn: 153464.99
+    cash: 3888491.08
+    total_headcount: 15
+    paying_customers: 2205
+  - company_age_months: 26
+    monthly_revenue: 168142.0
+    arr: 2017704.0
+    monthly_net_burn: 159916.89
+    cash: 3728574.19
+    total_headcount: 16
+    paying_customers: 2212
+  - company_age_months: 27
+    monthly_revenue: 170894.0
+    arr: 2050728.0
+    monthly_net_burn: 157660.25
+    cash: 3570913.94
+    total_headcount: 16
+    paying_customers: 2224
+  - company_age_months: 28
+    monthly_revenue: 172710.0
+    arr: 2072520.0
+    monthly_net_burn: 156171.13
+    cash: 3414742.81
+    total_headcount: 16
+    paying_customers: 2212
+  - company_age_months: 29
+    monthly_revenue: 175462.0
+    arr: 2105544.0
+    monthly_net_burn: 153914.49
+    cash: 3260828.32
+    total_headcount: 16
+    paying_customers: 2224
+  - company_age_months: 30
+    monthly_revenue: 177980.0
+    arr: 2135760.0
+    monthly_net_burn: 168016.4
+    cash: 3092811.92
+    total_headcount: 17
+    paying_customers: 2230
+  - company_age_months: 31
+    monthly_revenue: 179796.0
+    arr: 2157552.0
+    monthly_net_burn: 166527.28
+    cash: 2926284.64
+    total_headcount: 17
+    paying_customers: 2218
+  - company_age_months: 32
+    monthly_revenue: 182548.0
+    arr: 2190576.0
+    monthly_net_burn: 164270.64
+    cash: 2762014.0
+    total_headcount: 17
+    paying_customers: 2230
+  - company_age_months: 33
+    monthly_revenue: 185300.0
+    arr: 2223600.0
+    monthly_net_burn: 162014.0
+    cash: 2600000.0
+    total_headcount: 17
+    paying_customers: 2242
+  cap_table:
+    stage: seed
+    founders_fraction: 0.61
+    employees_fraction: 0.12
+    investors_fraction: 0.27
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 6000000.0
+    last_post_money: 25000000.0
+    rounds:
+    - stage: pre_seed
+      instrument: safe
+      closed_month: 4
+      amount: 1000000.0
+      valuation: null
+    - stage: seed
+      instrument: priced
+      closed_month: 14
+      amount: 5000000.0
+      valuation: 20000000.0
+  market:
+    financing_climate: 0.3
+    sector_heat: 0.4
+    competitor_summary: Brightcart's native subscriptions (free, rolling out); two
+      larger subscription apps on Brightcart's app store; enterprise commerce suites'
+      subscription modules and custom builds at large brands. Ordwell, a younger venture-backed
+      startup, sells storefront subscriptions to brands on headless storefronts.
+    events:
+    - Brightcart announced that subscriptions are now built into every store at no
+      extra charge, rolling out to all merchants over the next three months. The first
+      release supports subscribe-and-save on single products with fixed discounts
+      and runs only on Brightcart's checkout; bundles, custom discount rules and subscription
+      APIs for Plus stores are planned for later in the year. Separately, from next
+      month Brightcart will take 15% of app revenue billed through its app store above
+      each developer's first $1 million a year, up from 0%.
+    - 'Recent US seed extensions and Series A rounds in commerce software: companies
+      with flat revenue have mostly raised insider-led bridges at or below their last
+      price. Series A rounds of $8-15 million at $35-70 million pre-money have gone
+      to companies with about $1.5-3 million ARR growing two to three times a year
+      with net revenue retention above 120%.'
+    - Commerce-software investors favor companies with durable growth and high retention;
+      several larger consumer brands moved their stores from hosted platforms to headless
+      setups this year.
+    - Venture funding remains below its peak; most funds ask for efficient growth
+      and 24 months of runway.
+    - The two largest subscription apps on Brightcart's app store responded to the
+      announcement by making their entry plans free for stores with fewer than 100
+      subscribers.
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.32
+      founder_cto: 0.29
+    pool_fraction: 0.12
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '34':
+        financing_climate: constrained
+        sector_heat: neutral
+        market_events:
+        - event_type: platform_or_supplier
+          description: Brightcart announced that subscriptions are now built into
+            every store at no extra charge, rolling out to all merchants over the
+            next three months. The first release supports subscribe-and-save on single
+            products with fixed discounts and runs only on Brightcart's checkout;
+            bundles, custom discount rules and subscription APIs for Plus stores are
+            planned for later in the year. Separately, from next month Brightcart
+            will take 15% of app revenue billed through its app store above each developer's
+            first $1 million a year, up from 0%.
+          active_through: 37
+        - event_type: financing_comparables
+          description: 'Recent US seed extensions and Series A rounds in commerce
+            software: companies with flat revenue have mostly raised insider-led bridges
+            at or below their last price. Series A rounds of $8-15 million at $35-70
+            million pre-money have gone to companies with about $1.5-3 million ARR
+            growing two to three times a year with net revenue retention above 120%.'
+          active_through: 39
+        - event_type: sector_mood
+          description: Commerce-software investors favor companies with durable growth
+            and high retention; several larger consumer brands moved their stores
+            from hosted platforms to headless setups this year.
+          active_through: 39
+        - event_type: macro_or_capital_markets
+          description: Venture funding remains below its peak; most funds ask for
+            efficient growth and 24 months of runway.
+          active_through: 39
+        - event_type: competitive
+          description: The two largest subscription apps on Brightcart's app store
+            responded to the announcement by making their entry plans free for stores
+            with fewer than 100 subscribers.
+          active_through: 37
+      '37':
+        financing_climate: constrained
+        sector_heat: neutral
+        market_events:
+        - event_type: platform_or_supplier
+          description: Brightcart's native subscriptions are now live in every store;
+            Brightcart says more than 60,000 merchants turned them on in the first
+            month, most of them small stores.
+          active_through: 40
+      '40':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Early-stage commerce-software funding picks up as several large
+            consumer brands publicly replace legacy commerce suites with specialist
+            vendors.
+          active_through: 47
+        - event_type: financing_comparables
+          description: 'Recent US Series A rounds in commerce software: companies
+            selling to large consumer brands with $1.5-4 million ARR on direct contracts
+            and net revenue retention above 120% have raised $10-20 million at $40-80
+            million pre-money. Apps dependent on one storefront platform have been
+            consolidating, selling to larger app developers at 1-3 times ARR.'
+          active_through: 47
+      '41':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: 'Brightcart extended native subscriptions to Plus stores: bundles,
+            custom discount rules, subscription APIs and a free tool that imports
+            subscribers from third-party apps in one click.'
+          active_through: 44
+      '48':
+        financing_climate: constrained
+        sector_heat: neutral
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Venture funding tightens again after weak software IPOs; funds
+            concentrate on companies with large-customer revenue and a short path
+            to profitability.
+          active_through: null
+        - event_type: financing_comparables
+          description: Commerce-suite vendors and payment companies have bought several
+            multichannel commerce-infrastructure startups this year at 8-12 times
+            ARR; apps dependent on one storefront platform have sold at 1-3 times
+            ARR.
+          active_through: null
+      '39':
+        financing_climate: constrained
+        sector_heat: neutral
+        market_events:
+        - event_type: competitive
+          description: Ordwell, a venture-backed subscription platform for brands
+            on headless storefronts, raised a $40 million Series B and launched self-serve
+            plans at $2,000-5,000 a month with free migration and prebuilt storefront
+            and payment connectors, aimed at brands with $5-50 million a year in online
+            sales. It handles storefront subscriptions only; it does not route retail-store
+            or marketplace orders or connect to ERP systems.
+          active_through: 46
+    next_id: 1
+    active_events:
+    - description: Brightcart announced that subscriptions are now built into every
+        store at no extra charge, rolling out to all merchants over the next three
+        months. The first release supports subscribe-and-save on single products with
+        fixed discounts and runs only on Brightcart's checkout; bundles, custom discount
+        rules and subscription APIs for Plus stores are planned for later in the year.
+        Separately, from next month Brightcart will take 15% of app revenue billed
+        through its app store above each developer's first $1 million a year, up from
+        0%.
+      through: 37
+    - description: 'Recent US seed extensions and Series A rounds in commerce software:
+        companies with flat revenue have mostly raised insider-led bridges at or below
+        their last price. Series A rounds of $8-15 million at $35-70 million pre-money
+        have gone to companies with about $1.5-3 million ARR growing two to three
+        times a year with net revenue retention above 120%.'
+      through: 39
+    - description: Commerce-software investors favor companies with durable growth
+        and high retention; several larger consumer brands moved their stores from
+        hosted platforms to headless setups this year.
+      through: 39
+    - description: Venture funding remains below its peak; most funds ask for efficient
+        growth and 24 months of runway.
+      through: 39
+    - description: The two largest subscription apps on Brightcart's app store responded
+        to the announcement by making their entry plans free for stores with fewer
+        than 100 subscribers.
+      through: 37
+    market_changed_month: 34
+    tape_applied_through: 34
+    build_hours: 1500.0
+    build_allocation:
+    - product_id: replenly_app
+      target: Retention flows, analytics and AI product recommendations
+      share: 0.8
+    - product_id: replenly_engine
+      target: Maintain the two Engine customers' integrations
+      share: 0.2
+    products_at_start:
+      replenly_app:
+        readiness: 0.95
+        quality: 1.6
+      replenly_engine:
+        readiness: 0.55
+        quality: 1.4
+    changed_products: []
+- clock:
+    company_age_months: 0
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.5
+      founder_cto: 0.5
+    pool_fraction: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    next_id: 1
+    active_events:
+    - description: 'Recent US pre-seed rounds: few first-time teams without revenue
+        are funded; those that are raise $300,000-$1 million at $4-8 million post-money
+        caps. Teams with a prior exit have raised $1.5-4 million at $12-25 million
+        caps, more often when they bring signed design partners or letters of intent
+        from paying customers.'
+      through: 7
+    - description: 'Recent US seed and Series A rounds: seed rounds of $1-3 million
+        at $8-15 million pre-money go mostly to companies with paying customers. Series
+        A rounds need about $2-4 million ARR with efficient growth, at $25-50 million
+        pre-money; a few enterprise-software companies with $1-2 million ARR from
+        a handful of large customers have raised at similar prices.'
+      through: 7
+    - description: Late-stage and IPO markets remain weak; several venture funds have
+        told founders they expect to slow new commitments later in the year.
+      through: 7
+    - description: AI applications for legal, finance and healthcare back offices
+        draw strong investor interest; incumbents are bundling similar features into
+        existing contracts.
+      through: null
+    - description: Industrial and engineering software draws few venture investors;
+        small engineering firms are moving to cloud subscriptions as desktop licenses
+        are retired.
+      through: null
+    tape_applied_through: 0
+    tape:
+      '0':
+        financing_climate: constrained
+        sector_heat: neutral
+        market_events:
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: few first-time teams without revenue
+            are funded; those that are raise $300,000-$1 million at $4-8 million post-money
+            caps. Teams with a prior exit have raised $1.5-4 million at $12-25 million
+            caps, more often when they bring signed design partners or letters of
+            intent from paying customers.'
+          active_through: 7
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: seed rounds of $1-3 million
+            at $8-15 million pre-money go mostly to companies with paying customers.
+            Series A rounds need about $2-4 million ARR with efficient growth, at
+            $25-50 million pre-money; a few enterprise-software companies with $1-2
+            million ARR from a handful of large customers have raised at similar prices.'
+          active_through: 7
+        - event_type: macro_or_capital_markets
+          description: Late-stage and IPO markets remain weak; several venture funds
+            have told founders they expect to slow new commitments later in the year.
+          active_through: 7
+        - event_type: sector_mood
+          description: AI applications for legal, finance and healthcare back offices
+            draw strong investor interest; incumbents are bundling similar features
+            into existing contracts.
+          active_through: null
+        - event_type: sector_mood
+          description: Industrial and engineering software draws few venture investors;
+            small engineering firms are moving to cloud subscriptions as desktop licenses
+            are retired.
+          active_through: null
+      '8':
+        financing_climate: closed
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: A second wave of technology markdowns freezes most new venture
+            financing; funds reserve capital for existing portfolios.
+          active_through: 15
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: almost no teams without revenue
+            are being funded; repeat founders raise $500,000-$2 million at $6-12 million
+            caps, mostly from prior investors.'
+          active_through: 15
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: most funds have paused
+            new commitments. Insider-led extensions price flat or down; the rare Series
+            A goes to companies with several million in ARR, strong retention and
+            a short path to profitability, at $20-40 million pre-money.'
+          active_through: 15
+      '16':
+        financing_climate: selective
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Early-stage investors return after several strong software
+            exits, favoring companies with large-customer revenue and efficient growth.
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US pre-seed rounds: first-time teams without revenue
+            have raised $500,000-$1.5 million at $6-12 million caps. Teams with a
+            prior exit have raised $2-5 million at $15-30 million caps.'
+          active_through: null
+        - event_type: financing_comparables
+          description: 'Recent US seed and Series A rounds: companies with early paying
+            customers have raised $2-4 million at $10-20 million pre-money. Series
+            A rounds have gone to companies with about $1.5-3 million ARR growing
+            two to three times a year, at $30-70 million pre-money; enterprise-software
+            companies with multi-year contracts from large customers have priced near
+            the top of that range.'
+          active_through: null
+        - event_type: financing_comparables
+          description: Engineering-software publishers have bought several design
+            and simulation startups this year, paying 8-15 times ARR for companies
+            selling to large manufacturers.
+          active_through: null
+    build_hours: 0.0
+    build_allocation: []
+    products_at_start: {}
+    terminal:
+      company_equity_value: 0.0
+    pool_granted: 0.0
+    market_changed_month: 0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Josh Feldman and Ellie Chen previously founded Corvane Simulation,
+      which sold desktop structural and thermal simulation software to small engineering
+      firms and consultancies. About 2,400 customers paid $79-2,000 a month, mostly
+      by credit card after a free trial; it reached about 25 employees and $5 million
+      in annual revenue before an engineering-software publisher bought it for $38
+      million. Josh ran sales, support and hiring. He then spent two years at the
+      acquirer managing renewals and deployments for its eleven largest industrial
+      accounts, makers of turbines, mining and farm machinery, compressors and HVAC
+      systems, each renewing $2-9 million a year of solver licenses, computing and
+      support; he worked with their simulation directors and engineering vice presidents.
+      Several still call him, mostly about design reviews that wait days on analysts'
+      solver runs. This year the acquirer retired Corvane's desktop product and moved
+      its users to cloud seats at $650 a month; dozens of former customers have written
+      to Josh asking whether the founders will build a replacement. The founders can
+      contribute $500,000 of their savings. A seed investor who knows Josh is willing
+      to meet, but the funds they have spoken with recently want evidence of customer
+      demand before investing.
+    status: active
+    annual_salary: 45000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Ellie Chen trained as a mechanical engineer and wrote the first version
+      of Corvane's simulation engine. She led engineering as the business grew, including
+      the geometry tools, numerical methods and interfaces used by equipment designers.
+      After the acquisition she led a six-person team porting the acquirer's solvers
+      to GPUs and experimenting with models trained on past analyses to make the technology
+      interactive enough for designers to compare alternatives while editing a model,
+      rather than waiting for a specialist to run each test; the work was shelved
+      in a reorganization. Corvane's code, that work and the customer contracts remain
+      with the acquirer, and neither founder is bound by a non-compete. Since leaving
+      four months ago, Ellie has written a new GPU finite-element solver for linear
+      structural and steady-state thermal analysis on her own time, and the founders
+      own it outright; on standard benchmark models it matches commercial solver results
+      and solves a million-element model in under a minute on one GPU, but it has
+      no geometry import, meshing, user interface or support for nonlinear or flow
+      problems. She has hired engineers and delivered software used in production.
+      She and Josh are starting again without a selected product.
+    status: active
+    annual_salary: 45000.0
+    equity_fraction: 0.5
+    joined_month: 0
+    skills: null
+  strategy:
+    business_strategy: ''
+    product_strategy: ''
+    last_change_kind: none
+  products: []
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.661
+      go_to_market: 0.8028
+      operations_and_admin: 0.8192
+    founder_reputation: 0.7949
+    morale: 0.8
+    build_hours: 0.0
+    seller_ftes: 0.0
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.0
+      sell: 0.0
+      raise: 0.0
+      recruit: 0.0
+    headcount_target:
+      engineering_and_product: 0
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 0.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 0.0
+    product_spend: 0.0
+  financials:
+    cash: 500000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 9000.0
+    runway_months: 55.6
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 1.0
+    employees_fraction: 0.0
+    investors_fraction: 0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.3
+    sector_heat: 0.4
+    competitor_summary: 'The founders have not chosen a market yet. They are building
+      a US venture-style software or AI company: a software product, AI research,
+      or a service delivered digitally. Hardware, biotech, and marketplaces that must
+      recruit their own supply are out of scope.'
+    events:
+    - 'Recent US pre-seed rounds: few first-time teams without revenue are funded;
+      those that are raise $300,000-$1 million at $4-8 million post-money caps. Teams
+      with a prior exit have raised $1.5-4 million at $12-25 million caps, more often
+      when they bring signed design partners or letters of intent from paying customers.'
+    - 'Recent US seed and Series A rounds: seed rounds of $1-3 million at $8-15 million
+      pre-money go mostly to companies with paying customers. Series A rounds need
+      about $2-4 million ARR with efficient growth, at $25-50 million pre-money; a
+      few enterprise-software companies with $1-2 million ARR from a handful of large
+      customers have raised at similar prices.'
+    - Late-stage and IPO markets remain weak; several venture funds have told founders
+      they expect to slow new commitments later in the year.
+    - AI applications for legal, finance and healthcare back offices draw strong investor
+      interest; incumbents are bundling similar features into existing contracts.
+    - Industrial and engineering software draws few venture investors; small engineering
+      firms are moving to cloud subscriptions as desktop licenses are retired.

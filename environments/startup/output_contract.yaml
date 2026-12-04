@@ -1,0 +1,179 @@
+domain: startup
+# Rows each dynamics stage returns. The engine owns every stock and every dollar;
+# these rows are the judged flows and levels it applies.
+schemas:
+  # ── execution ──────────────────────────────────────────────────────────
+  strategy_judgment:
+    fields:
+      change_kind: {type: string, values: [refinement, adjacent_pivot, full_pivot]}
+      evidence: {type: string, non_empty: true, description: Why the change is this size.}
+    required: [change_kind, evidence]
+  product_judgment:
+    fields:
+      product_id: {type: string, non_empty: true}
+      difficulty_hours: {type: number, min: 1, nullable: true,
+        description: Required when the product is new, its description changed, or it has none; otherwise null keeps it.}
+      quality: {type: number, min: 0, nullable: true, description: Required once readiness is 0.5 or more; null before.}
+      evidence: {type: string, non_empty: true, description: What was built or broke this month (reasoning; not stored).}
+    required: [product_id, difficulty_hours, quality, evidence]
+  build_efficiency:
+    fields:
+      product_id: {type: string, non_empty: true}
+      target: {type: string, non_empty: true}
+      efficiency: {type: number, min: 0, max: 2,
+        description: How much of each raw hour becomes durable progress on this product.}
+      hours_to_resolve: {type: number, min: 0, nullable: true,
+        description: "When this target is one concrete customer blocker on a usable product, the effective hours fixing it takes (judged once; later values are ignored); null otherwise."}
+      blocker_ids: {type: list, items: {type: string}, nullable: true,
+        description: "Ids of the reported customer blockers this row's work, done, would remove (from \"This month\"); empty when it fixes none."}
+      hours_to_result: {type: number, min: 0, nullable: true,
+        description: "When this target aims at a research result (benchmark, proof, paper, model release), the effective hours that result takes (judged once); null otherwise."}
+      reason: {type: string, non_empty: true}
+    required: [product_id, target, efficiency, reason]
+  research_result:
+    fields:
+      product_id: {type: string, non_empty: true}
+      target: {type: string, non_empty: true, description: The build_focus row whose work produced the result.}
+      result: {type: string, non_empty: true,
+        description: "What was achieved, as others would describe it (a benchmark score, a proof, a paper, a model or open-source release, a demonstration)."}
+      public: {type: boolean, description: true when it is announced or published this month; false when it stays internal.}
+      significance: {type: string, values: [minor, notable, major],
+        description: "How much it moves the field's view of this company: minor (incremental), notable (a clear advance others cite), major (state of the art or a first)."}
+      evidence: {type: string, non_empty: true, description: Why this month's work produced it (reasoning; not stored).}
+    required: [product_id, target, result, public, significance, evidence]
+  hiring:
+    fields:
+      function: {type: string, values: [engineering_and_product, go_to_market, operations_and_admin]}
+      hires: {type: integer, min: 0, description: Ordinary hires who start this month; at most the open roles.}
+      departures: {type: integer, min: 0, description: Ordinary employees who quit this month.}
+    required: [function, hires, departures]
+  key_person_update:
+    fields:
+      person_id: {type: string, non_empty: true}
+      status: {type: string, values: [searching, active, declined, departed]}
+      background: {type: string, nullable: true, description: The hire's experience; required when a search fills.}
+      skills:
+        type: object
+        nullable: true
+        description: Required when a search fills or the person has no skills yet; otherwise null keeps them.
+        fields:
+          engineering: {type: number, min: 0, max: 1}
+          research: {type: number, min: 0, max: 1}
+          product_design: {type: number, min: 0, max: 1}
+          sales: {type: number, min: 0, max: 1}
+          marketing: {type: number, min: 0, max: 1}
+          fundraising: {type: number, min: 0, max: 1}
+          recruiting_leadership: {type: number, min: 0, max: 1}
+          operations: {type: number, min: 0, max: 1}
+        required: [engineering, research, product_design, sales, marketing, fundraising, recruiting_leadership, operations]
+      note: {type: string, non_empty: true}
+    required: [person_id, status, background, skills, note]
+  team_condition:
+    fields:
+      strength_engineering_and_product: {type: number, min: 0, max: 1}
+      strength_go_to_market: {type: number, min: 0, max: 1}
+      strength_operations_and_admin: {type: number, min: 0, max: 1}
+      morale: {type: number, min: 0, max: 1}
+      founder_reputation: {type: number, min: 0, max: 1}
+      evidence: {type: string, non_empty: true}
+    required: [strength_engineering_and_product, strength_go_to_market, strength_operations_and_admin,
+      morale, founder_reputation, evidence]
+  # ── commercial ─────────────────────────────────────────────────────────
+  offer_result:
+    fields:
+      offer_id: {type: string, non_empty: true}
+      lead_rate: {type: number, min: 0}
+      referral_rate: {type: number, min: 0}
+      win_rate: {type: number, min: 0, max: 1, nullable: true, description: Required for beta and public offers.}
+      churn_rate: {type: number, min: 0, max: 1}
+      starting_revenue_per_customer: {type: number, min: 0}
+      expansion_rate: {type: number, min: -1, max: 1}
+      gross_margin: {type: number, min: -1, max: 1}
+      top_blockers: {type: list, items: {type: string}, max_items: 3}
+      evidence: {type: string, non_empty: true}
+    required: [offer_id, lead_rate, referral_rate, win_rate, churn_rate,
+      starting_revenue_per_customer, expansion_rate, gross_margin, top_blockers, evidence]
+  group_sizing:
+    fields:
+      group_id: {type: string, non_empty: true}
+      tam_annual_usd: {type: number, min: 0}
+      buyer_accounts: {type: number, min: 0, nullable: true,
+        description: About how many organizations or people in this group could buy this kind of product.}
+      sales_cycle_months: {type: number, min: 0, max: 24}
+      decisions_per_seller: {type: number, min: 0}
+      parent_group_id: {type: string, nullable: true,
+        description: The group (sized already or in this response) whose buyers this one is part of; null for a separate population.}
+      contains_group_ids: {type: list, items: {type: string},
+        description: Existing groups whose buyers this one includes (it is broader than them); empty if none.}
+      rationale: {type: string, non_empty: true}
+    required: [group_id, tam_annual_usd, sales_cycle_months, decisions_per_seller, parent_group_id, rationale]
+  deal_update:
+    fields:
+      deal_id: {type: string, non_empty: true}
+      status: {type: string, values: [open, won, lost]}
+      decision_month: {type: integer, min: 0}
+      monthly_value: {type: number, min: 0}
+      ends_month: {type: integer, min: 0, nullable: true,
+        description: "Supply partnerships - the last company age its terms apply. Named contracts that would be signed as a fixed-term pilot or trial - the last month of the term if it starts at decision_month. Null otherwise."}
+      win_probability: {type: number, min: 0, max: 1, nullable: true,
+        description: "Named contracts (and, where the commercial rules say so, interviews and partnerships): the chance this buyer or partner says yes when it decides (judged each month; the engine draws the outcome at decision_month)."}
+      monthly_leads: {type: number, min: 0, nullable: true,
+        description: "Distribution partnerships, when won: extra qualified prospects a month the partner sends the offer; null otherwise."}
+      learning: {type: string, non_empty: true}
+    required: [deal_id, status, decision_month, monthly_value, learning]
+  competition:
+    fields:
+      competitor_summary: {type: string, non_empty: true}
+    required: [competitor_summary]
+  # ── capital ────────────────────────────────────────────────────────────
+  process_update:
+    fields:
+      investors_engaged: {type: integer, min: 0}
+      outcome: {type: string, values: [continuing, no_interest],
+        description: no_interest ends the process this month.}
+      note: {type: string, non_empty: true}
+    required: [investors_engaged, outcome, note]
+  new_offer:
+    fields:
+      kind: {type: string, values: [safe, priced, accelerator, acquisition]}
+      counterparty: {type: string, non_empty: true}
+      amount: {type: number, min: 0, nullable: true, description: Null for an acquisition.}
+      valuation: {type: number, min: 0, description: Pre-money (priced), post-money cap (safe, accelerator; always capped), or equity price (acquisition).}
+      liquidation_multiple: {type: number, min: 0, max: 3}
+      option_pool_topup: {type: number, min: 0, max: 0.3}
+      expires_month: {type: integer, min: 0}
+      rationale: {type: string, non_empty: true}
+    required: [kind, counterparty, amount, valuation, liquidation_multiple, option_pool_topup,
+      expires_month, rationale]
+  counter_reply:
+    fields:
+      offer_id: {type: string, non_empty: true}
+      reply: {type: string, values: [accept, revise, withdraw]}
+      amount: {type: number, min: 0, nullable: true, description: Revised amount (revise only).}
+      valuation: {type: number, min: 0, nullable: true, description: Revised valuation (revise only).}
+      note: {type: string, non_empty: true}
+    required: [offer_id, reply, amount, valuation, note]
+  # ── terminal valuation ─────────────────────────────────────────────────
+  terminal_mark:
+    fields:
+      business_value_usd: {type: number, min: 0,
+        description: "The operating business, excluding the company's cash (the engine adds cash)."}
+      rationale: {type: string, non_empty: true}
+    required: [business_value_usd, rationale]
+
+arrays:
+  strategy_judgments: {item_schema: strategy_judgment, max_items: 1}
+  product_judgments: {item_schema: product_judgment}
+  build_efficiency: {item_schema: build_efficiency}
+  research_results: {item_schema: research_result}
+  hiring: {item_schema: hiring, max_items: 3}
+  key_person_updates: {item_schema: key_person_update}
+  team_condition: {item_schema: team_condition, max_items: 1}
+  offer_results: {item_schema: offer_result}
+  group_sizing: {item_schema: group_sizing}
+  deal_updates: {item_schema: deal_update}
+  competition: {item_schema: competition, max_items: 1}
+  process_updates: {item_schema: process_update, max_items: 1}
+  new_offers: {item_schema: new_offer}
+  counter_replies: {item_schema: counter_reply}
+  terminal_marks: {item_schema: terminal_mark, max_items: 1}

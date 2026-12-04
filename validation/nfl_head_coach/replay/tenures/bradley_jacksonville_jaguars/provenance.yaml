@@ -1,0 +1,262 @@
+replay_id: bradley_jacksonville_jaguars
+fixture_id: tenure_b55a7313
+team: Jacksonville Jaguars
+coach: Gus Bradley
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2013
+  head_coach: Gus Bradley
+  offensive_coordinator: Jedd Fisch
+  defensive_coordinator: Bob Babich
+  notable_moves:
+  - Drafted OT Luke Joeckel No. 2 overall, S Johnathan Cyprien No. 33 and CB Dwayne Gratz No. 64
+  - Signed DT Roy Miller, RB Justin Forsett and CB Alan Ball on 2013-03-15, and LB Geno Hayes on 2013-03-13
+  - Signed DT Sen'Derrick Marks on 2013-04-02, 1 year / $1.5M with a $920,000 signing bonus
+  - Released S Dawan Landry and CB Aaron Ross on 2013-03-08 and OT Guy Whimper on 2013-02-27; C Brad Meester
+    retired after 14 seasons
+  - Let DT Terrance Knighton, LB Daryl Smith, CB Derek Cox, CB Rashean Mathis and RB Rashad Jennings all
+    leave as free agents on 2013-03-12
+  - IN-SEASON, traded OT Eugene Monroe to Baltimore on 2013-10-02 for the Ravens' 2014 fourth- and fifth-round
+    picks (Nos. 114 and 159); IN-SEASON, extended DT Sen'Derrick Marks on 2013-12-27, 4 years / up to
+    $22M
+  notes: 'Bradley''s first season, and the first under general manager David Caldwell. Caldwell was hired
+    2013-01-08 and Bradley 2013-01-17, replacing Mike Mularkey, who lasted one year; the entire coordinator
+    pairing turned over with them, Jedd Fisch for Bob Bratkowski on offense and Bob Babich for Mel Tucker
+    on defense. Jacksonville started 0-8 and finished 4-12, still an improvement on the then-franchise-worst
+    2-14 of 2012, and had the 32nd ranked offense by points scored. ILB Paul Posluszny was the only Pro
+    Bowl selection. DRAFT: the No. 2 pick used on Luke Joeckel was earned by the 2012 team, not this one
+    -- the slot recorded in this row is No. 3 in the 2014 draft, which is Bradley''s own 4-12 record and
+    which Jacksonville exercised itself on QB Blake Bortles. Houston picked first at 2-14 and St. Louis
+    picked second on a pick acquired from Washington. CAP: UNVERIFIED, and deliberately so. There is NO
+    archived capture of overthecap.com/salary-cap-space in 2013 at all -- the earliest capture of that
+    page in the entire Wayback record is 2014-08-12. The only 2013-labelled OTC table that exists anywhere
+    is the `y2013` table INSIDE that 2014-08-12 capture, which shows Jacksonville at $22,056,185 space
+    against $42,549,248 dead money on a $123,000,000 base cap. That is a rolled-up END-OF-2013-LEAGUE-YEAR
+    accounting captured five months after the 2013 season ended, not a league-year-open snapshot, and
+    its dead-money figure in particular is a full year''s accumulation. Writing it into a row labelled
+    `cap_snapshot: league_year_open` would misstate what was measured, so it is recorded here in prose
+    only.'
+  sources:
+  - name: Wikipedia 2013 Jacksonville Jaguars season
+    url: https://en.wikipedia.org/wiki/2013_Jacksonville_Jaguars_season
+    covers: 4-12 record, 3rd AFC South, "Did not qualify"; infobox coach Gus Bradley, off_coach Jedd Fisch,
+      def_coach Bob Babich, general_manager David Caldwell; Pro Bowler ILB Paul Posluszny; acquisitions
+      / departures / trades lists with dates; 2013 draft class
+  - name: Wikipedia Gus Bradley
+    url: https://en.wikipedia.org/wiki/Gus_Bradley
+    covers: hired 2013-01-17; year-by-year Jacksonville record 4-12 / 3-13 / 5-11 / 2-12
+  - name: Wikipedia 2014 NFL draft
+    url: https://en.wikipedia.org/wiki/2014_NFL_draft
+    covers: pick No. 3, Jacksonville Jaguars, QB Blake Bortles, with no "from" annotation; next_draft_first_round_pick
+      and own_first_round_slot
+  - name: Fox News - Jaguars sign former Titans DT Sen'Derrick Marks to 1-year contract
+    url: https://www.foxnews.com/sports/jaguars-sign-former-titans-dt-senderrick-marks-to-1-year-contract
+    covers: the original 2013 Marks signing as a one-year deal
+  - name: ESPN - Sen'Derrick Marks signs four-year deal worth $22M with Jacksonville Jaguars
+    url: https://www.espn.com/nfl/story/_/id/10201086/senderrick-marks-signs-four-year-deal-worth-22m-jacksonville-jaguars
+    covers: the 2013-12-27 in-season extension, 4 years / up to $22M; and that the original 2013 deal
+      was 1 year / $1.5M with a $920,000 signing bonus
+  - name: SB Nation Big Cat Country - Eugene Monroe trade compensation
+    url: https://www.bigcatcountry.com/2013/10/2/4794826/eugene-monroe-trade-jaguars-ravens-picks-compensation
+    covers: the 2013-10-02 in-season Monroe trade to Baltimore for a fourth and a fifth
+- season: 2014
+  head_coach: Gus Bradley
+  offensive_coordinator: Jedd Fisch
+  defensive_coordinator: Bob Babich
+  notable_moves:
+  - Signed G Zane Beadles on 2014-03-11, 5 years / $30M with $12.5M guaranteed
+  - Signed RB Toby Gerhart on 2014-03-11, 3 years / $10.5M with $4.5M guaranteed
+  - Signed DE Red Bryant on 2014-03-08, LB Dekoda Watson on 2014-03-12, and DE Chris Clemons and DT Ziggy
+    Hood on 2014-03-13
+  - Traded QB Blaine Gabbert to San Francisco on 2014-03-11 for a 2014 sixth-round pick (No. 205) and
+    a conditional 2015 pick
+  - Let RB Maurice Jones-Drew leave as a free agent and released RB Justin Forsett, both 2014-03-11; released
+    G Uche Nwaneri on 2014-03-04
+  - Drafted QB Blake Bortles No. 3 overall, WR Marqise Lee No. 39 and WR Allen Robinson No. 61, trading
+    Nos. 70 and 150 to San Francisco to move up for No. 61
+  notes: 'Bradley''s second season and the worst record of the tenure, 3-13, with no road wins at all
+    -- the second time that had happened in franchise history. Coordinators were untouched: Jedd Fisch
+    and Bob Babich both returned. Eliminated from postseason contention after a Week 12 loss to Indianapolis.
+    No Pro Bowl selections. The season''s one bright spot was a 25-24 comeback win over the Giants in
+    Week 13 from 21-0 down, the largest comeback in franchise history. DRAFT: Jacksonville held No. 3
+    in the 2015 draft on its own 3-13 record and exercised it itself on DE Dante Fowler; Tampa Bay picked
+    first and Tennessee second. The round-1 pick was never traded, hence `traded_up_or_down: none` --
+    the trade-up recorded in notable_moves was inside round 2. CAP: UNVERIFIED, and deliberately so. The
+    earliest archived capture of overthecap.com/salary-cap-space is 2014-08-12, five months after the
+    2014 league year opened on 2014-03-11 and deep into training camp, by which point the draft class
+    had signed and the roster had filled; its `y2014` table shows Jacksonville at $26,499,783 space and
+    $10,785,165 dead on a $133,000,000 base cap. The only artifact closer to the league-year open is overthecap.com/2014-salary-cap-space-estimates,
+    captured 2014-05-01, and that page is a DIFFERENT INSTRUMENT -- its columns are Active Contracts /
+    Future Estimates / Projected Adjusted Cap / Est. Cap Space, it projects unsigned future contracts
+    into the total, and it has NO dead-money column at all, so the schema this file uses cannot be filled
+    from it. (For the record it shows Jacksonville at $55,858,851 estimated space against a $146,369,314
+    projected adjusted cap.) Neither artifact is a league-year-open Cap Space / Dead Money reading, so
+    neither is written into the structured fields.'
+  sources:
+  - name: Wikipedia 2014 Jacksonville Jaguars season
+    url: https://en.wikipedia.org/wiki/2014_Jacksonville_Jaguars_season
+    covers: 3-13 record, 3rd AFC South, "Did not qualify"; infobox off_coach Jedd Fisch, def_coach Bob
+      Babich, pro_bowlers "None"; acquisitions / departures / trades with dates; 2014 draft class and
+      the round-2 trade up to No. 61
+  - name: Wikipedia 2015 NFL draft
+    url: https://en.wikipedia.org/wiki/2015_NFL_draft
+    covers: pick No. 3, Jacksonville Jaguars, DE Dante Fowler, with no "from" annotation; next_draft_first_round_pick
+      and own_first_round_slot
+  - name: Fox Sports - Jags begin revamping offense with Gerhart, Beadles
+    url: https://www.foxsports.com/stories/nfl/jags-begin-revamping-offense-with-gerhart-beadles
+    covers: Gerhart 3 years / $10.5M with $4.5M guaranteed; Beadles 5 years / $30M with $12.5M guaranteed
+- season: 2015
+  head_coach: Gus Bradley
+  offensive_coordinator: Greg Olson
+  defensive_coordinator: Bob Babich
+  notable_moves:
+  - Signed TE Julius Thomas on 2015-03-11, 5 years / $46M with $24M guaranteed
+  - Signed DT Jared Odrick on 2015-03-11, 5 years / $42.5M with $22M guaranteed
+  - Signed OT Jermey Parnell on 2015-03-11, 5 years / $32M with $13M guaranteed
+  - Signed CB Davon House, 4 years / $25M with $10M guaranteed, LB Dan Skuta, 5 years / $20.5M with $8M
+    guaranteed, and S Sergio Brown, 3 years / $9M with $1M guaranteed, all 2015-03-11; signed C Stefen
+    Wisniewski on 2015-04-18
+  - Drafted DE Dante Fowler No. 3 overall, RB T.J. Yeldon No. 36 and G A.J. Cann No. 67
+  - Let WR Cecil Shorts III leave as a free agent on 2015-03-10; traded K Josh Scobee, the franchise's
+    all-time leading scorer, to Pittsburgh on 2015-08-31 for a 2016 sixth-round pick
+  notes: 'The best season of the tenure and the only one that improved on the year before, 5-11, Jacksonville''s
+    highest win total since 2011. Jedd Fisch was fired 2014-12-30 and Greg Olson hired as offensive coordinator
+    2015-01-21, the tenure''s only offseason OC change; Bob Babich stayed for a third year. WR Allen Robinson
+    was the season''s lone Pro Bowl selection. Eliminated from contention before a Week 16 loss to New
+    Orleans. The free-agency class recorded above was the aggressive one -- six players signed the same
+    day, 2015-03-11, roughly $175M in stated total value -- and it is the direct cause of the dead-money
+    and cap-space picture in the 2016 row. No. 3 pick DE Dante Fowler tore his ACL on the first day of
+    minicamp and missed his entire rookie season. SPELLING NOTE: the tackle is Jermey Parnell; the cited
+    AP/SI wire story spells him "Jeremy Parnell". Same player, and the Wikipedia season page uses Jermey.
+    DRAFT: Jacksonville held No. 5 in the 2016 draft on its own 5-11 record and exercised it itself on
+    CB Jalen Ramsey, with no "from Jacksonville" annotation on the board. CAP: read from the Over The
+    Cap capture of 2015-03-11 02:47:07 UTC, the earliest at or after the 2015-03-10 20:00 UTC (4:00pm
+    EDT) league-year open -- a lag of 0.28 days. The three captures on 2015-03-10 (00:04, 04:29 and 08:37
+    UTC) all PRECEDE the open and were rejected. Table id="y2015", heading "Base Salary Cap: $143,280,000",
+    which matches the real 2015 NFL cap of $143.28M and rejects the stale-table trap. Figures $65,762,511
+    space / $1,955,616 dead. Published identity verified to the dollar: $167,924,507 team cap - $100,206,380
+    active - $1,955,616 dead = $65,762,511.'
+  sources:
+  - name: Wikipedia 2015 Jacksonville Jaguars season
+    url: https://en.wikipedia.org/wiki/2015_Jacksonville_Jaguars_season
+    covers: 5-11 record, 3rd AFC South, "Did not qualify"; infobox off_coach Greg Olson, def_coach Bob
+      Babich, Pro Bowler WR Allen Robinson; acquisitions / departures / trades with dates; 2015 draft
+      class; Fowler's minicamp ACL tear
+  - name: Sports Illustrated / AP - Jaguars free agency, Julius Thomas signs 5-year, $46 million deal
+    url: https://www.si.com/nfl/2015/03/11/ap-fbn-jaguars-free-agency
+    covers: contract terms for Julius Thomas, Jared Odrick, Jermey Parnell, Davon House, Dan Skuta and
+      Sergio Brown
+  - name: ESPN - Jaguars trade kicker Josh Scobee to Steelers
+    url: https://www.espn.com/nfl/story/_/id/13550140/jacksonville-jaguars-trade-kicker-josh-scobee-pittsburgh-steelers
+    covers: the 2015-08-31 Scobee trade for a 2016 sixth-round pick
+  - name: Wikipedia 2016 NFL draft
+    url: https://en.wikipedia.org/wiki/2016_NFL_draft
+    covers: pick No. 5, Jacksonville Jaguars, CB Jalen Ramsey, with no "from" annotation; next_draft_first_round_pick
+      and own_first_round_slot
+  - name: Over The Cap salary cap space, Wayback capture 2015-03-11 02:47:07 UTC
+    url: https://web.archive.org/web/20150311024707/http://overthecap.com/salary-cap-space
+    covers: 'table id="y2015", heading "Base Salary Cap: $143,280,000"; Jaguars row $65,762,511 cap space,
+      $167,924,507 team salary cap, $100,206,380 active spending, $1,955,616 dead money'
+- season: 2016
+  head_coach: Gus Bradley
+  offensive_coordinator: Greg Olson
+  defensive_coordinator: Todd Wash
+  notable_moves:
+  - Signed DT Malik Jackson on 2016-03-10, 6 years with $42M guaranteed (total value contested, see notes)
+  - Signed FS Tashaun Gipson on 2016-03-10, 5 years / $35.5M with $12M guaranteed
+  - Signed RB Chris Ivory on 2016-03-10, 5 years / $32M with $10M guaranteed
+  - Signed P Brad Nortman on 2016-03-10, G Mackenzy Bernadeau and CB Prince Amukamara on 2016-03-11 and
+    OT Kelvin Beachum on 2016-03-16; re-signed QB Chad Henne on 2016-02-18
+  - Released G Zane Beadles and DE Chris Clemons on 2016-03-03 and RB Toby Gerhart on 2016-03-10; let
+    P Bryan Anger, DE Andre Branch and C Stefen Wisniewski leave as free agents on 2016-03-09
+  - Drafted CB Jalen Ramsey No. 5 overall, LB Myles Jack No. 36 and DE Yannick Ngakoue No. 69, trading
+    Nos. 38 and 146 to Baltimore to move up for No. 36
+  notes: 'THE DEPARTURE SEASON, AND THE REASON THIS TENURE IS IN THE CORPUS. Bradley was FIRED ON 2016-12-18,
+    the same evening as a 21-20 Week 15 loss at Houston in which Jacksonville blew a 20-8 second-half
+    lead to a backup quarterback. The team was 2-12 with TWO GAMES LEFT; because the Week 5 bye means
+    Week 15 was only the fourteenth game, `coach_games_coached` is 14. Doug Marrone, assistant head coach
+    and offensive line coach since 2015, was named interim head coach on 2016-12-19 and went 1-1 (a 38-17
+    win over Tennessee in Week 16, a 24-20 loss at Indianapolis in Week 17) to finish 3-13. Bradley''s
+    Jacksonville record was 14-48 over 62 games, a .226 win percentage reported at the time as the worst
+    of the Super Bowl era among coaches with at least 50 games. THE 3-13 IN THIS ROW IS THE TEAM''S RECORD,
+    NOT HIS -- `scoreable_override: false`, `coach_games_coached: 14` and `record_attributable_to_coach:
+    false` mark it as unscoreable against this tenure. His record at dismissal was 2-12. THE FIRING WAS
+    NOT THE FIRST STAFF CASUALTY OF THE SEASON. Offensive coordinator Greg Olson was fired 2016-10-29
+    at 2-5, one day after Bradley publicly said he did not anticipate any staff changes; quarterbacks
+    coach Nathaniel Hackett finished the year as interim offensive coordinator with play-calling duties.
+    The coordinator field carries Olson because it records the OFFSEASON hire. On defense, Bob Babich
+    was fired 2016-01-05 after Jacksonville allowed the second-most points in a season in franchise history,
+    and defensive line / run game coordinator Todd Wash was promoted 2016-01-21. RETENTION DECISION, WHICH
+    IS THE COUNTERFACTUAL THIS SEASON IS TESTING: three weeks before that, on 2016-01-22, Jacksonville
+    gave Bradley a one-year extension through the 2017 season at a 12-36 career record, with GM David
+    Caldwell citing "much-needed stability". He was fired eleven months later. Neither Pro Bowl nor AP
+    All-Pro selections in 2016. DRAFT: Jacksonville held No. 4 in the 2017 draft on the 3-13 record and
+    exercised it itself on RB Leonard Fournette, behind Cleveland at 1-15, San Francisco at 2-14 and Chicago,
+    which finished 3-13 as well. No "from Jacksonville" annotation appears on the 2017 board. CONTRADICTION
+    ON MALIK JACKSON: ESPN reported the deal at agreement as a "six-year deal worth up to $89 million
+    ($42 million guaranteed)"; it is widely carried elsewhere as 6 years / $85.5M. The two figures are
+    a maximum-with-incentives value and a base value and are not reconcilable from the sources read, so
+    no total is asserted -- only the term and the $42M guarantee, which both accounts agree on. A parallel
+    and smaller max-vs-base gap exists on Tashaun Gipson, where the reported deal is $36M with incentives
+    and $35.5M in real money; the real-money figure is the one recorded. CAP: read from the Over The Cap
+    capture of 2016-03-10 09:52:47 UTC, the earliest at or after the 2016-03-09 21:00 UTC (4:00pm EST)
+    league-year open -- a lag of 0.54 days. The 2016-03-09 14:53 UTC capture is 6h07m BEFORE the open
+    and was rejected. THE STALE-FIRST- TABLE TRAP IS LIVE IN THIS CAPTURE: the page''s first cap-space
+    table is still the 2015 one, headed "Base Salary Cap: $143,280,000". The correct table is id="y2016",
+    heading "Base Salary Cap: $155,270,000", matching the real 2016 NFL cap of $155.27M. Figures $67,641,641
+    space / $288,738 dead. Published identity verified to the dollar: $189,740,110 team cap - $121,809,731
+    active - $288,738 dead = $67,641,641. That was the most cap space of any team in the league at the
+    2016 open, and Sports Illustrated independently described Jacksonville as holding "upwards of $80
+    million in cap space available, including $32.7 million in carryover cash from last season" the day
+    before.'
+  sources:
+  - name: Wikipedia 2016 Jacksonville Jaguars season
+    url: https://en.wikipedia.org/wiki/2016_Jacksonville_Jaguars_season
+    covers: 3-13 full-season record, 4th AFC South, "Did not qualify"; infobox coach line "Gus Bradley
+      (fired on December 18, 2-12 record)" and "Doug Marrone (interim, 1-1 record)"; off_coach Greg Olson,
+      def_coach Todd Wash, "Interim offensive coordinator/quarterbacks - Nathaniel Hackett"; pro_bowlers
+      "None" and AP_All-pros "None"; Week 15 at Houston 20-21, Week 16 vs Tennessee 38-17, Week 17 at
+      Indianapolis 20-24; acquisitions / departures with dates; 2016 draft class and the round-2 trade
+      up
+  - name: NFL.com - Gus Bradley fired by Jacksonville Jaguars
+    url: https://www.nfl.com/news/gus-bradley-fired-by-jacksonville-jaguars-0ap3000000759029
+    covers: the dismissal, the 14-48 overall record, the .226 win percentage as worst of the Super Bowl
+      era at 50+ games, and the blown 20-8 lead at Houston
+  - name: ESPN - Doug Marrone named Jacksonville Jaguars' interim head coach
+    url: https://www.espn.com/nfl/story/_/id/18311810/doug-marrone-named-jacksonville-jaguars-interim-head-coach
+    covers: Bradley fired 2016-12-18 with two games remaining; Marrone named interim 2016-12-19; Marrone's
+      prior role as assistant head coach / offensive line coach
+  - name: ESPN - Jaguars fire OC Greg Olson, promote QB coach Nathaniel Hackett
+    url: https://www.espn.com/nfl/story/_/id/17919123/jacksonville-jaguars-fire-offensive-coordinator-greg-olson-promote-qb-coach-nathaniel-hackett
+    covers: Olson fired 2016-10-29; Hackett promoted with play-calling duties
+  - name: ESPN - Jacksonville Jaguars promote Todd Wash to defensive coordinator
+    url: https://www.espn.com/nfl/story/_/id/14621709/jacksonville-jaguars-promote-todd-wash-defensive-coordinator
+    covers: Wash promoted 2016-01-21; Babich fired 2016-01-05; Wash's prior role
+  - name: ESPN - Gus Bradley gets 1-year extension to coach Jacksonville Jaguars
+    url: https://www.espn.com/nfl/story/_/id/14625391/gus-bradley-gets-1-year-extension-coach-jacksonville-jaguars
+    covers: the 2016-01-22 extension through 2017 at a 12-36 record, and Caldwell's "much-needed stability"
+      quote
+  - name: ESPN - Malik Jackson, Tashaun Gipson highlight good free-agent class for Jaguars
+    url: http://www.espn.com/blog/nflnation/post/_/id/200121/malik-jackson-tashaun-gipson-highlight-good-free-agent-class-for-jaguars
+    covers: Malik Jackson "six-year deal worth up to $89 million ($42 million guaranteed)"; recorded only
+      as the contested maximum value
+  - name: Pro Football Rumors - Jaguars, Tashaun Gipson agree to terms
+    url: https://www.profootballrumors.com/2016/03/jaguars-tashaun-gipson-agree-to-terms
+    covers: Gipson 5 years, $35.5M in real money ($36M with incentives), $12M guaranteed, $4M signing
+      bonus, 2016-03-10
+  - name: CBS Sports - Jaguars release Chris Ivory two seasons into five-year, $32 million deal
+    url: https://www.cbssports.com/nfl/news/jaguars-release-chris-ivory-two-seasons-into-five-year-32-million-deal
+    covers: Ivory 5 years / $32M with $10M guaranteed and a $5M signing bonus
+  - name: Sports Illustrated - NFL free agency, Jaguars make big moves
+    url: https://www.si.com/nfl/2016/03/09/free-agency-jacksonville-jaguars-malik-jackson-chris-ivory
+    covers: upwards of $80 million in cap space available, including $32.7 million in carryover cash from
+      last season
+  - name: Wikipedia 2017 NFL draft
+    url: https://en.wikipedia.org/wiki/2017_NFL_draft
+    covers: pick No. 4, Jacksonville Jaguars, RB Leonard Fournette, with no "from" annotation; next_draft_first_round_pick
+      and own_first_round_slot
+  - name: Over The Cap salary cap space, Wayback capture 2016-03-10 09:52:47 UTC
+    url: https://web.archive.org/web/20160310095247/http://overthecap.com/salary-cap-space
+    covers: 'table id="y2016", heading "Base Salary Cap: $155,270,000"; Jaguars row $67,641,641 cap space,
+      $189,740,110 team salary cap, $121,809,731 active spending, $288,738 dead money'

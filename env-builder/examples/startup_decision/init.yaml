@@ -1,0 +1,101 @@
+domain: startup_decision_layer0_example
+version: v1
+
+defaults:
+  numeric_with_range: uniform_range
+  enum: uniform
+  list: empty
+  record: empty
+  outcome: zero
+
+# Joint sampling: founder quality is correlated across team and product readiness.
+joint:
+  - name: founder_quality_cluster
+    factors: [product_quality, team_quality]
+    distribution: correlated_truncated_normal
+    means: [0.30, 0.40]
+    stds: [0.12, 0.12]
+    correlation: 0.35
+    bounds: [[0, 1], [0, 1]]
+    rationale: >-
+      Strong technical founders tend to ship better starting product and recruit
+      stronger early teammates. Treating these as independent under-samples both
+      the high-quality and low-quality cohorts.
+
+# Personas: each is a self-consistent prior. Weights sum to 1.0.
+personas:
+  - name: bootstrapped_modest
+    weight: 0.55
+    description: Common seed-stage starting point; small cash, weak traction, decent morale.
+    overrides:
+      cash_balance: {distribution: truncated_normal, mean: 500000, std: 150000, bounds: [200000, 1000000]}
+      market_traction: {distribution: truncated_normal, mean: 0.15, std: 0.08, bounds: [0, 0.35]}
+      team_morale: {distribution: truncated_normal, mean: 0.65, std: 0.10, bounds: [0.3, 0.9]}
+      investor_interest: {distribution: truncated_normal, mean: 0.20, std: 0.10, bounds: [0, 0.5]}
+      fundraising_stage: {distribution: fixed, value: bootstrapped}
+
+  - name: pre_seed_funded
+    weight: 0.30
+    description: Recently raised pre-seed; more runway, slightly more traction signal.
+    overrides:
+      cash_balance: {distribution: truncated_normal, mean: 1200000, std: 300000, bounds: [600000, 2200000]}
+      market_traction: {distribution: truncated_normal, mean: 0.25, std: 0.10, bounds: [0.05, 0.55]}
+      investor_interest: {distribution: truncated_normal, mean: 0.40, std: 0.12, bounds: [0.15, 0.7]}
+      fundraising_stage: {distribution: fixed, value: pre_seed}
+
+  - name: distressed_start
+    weight: 0.15
+    description: Adversarial-edge cohort; thin runway, weak signals, morale strained.
+    overrides:
+      cash_balance: {distribution: truncated_normal, mean: 250000, std: 80000, bounds: [80000, 450000]}
+      market_traction: {distribution: truncated_normal, mean: 0.08, std: 0.05, bounds: [0, 0.25]}
+      team_morale: {distribution: truncated_normal, mean: 0.45, std: 0.10, bounds: [0.2, 0.7]}
+      investor_interest: {distribution: truncated_normal, mean: 0.10, std: 0.06, bounds: [0, 0.3]}
+      fundraising_stage: {distribution: fixed, value: bootstrapped}
+
+invariants:
+  - id: nonneg_cash
+    rule: "cash_balance >= 0"
+    on_violation: resample
+  - id: empty_buffers_at_start
+    rule: "len(term_sheet_buffer) == 0"
+    on_violation: clip_and_log
+  - id: terminal_unset_at_start
+    rule: "company_value_terminal == 0"
+    on_violation: clip_and_log
+
+anchors:
+  - id: clean_seed_start
+    description: Standard reference start used by smoke / counterfactual eval cases.
+    state:
+      cash_balance: 600000
+      runway_months: 12
+      product_quality: 0.35
+      market_traction: 0.20
+      team_quality: 0.45
+      team_morale: 0.65
+      investor_interest: 0.20
+      fundraising_stage: bootstrapped
+      term_sheet_buffer: []
+      company_value_terminal: 0
+
+  - id: thin_runway_start
+    description: Adversarial reference start; matches the `weak_seed_raise` adversarial case.
+    state:
+      cash_balance: 250000
+      runway_months: 6
+      product_quality: 0.25
+      market_traction: 0.10
+      team_quality: 0.35
+      team_morale: 0.50
+      investor_interest: 0.15
+      fundraising_stage: bootstrapped
+      term_sheet_buffer: []
+      company_value_terminal: 0
+
+seed:
+  description: >-
+    Episode init seed. Sub-seeds derived deterministically per layer so re-running
+    by the same seed reproduces persona pick, joint draw, marginal draw, and
+    invariant resampling.
+  layering: [persona, joint, marginal, invariant_resample]

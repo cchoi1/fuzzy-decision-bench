@@ -1,0 +1,86 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+.venv/
+
+# Secrets and local runtime state
+.env
+/data/
+/db/
+/logs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.inflight
+*.inflgiht
+
+# Generated evaluation and validation outputs stay local.
+/traces/
+/trajectory_visualizations/manifest.json
+/eval/*/results/
+/validation/*/runs/
+/validation/*/results/
+
+# Local research workspace retained outside the release tree
+/archived/
+/figures/
+/human_eval/
+/nfl_upper_bound_traces/
+/paper/
+/results/
+/scr/
+/scripts/
+/viz/
+/run_prompts.txt
+/Claude outputs/
+/claudeoutputs/
+/claude_outputs/
+
+# Non-release fuzzy_bench tooling retained locally
+fuzzy_bench/configs/
+fuzzy_bench/eval/
+fuzzy_bench/experiments/
+fuzzy_bench/scripts/dynamics/
+fuzzy_bench/scripts/dynamics_eval/
+fuzzy_bench/tests/
+fuzzy_bench/scripts/eval_all_utilities.py
+fuzzy_bench/scripts/extract_actions.py
+fuzzy_bench/scripts/frozen_policy_lower_bound.py
+fuzzy_bench/scripts/run_max_baseline.py
+fuzzy_bench/scripts/trace_to_html.py
+fuzzy_bench/scripts/validate_environment.py
+fuzzy_bench/scripts/validate_schema.py
+
+# OS/editor noise
+.DS_Store
+
+# Private working notes and conversation histories (never publish)
+TODO.md
+conversation_history.md
+coverage_audit_*.md
+CHANGELOG.md
+coverage.md
+report.md
+realism_audit.md
+initialization_evidence.md
+/eval/career_planning/test_cases_multi_objective.md
+/docs/
+/eval/*/test_cases_*.md
+/eval/*/leaderboard.md
+/environments/*/AUDIT*.md
+.jsdom/
+
+# Local test suites (kept out of the release)
+/tests/
+/trajectory_visualizations/site_build/

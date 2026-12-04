@@ -1,0 +1,181 @@
+schema_version: startup_replay_ground_truth_v1
+company: Flapping Airplanes
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-11
+  factors: []
+- step: 2
+  evaluation_month: 2025-12
+  factors: []
+- step: 3
+  evaluation_month: 2026-01
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 180000000
+    evidence: Flapping Airplanes launched on Jan 28, 2026 with $180M in seed funding co-led by GV and Sequoia, with Index
+      (co-lead per its own post) and Menlo Ventures.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/01/29/flapping-airplanes-and-the-promise-of-research-driven-ai/
+      published_at: '2026-01-29'
+    - url: https://gv.com/news/why-we-invested-in-flapping-airplanes
+      published_at: '2026-01-28'
+    - url: https://www.indexventures.com/perspectives/taking-flight-our-investment-in-flapping-airplanes/
+      published_at: '2026-01-28'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1500000000
+    evidence: TechCrunch (Oct 21, 2026) states the January seed valued the company at $1.5B; the launch coverage gave the
+      amount only. Reports do not say pre- or post-money.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/
+      published_at: '2026-10-21'
+    - url: https://gcn.com/san-francisco-lab-couple-dozen-staff/22780/
+      published_at: '2026-10-26'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 180000000
+    evidence: The $180M seed is the only disclosed external financing before the Oct 2026 Series A.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/01/29/flapping-airplanes-and-the-promise-of-research-driven-ai/
+      published_at: '2026-01-29'
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: seed
+    evidence: The round was announced as seed funding.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/01/29/flapping-airplanes-and-the-promise-of-research-driven-ai/
+      published_at: '2026-01-29'
+- step: 4
+  evaluation_month: 2026-02
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_released
+    relation: reported
+    value: false
+    evidence: The founders said the lab is research-first, not committed to enterprise contracts, and gave no timeline for
+      commercialization.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/02/16/flapping-airplanes-on-the-future-of-ai-we-want-to-try-really-radically-different-things/
+      published_at: '2026-02-16'
+- step: 5
+  evaluation_month: 2026-03
+  factors: []
+- step: 6
+  evaluation_month: 2026-04
+  factors: []
+- step: 7
+  evaluation_month: 2026-05
+  factors: []
+- step: 8
+  evaluation_month: 2026-06
+  factors: []
+- step: 9
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 5000000000
+    evidence: Forbes reported on Jul 31, 2026 that the company was in talks to raise a round of hundreds of millions of
+      dollars at a $5B valuation, with Index Ventures and Lux Capital leading; talks, not a close. Forbes page returned
+      403; content read from secondary coverage citing it.
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/rashishrivastava/2026/07/31/ai-startup-flapping-airplanes-is-in-talks-to-raise-funding-at-a-5-billion-valuation/
+      published_at: '2026-07-31'
+    - url: https://runtimewire.com/article/flapping-airplanes-5-billion-valuation-funding-talks
+      published_at: '2026-07-31'
+    - url: https://valueaddvc.com/blog/flapping-airplanes-valuation-2026-6b-after-1b-series-a
+      published_at: '2026-10-24'
+- step: 10
+  evaluation_month: 2026-08
+  factors: []
+- step: 11
+  evaluation_month: 2026-09
+  factors: []
+- step: 12
+  evaluation_month: 2026-10
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 1000000000
+    evidence: The company announced a $1B Series A on Oct 21, 2026, co-led by Index Ventures and Lux Capital, with Sequoia,
+      GV and Kleiner Perkins; Valor, Atreides, A* and Nvidia also named as investors.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/
+      published_at: '2026-10-21'
+    - url: https://siliconangle.com/2026/10/21/year-old-ai-research-lab-flapping-airplanes-raises-1b-at-a-reported-6b-valuation/
+      published_at: '2026-10-21'
+    - url: https://thenextweb.com/news/flapping-airplanes-1b-6b-valuation
+      published_at: '2026-10-21'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 6000000000
+    evidence: Bloomberg reported a valuation of about $6B (via TechCrunch, SiliconANGLE and TNW); the company did not state
+      a valuation. Reports do not say pre- or post-money.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/
+      published_at: '2026-10-21'
+    - url: https://siliconangle.com/2026/10/21/year-old-ai-research-lab-flapping-airplanes-raises-1b-at-a-reported-6b-valuation/
+      published_at: '2026-10-21'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 1180000000
+    evidence: $180M seed plus the $1B Series A; SiliconANGLE gives total investment to date of $1.18B.
+    confidence: reported
+    sources:
+    - url: https://siliconangle.com/2026/10/21/year-old-ai-research-lab-flapping-airplanes-raises-1b-at-a-reported-6b-valuation/
+      published_at: '2026-10-21'
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: series_a
+    evidence: The round was announced as a Series A.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/
+      published_at: '2026-10-21'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 24
+    evidence: Index Ventures, the co-lead, described the lab as "a couple dozen people" working in person in San Francisco
+      (SiliconANGLE, Oct 21, 2026; GCN and Dealroom repeat it). Tracxn (aggregator) lists 22 employees as of Sep 30, 2026.
+      24 is the numeric reading of "a couple dozen".
+    confidence: reported
+    sources:
+    - url: https://siliconangle.com/2026/10/21/year-old-ai-research-lab-flapping-airplanes-raises-1b-at-a-reported-6b-valuation/
+      published_at: '2026-10-21'
+    - url: https://dealroom.co/news/164826-flapping-airplanes-raises-1b-for-ai-research-hitting-6b-valuation/
+    - url: https://gcn.com/san-francisco-lab-couple-dozen-staff/22780/
+      published_at: '2026-10-26'
+  - metric: unscored
+    source_path: unmapped.product_released
+    relation: reported
+    value: false
+    evidence: The lab had not introduced a commercial product and disclosed no revenue at the Series A.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/
+      published_at: '2026-10-21'
+    - url: https://thenextweb.com/news/flapping-airplanes-1b-6b-valuation
+      published_at: '2026-10-21'

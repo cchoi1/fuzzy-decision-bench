@@ -1,0 +1,274 @@
+schema_version: startup_replay_package_v1
+company: Warp Sciences
+split: test_after_cutoff
+opening_month: 2026-04
+opening_cutoff_date: '2026-04-30'
+last_evaluation_month: 2026-10
+rows: 6
+sector: biotech_and_ai_bio (reasoning in source manifest evidence_boundary.market_conditioning)
+source_summary: 'Opening end of April 2026 (company age 0): the CEO announced his departure from OpenAI on Apr 17, 2026
+  (TechCrunch), the earliest dated sign; the company (incorporated in Delaware in 2026 as WPR Labs Inc., per the Form D)
+  was in stealth until Oct 22, 2026, and no source dates its incorporation month. The opening holds the four co-founders,
+  their pre-existing careers, the founding plan and assumed founder capital. The Aug 2026 talks, the ~20 staff, the lab,
+  the CRO service, the design partners and the Oct 2026 Series A are not in the opening. THIN OPERATING DATA: no revenue,
+  price list, customer count or headcount before launch; the replay mainly tests one financing and early hiring. SOURCE
+  WINDOW: the market calendar ends 2026-09, so this source package has 5 rows (May-Sep 2026); the launch month (Oct 2026,
+  ground-truth step 6) is added by replays_v1/warp_sciences/port_warp_sciences.py with no market row.'
+input_provenance:
+- input: opening cash
+  location: init_states financials.cash
+  value: 10000000.0
+  tag: judgment
+  basis: nothing disclosed; ~16 hires and lab equipment were funded before the round's first sale (Form D 2026-10-16), so
+    founder capital was several $M; $10M keeps the row-2 plan affordable through the raise
+- input: opening cap table
+  location: init_states _private.holdings / _private.pool_fraction
+  value: four founders 0.225 each and a 0.1 unallocated pool, no investors
+  tag: judgment
+  basis: no ownership split or pool size disclosed; equal split among the four co-founders listed at launch and a 10% pool
+    (pre-round stealth company)
+- input: founder loaded pay
+  location: init_states people[].annual_salary
+  value: 150000 loaded each
+  tag: judgment
+  basis: sibling convention
+- input: opening non-payroll spend
+  location: init_states plan.product_spend / marketing_spend
+  value: 105000 a month authored burn
+  tag: judgment
+  basis: sibling convention
+- input: opening founder focus
+  location: init_states plan.founder_focus
+  value:
+    build: 0.45
+    sell: 0.05
+    raise: 0.1
+    recruit: 0.3
+  tag: judgment
+  basis: sibling opening values; no source allocation
+- input: founding team (four founders from month 0)
+  location: init_states people
+  value: 4
+  tag: hindsight
+  basis: four co-founders at launch (warp.xyz/team, SignalFire, Form D promoters); join months not dated
+- input: founder backgrounds
+  location: init_states people[].background
+  value: pre-opening careers (CEO OpenAI CPO / science lead, Instagram, Twitter, Planet, left a physics PhD; CTO FAIR, Llama,
+    MSL VP, left a CS PhD; CSO PhD chemist, about two decades of medicinal chemistry leadership, five clinical candidates,
+    Terremoto co-founder; COO PhD mathematician, first US Chief Data Scientist, co-coined "data scientist", LinkedIn, RelateIQ,
+    Devoted Health)
+  tag: contemporaneous
+  basis: records that predate the cutoff, stated in SignalFire 2026-10-22 (signalfire.com/blog/warp-sciences-investor),
+    The Robot Report 2026-10-28 and TechCrunch 2026-04-17. Completed in the opening audit 2026-11-27 (ledger OA-1)
+- input: opening strategy text
+  location: init_states strategy.business_strategy
+  value: automated chemistry labs training own models
+  tag: hindsight
+  basis: BI 2026-08-11 pitch (gather scientific data for AI models); launch 2026-10-22
+- input: opening competitors
+  location: init_states market.competitors
+  value: WuXi AppTec, Lila, Periodic
+  tag: contemporaneous
+  basis: public before 2026-04-30 (Lila Mar/Sep 2025, Periodic Sep 2025 releases)
+- input: row 1 product
+  location: tape row 1 set_offer
+  value: lab programme m1
+  tag: hindsight
+  basis: launch coverage 2026-10-22; creation month judgment
+- input: row 2 headcount target
+  location: tape row 2 budget.headcount_target
+  value: 15/0/1
+  tag: hindsight
+  basis: about 20 people at launch (Bloomberg via TNW) minus 4 founders; ops 1 per 10 rule; timing (four months ahead) judgment
+- input: row 2 salary offers
+  location: tape row 2 budget.salary_offer
+  value: $300k / $200k loaded
+  tag: judgment
+  basis: mix of chemists and AI/robotics engineers; unsourced; range $200-450k
+- input: row 2 product spend
+  location: tape row 2 budget.product_spend
+  value: 400000.0
+  tag: judgment
+  basis: robotic arms and AI chips bought before launch (Bloomberg via TNW); amount undisclosed; range $200k-1M
+- input: raise ask and timing
+  location: tape row 3 start_process
+  value: $150M priced, Jul 2026
+  tag: hindsight
+  basis: amount Business Insider 2026-08-11 / Dealroom 2026-08-12 (contemporaneous); start month hindsight, talks already
+    under way by 2026-08-11 (user sign-off USER-1 on J1-6)
+- input: raise investment case
+  location: tape row 3 start_process.investment_case
+  value: Fund automated US chemistry labs, robotics and compute, and a team of chemists and AI and robotics engineers, so
+    the company's own experiments become training data for AI for science.
+  tag: hindsight
+  basis: BI 2026-08-11 pitch (gather scientific data for AI models), dated after the Jul 2026 row (start moved at USER-1)
+- input: post-close product spend
+  location: tape row 3 budget.product_spend
+  value: 3750000.0
+  tag: rule
+  basis: 0.6 x $150M ask / 24 months (sibling compute-and-lab rule)
+- input: row 5 strategy and service offer
+  location: tape row 5 set_strategy / set_offer
+  value: lead-opt analog synthesis CRO, per compound
+  tag: hindsight
+  basis: warp.xyz/working-with-warp, launch 2026-10-22; month judgment
+- input: service price
+  location: tape row 5 set_offer.price
+  value: 20000.0
+  tag: judgment
+  basis: 'no price list; ~20 compounds a month x ~$1,000 (CSO LinkedIn post: offshore lead-opt compound about $1,000; Warp
+    claims offshore pricing); range $5-100k a month'
+- input: design-partner pursuits
+  location: tape row 5 pursue_customer x2
+  value: 2
+  tag: hindsight
+  basis: a small number of design partners at launch (warp.xyz); count and month judgment
+- input: accept month
+  location: tape row 5 respond
+  value: Sep 2026
+  tag: judgment
+  basis: last month the Jul 2026 process is open (three-month process), closest to the Oct 2026 close (Form D first sale
+    2026-10-16; announcement 2026-10-22); moved from row 6 at sign-off (USER-1)
+- input: founder focus steps
+  location: tape rows 2, 5, 6 plan.founder_focus
+  value:
+    2:
+      build: 0.45
+      sell: 0.05
+      raise: 0.1
+      recruit: 0.25
+    5:
+      build: 0.4
+      sell: 0.1
+      raise: 0.1
+      recruit: 0.25
+    6:
+      build: 0.45
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.25
+  tag: rule
+  basis: sibling founder-focus rule (running 0.1 + 0.05 x floor(planned non-founders / 10)); sell share at the service launch
+    is judgment
+- input: build targets and shares
+  location: tape rows 1, 2, 5, 6 plan.build_focus
+  value: lab m1 / service m5 0.7/0.3
+  tag: judgment
+  basis: launch descriptions; shares judgment
+- input: market_events
+  location: init_states _private.tape[*].market_events and market.events
+  value: shared-calendar events (biotech_and_ai_bio)
+  tag: contemporaneous
+  basis: derived from replays/market_calendar.yaml (biotech_and_ai_bio); each event carries its own dated source there (ledger
+    R10-1)
+- input: market regimes
+  location: init_states _private.tape / market
+  value: active / neutral
+  tag: judgment
+  basis: shared market_calendar.yaml calls (biotech_and_ai_bio); row 6 carries Sep 2026
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.4)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25)'
+- field: people.founder_cso.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.4)'
+- field: people.founder_coo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.4)'
+input_determined_checkpoints:
+- step: 6
+  metric: total_headcount
+  input: row 2 headcount target 16 non-founders + 4 founders = 20
+  kind: input_capped
+- step: 6
+  metric: active_founders
+  input: opening holds four founders and the tape never adds one; the value can only fall
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of April 2026, company age 0, cutoff 2026-04-30. The CEO announced his departure from OpenAI on 2026-04-17
+  (TechCrunch); the company was in stealth until 2026-10-22; the Form D gives only the incorporation year (2026, Delaware,
+  former name WPR Labs Inc.).'
+- 'Founders: four (CEO, CTO, CSO in engineering_and_product; COO in operations_and_admin), all listed as co-founders at
+  launch; when the three non-CEO founders joined is not dated (judgment: founders from the opening).'
+- Founder backgrounds from SignalFire 2026-10-22, The Robot Report 2026-10-28 and TechCrunch 2026-04-17; every fact predates
+  the cutoff; names left out, labs and companies kept. Opening audit 2026-11-27 (ledger OA-1) added the CSO's two decades
+  of leadership and five clinical candidates, the CEO's and CTO's unfinished PhDs, and the COO's co-coining of "data scientist"
+  (all SignalFire 2026-10-22, pre-opening records).
+- Founder pay ASSUMED $150,000 loaded each (salary = loaded / 1.2).
+- founder_reputation 0.85 (rubric 0db73e058c3a, median of 3 blinded raters; supersedes the sibling port value 0.5).
+- 'Founder focus ASSUMED {''build'': 0.45, ''sell'': 0.05, ''raise'': 0.1, ''recruit'': 0.3} (sibling opening values; no
+  source allocation).'
+- Opening cash ASSUMED $10,000,000 of founder capital (range $3-15M), no round, cumulative raised 0.
+- No product at the opening; row 1 creates the lab programme (m1) and the world model judges its difficulty.
+- 'Opening non-payroll spend: $105k a month (sibling convention) migrated to product spend minus per-employee overhead plus
+  marketing.'
+- 'Competitors (all public before the cutoff): WuXi AppTec (incumbent offshore chemistry CRO), Lila Sciences ($200M seed
+  Mar 2025, $350M Series A 2025), Periodic Labs ($300M seed Sep 2025).'
+- 'Opening strategy: the founding plan (automated chemistry labs whose experiments train the company''s models, starting
+  with small-molecule drug-discovery chemistry); hindsight from the Aug 2026 pitch (gather scientific data for AI models,
+  Business Insider) and the Oct 2026 launch; no later result, customer or figure in it.'
+source_assumptions:
+- 'Month convention: row k is calendar month 2026-04 + k (row 1 = 2026-05, row 5 = 2026-09; the port adds row 6 = 2026-10);
+  checkpoint k is that month. The engine names a product created in row k product_m<k-1>, so row 1 creates product_m0 and
+  row 5 creates product_m4.'
+- Opening cash $10.0M of founder capital is assumed (nothing disclosed), no round, cumulative_capital_raised 0. The company
+  hired about 16 people and bought robotic arms and AI chips before the round's first sale (Form D, 2026-10-16), so founder
+  money funded several million dollars of spend; $10M is the top of the sibling's $1-10M range and keeps the row-2 plan
+  affordable through the 3-month raise process.
+- Founder loaded cost $150k/yr each and opening non-payroll spend $105k/month (research $60k, hosting $30k, G&A $10k, marketing
+  $5k) are assumed (Periodic Labs / Ricursive convention).
+- Three co-founders (CEO, CTO, CSO) count as engineering_and_product, the COO as operations_and_admin. Roles are descriptive;
+  titles are the launch titles.
+- founder_reputation 0.85 (rubric 0db73e058c3a, median of 3 blinded raters; supersedes the sibling port value 0.5), talent_brand
+  unknown, talent_quality solid. Pre-opening sources support a recognized level (OpenAI CPO; a FAIR founding member and
+  Meta Superintelligence Labs VP; the first US Chief Data Scientist).
+- 'Row 2 (Jun 2026) hiring plan: non-founder target 16 (15 engineering, chemistry and lab, 1 operations) = about 20 people
+  at launch (Bloomberg via TNW, 2026-10-22) minus the four founders, set about four months before the reported month because
+  hires take months; operations about 1 per 10 engineering hires (sibling rule). Offers $300k engineering / $200k operations
+  loaded (judgment: a mix of chemists and AI/robotics engineers; unsourced). Lab and compute spend $400k/month (judgment:
+  robotic arms and AI chips bought before launch, per Bloomberg via TNW; no amount disclosed).'
+- 'Row 3 (Jul 2026) starts a priced raise of $150M, the amount Business Insider reported on 2026-08-11 (amount contemporaneous;
+  the start month is hindsight: talks were already under way with a valuation attached by 2026-08-11, so the process began
+  before August; user sign-off USER-1 on J1-6; the realized $215M is 1.43x the ask). The process is open Jul-Sep (three
+  months); row 5 (Sep 2026) accepts the best live term sheet, the last month the process is open and the closest to the
+  Oct 2026 close (Form D first sale 2026-10-16); a round closing in Aug or Sep still matches the Oct checkpoint (the scorer''s
+  two-month window). The "at least $750M" valuation is not passed. Floor non-binding (min_pre_money 1, max_amount 1e13).
+  Post-close plan in the same row (held by the replays_v1 FundingGate until a simulated close): product spend $3.75M/month
+  = 0.6 x the $150M ask / 24 months (the sibling''s compute-and-lab rule).'
+- 'Row 5 (Sep 2026) creates the lead-optimization analog-synthesis service (product_m4) for biotech and pharma drug-discovery
+  teams, founder-led and usage-priced at an assumed $20,000 a month per design partner (no price list: per compound delivered;
+  the CSO puts an offshore lead-opt compound at about $1,000 and Warp claims offshore pricing; 20 compounds a month is a
+  judgment), and pursues two design partners. Hindsight: the company said on Oct 22 it was already working with a small
+  number of design partners, so the service and pursuits predate launch; the month is a judgment.'
+source_approximations:
+- Oct 2026 headcount 20 is "about 20" (Bloomberg via TNW), approximate.
+- The Series A amount is the announced $215M; the Form D (Oct 26) shows $194.6M sold of $218.5M at filing.
+source_not_encodable:
+- The robotic lab build-out (robot arms, cameras and pressure-sensing gloves on chemists, AI chips) has no separate action;
+  it is part of product spend.
+- Per-compound pricing (charge only for compounds delivered) is approximated by a usage-priced monthly bill.
+- 'The increase from the $150M ask reported in Aug 2026 to the announced $215M (Form D offering $218.5M) is not encoded:
+  no source dates it between the Aug talks and the Oct close, so the tape keeps the contemporaneous $150M ask and places
+  no counter or revised ask.'
+source_disputed:
+- 'Round label: Series A (company and most coverage) vs seed (vcnewsdaily; Dealroom called the August talks a seed).'
+- Valuation basis of the August talks (at least $750M) is not stated; the Oct $865M is post-money per the company.
+valuation_basis: Oct 2026 $865M is post-money per the company (TNW); the Aug 2026 'at least $750M' basis is unknown (unscored)

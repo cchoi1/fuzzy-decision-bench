@@ -1,0 +1,401 @@
+default:
+- clock:
+    company_age_months: 41
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.3
+      founder_cto: 0.3
+    pool_fraction: 0.1
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '41':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Anthropic blocked third-party harnesses such as OpenCode from spoofing Claude Code to use Pro/Max
+            subscriptions, and cut xAI staff's Claude access via Cursor.
+          active_through: 43
+      '42':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 42
+        - event_type: platform_or_supplier
+          description: Apple released the Xcode 26.3 RC with built-in Anthropic Claude Agent and OpenAI Codex coding
+            agents plus Model Context Protocol support.
+          active_through: 44
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 4.6 at $5/$25 with a 1M-token context beta, top Terminal-Bench
+            2.0 score, and agent teams in Claude Code.
+          active_through: 44
+        - event_type: macro_or_capital_markets
+          description: After Anthropic released 11 Claude Cowork plugins (legal, finance, sales) on Jan 30, 2026, global
+            software and data-services stocks sold off sharply on Feb 3-4.
+          active_through: 43
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does
+            not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs
+            under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect
+            on February 24.
+          active_through: 42
+      '43':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Replit raised a $400M Series D at a $9B valuation led by Georgian, 3x its $3B valuation of six
+            months earlier.
+          active_through: 44
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 43
+      '44':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft,
+            Apple, Google and AWS access via Project Glasswing.
+          active_through: 46
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting
+            82.7% on Terminal-Bench 2.0.
+          active_through: 46
+        - event_type: competitive
+          description: Cursor was reported raising $2B+ at a $50B valuation (Apr 17); on Apr 21 SpaceX announced a right
+            to buy Cursor for $60B or pay $10B for joint work.
+          active_through: 45
+        - event_type: platform_or_supplier
+          description: GitHub announced Copilot moves from premium requests to token-metered AI Credits on Jun 1, 2026;
+            plan prices unchanged, completions stay unmetered.
+          active_through: 45
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 44
+      '45':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Anthropic doubled Claude Code 5-hour limits on Pro, Max, Team and Enterprise and dropped peak-hour
+            cuts, citing SpaceX Colossus 1 capacity (300MW+, 220K+ GPUs).
+          active_through: 47
+        - event_type: macro_or_capital_markets
+          description: Cognition raised $1B at a $25B pre-money ($26B post) valuation led by Lux, General Catalyst and
+            8VC, reporting a $492M annualized revenue run rate.
+          active_through: 46
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 45
+      '46':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 46
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 46
+        - event_type: competitive
+          description: SpaceX said it would exercise its option to acquire Cursor parent Anysphere for $60B in stock.
+          active_through: 47
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 46
+      '47':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 47
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 5 on Jul 24, 2026, following Claude Fable 5 (Jun 9) and Sonnet
+            5 (Jun 30).
+          active_through: 49
+      '48':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Nvidia agreed to pay Poolside $6B for a non-exclusive Model Factory license, invest $1B at $12B
+            pre-money, and offer jobs to 109 staff, after Poolside missed a $2B raise.
+          active_through: 49
+      '49':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%,
+            its first change since December 2025, saying inflation "remains elevated."
+          active_through: 49
+        - event_type: platform_or_supplier
+          description: Anthropic released Claude Fable 5.1 on Sep 1, 2026; it said token-billed workloads cost about
+            25% less than on Fable 5 and agentic workloads up to about 45% less.
+          active_through: 51
+        - event_type: technology_shift
+          description: OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid
+            ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.
+          active_through: 51
+        - event_type: technology_shift
+          description: OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.
+          active_through: 51
+    next_id: 1
+    build_hours: 986.1
+    build_allocation:
+    - product_id: platform
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      platform:
+        readiness: 0.8
+        quality: 1.5
+    blocker_catalog:
+      platform: []
+    active_events:
+    - description: Anthropic blocked third-party harnesses such as OpenCode from spoofing Claude Code to use Pro/Max
+        subscriptions, and cut xAI staff's Claude access via Cursor.
+      through: 43
+    market_changed_month: 41
+    tape_applied_through: 41
+    changed_products: []
+    group_accounts:
+      consumer: 2000000.0
+      enterprise: 50000.0
+      small_business: 100000.0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: Co-founder; founded a widely followed podcast and online community about the future of programming tools
+      and, earlier, an after-school coding program for children. No prior venture exit.
+    status: active
+    annual_salary: 150000.0
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.5
+      research: 0.2
+      product_design: 0.5
+      sales: 0.5
+      marketing: 0.7
+      fundraising: 0.7
+      recruiting_leadership: 0.5
+      operations: 0.5
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Co-founder since January 2023; an early engineer at a large mapping-software company for eight years,
+      then the first employee of a data-notebook startup; built widely used open-source mapping and statistics tools
+      and a solo mapping product.
+    status: active
+    annual_salary: 150000.0
+    equity_fraction: 0.3
+    joined_month: 5
+    skills:
+      engineering: 0.7
+      research: 0.3
+      product_design: 0.7
+      sales: 0.3
+      marketing: 0.45
+      fundraising: 0.3
+      recruiting_leadership: 0.5
+      operations: 0.3
+  strategy:
+    business_strategy: A general-purpose platform for writing and instantly deploying TypeScript, now sold into one narrow
+      use case first, ready-made automations for inbound lead qualification aimed at seed-stage B2B founders who code,
+      with the team writing code alongside prospective customers. Social listening and GitHub automation are planned
+      next.
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: platform
+    description: A browser-based platform where developers write TypeScript functions that deploy the moment they are
+      saved, as websites, APIs, scheduled jobs and email handlers, each with a hosted SQLite database and blob storage.
+      It includes a built-in AI coding agent that writes and edits apps, an MCP server so outside coding agents can deploy
+      to it, and shared team workspaces.
+    difficulty_hours: 20000.0
+    effective_hours: 16000.0
+    readiness: 0.8
+    quality: 1.5
+  customer_groups:
+  - group_id: consumer
+    description: Individual developers and hobbyist programmers who write TypeScript
+    customer_unit: person
+    tam_annual_usd: 300000000.0
+    sales_cycle_months: 0.3
+    decisions_per_seller: 0.0
+  - group_id: small_business
+    description: Early-stage technical startups of two to ten people, mostly B2B founders who code in TypeScript
+    customer_unit: company
+    tam_annual_usd: 240000000.0
+    sales_cycle_months: 1.0
+    decisions_per_seller: 25.0
+  - group_id: enterprise
+    description: Larger companies that commission custom internal agents and workflows
+    customer_unit: company
+    tam_annual_usd: 1000000000.0
+    sales_cycle_months: 6.0
+    decisions_per_seller: 3.0
+  offers:
+  - offer_id: offer_platform_consumer
+    product_id: platform
+    group_id: consumer
+    price: 10.0
+    price_basis: recurring
+    motion: self_serve
+    lead_rate: 68.33
+    referral_rate: 0.05
+    win_rate: 0.3
+    churn_rate: 0.08
+    pipeline: 0
+    paying_customers: 300
+    new_customers: 25
+    churned_customers: 0
+    starting_revenue_per_customer: 10.0
+    expansion_rate: 0.0
+    monthly_revenue: 3000.0
+    gross_margin: 0.7
+    top_blockers: []
+    retired: false
+    pricing_structure: flat
+  - offer_id: offer_platform_small_business
+    product_id: platform
+    group_id: small_business
+    price: 200.0
+    price_basis: recurring
+    motion: self_serve
+    lead_rate: 7.25
+    referral_rate: 0.03
+    win_rate: 0.25
+    churn_rate: 0.04
+    pipeline: 0
+    paying_customers: 25
+    new_customers: 2
+    churned_customers: 0
+    starting_revenue_per_customer: 200.0
+    expansion_rate: 0.003
+    monthly_revenue: 5000.0
+    gross_margin: 0.7
+    top_blockers: []
+    retired: false
+    pricing_structure: flat
+  - offer_id: offer_platform_enterprise
+    product_id: platform
+    group_id: enterprise
+    price: 2800.0
+    price_basis: recurring
+    motion: sold
+    lead_rate: 0.0
+    referral_rate: 0.01
+    win_rate: 0.2
+    churn_rate: 0.008
+    pipeline: 0
+    paying_customers: 1
+    new_customers: 0
+    churned_customers: 0
+    starting_revenue_per_customer: 2800.0
+    expansion_rate: 0.015
+    monthly_revenue: 2800.0
+    gross_margin: 0.6
+    top_blockers: []
+    retired: false
+    pricing_structure: flat
+  team:
+    headcount:
+      engineering_and_product: 3
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 180000.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.75
+      go_to_market: 0.45
+      operations_and_admin: 0.3
+    founder_reputation: 0.6
+    morale: 0.7
+    build_hours: 986.1
+    seller_ftes: 0.48
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.5
+      sell: 0.3
+      raise: 0.0
+      recruit: 0.1
+    headcount_target:
+      engineering_and_product: 3
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 180000.0
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    marketing_spend: 5000.0
+    product_spend: 25000.0
+  financials:
+    cash: 3000000.0
+    monthly_revenue: 10800.0
+    arr: 129600.0
+    monthly_net_burn: 111220.0
+    runway_months: 27.0
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: seed
+    founders_fraction: 0.6
+    employees_fraction: 0.1
+    investors_fraction: 0.3
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 7000000.0
+    last_post_money: 27500000.0
+    rounds:
+    - stage: pre_seed
+      instrument: safe
+      closed_month: 0
+      amount: 1500000.0
+      valuation: 12000000.0
+    - stage: seed
+      instrument: priced
+      closed_month: 20
+      amount: 5500000.0
+      valuation: 22000000.0
+  market:
+    financing_climate: 0.65
+    sector_heat: 0.95
+    competitor_summary: 'Vercel, Cloudflare Workers, Render and Railway: Deployment and serverless hosting platforms
+      for web apps and functions, with free tiers and usage pricing. Retool, Zapier and Clay: No-code and low-code tools
+      for internal apps, workflow automation and sales-lead enrichment. AI app builders and coding agents (Replit, Lovable,
+      Claude Code): Tools that write and deploy full apps from natural-language prompts.'
+    events:
+    - Anthropic blocked third-party harnesses such as OpenCode from spoofing Claude Code to use Pro/Max subscriptions,
+      and cut xAI staff's Claude access via Cursor.

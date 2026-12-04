@@ -1,0 +1,267 @@
+schema_version: startup_replay_package_v1
+company: Axiom Math
+split: development
+opening_month: 2025-03
+opening_cutoff_date: '2025-03-31'
+rows: 19
+input_provenance:
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.02)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: people.founder_ceo / founder_cto skills.research, product_design, recruiting_leadership
+  value: 0.5 each
+  tag: judgment
+  basis: neutral default; not rated by the LAT-1 rubric
+- field: financials.cash (opening)
+  value: 500000
+  tag: judgment
+  basis: source assumption ($500k founder capital); no pre-seed, angel round or SAFE was reported
+- field: people[].annual_salary / equity_fraction (founders)
+  value: $125,000 salary ($150k loaded) each; equity 0.45 each, pool 0.10
+  tag: judgment
+  basis: source assumption; equal co-founder split, no cap table disclosed
+- field: plan.product_spend / marketing_spend (opening)
+  value: $50k a month product spend, no marketing
+  tag: judgment
+  basis: source opening plan (research $30k + hosting $20k); G&A dropped by the port.py rule
+- field: plan.founder_focus (opening)
+  value: build 0.5, sell 0, raise 0.1, recruit 0.3
+  tag: judgment
+  basis: research lab with no product or customers, recruiting its first researchers; no source allocation
+- field: strategy.business_strategy (opening)
+  value: AI mathematician thesis
+  tag: hindsight
+  basis: founding thesis as stated at the Sep 30, 2025 stealth exit (Forbes); no public statement before then
+- field: tape row 1 set_offer (prover product)
+  value: AI prover with Lean-verified proofs
+  tag: hindsight
+  basis: Forbes / SiliconANGLE Sep-Oct 2025 describe the product the company was building from founding
+- field: tape row 1 start_process (seed amount and ask)
+  value: priced $50M at $250M pre
+  tag: hindsight
+  basis: The Information talks report (~$50M at $300-500M; undated, before 2025-09-30), $300M taken as post
+- field: tape row 1 start_process (seed start month)
+  value: row 1, Apr 2025
+  tag: judgment
+  basis: start month undisclosed; about 10 staff by Aug-Sep 2025 on $500k founder cash implies early funding
+- field: tape row 1 start_process accept_at
+  value: none (removed 2026-11-12, DECISIONS F-4)
+  tag: rule
+  basis: decision rule 3; no source gives a walk-away price, so the seed relies on the row-3 explicit accept
+- field: tape row 3 respond accept (seed)
+  value: best live sheet in the process's last month
+  tag: rule
+  basis: about 6.7 months of runway on founder cash and no other financing, so the seed is not allowed to lapse; the company
+    took the seed (announced 2025-09-30)
+- field: tape rows 1, 3, 5, 8, 12 salary_offer
+  value: engineering $277.8k-$286.1k, operations $166.7k (cash; source loaded / 1.2)
+  tag: judgment
+  basis: source assumptions (undisclosed); frontier-lab research pay
+- field: tape row 2 headcount_target
+  value: 7/0/1 (8 ordinary staff)
+  tag: hindsight
+  basis: Forbes 2025-09-30 (10 full-time employees) minus 2 founders; Lean Zulip Aug 2025 (~10); ops share judgment
+- field: tape rows 2, 5, 6 product_spend / marketing_spend
+  value: $300k (row 2); $900k (row 5); $20k marketing from row 6 (row 5 marketing 0)
+  tag: judgment
+  basis: source plans (research + hosting, sales_and_marketing), unsourced; marketing start tied to the Sep 30, 2025 stealth
+    exit (J3-4)
+- field: tape row 6 headcount_target
+  value: 13/0/1 (14 ordinary staff)
+  tag: hindsight
+  basis: Business Insider / 36Kr Dec 2025 (17 employees) minus 2 founders and the key hire (row-8 search); set three months
+    ahead
+- field: tape rows 6, 9 founder_focus
+  value: running share 0.15 (row 6), 0.2 (row 9)
+  tag: rule
+  basis: stated rule 0.1 + 0.05 x floor(planned ordinary staff / 10) (the rule itself is a judgment; periodic_labs convention)
+- field: tape row 6 set_strategy
+  value: AI mathematician, literature into problem generators, later finance / chip design / quant trading
+  tag: contemporaneous
+  basis: Forbes 2025-09-30 (stealth exit), company name removed
+- field: tape row 8 hire_key_person (role and join date)
+  value: Founding Mathematician, joined early Dec 2025
+  tag: hindsight
+  basis: Business Insider, 36Kr (Dec 2025)
+- field: tape row 8 hire_key_person (search start month)
+  value: row 8, Nov 2025
+  tag: judgment
+  basis: search must precede the sourced early-Dec 2025 join (a search fills over the following months); exact start unknown
+    (J2-5)
+- field: tape row 8 hire_key_person (salary and equity)
+  value: $416,667 cash, 0.5% equity
+  tag: judgment
+  basis: undisclosed; source assumptions
+- field: tape row 9 start_process (Series A amount and ask)
+  value: priced $200M at $1.3B pre, no accept_at
+  tag: hindsight
+  basis: amount = company-reported round (axiommath.ai/fundraising; pulse2 2026-03-13); valuation = VARINDIA 2026-02-04
+    talks at $1.5B, taken as post
+- field: tape row 9 start_process timing
+  value: Dec 2025
+  tag: judgment
+  basis: talks at a price reported Feb 4, 2026 imply a process under way by Dec-Jan; follows the Putnam exam (Dec 6). First
+    picked by Stage 1; kept because this source supports it independently (DECISIONS F-5, decision rule 2)
+- field: tape row 9 headcount_target
+  value: 25/0/3 (28 ordinary staff)
+  tag: hindsight
+  basis: Menlo 2026-03-12 ('over 30 employees') = 2 founders + key hire + 28; held until the Series A closes
+- field: tape row 9 product_spend / marketing_spend
+  value: $3.5M / $50k a month
+  tag: judgment
+  basis: source post-Series-A plan (unsourced), moved from the historical close month to the raise row (principle 6)
+- field: tape row 11 respond accept (Series A)
+  value: best live sheet from Feb 2026
+  tag: hindsight
+  basis: priced talks reported 2026-02-04 (VARINDIA); round announced 2026-03-12
+- field: tape row 13 headcount_target
+  value: 26/0/3 (29 ordinary staff)
+  tag: hindsight
+  basis: yespress.io aggregator, about 32 employees (2026-06-16), minus founders and key hire; unscored estimate
+- field: tape build_focus targets (rows 1-2, 9-12)
+  value: competition solutions, Putnam attempt and write-up, open conjectures, Lean sandbox, PatternBoost
+  tag: hindsight
+  basis: the company's later-reported releases rewritten as intentions dated at or before their release month
+- field: tape row 13 build_focus (carries through row 19)
+  value: maintain / improve the Lean sandbox and API; continue conjecture research and maintain the search tool (0.5 / 0.5)
+  tag: judgment
+  basis: intention after the March 2026 releases; the company kept publishing research (axiommath.ai/research); no result
+    stated (J2-2)
+- field: tape row 12 set_strategy and set_offer (Verified AI, Lean sandbox)
+  value: Verified AI repositioning; free hosted Lean sandbox / API
+  tag: contemporaneous
+  basis: Menlo 2026-03-12 and the Mar 5, 2026 sandbox release; company name removed
+- field: market regimes and events (_private.tape)
+  value: shared calendar, selective -> active, frenzy
+  tag: judgment
+  basis: replays/market_calendar.yaml (calendar owner's sourced calls); row 19 carries the Sep 2026 regime because the calendar
+    ends 2026-09
+- field: people.founder_ceo.background / people.founder_cto.background
+  location: init_states people[].background
+  value: genericized pre-cutoff record (undergraduate mathematics prize, graduate scholarship, PhD and law study left; AI
+    research lead on open-weight language models), no prize, scholarship, university or employer named
+  tag: hindsight
+  basis: source founder_market_fit_evidence; facts predate 2025-03-31, reported retrospectively (J3-6); names removed 2026-11-12
+    (DECISIONS F-11)
+- field: market.competitor_summary
+  location: init_states market.competitor_summary
+  value: four competitors (formal-math systems at a frontier lab, a Lean-verified math startup, frontier reasoning models,
+    open-weight Lean provers)
+  tag: judgment
+  basis: the source's four competitors, as of the Mar 2025 opening (J3-6)
+- field: tape rows 2, 6, 9, 13 headcount_target operations_and_admin split
+  value: 1, 1, 3, 3
+  tag: judgment
+  basis: about 1 in 10; no split reported (J3-6). Totals stay under the hindsight headcount entries
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 6
+  metric: round_amount
+  input: seed ask $50M (talks report) anchors the simulated amount; reported $64M
+  kind: determined
+- step: 6
+  metric: round_post_money
+  input: seed ask $250M pre + $50M = $300M post, the reported valuation
+  kind: determined
+- step: 6
+  metric: total_headcount
+  input: row 2 target 8 ordinary staff + 2 founders = 10
+  kind: input_capped
+- step: 9
+  metric: total_headcount
+  input: row 6 target 14 ordinary staff + 2 founders = 16 (the key hire is not in team.headcount; 17 people in all)
+  kind: input_capped
+- step: 12
+  metric: round_amount
+  input: Series A ask $200M = the reported round
+  kind: determined
+- step: 12
+  metric: round_post_money
+  input: Series A ask $1.3B pre + $200M = $1.5B post (reported $1.6B)
+  kind: determined
+- step: 12
+  metric: cumulative_raised
+  input: built from the asks ($50M + $200M = $250M; reported $264M)
+  kind: determined
+- step: 12
+  metric: total_headcount
+  input: row 9 target 28 ordinary staff + 2 founders = 30 (the at_least bound)
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Mar 2025 (company age 0, the founding month; source opening), cutoff 2025-03-31. Only the two founders,
+  their pre-existing backgrounds and the founding thesis are in the opening; nothing about the company was public before
+  the Sep 30, 2025 stealth exit.'
+- 'Founders: CEO and CTO, both engineering_and_product (both do research). Backgrounds are the source''s founder_market_fit_evidence
+  (pre-cutoff facts reported retrospectively), names left out. The source coarse enums (researcher_or_phd, deep, prior_outcome_scale
+  none/notable) are not carried.'
+- Founder reputation 0.5, founder skills, team strength (0.7 / 0.1 / 0.3) and morale 0.8 are set by the frozen rubric from
+  blinded ratings (ledger LAT-1, latents/out/axiom_math/ratings.yaml); not edited by the replay loop.
+- Founder pay ASSUMED $150,000 loaded each (salary $125,000), the source assumption. Equity 0.45 each (source founders_fraction
+  0.9 split evenly; unsourced).
+- 'Staff: none (source: two-person founding team in stealth). Strength and morale: rubric values (LAT-1).'
+- 'Products: none at the opening (source). AxiomProver is created by the tape in row 1 (the source''s opening-month create);
+  its difficulty and quality are judged by the world model.'
+- Cash ASSUMED $500k founder capital (source assumption; Stage 1 opening latent). Cap table founders 0.9 / pool 0.1 / investors
+  0 (source), stage pre_seed, no rounds, no preference stack.
+- 'Founder focus ASSUMED {''build'': 0.5, ''sell'': 0.0, ''raise'': 0.1, ''recruit'': 0.3} (0.1 runs the company): no product
+  or customers, recruiting the first researchers. Source had none (migrate_v1 default would put 0.3 on selling). The tape
+  raises the running share as the planned team grows (rule in tape_assumptions; rows 6 and 9).'
+- 'Opening plan: product spend $50k a month (source research $30k + hosting $20k), marketing 0; the source''s $10k G&A line
+  is dropped (port.py rule: per-employee overhead covers it). Targets equal current staff (none).'
+- 'Market: climate, sector heat (frontier_ai_labs) and dated events derived in memory from replays/market_calendar.yaml
+  with the package''s calendar_entry.yaml (derive_market_tapes.derive, unchanged), keyed by company age. No event was excluded
+  as self-referential. TAPE CHANGED 2026-10-19: the two events in the source''s proposed_calendar_events.yaml (Gemini Deep
+  Think IMO gold, Jul 2025; Harmonic $120M Series C at $1.45B, Nov 2025) were added to the shared calendar (user-approved,
+  hub), along with Unconventional AI''s $475M seed (Dec 2025, frontier_ai_labs); each is visible from its month on. Packages
+  and traces before 2026-10-19 (decontam_20261018) used the calendar without them. Competitors: the source''s four (DeepMind
+  AlphaProof, Harmonic, frontier labs, DeepSeek-Prover).'
+source_assumptions:
+- 'ARCHIVAL: the bullets below describe the original source package before the 2026-11-12 rewrite. Where they differ from
+  tape_assumptions, input_provenance or tape.yaml, those govern.'
+- 'Tape convention: row k is calendar month 2025-03 + k (row 1 = Apr 2025, row 18 = Sep 2026); opening-month decisions sit
+  in row 1. Product ids from the pre-step age: AxiomProver created in row 1 -> product_m0; AXLE created in row 12 -> product_m11
+  (verified by noop).'
+- Opening cash $500k founder capital, founder loaded cost $150k/yr each and $60k/month opening spend are assumed.
+- 'Seed: the start month is unknown. The Information first reported talks to raise about $50M at a $300-500M valuation (article
+  date not retrievable, before Sep 30, 2025); the company had about 10 full-time staff by Sep 2025, which implies earlier
+  funding. Encoded as a priced seed started in row 1 (Apr 2025) at the reported ~$50M, with the reported $300M low end taken
+  as post-money (pre $250M), and a non-binding accept_if. The realized $64M is under 2x the ask, so no follow-up accept
+  is needed. Because the close month is unknown, ground truth compares the seed against the latest closed round (sim_basis
+  latest_round, last_round_valuation_usd) rather than a round window.'
+- 'Series A: row 11 (Feb 2026; talks at $1.5B led by Menlo reported Feb 4, VARINDIA) starts a priced Series A. The ask amount
+  was not reported (Sacra: >$100M); $150M is assumed, at pre-money $1.35B (the reported $1.5B taken as post), with a non-binding
+  accept_if. Not derived from the $200M close. Preceded by a stop (stop-before-start).'
+- 'Hiring plans track reported headcount: 5 Apr 2025, 9 Jun, 11 Aug (~10 FT reported Sep 30), 16 Nov (17 reported Dec),
+  29 Mar 2026 after the Series A (unsourced; an undated aggregator shows ~40). Offers ($350k engineering) and spend levels
+  are assumed.'
+- 'Ken Ono (row 9, joined early Dec 2025 as Founding Mathematician, leaving a tenured UVA chair): $500k cash and 0.5% equity
+  assumed.'
+- 'Releases: Putnam 2025 Lean solutions as a public artifact (row 9, exam Dec 6; the company first claimed 9, later 12/12
+  with 8 in time, Jan 8 write-up in row 10); Fel''s conjecture proof (row 11, Feb 5); AXLE free hosted Lean API released
+  GA (row 12, Mar 5) with no paid stream (no pricing published); Axplorer open source (row 12, Mar 25).'
+- Row 12 revise_pitch encodes the Series A repositioning to Verified AI for code, cryptography and quant finance.
+- Product-goal target_month 9 is an unsourced planning date.
+- 'Ratings: founder_reputation emerging (Morgan Prize 2023, Rhodes, Meta FAIR research lead; no closed rounds); ceo and
+  cto seats adequate, talent_brand unknown, talent_quality solid (neutral defaults); competitor threats moderate.'
+- 'Not encoded: the May 26, 2026 Axios report of an AI-math journal effort (content not retrievable) and the May-Oct 2026
+  research blog posts (not reviewed).'
+source_approximations:
+- François Charton, Hugh Leather and Aram Markosyan (ex-Meta) were early team members, not co-founders; they arrive through
+  the hiring plan.

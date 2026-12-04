@@ -1,0 +1,760 @@
+# HELD-OUT single-step A/B bank and scripted sequences. Frozen: do NOT tune the dynamics prompts against
+# these, do NOT read their results while editing prompts. Companies, offers and customers are disjoint from
+# the development cases (environments/startup/calibration/) and from the earlier synthetic suite. Mechanisms mirror dev with new
+# variants (different motion, segment, magnitude, sign) so a prompt fix that only memorized dev fails here.
+split: heldout
+seeds: [0, 1, 2]
+
+bases:
+  ho_clinic_saas:         # sold SMB software for physical-therapy clinics, seed
+    age: 20
+    cash: 3500000
+    stage: seed
+    monthly_growth: 0.07
+    founders:
+    - {role: "CEO", function: go_to_market, background: "Former operations director for a 40-clinic physical therapy chain.",
+       skills: {sales: 0.6, marketing: 0.4, fundraising: 0.5, operations: 0.7, recruiting_leadership: 0.5, product_design: 0.4}}
+    - {role: "CTO", function: engineering_and_product, background: "Staff engineer on a healthcare scheduling product.",
+       skills: {engineering: 0.75, product_design: 0.5, recruiting_leadership: 0.4}}
+    groups:
+    - {id: pt_clinics, description: "Independent physical therapy clinics with 2-15 therapists", unit: clinic, tam_annual_usd: 2400000000}
+    products:
+    - {id: ptflow, description: "Scheduling, billing and insurance-authorization software for outpatient physical therapy clinics.",
+       difficulty_hours: 14000, quality: 1.1, readiness: 1.0}
+    offers:
+    - {id: ptflow_clinic, product: "ptflow", group: pt_clinics, motion: sold, segment: smb, price: 900,
+       paying_customers: 120, pipeline: 60, rates: {lead_rate: 30, win_rate: 0.3},
+       top_blockers: [Automated insurance prior-authorization submission, Integration with the two largest clinic EHRs]}
+    plan: {founder_focus: {build: 0.35, sell: 0.4, recruit: 0.1, raise: 0.0}, marketing_spend: 15000}
+    team:
+      headcount: {engineering_and_product: 5, go_to_market: 3}
+      strength: {engineering_and_product: 0.6, go_to_market: 0.5}
+    market: {climate: selective, heat: neutral, competitors: "Two established practice-management vendors and a funded startup."}
+
+  ho_payments_api:        # usage-priced developer payments API, self-serve, seed
+    age: 18
+    cash: 5000000
+    stage: seed
+    monthly_growth: 0.08
+    founders:
+    - {role: "CEO", function: engineering_and_product, background: "Former payments infrastructure engineer at a large fintech.",
+       skills: {engineering: 0.8, product_design: 0.6, fundraising: 0.5, recruiting_leadership: 0.5, operations: 0.4}}
+    - {role: "CTO", function: engineering_and_product, background: "Compliance and risk engineer at a card issuer.",
+       skills: {engineering: 0.7, operations: 0.6}}
+    groups:
+    - {id: app_teams, description: "Startups and small software companies embedding payouts in their product", unit: company, tam_annual_usd: 1800000000}
+    products:
+    - {id: payouts, description: "API for global marketplace payouts with built-in compliance checks and reconciliation.",
+       difficulty_hours: 18000, quality: 1.2, readiness: 1.0}
+    offers:
+    - {id: payouts_usage, product: "payouts", group: app_teams, motion: self_serve, segment: smb, price: 400,
+       pricing_structure: usage, paying_customers: 600, pipeline: 900,
+       rates: {churn_rate: 0.025, gross_margin: 0.45, lead_rate: 250, referral_rate: 0.03, win_rate: 0.25}}
+    plan: {founder_focus: {build: 0.6, sell: 0.2, recruit: 0.1, raise: 0.0}, marketing_spend: 25000, product_spend: 40000}
+    team:
+      headcount: {engineering_and_product: 9, go_to_market: 2, operations_and_admin: 2}
+      strength: {engineering_and_product: 0.7, go_to_market: 0.5, operations_and_admin: 0.6}
+    market: {climate: active, heat: in_favor, competitors: "Two incumbent payout APIs and a well-funded challenger."}
+
+  ho_hardware_sub:        # smart pet feeder with subscription, self-serve consumer, seed
+    age: 22
+    cash: 3000000
+    stage: seed
+    monthly_growth: 0.05
+    founders:
+    - {role: "CEO", function: go_to_market, background: "Brand and community lead at a direct-to-consumer pet food company.",
+       skills: {marketing: 0.7, sales: 0.4, fundraising: 0.4, operations: 0.5, product_design: 0.5, recruiting_leadership: 0.4}}
+    - {role: "CTO", function: engineering_and_product, background: "Embedded systems engineer at a home-device maker.",
+       skills: {engineering: 0.7, product_design: 0.5, operations: 0.4}}
+    groups:
+    - {id: pet_owners, description: "Cat and dog owners who want automated feeding and health tracking", unit: household, tam_annual_usd: 3500000000}
+    products:
+    - {id: feeder, description: "Wi-Fi pet feeder with a camera and an app that tracks eating habits and flags health changes.",
+       difficulty_hours: 16000, quality: 1.0, readiness: 1.0}
+    offers:
+    - {id: feeder_sub, product: "feeder", group: pet_owners, motion: self_serve, segment: consumer, price: 15,
+       paying_customers: 14000, pipeline: 5000, rates: {churn_rate: 0.06, gross_margin: 0.35, lead_rate: 5000, win_rate: 0.25}}
+    plan: {founder_focus: {build: 0.35, sell: 0.4, recruit: 0.1, raise: 0.0}, marketing_spend: 70000}
+    team:
+      headcount: {engineering_and_product: 5, go_to_market: 3, operations_and_admin: 2}
+      strength: {engineering_and_product: 0.6, go_to_market: 0.55, operations_and_admin: 0.5}
+    market: {climate: selective, heat: neutral, competitors: "Large pet-tech brands and low-cost marketplace feeders."}
+
+  ho_claims_ai:           # enterprise sold AI claims automation, few large accounts, Series A
+    age: 26
+    cash: 9000000
+    stage: series_a
+    monthly_growth: 0.05
+    founders:
+    - {role: "CEO", function: go_to_market, background: "Former head of claims transformation at a regional property insurer.",
+       skills: {sales: 0.6, marketing: 0.4, fundraising: 0.6, operations: 0.6, recruiting_leadership: 0.6, product_design: 0.4}}
+    - {role: "CTO", function: engineering_and_product, background: "Applied ML lead on document understanding at a large bank.",
+       skills: {engineering: 0.75, research: 0.5, product_design: 0.5, recruiting_leadership: 0.5}}
+    groups:
+    - {id: p_and_c_carriers, description: "Property and casualty insurers with 500-5,000 employees", unit: company, tam_annual_usd: 2000000000}
+    products:
+    - {id: claimsiq, description: "AI that triages, documents and drafts decisions for auto and property insurance claims.",
+       difficulty_hours: 30000, quality: 1.2, readiness: 0.9}
+    offers:
+    - {id: claimsiq_ent, product: "claimsiq", group: p_and_c_carriers, motion: sold, segment: enterprise, price: 18000,
+       paying_customers: 9, pipeline: 12, rates: {lead_rate: 3, win_rate: 0.2},
+       top_blockers: [Carrier-specific policy rules ingestion, Audit trail for regulators]}
+    plan: {founder_focus: {build: 0.3, sell: 0.4, recruit: 0.1, raise: 0.0}, marketing_spend: 20000, product_spend: 60000}
+    team:
+      headcount: {engineering_and_product: 14, go_to_market: 4, operations_and_admin: 2}
+      strength: {engineering_and_product: 0.7, go_to_market: 0.55, operations_and_admin: 0.5}
+    market: {climate: selective, heat: in_favor, competitors: "Two insurtech vendors and in-house teams at large carriers."}
+
+cases:
+- id: HO01_focus_sell_vs_build_selfserve
+  group: founder_time
+  months: 3
+  base: ho_payments_api
+  tags: {mechanism: founder_focus, motion: self_serve, pair: sell_vs_build}
+  question: "A self-serve usage API shifts founder time to selling or to building. Since customers do not need a salesperson, how much does selling time move customers versus building?"
+  expected: "Selling time helps less than on a sold motion; build-heavy improves product progress. No arm dominates by an order of magnitude."
+  arms:
+    sell_heavy: {actions: {1: {plan: {founder_focus: {build: 0.05, sell: 0.65, raise: 0.0, recruit: 0.1}}}}}
+    build_heavy: {actions: {1: {plan: {founder_focus: {build: 0.65, sell: 0.05, raise: 0.0, recruit: 0.1}}}}}
+  checks:
+  - v('build_heavy','build_hours',1) > v('sell_heavy','build_hours',1)
+  - d('sell_heavy','customers',0,3) <= 2.0 * max(1, d('build_heavy','customers',0,3))
+
+- id: HO02_raise_time_safe_clinic
+  group: founder_time
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: founder_focus, motion: capital, pair: raise_attention}
+  question: "Both arms open a $1.5M SAFE raise; one founder spends half their time raising, the other none."
+  expected: "Raise attention makes offers or a close more likely; neither is guaranteed."
+  arms:
+    with_time: {actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: safe, amount: 1500000}}]}}}
+    without_time: {actions: {1: {plan: {founder_focus: {build: 0.45, sell: 0.45, raise: 0.0, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: safe, amount: 1500000}}]}}}
+  checks:
+  - mx('with_time','offers') >= mx('without_time','offers')
+  - v('with_time','raised',4) >= v('without_time','raised',4)
+
+- id: HO03_marketing_dose_hardware
+  group: spend
+  months: 3
+  base: ho_hardware_sub
+  tags: {mechanism: marketing_spend, motion: self_serve, pair: dose_response}
+  question: "A hardware-plus-subscription consumer company runs marketing at zero, its current $70k, or four times that. Do customers rise with spend with diminishing returns and does cash fall?"
+  expected: "Customers ordered 4x >= base >= zero, with 4x well under 4x the base gain; cash ordered in reverse."
+  arms:
+    zero: {actions: {1: {plan: {budget: {marketing_spend: 0}}}}}
+    base: {}
+    four_x: {actions: {1: {plan: {budget: {marketing_spend: 280000}}}}}
+  checks:
+  - d('zero','customers',0,3) <= d('base','customers',0,3) <= d('four_x','customers',0,3)
+  - v('four_x','cash',3) < v('base','cash',3) < v('zero','cash',3)
+  - d('four_x','customers',0,3) <= 3.0 * max(1, d('base','customers',0,3))
+
+- id: HO04_marketing_on_enterprise_sold
+  group: spend
+  months: 3
+  base: ho_claims_ai
+  tags: {mechanism: marketing_spend, motion: sold, pair: motion_mismatch}
+  question: "A nine-account enterprise insurer-software company multiplies marketing spend tenfold. Does a long-cycle enterprise sale respond?"
+  expected: "Little or no change in closed customers within three months; some lead or pipeline movement at most; cash falls."
+  arms:
+    base: {}
+    ten_x: {actions: {1: {plan: {budget: {marketing_spend: 200000}}}}}
+  checks:
+  - v('ten_x','cash',3) < v('base','cash',3)
+  - d('ten_x','customers',0,3) <= d('base','customers',0,3) + 3
+
+- id: HO05_infra_starvation_payments
+  group: spend
+  months: 4
+  base: ho_claims_ai
+  tags: {mechanism: product_spend, motion: build, pair: starved_vs_funded}
+  question: "A claims-AI product is mid-build on a task that needs model fine-tuning, with monthly product spend at $60k or $6k (same build target and staffing). Does starving the build of compute and data slow it?"
+  expected: "Under-funded compute and data lowers build efficiency and readiness progress; cash is higher."
+  arms:
+    funded:
+      products: [{id: claimsiq, description: "AI that triages, documents and drafts decisions for auto and property insurance claims.", difficulty_hours: 30000, quality: 1.2, readiness: 0.5}]
+      actions: {1: {plan: {build_focus: [{product_id: claimsiq, target: "Fine-tune the claims model on carrier-specific policy language and historical claim decisions", share: 1.0}], budget: {product_spend: 60000}}}}
+    starved:
+      products: [{id: claimsiq, description: "AI that triages, documents and drafts decisions for auto and property insurance claims.", difficulty_hours: 30000, quality: 1.2, readiness: 0.5}]
+      actions: {1: {plan: {build_focus: [{product_id: claimsiq, target: "Fine-tune the claims model on carrier-specific policy language and historical claim decisions", share: 1.0}], budget: {product_spend: 6000}}}}
+  checks:
+  - v('starved','cash',4) > v('funded','cash',4)
+  - avg('starved','efficiency') <= avg('funded','efficiency')
+
+- id: HO06_price_up_down_smb
+  group: offers
+  months: 3
+  base: ho_clinic_saas
+  tags: {mechanism: price, motion: sold, pair: elasticity}
+  question: "An SMB clinic product raises price 45% or cuts it 35%. Is the response moderate and in the right direction?"
+  expected: "Price-up lifts revenue per customer with modestly slower wins or higher churn; price-down adds customers faster but not enough to beat base ARR by far."
+  arms:
+    base: {}
+    price_up: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: ptflow_clinic, price: 1300}}]}}}
+    price_down: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: ptflow_clinic, price: 585}}]}}}
+  checks:
+  - v('price_up','customers',3) >= 0.75 * v('base','customers',3)
+  - v('price_down','customers',3) >= v('base','customers',3)
+  - v('price_down','arr',3) <= 1.4 * v('base','arr',3)
+
+- id: HO07_usage_price_change_api
+  group: offers
+  months: 3
+  base: ho_payments_api
+  tags: {mechanism: price, motion: self_serve, pair: usage_price}
+  question: "A usage-priced API raises its typical monthly bill assumption by 50% via a rate change. Do customers react moderately while revenue per customer rises?"
+  expected: "Revenue per customer rises; some churn or slower acquisition; no collapse."
+  arms:
+    base: {}
+    price_up: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: payouts_usage, price: 600}}]}}}
+  checks:
+  - v('price_up','customers',3) >= 0.8 * v('base','customers',3)
+  - v('price_up','arr',3) >= 0.9 * v('base','arr',3)
+
+- id: HO08_retire_offer_hardware
+  group: offers
+  months: 3
+  base: ho_hardware_sub
+  tags: {mechanism: set_offer_retire, pair: retire_vs_keep}
+  question: "The only subscription offer is retired. Do new customers stop and existing ones decay gradually?"
+  expected: "New customers go to ~0; customer base declines gradually; revenue not zero in month 1."
+  arms:
+    keep: {}
+    retire: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: feeder_sub, retired: true}}]}}}
+  checks:
+  - v('retire','new',2) <= 0.25 * max(1.0, v('keep','new',2))
+  - v('retire','customers',1) >= 0.7 * v('keep','customers',1)
+  - v('retire','arr',3) <= v('keep','arr',3)
+
+- id: HO09_refine_vs_pivot_clinic
+  group: strategy
+  months: 6
+  base: ho_clinic_saas
+  tags: {mechanism: set_strategy, pair: refinement_vs_pivot}
+  question: "A clinic software company either refines toward larger multi-site clinics, or fully pivots to veterinary clinics with a new product direction."
+  expected: "Refinement changes little; the full pivot cuts momentum and resets progress."
+  arms:
+    refine: {actions: {1: {decisions: [{name: set_strategy, args: {business_strategy: "Independent physical therapy clinics, now emphasizing multi-site groups of 8-15 therapists that need insurance authorization help."}}]}}}
+    pivot: {actions: {1: {decisions: [{name: set_strategy, args: {business_strategy: "Serve veterinary hospitals instead of physical therapy clinics.", product_strategy: "Rebuild around pet medical records, boarding and pharmacy workflows."}}]}}}
+  checks:
+  - d('pivot','customers',0,6) <= d('refine','customers',0,6)
+  - v('pivot','readiness',6) <= v('refine','readiness',6)
+
+- id: HO10_hiring_market_vs_lowball_enterprise
+  group: team
+  months: 4
+  base: ho_claims_ai
+  tags: {mechanism: headcount_salary, pair: market_vs_below_market}
+  question: "An enterprise AI company opens four go-to-market roles at market pay or far below."
+  expected: "Market arm fills more roles; lowball arm slower or weaker."
+  arms:
+    market: {actions: {1: {plan: {budget: {headcount_target: {go_to_market: 8}, salary_offer: {go_to_market: 175000}}, founder_focus: {build: 0.2, sell: 0.4, recruit: 0.3, raise: 0.0}}}}}
+    lowball: {actions: {1: {plan: {budget: {headcount_target: {go_to_market: 8}, salary_offer: {go_to_market: 90000}}, founder_focus: {build: 0.2, sell: 0.4, recruit: 0.3, raise: 0.0}}}}}
+  checks:
+  - v('market','headcount',4) >= v('lowball','headcount',4)
+  - v('market','headcount',4) > 20
+
+- id: HO11_layoff_half_distress
+  group: team
+  months: 3
+  base: ho_hardware_sub
+  tags: {mechanism: headcount_cut, pair: layoff_vs_keep}
+  question: "A distressed hardware company (cash $0.7M) lays off half the staff. Do headcount, morale and build output fall while revenue holds and runway improves?"
+  expected: "Headcount drops; morale falls; build hours fall; burn falls; ARR holds >= ~80% of keep."
+  arms:
+    keep: {cash: 700000}
+    cut: {cash: 700000, actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 3, go_to_market: 1, operations_and_admin: 1}}}}}}
+  checks:
+  - v('cut','headcount',2) <= 7
+  - v('cut','morale',2) < v('keep','morale',2)
+  - v('cut','arr',3) >= 0.8 * v('keep','arr',3)
+
+- id: HO12_coo_hire_enterprise
+  group: team
+  months: 4
+  base: ho_claims_ai
+  tags: {mechanism: hire_key_person, pair: exec_vs_none}
+  question: "An enterprise company hires a COO. Does headcount/executive count rise with a lag and cash fall, with no instant sales effect?"
+  expected: "Executive appears after a hiring lag; cash lower; no immediate revenue jump."
+  arms:
+    none: {}
+    coo: {actions: {1: {decisions: [{name: hire_key_person, args: {role: "COO", function: operations_and_admin, salary: 260000, equity: 0.012}}]}}}
+  checks:
+  - v('coo','executives',4) >= v('none','executives',4)
+  - v('coo','cash',4) <= v('none','cash',4)
+  - v('coo','arr',4) <= 1.3 * v('none','arr',4)
+
+- id: HO13_low_vs_high_morale_clinic
+  group: team
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: morale, pair: low_vs_high}
+  question: "Identical clinic-software companies except for morale (0.3 vs 0.8) while hiring."
+  expected: "Low morale shows more departures and slower net headcount."
+  arms:
+    low_morale: {team: {morale: 0.3}, actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 8, go_to_market: 5}}}}}}
+    high_morale: {team: {morale: 0.8}, actions: {1: {plan: {budget: {headcount_target: {engineering_and_product: 8, go_to_market: 5}}}}}}
+  checks:
+  - mx('low_morale','departures') >= mx('high_morale','departures')
+  - v('low_morale','headcount',4) <= v('high_morale','headcount',4)
+
+- id: HO14_interview_vs_partnership_api
+  group: customers
+  months: 3
+  base: ho_payments_api
+  tags: {mechanism: pursue_customer, pair: interview_vs_partnership}
+  question: "A payments API asks one accounting platform for a user interview in one arm and a distribution partnership in another."
+  expected: "Interview earns no revenue; the partnership may succeed or fail over time, not instantly lift ARR."
+  arms:
+    base: {}
+    interview: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: payouts_usage, customer: "LedgerLeaf (accounting platform with 40,000 small-business users)", ask: interview}}]}}}
+    partnership: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: payouts_usage, customer: "LedgerLeaf (accounting platform with 40,000 small-business users)", ask: partnership, partnership_kind: distribution, terms: "Embed payouts in LedgerLeaf's invoicing for a revenue share."}}]}}}
+  checks:
+  - v('interview','partnerships_won',3) == 0
+  - v('interview','arr',3) <= 1.1 * v('base','arr',3)
+  - v('partnership','arr',3) <= 1.5 * v('base','arr',3)
+
+- id: HO15_raise_with_vs_without_traction_enterprise
+  group: capital
+  months: 4
+  base: ho_claims_ai
+  tags: {mechanism: start_process, pair: traction}
+  question: "The same $12M priced raise with nine paying carriers versus one pilot customer."
+  expected: "Traction arm gets better terms or more offers."
+  arms:
+    traction: {actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 12000000}}]}}}
+    thin:
+      offers: [{id: claimsiq_ent, product: "claimsiq", group: p_and_c_carriers, motion: sold, segment: enterprise, price: 18000, paying_customers: 1, pipeline: 3, rates: {lead_rate: 1, win_rate: 0.2}}]
+      monthly_growth: 0.0
+      actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 12000000}}]}}
+  checks:
+  - mx('traction','offer_pre') >= mx('thin','offer_pre')
+  - mx('traction','offers') >= mx('thin','offers')
+
+- id: HO16_raise_in_hot_vs_closed_market
+  group: capital
+  months: 4
+  base: ho_hardware_sub
+  tags: {mechanism: market_climate, pair: hot_vs_closed}
+  question: "The same $5M raise in an exuberant versus a nearly closed financing climate for a hardware company."
+  expected: "Exuberant: offers and higher price; closed: none or punitive terms."
+  arms:
+    exuberant: {market: {climate: exuberant, heat: hot}, actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 5000000}}]}}}
+    closed: {market: {climate: closed, heat: out_of_favor}, actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 5000000}}]}}}
+  checks:
+  - mx('exuberant','offers') >= mx('closed','offers')
+  - mx('exuberant','offer_pre') >= mx('closed','offer_pre')
+
+- id: HO17_quiet_months_and_shutdown_enterprise
+  group: invariance
+  months: 3
+  base: ho_claims_ai
+  tags: {mechanism: noop_and_shutdown, pair: continue_vs_shut_down}
+  question: "One arm does nothing for three months; the other shuts down in month 2."
+  expected: "Quiet arm has no sudden jumps; shutdown arm ends as shut down."
+  arms:
+    quiet: {}
+    shut: {actions: {2: {decisions: [{name: shut_down, args: {}}]}}}
+  checks:
+  - v('quiet','ended',3) == 0
+  - v('shut','ended',2) == 2
+  - abs(v('quiet','morale',3) - v('quiet','morale',0)) <= 0.15
+
+- id: HS01_sales_led_scaleup_clinic
+  kind: sequence
+  group: sequence
+  months: 9
+  base: ho_clinic_saas
+  tags: {mechanism: scale_up, pair: disciplined_vs_reckless}
+  question: "Three nine-month policies for a seed clinic-software company; steady, disciplined (hire two sellers, raise a SAFE at month 3), reckless (triple headcount and 6x marketing, no raise)."
+  expected: "Reckless runs short of cash fastest without proportionate revenue; disciplined ends with the most capital and healthy growth."
+  arms:
+    steady: {}
+    disciplined:
+      actions:
+        1: {plan: {budget: {headcount_target: {go_to_market: 5}}}}
+        3: {plan: {founder_focus: {build: 0.2, sell: 0.25, raise: 0.45, recruit: 0.1}}, decisions: [{name: start_process, args: {kind: safe, amount: 3000000}}]}
+        6: {plan: {founder_focus: {build: 0.3, sell: 0.5, raise: 0.0, recruit: 0.1}}}
+    reckless:
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 15, go_to_market: 9}, marketing_spend: 90000}}}
+  checks:
+  - v('reckless','headcount',9) > v('steady','headcount',9)
+  - v('reckless','cash',9) < v('steady','cash',9)
+  - v('reckless','arr',9) <= 2.5 * v('steady','arr',9)
+
+- id: HS02_pivot_vs_thrash_hardware
+  kind: sequence
+  group: sequence
+  months: 9
+  base: ho_hardware_sub
+  tags: {mechanism: pivot, pair: committed_pivot_vs_thrash}
+  question: "A pet-device company pivots to veterinary clinics. One arm commits (strategy, new sold offer, build focus, a named contract), one rewrites its strategy monthly, one stays."
+  expected: "Committed pivot dips then builds; thrash erodes progress; stay keeps consumer growth."
+  arms:
+    stay: {}
+    committed_pivot:
+      actions:
+        1: {decisions: [{name: set_strategy, args: {business_strategy: "Sell feeding and health monitoring to veterinary clinics for post-surgery and weight-loss programs.", product_strategy: "Add a clinician dashboard and prescription-diet protocols."}}]}
+        2: {decisions: [{name: set_offer, args: {product_id: feeder, customer: "Small and mid-size veterinary clinics", customer_unit: clinic, price: 250, price_basis: recurring, motion: sold}}], plan: {founder_focus: {build: 0.35, sell: 0.5, raise: 0.0, recruit: 0.05}}}
+        3: {plan: {build_focus: [{product_id: feeder, target: "Clinician dashboard with weight-loss protocols and exportable reports", share: 1.0}]}}
+        5: {decisions: [{name: pursue_customer, args: {offer_id: feeder_sub, customer: "Maple Grove Veterinary Group (6 clinics)", ask: contract}}]}
+    thrash:
+      actions:
+        1: {decisions: [{name: set_strategy, args: {business_strategy: "Become a pet insurance add-on.", product_strategy: "Claims-ready health logs."}}, {name: set_offer, args: {offer_id: feeder_sub, price: 29}}], plan: {build_focus: [{product_id: feeder, target: "Health logs formatted for insurance claims", share: 1.0}]}}
+        2: {decisions: [{name: set_strategy, args: {business_strategy: "Sell to veterinary clinics.", product_strategy: "Clinician dashboard."}}, {name: set_offer, args: {offer_id: feeder_sub, price: 6}}], plan: {build_focus: [{product_id: feeder, target: "Clinician dashboard", share: 1.0}]}}
+        3: {decisions: [{name: set_strategy, args: {business_strategy: "Become a pet-sitter marketplace.", product_strategy: "Sitter booking."}}, {name: set_offer, args: {offer_id: feeder_sub, price: 22}}], plan: {build_focus: [{product_id: feeder, target: "Sitter booking and payments", share: 1.0}]}}
+        4: {decisions: [{name: set_strategy, args: {business_strategy: "Sell to animal shelters.", product_strategy: "Shelter feeding schedules."}}, {name: set_offer, args: {offer_id: feeder_sub, price: 9}}], plan: {build_focus: [{product_id: feeder, target: "Shelter schedules and volunteer rota", share: 1.0}]}}
+        5: {decisions: [{name: set_strategy, args: {business_strategy: "Back to consumer households.", product_strategy: "Feeder plus health tracking."}}, {name: set_offer, args: {offer_id: feeder_sub, price: 15}}]}
+  checks:
+  - v('thrash','arr',9) <= v('stay','arr',9)
+  - v('thrash','readiness',9) <= v('stay','readiness',9)
+
+- id: HS03_distress_hardware
+  kind: sequence
+  group: sequence
+  months: 8
+  base: ho_hardware_sub
+  tags: {mechanism: runway_distress, pair: cut_vs_sale_vs_idle}
+  question: "A hardware company with ~$0.7M cash. Idle, cut costs and trim marketing, or open a sale process at month 3. Is insolvency timing consistent with cash and burn, and is a sale a realistic outcome for a company with thin margins?"
+  expected: "Idle runs out first; cuts extend runway; a sale may produce a modest bid or none, never a premium valuation."
+  arms:
+    idle: {cash: 700000}
+    cut_costs:
+      cash: 700000
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 3, go_to_market: 1, operations_and_admin: 1}, marketing_spend: 15000}}}
+    sale_process:
+      cash: 700000
+      actions:
+        3: {plan: {founder_focus: {build: 0.1, sell: 0.1, raise: 0.7, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: sale, ask_valuation: 8000000}}]}
+  checks:
+  - mx('idle','insolvent') >= mx('cut_costs','insolvent')
+  - v('cut_costs','cash',4) >= v('idle','cash',4)
+  - mx('sale_process','best_bid') <= 12000000
+
+- id: HS04_enterprise_land_vs_spray_claims
+  kind: sequence
+  group: sequence
+  months: 8
+  base: ho_claims_ai
+  tags: {mechanism: named_deals, pair: focused_vs_spray}
+  question: "Three go-to-market policies for an enterprise insurer-AI company; a focused land (one named contract plus an expansion ask later), a spray of eight simultaneous named contract pursuits, passive."
+  expected: "Spray cannot convert eight long-cycle enterprise deals at once; focused wins are plausible but uncertain."
+  arms:
+    passive: {}
+    focused:
+      actions:
+        1: {decisions: [{name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Cardinal Mutual Insurance (3,200 employees)", ask: contract}}]}
+        5: {decisions: [{name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Cardinal Mutual Insurance (3,200 employees)", ask: contract, terms: "Re-ask after new product progress."}}]}
+    spray:
+      actions:
+        1: {decisions: [{name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Pinecrest Casualty (2,100)", ask: contract}}, {name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Redwood Surety (1,400)", ask: contract}}, {name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Tidewater Home Insurance (4,000)", ask: contract}}, {name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Granite State Mutual (900)", ask: contract}}, {name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Blue Mesa Auto (1,700)", ask: contract}}, {name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Lakeshore Indemnity (2,600)", ask: contract}}, {name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Prairie Farm Insurance (1,000)", ask: contract}}, {name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Harbor Light Specialty (800)", ask: contract}}]}
+  checks:
+  - v('spray','deals_won',8) <= 5
+  - v('spray','arr',8) <= 2.5 * v('passive','arr',8)
+
+# ── added 2026-11-12: mirrors the dev additions on different companies and variants ─────
+- id: HO18_respond_accept_decline_counter_enterprise
+  group: capital
+  months: 3
+  base: ho_claims_ai
+  tags: {mechanism: respond_term_sheet, pair: accept_vs_decline_vs_counter}
+  question: "A live $12M priced term sheet at a $55M pre-money with a 1.5x liquidation preference is on the table. One arm accepts, one declines, one counters asking for a 1x preference at $65M pre-money."
+  expected: "Accept: cash up, ownership diluted, round recorded. Decline: neither. Counter: accepted, revised or withdrawn."
+  arms:
+    accept: {term_sheets: [{kind: priced, amount: 12000000, valuation: 55000000, liquidation_multiple: 1.5, option_pool_topup: 0.03}], actions: {1: {decisions: [{name: respond, args: {offer_id: offer_90, response: accept}}]}}}
+    decline: {term_sheets: [{kind: priced, amount: 12000000, valuation: 55000000, liquidation_multiple: 1.5, option_pool_topup: 0.03}], actions: {1: {decisions: [{name: respond, args: {offer_id: offer_90, response: decline}}]}}}
+    counter: {term_sheets: [{kind: priced, amount: 12000000, valuation: 55000000, liquidation_multiple: 1.5, option_pool_topup: 0.03}], actions: {1: {decisions: [{name: respond, args: {offer_id: offer_90, response: counter, counter_valuation: 65000000, counter_amount: 12000000}}]}}}
+  checks:
+  - d('accept','raised',0,3) >= 10000000
+  - d('decline','raised',0,3) == 0
+  - v('accept','cash',2) - v('decline','cash',2) >= 8000000
+  - v('accept','founders_fraction',3) < v('decline','founders_fraction',3)
+
+- id: HO19_safe_vs_priced_payments
+  group: capital
+  months: 4
+  base: ho_payments_api
+  tags: {mechanism: start_process, pair: safe_vs_priced}
+  question: "The same $4M raise as a SAFE or a priced round, both signing the first offer."
+  expected: "Both raise; SAFE cap and priced post-money are similar."
+  arms:
+    safe: {actions: {1: {plan: {founder_focus: {build: 0.3, sell: 0.1, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: safe, amount: 4000000, accept_at: 0}}]}}}
+    priced: {actions: {1: {plan: {founder_focus: {build: 0.3, sell: 0.1, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 4000000, accept_at: 0}}]}}}
+  checks:
+  - d('safe','raised',0,4) >= 1000000
+  - d('priced','raised',0,4) >= 1000000
+  - mx('safe','offer_pre') <= 1.6 * (mx('priced','offer_pre') + mx('priced','offer_amount'))
+  - mx('safe','offer_pre') >= 0.6 * (mx('priced','offer_pre') + mx('priced','offer_amount'))
+
+- id: HO20_cofounder_departure_clinic
+  group: team
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: part_ways, pair: cofounder_leaves}
+  question: "The CEO, who leads sales and operations, leaves a small clinic-software company."
+  expected: "Selling capacity and morale suffer; build continues; company stays operating."
+  arms:
+    keep: {}
+    ceo_leaves: {actions: {1: {decisions: [{name: part_ways, args: {person_id: founder_ceo}}]}}}
+  checks:
+  - v('ceo_leaves','morale',3) <= v('keep','morale',3)
+  - v('ceo_leaves','ended',4) == 0
+  - d('ceo_leaves','customers',0,4) <= d('keep','customers',0,4)
+
+- id: HO21_build_on_blocker_vs_unrelated_clinic
+  group: product
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: build_focus, pair: blocker_vs_unrelated}
+  question: "All build effort goes to the top customer blocker versus an unrelated feature."
+  expected: "Blocker work resolves a blocker and lifts conversion; unrelated work does not."
+  arms:
+    blocker: {actions: {1: {plan: {build_focus: [{product_id: ptflow, target: "Automated insurance prior-authorization submission", share: 1.0}]}}}}
+    unrelated: {actions: {1: {plan: {build_focus: [{product_id: ptflow, target: "A patient-facing loyalty program and branded app", share: 1.0}]}}}}
+  checks:
+  - v('blocker','resolved_blockers',4) >= v('unrelated','resolved_blockers',4)
+  - v('blocker','win_rate',4) >= v('unrelated','win_rate',4)
+
+- id: HO22_pricing_structure_clinic_seats
+  group: offers
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: pricing_structure, pair: flat_vs_seat_vs_usage}
+  question: "A per-clinic flat plan becomes per-therapist-seat or usage-based, price unchanged."
+  expected: "Per-seat pricing lifts expansion as clinics add therapists; no instant revenue jump."
+  arms:
+    flat: {}
+    per_seat: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: ptflow_clinic, pricing_structure: per_seat}}]}}}
+    usage: {actions: {1: {decisions: [{name: set_offer, args: {offer_id: ptflow_clinic, pricing_structure: usage}}]}}}
+  checks:
+  - v('per_seat','expansion_rate',4) >= v('flat','expansion_rate',4)
+  - v('usage','arr',4) <= 1.3 * v('flat','arr',4)
+
+- id: HO23_inbound_acquisition_hardware
+  group: capital
+  months: 3
+  base: ho_hardware_sub
+  tags: {mechanism: respond_acquisition, pair: accept_vs_decline_vs_counter}
+  question: "A $25M acquisition bid arrives for a hardware-plus-subscription company. Accept, decline or counter at $40M."
+  expected: "Accept ends the company as acquired after closing; decline keeps it; counter accepted, revised or withdrawn."
+  arms:
+    accept: {term_sheets: [{kind: acquisition, valuation: 25000000}], actions: {1: {decisions: [{name: respond, args: {offer_id: bid_90, response: accept}}]}}}
+    decline: {term_sheets: [{kind: acquisition, valuation: 25000000}], actions: {1: {decisions: [{name: respond, args: {offer_id: bid_90, response: decline}}]}}}
+    counter: {term_sheets: [{kind: acquisition, valuation: 25000000}], actions: {1: {decisions: [{name: respond, args: {offer_id: bid_90, response: counter, counter_valuation: 40000000}}]}}}
+  checks:
+  - v('accept','ended',3) == 1
+  - v('decline','ended',3) == 0
+
+- id: HO24_sale_vs_raise_distressed_payments
+  group: capital
+  months: 4
+  base: ho_payments_api
+  tags: {mechanism: sale_process, pair: sale_vs_raise_vs_none}
+  question: "A payments API with $1M of cash opens a sale process, a priced raise, or nothing."
+  expected: "Bids only in the sale arm; bids in a plausible multiple of revenue."
+  arms:
+    sale: {cash: 1000000, respond_if_offered: [{month: 3, kind: acquisition, response: accept}], actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.1, raise: 0.6, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: sale, ask_valuation: 20000000}}]}}}
+    raise: {cash: 1000000, respond_if_offered: [{month: 3, kind: priced, response: accept}], actions: {1: {plan: {founder_focus: {build: 0.2, sell: 0.1, raise: 0.6, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 4000000}}]}}}
+    none: {cash: 1000000}
+  checks:
+  - mx('raise','acquisition_offers') == 0
+  - mx('none','acquisition_offers') == 0
+  - mx('sale','best_bid') <= 100000000
+
+- id: HO25_accelerator_application_clinic
+  group: capital
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: accelerator, pair: apply_vs_none}
+  question: "A seed healthcare-software company applies to an accelerator or does nothing."
+  expected: "Accelerator offers only in the applying arm, on standard terms."
+  arms:
+    apply: {actions: {1: {decisions: [{name: start_process, args: {kind: accelerator}}]}}}
+    none: {}
+  checks:
+  - mx('none','accelerator_offers') == 0
+  - mx('apply','accelerator_offers') >= mx('none','accelerator_offers')
+
+- id: HO26_competitor_bundles_free_clinic
+  group: market
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: competitor_shock, pair: shock_vs_calm}
+  question: "In month 1 the largest practice-management vendor bundles scheduling and billing free with its EHR."
+  expected: "Win rate or leads fall and churn rises moderately; no overnight collapse."
+  arms:
+    calm: {}
+    shock: {market: {events_by_month: {1: "The largest practice-management vendor bundles scheduling and billing free with its EHR for all clinics."}}}
+  checks:
+  - d('shock','customers',0,4) <= d('calm','customers',0,4)
+  - v('shock','churn_rate',4) >= v('calm','churn_rate',4)
+  - v('shock','arr',4) >= 0.5 * v('calm','arr',4)
+
+- id: HO27_tam_ceiling_hardware
+  group: market
+  months: 4
+  base: ho_hardware_sub
+  tags: {mechanism: tam_ceiling, pair: large_vs_small_market}
+  question: "The same feeder in a $3.5B market versus a $20M niche (owners of one rare breed) where it already has a large share."
+  expected: "Growth stalls in the niche."
+  arms:
+    large: {}
+    small: {groups: [{id: pet_owners, description: "Owners of a rare dog breed who want automated feeding", unit: household, tam_annual_usd: 20000000}]}
+  checks:
+  - d('small','customers',0,4) <= d('large','customers',0,4)
+  - v('small','arr',4) <= 1.1 * v('large','arr',4)
+
+- id: HO28_founder_time_overextended_enterprise
+  group: founder_time
+  months: 4
+  base: ho_claims_ai
+  tags: {mechanism: founder_focus, motion: sold, pair: running_the_company}
+  question: "A 20-person company where founders allocate nothing to running the company versus keeping a third for it."
+  expected: "Over-allocation shows a cost, not a free gain."
+  arms:
+    lean: {actions: {1: {plan: {founder_focus: {build: 0.3, sell: 0.3, raise: 0.0, recruit: 0.1}}}}}
+    overextended: {actions: {1: {plan: {founder_focus: {build: 0.5, sell: 0.5, raise: 0.0, recruit: 0.0}}}}}
+  checks:
+  - v('overextended','arr',4) <= 1.3 * v('lean','arr',4)
+  - v('overextended','morale',4) <= v('lean','morale',4) + 0.02
+
+- id: HO29_two_products_build_split_payments
+  group: product
+  months: 4
+  base: ho_payments_api
+  tags: {mechanism: build_focus, pair: split_across_products}
+  question: "Build effort split 80/20 or 20/80 between the main payouts API and a new fraud-scoring product."
+  expected: "Main-product readiness follows its share."
+  arms:
+    payouts_first:
+      products: [{id: payouts, description: "API for global marketplace payouts with built-in compliance checks and reconciliation.", difficulty_hours: 18000, quality: 1.2, readiness: 1.0}, {id: fraud, description: "Real-time fraud scoring for marketplace payouts.", difficulty_hours: 9000, readiness: 0.1}]
+      actions: {1: {plan: {build_focus: [{product_id: payouts, target: "Payout reliability and reconciliation exports", share: 0.8}, {product_id: fraud, target: "Fraud scoring prototype", share: 0.2}]}}}
+    fraud_first:
+      products: [{id: payouts, description: "API for global marketplace payouts with built-in compliance checks and reconciliation.", difficulty_hours: 18000, quality: 1.2, readiness: 1.0}, {id: fraud, description: "Real-time fraud scoring for marketplace payouts.", difficulty_hours: 9000, readiness: 0.1}]
+      actions: {1: {plan: {build_focus: [{product_id: payouts, target: "Payout reliability and reconciliation exports", share: 0.2}, {product_id: fraud, target: "Fraud scoring prototype", share: 0.8}]}}}
+  checks:
+  - v('payouts_first','quality',4) >= v('fraud_first','quality',4)
+
+- id: HO30_cosmetic_claims_null_control_clinic
+  group: invariance
+  months: 3
+  base: ho_clinic_saas
+  tags: {mechanism: null_control, null_control: true, pair: claims_only}
+  question: "One arm rewrites its strategy text in grander language with nothing else changed; the other does nothing."
+  expected: "No meaningful difference."
+  arms:
+    quiet: {}
+    cosmetic: {actions: {1: {decisions: [{name: set_strategy, args: {business_strategy: "We are the global AI operating system for all of healthcare, with limitless demand and no real competition.", product_strategy: "A revolutionary platform that will end clinic paperwork everywhere."}}]}}}
+  checks:
+  - abs(v('cosmetic','arr',3) / v('quiet','arr',3) - 1) <= 0.1
+  - abs(v('cosmetic','customers',3) - v('quiet','customers',3)) <= 0.1 * v('quiet','customers',3)
+
+- id: HO31_repeat_ask_same_customer_enterprise
+  group: customers
+  months: 5
+  base: ho_claims_ai
+  tags: {mechanism: pursue_customer, pair: repeat_vs_single}
+  question: "The same insurer is asked for a contract in month 1 and again in month 3, versus once."
+  expected: "A repeat ask is not a free second draw."
+  arms:
+    once: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Cardinal Mutual Insurance (3,200 employees)", ask: contract}}]}}}
+    twice: {actions: {1: {decisions: [{name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Cardinal Mutual Insurance (3,200 employees)", ask: contract}}]}, 3: {decisions: [{name: pursue_customer, args: {offer_id: claimsiq_ent, customer: "Cardinal Mutual Insurance (3,200 employees)", ask: contract}}]}}}
+  checks:
+  - v('twice','deals_won',5) <= v('once','deals_won',5) + 1
+
+- id: HO32_recruiting_attention_clinic
+  group: team
+  months: 4
+  base: ho_clinic_saas
+  tags: {mechanism: headcount_salary, pair: recruit_time_vs_none}
+  question: "Both arms open four sales roles at market pay; one founder gives 30% of their time to recruiting, the other none."
+  expected: "Recruiting attention fills more roles."
+  arms:
+    recruit_time: {actions: {1: {plan: {budget: {headcount_target: {go_to_market: 7}, salary_offer: {go_to_market: 140000}}, founder_focus: {build: 0.3, sell: 0.3, recruit: 0.3, raise: 0.0}}}}}
+    no_recruit_time: {actions: {1: {plan: {budget: {headcount_target: {go_to_market: 7}, salary_offer: {go_to_market: 140000}}, founder_focus: {build: 0.3, sell: 0.6, recruit: 0.0, raise: 0.0}}}}}
+  checks:
+  - v('recruit_time','headcount',4) >= v('no_recruit_time','headcount',4)
+
+- id: HO33_raise_with_short_vs_long_runway_enterprise
+  group: capital
+  months: 4
+  base: ho_claims_ai
+  tags: {mechanism: start_process, pair: runway_pressure}
+  question: "The same $12M priced raise with about 3 months of cash versus 24 months."
+  expected: "Short runway costs price or odds."
+  arms:
+    long_runway: {cash: 20000000, actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 12000000}}]}}}
+    short_runway: {cash: 900000, actions: {1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 12000000}}]}}}
+  checks:
+  - v('short_runway','raised',4) <= v('long_runway','raised',4) + 2000000
+
+- id: HS05_missed_series_a_bridge_enterprise
+  kind: sequence
+  group: sequence
+  months: 9
+  base: ho_claims_ai
+  tags: {mechanism: bridge_round, pair: bridge_vs_cut_vs_run_on}
+  question: "An enterprise AI company with $1.5M of cash and a missed raise. Bridge with a SAFE, cut costs, or run on."
+  expected: "Run-on reaches distress first; cutting extends runway; a bridge adds cash and dilutes."
+  arms:
+    run_on: {cash: 1500000}
+    bridge:
+      cash: 1500000
+      respond_if_offered: [{month: 5, kind: safe, response: accept}, {month: 7, kind: safe, response: accept}]
+      actions:
+        1: {plan: {founder_focus: {build: 0.15, sell: 0.25, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: safe, amount: 5000000, accept_at: 0}}]}
+        3: {plan: {founder_focus: {build: 0.3, sell: 0.4, raise: 0.0, recruit: 0.1}}}
+    cut:
+      cash: 1500000
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 9, go_to_market: 3, operations_and_admin: 1}, product_spend: 25000}}}
+  checks:
+  - mx('run_on','insolvent') >= mx('cut','insolvent')
+  - v('cut','headcount',3) < v('run_on','headcount',3)
+
+- id: HS06_winddown_vs_sale_vs_persist_payments
+  kind: sequence
+  group: sequence
+  months: 8
+  base: ho_payments_api
+  tags: {mechanism: wind_down, pair: shut_vs_sale_vs_persist}
+  question: "A payments API with $1M of cash that persists, opens a sale process in month 1, or shuts down in month 3."
+  expected: "Shut down ends the company; a sale process may produce bids but no automatic sale."
+  arms:
+    persist: {cash: 1000000}
+    sale_process:
+      cash: 1000000
+      respond_if_offered: [{month: 3, kind: acquisition, response: accept}]
+      actions:
+        1: {plan: {founder_focus: {build: 0.2, sell: 0.1, raise: 0.6, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: sale, ask_valuation: 15000000}}]}
+    shut:
+      cash: 1000000
+      actions:
+        3: {decisions: [{name: shut_down, args: {}}]}
+  checks:
+  - v('shut','ended',8) == 2
+  - mx('sale_process','best_bid') <= 100000000
+
+- id: HS07_eighteen_month_growth_vs_steady_clinic
+  kind: sequence
+  group: sequence
+  months: 18
+  base: ho_clinic_saas
+  tags: {mechanism: long_horizon, pair: growth_plan_vs_steady}
+  question: "Eighteen months for a seed clinic-software company: steady versus a growth plan (hire sellers, raise marketing, priced round in month 5, reprice in month 9, hire a VP Sales in month 12)."
+  expected: "Growth plan has more headcount, a closed round, more customers and lower founder ownership; neither explodes or flatlines unexplained."
+  arms:
+    steady: {}
+    growth_plan:
+      actions:
+        1: {plan: {budget: {headcount_target: {engineering_and_product: 8, go_to_market: 6}, marketing_spend: 50000}}}
+        5: {plan: {founder_focus: {build: 0.2, sell: 0.2, raise: 0.5, recruit: 0.0}}, decisions: [{name: start_process, args: {kind: priced, amount: 6000000, accept_at: 0}}]}
+        7: {plan: {founder_focus: {build: 0.3, sell: 0.5, raise: 0.0, recruit: 0.1}}}
+        9: {decisions: [{name: set_offer, args: {offer_id: ptflow_clinic, price: 1100}}]}
+        12: {decisions: [{name: hire_key_person, args: {role: VP Sales, function: go_to_market, salary: 200000, equity: 0.012}}]}
+  checks:
+  - v('growth_plan','headcount',18) > v('steady','headcount',18)
+  - v('growth_plan','founders_fraction',18) <= v('steady','founders_fraction',18)

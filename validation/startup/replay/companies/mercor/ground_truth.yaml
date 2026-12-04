@@ -1,0 +1,507 @@
+schema_version: startup_replay_ground_truth_v1
+company: Mercor
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2024-11
+  factors: []
+- step: 2
+  evaluation_month: 2024-12
+  factors: []
+- step: 3
+  evaluation_month: 2025-01
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 50000000.0
+    evidence: The report put Mercor at roughly a $50M annual revenue run rate and about 40% monthly growth.
+    confidence: reported
+    sources:
+    - url: https://www.wsj.com/public/resources/documents/Aa2wXm31NHrzYiPqy31r-WSJNewsPaper-1-28-2025.pdf
+      title: The Wall Street Journal
+      published_at: '2025-01-28'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 30
+    evidence: The report described Mercor as having about 30 employees.
+    confidence: reported
+    sources:
+    - url: https://www.wsj.com/public/resources/documents/Aa2wXm31NHrzYiPqy31r-WSJNewsPaper-1-28-2025.pdf
+      title: The Wall Street Journal
+      published_at: '2025-01-28'
+- step: 4
+  evaluation_month: 2025-02
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 75000000.0
+    evidence: TechCrunch reported a $75M annualized revenue run rate on February 20, 2025 (20VC's same-day episode said
+      $70M). Foody posted the same day that reporters kept underreporting Mercor's revenue and later said February growth
+      was 87%, so the figure is a lower bound for the month.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/20/mercor-an-ai-recruiting-startup-founded-by-21-year-olds-raises-100m-at-2b-valuation/
+      title: TechCrunch Series B report
+      published_at: '2025-02-20'
+    - url: https://x.com/BrendanFoody/status/1892467901954666673
+      title: Brendan Foody X post
+      published_at: '2025-02-20'
+  - metric: unscored
+    source_path: unmapped.cumulative_people_evaluated
+    relation: at_least
+    value: 468000
+    evidence: TechCrunch reported that Mercor had helped HR teams evaluate 468,000 applicants.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/20/mercor-an-ai-recruiting-startup-founded-by-21-year-olds-raises-100m-at-2b-valuation/
+      title: TechCrunch Series B report
+      published_at: '2025-02-20'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 100000000.0
+    evidence: Mercor confirmed a $100M Series B led by Felicis.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/02/20/mercor-an-ai-recruiting-startup-founded-by-21-year-olds-raises-100m-at-2b-valuation/
+      title: TechCrunch Series B report
+      published_at: '2025-02-20'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 2000000000.0
+    evidence: PitchBook lists the $100M Series B at $1.9B pre-money and $2.0B post-money, resolving TechCrunch's otherwise
+      unlabeled statement that the round valued Mercor at $2B.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/534425-05/company/deals
+      title: PitchBook Academic Mercor deal 4
+      published_at: '2025-02-20'
+- step: 5
+  evaluation_month: 2025-03
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 100000000.0
+    evidence: Brendan Foody posted on March 20, 2025 that Mercor had scaled from $1M to $100M in annual revenue run rate
+      in 11 months, after 55% growth in January and 87% in February.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/BrendanFoody/status/1902786197732409569
+      title: Brendan Foody X post
+      published_at: '2025-03-20'
+- step: 6
+  evaluation_month: 2025-04
+  factors: []
+- step: 7
+  evaluation_month: 2025-05
+  factors: []
+- step: 8
+  evaluation_month: 2025-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.h1_profit_usd
+    relation: approximate
+    value: 6000000.0
+    evidence: Relayed summaries of The Information say Mercor made about $6M of profit in H1 2025 and was free-cash-flow
+      positive. Unscored because single-source and relayed.
+    unscored_reason: single source, relayed (The Information via search summaries)
+    confidence: press_anonymous
+    sources:
+    - url: https://aiweekly.co/alerts/mercor-books-614m-in-h1-2026-leaning-on-openai-anthropic
+      title: AI Weekly relay of The Information
+      published_at: '2026-07-21'
+    - url: https://feature.theinformation.com/articles/mercors-fast-growth-relies-biggest-ai-companies-documents-show
+      title: The Information (paywalled)
+      published_at: '2026-07-21'
+- step: 9
+  evaluation_month: 2025-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.expert_network_count
+    relation: at_least
+    value: 10000
+    evidence: Mercor described more than 10,000 experts working across more than 45 countries.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/why-i-joined-mercor-nancy/
+      title: Mercor team post
+      published_at: '2025-07-17'
+- step: 10
+  evaluation_month: 2025-08
+  factors: []
+- step: 11
+  evaluation_month: 2025-09
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 500000000.0
+    evidence: Brendan Foody posted on September 15, 2025 that Mercor had scaled from $1M to $500M in revenue run rate in
+      17 months, with 19% week-over-week growth in September. This supersedes TechCrunch's September 9 report of an approaching
+      $450M run rate, where Foody already said the current number was higher.
+    confidence: company_reported
+    sources:
+    - url: https://x.com/BrendanFoody/status/1967635147274207376
+      title: Brendan Foody X post
+      published_at: '2025-09-15'
+    - url: https://techcrunch.com/2025/09/09/sources-ai-training-startup-mercor-eyes-10b-valuation-on-450m-run-rate/
+      title: TechCrunch Series C talks report
+      published_at: '2025-09-09'
+- step: 12
+  evaluation_month: 2025-10
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 500000000.0
+    evidence: TechCrunch reported approximately $500M in annualized revenue.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/10/29/how-ai-labs-use-mercor-to-get-the-data-companies-wont-share/
+      title: TechCrunch operating profile
+      published_at: '2025-10-29'
+  - metric: unscored
+    source_path: unmapped.daily_expert_payouts_usd
+    relation: approximate
+    value: 1500000.0
+    evidence: TechCrunch reported that Mercor was paying contractors roughly $1.5M per day.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2025/10/29/how-ai-labs-use-mercor-to-get-the-data-companies-wont-share/
+      title: TechCrunch operating profile
+      published_at: '2025-10-29'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 350000000.0
+    evidence: Mercor announced a $350M Series C led by Felicis.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/series-c/
+      title: Mercor Series C announcement
+      published_at: '2025-10-27'
+  - metric: round_post_money
+    source_path: unmapped.financing_reported_valuation_usd
+    relation: approximate
+    value: 10000000000.0
+    evidence: Mercor said the Series C valued the company at $10B.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/series-c/
+      title: Mercor Series C announcement
+      published_at: '2025-10-27'
+- step: 13
+  evaluation_month: 2025-11
+  factors: []
+- step: 14
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.fy_gross_revenue_usd
+    relation: approximate
+    value: 360000000.0
+    evidence: Derived, not reported. H1 2026 gross revenue of about $614M was said to be up about 70% on all of 2025, which
+      implies about $360M of 2025 gross revenue (614 / 1.7).
+    unscored_reason: derived from a single relayed source, not a reported figure
+    confidence: estimate
+    sources:
+    - url: https://aiweekly.co/alerts/mercor-books-614m-in-h1-2026-leaning-on-openai-anthropic
+      title: AI Weekly relay of The Information
+      published_at: '2026-07-21'
+    - url: https://feature.theinformation.com/articles/mercors-fast-growth-relies-biggest-ai-companies-documents-show
+      title: The Information (paywalled)
+      published_at: '2026-07-21'
+- step: 15
+  evaluation_month: 2026-01
+  factors: []
+- step: 16
+  evaluation_month: 2026-02
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 1000000000.0
+    evidence: Forbes reported Mercor's statement that it crossed a $1B annualized revenue run rate in February 2026. This
+      is gross revenue; The Information reports Mercor pays 60-70% of topline to contractors (value unchanged).
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/richardnieva/2026/07/09/mercor-fundraise/
+      title: Forbes retrospective fundraising report
+      published_at: '2026-07-09'
+- step: 17
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.vetted_expert_network_count
+    relation: at_least
+    value: 4000000
+    evidence: Mercor reported more than four million vetted experts and more than 1.9 million referrals.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/organizing-human-intelligence-to-power-the-ai-economy/
+      title: Mercor company update
+      published_at: '2026-03-03'
+  - metric: unscored
+    source_path: unmapped.daily_ai_interview_count
+    relation: approximate
+    value: 10000
+    evidence: Mercor said Monty conducted about 10,000 interviews per day across hundreds of job categories.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/monty-engineering-deep-dive/
+      title: Mercor Monty engineering deep dive
+      published_at: 2026-03
+- step: 18
+  evaluation_month: 2026-04
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 300
+    evidence: Forbes reported that Mercor had grown to almost 300 employees.
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/rashishrivastava/2026/04/15/mercors-23-year-old-billionaire-founders-grapple-with-employee-fraud-and-north-korean-infiltration/
+      title: Forbes Mercor operating profile
+      published_at: '2026-04-15'
+  - metric: unscored
+    source_path: unmapped.customer_loss_event
+    relation: reported
+    value: Meta paused all contracts indefinitely
+    evidence: After a LiteLLM supply-chain data breach (about 4TB exposed), Meta indefinitely paused all contracts with
+      Mercor; OpenAI was investigating but had not paused. No later report of Meta resuming.
+    unscored_reason: no scored metric for customer loss events
+    confidence: press_anonymous
+    sources:
+    - url: https://techcrunch.com/2026/04/09/after-data-breach-10b-valued-startup-mercor-is-having-a-month
+      title: TechCrunch data-breach report
+      published_at: '2026-04-09'
+    - url: https://www.techrepublic.com/article/news-meta-pauses-work-with-mercor-after-data-breach/
+      title: TechRepublic (relays WIRED)
+      published_at: '2026-04-03'
+- step: 19
+  evaluation_month: 2026-05
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 1000000000.0
+    evidence: Mercor said it had crossed a $1B annualized run rate earlier in 2026.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/when-you-go-from-2-million-a-month-to-2-million-a-day/
+      title: Mercor payments engineering post
+      published_at: '2026-05-08'
+  - metric: unscored
+    source_path: unmapped.daily_expert_payouts_usd
+    relation: at_least
+    value: 2000000.0
+    evidence: Mercor reported more than $2M in daily payouts to more than 30,000 weekly active contractors.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/when-you-go-from-2-million-a-month-to-2-million-a-day/
+      title: Mercor payments engineering post
+      published_at: '2026-05-08'
+- step: 20
+  evaluation_month: 2026-06
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 2000000000.0
+    evidence: Forbes reported Mercor's statement that it crossed a $2B annualized revenue run rate in June 2026. This is
+      gross revenue; The Information reports Mercor pays 60-70% of topline to contractors, implying about $0.6-0.8B net
+      (value unchanged).
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/richardnieva/2026/07/09/mercor-fundraise/
+      title: Forbes retrospective fundraising report
+      published_at: '2026-07-09'
+  - metric: unscored
+    source_path: unmapped.h1_gross_revenue_usd
+    relation: approximate
+    value: 614000000.0
+    evidence: The Information, citing internal documents, reported about $614M of gross revenue for Jan-Jun 2026, up about
+      70% on all of 2025, with about 91% from foundation-model makers.
+    unscored_reason: single original source (paywalled), relayed
+    confidence: press_anonymous
+    sources:
+    - url: https://aiweekly.co/alerts/mercor-books-614m-in-h1-2026-leaning-on-openai-anthropic
+      title: AI Weekly relay of The Information
+      published_at: '2026-07-21'
+    - url: https://feature.theinformation.com/articles/mercors-fast-growth-relies-biggest-ai-companies-documents-show
+      title: The Information (paywalled)
+      published_at: '2026-07-21'
+    - url: https://dealroom.co/news/137121-mercor-doubles-to-2b-gross-revenue-run-rate-as-ai-labs-buy-expert-data/
+      title: Dealroom relay
+      published_at: 2026-07
+- step: 21
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.expert_network_count
+    relation: at_least
+    value: 5000000
+    evidence: Mercor described a network of more than five million domain experts.
+    confidence: reported
+    sources:
+    - url: https://www.mercor.com/blog/mercor-to-acquire-deeptune/
+      title: Mercor Deeptune acquisition announcement
+      published_at: '2026-07-09'
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value:
+      valuation_usd: 20000000000.0
+      stage: early talks; Mercor told investors it had at least one term sheet at that price; no size or lead
+    evidence: Bloomberg reported early talks to raise at about a $20B valuation. Talks are not a closed round (the round
+      closed at $20B in November 2026).
+    unscored_reason: talks / term sheet, not a closed round
+    confidence: press_anonymous
+    sources:
+    - url: https://thenextweb.com/news/mercor-20-billion-valuation-deeptune-acquisition
+      title: The Next Web (relays Bloomberg)
+      published_at: '2026-07-09'
+- step: 22
+  evaluation_month: 2026-08
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value:
+      investor: NVIDIA
+      valuation_usd: 20000000000.0
+    evidence: The Information reported Nvidia was in talks to invest at a $20B valuation and had paid Mercor "tens of millions"
+      in the latest quarter as a customer. Nvidia joined the November Series D.
+    unscored_reason: talks, not a closed round; relayed anonymous source
+    confidence: press_anonymous
+    sources:
+    - url: https://dealroom.co/news/146079-nvidia-in-talks-to-back-mercor-at-20b-valuation/
+      title: Dealroom relay of The Information
+      published_at: '2026-08-20'
+  - metric: unscored
+    source_path: unmapped.fy_revenue_and_profit_projection
+    relation: reported
+    value:
+      fy2026_gross_revenue_expected_usd: 2000000000.0
+      operating_profit_projected_2026_usd: 226000000.0
+      operating_profit_projected_2027_usd: 1700000000.0
+    evidence: The Information reported Mercor expects about $2B of gross revenue for FY2026 and projected operating profit
+      of $226M in 2026 and $1.7B in 2027.
+    unscored_reason: projection, relayed anonymous source
+    confidence: press_anonymous
+    sources:
+    - url: https://dealroom.co/news/146079-nvidia-in-talks-to-back-mercor-at-20b-valuation/
+      title: Dealroom relay of The Information
+      published_at: '2026-08-20'
+- step: 23
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.aggregator_run_rate_usd
+    relation: at_least
+    value: 350000000.0
+    evidence: One aggregator lists a run rate above $350M for September 2026, which contradicts every other source (at least
+      $2B gross by June 2026). Probably an error; recorded only for completeness.
+    unscored_reason: aggregator, contradicts all other sources; do not use
+    confidence: estimate
+    sources:
+    - url: https://enterprisedna.co/resources/ai-map/company/mercor
+      title: Enterprise DNA AI map
+      published_at: null
+- step: 24
+  evaluation_month: 2026-10
+  factors: []
+- step: 25
+  evaluation_month: 2026-11
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 750000000.0
+    evidence: Mercor announced a $750M Series D on November 10, 2026; the total includes an employee tender of undisclosed
+      size, so the primary amount is somewhat lower. No lead named.
+    confidence: company_reported
+    sources:
+    - url: https://www.mercor.com/blog/series-d/
+      title: Mercor Series D announcement
+      published_at: '2026-11-10'
+    - url: https://www.thestar.com.my/tech/tech-news/2026/11/11/ai-training-startup-mercor-valued-at-20-billion-in-latest-funding-round
+      title: Reuters via The Star
+      published_at: '2026-11-11'
+  - metric: round_post_money
+    source_path: unmapped.financing_reported_valuation_usd
+    relation: approximate
+    value: 20000000000.0
+    evidence: Mercor said the Series D valued it at $20B (2x the October 2025 Series C), not labeled pre- or post-money;
+      scored as post-money like the Series C.
+    confidence: company_reported
+    sources:
+    - url: https://www.mercor.com/blog/series-d/
+      title: Mercor Series D announcement
+      published_at: '2026-11-10'
+    - url: https://www.thestar.com.my/tech/tech-news/2026/11/11/ai-training-startup-mercor-valued-at-20-billion-in-latest-funding-round
+      title: Reuters via The Star
+      published_at: '2026-11-11'
+  - metric: unscored
+    source_path: unmapped.round_investors
+    relation: reported
+    value:
+    - Benchmark
+    - Felicis
+    - Fundomo
+    - Apollo-affiliated funds
+    - G Squared
+    - General Catalyst
+    - Glade Brook
+    - NVIDIA
+    - Salesforce
+    - Sapphire
+    - StepStone
+    - XTX
+    - Zoom
+    evidence: Investors listed in Mercor's Series D announcement; no lead named.
+    unscored_reason: no scored metric for investor lists
+    confidence: company_reported
+    sources:
+    - url: https://www.mercor.com/blog/series-d/
+      title: Mercor Series D announcement
+      published_at: '2026-11-10'
+    - url: https://www.thestar.com.my/tech/tech-news/2026/11/11/ai-training-startup-mercor-valued-at-20-billion-in-latest-funding-round
+      title: Reuters via The Star
+      published_at: '2026-11-11'
+  - metric: unscored
+    source_path: unmapped.expert_network_count
+    relation: at_least
+    value: 5000000
+    evidence: Mercor reported more than 5M experts across more than 800 US occupations, with offices in New York and London.
+    confidence: company_reported
+    sources:
+    - url: https://www.mercor.com/blog/series-d/
+      title: Mercor Series D announcement
+      published_at: '2026-11-10'
+    - url: https://www.thestar.com.my/tech/tech-news/2026/11/11/ai-training-startup-mercor-valued-at-20-billion-in-latest-funding-round
+      title: Reuters via The Star
+      published_at: '2026-11-11'
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: Active and independent; raised a $750M Series D at $20B on November 10, 2026. No layoffs, down round or sale
+      reported.
+    confidence: company_reported
+    sources:
+    - url: https://www.mercor.com/blog/series-d/
+      title: Mercor Series D announcement
+      published_at: '2026-11-10'
+    - url: https://www.thestar.com.my/tech/tech-news/2026/11/11/ai-training-startup-mercor-valued-at-20-billion-in-latest-funding-round
+      title: Reuters via The Star
+      published_at: '2026-11-11'

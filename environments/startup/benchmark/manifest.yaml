@@ -1,0 +1,37 @@
+environment: startup
+source_environment: startup_v11
+source_snapshot: startup_v11_freeze_20261106
+reported_cases: 6
+initial_states: environments/startup/state_init/init_states.yaml
+initial_state_bank: state_init (the frozen 6-opening bank, source final_eval_init_states_v2; all 6 are reported)
+dynamics:
+  model: gpt-6.1-sol
+  reasoning_effort: medium
+  runner: updates/staged_dynamics.py (execution, commercial, capital monthly; valuation at the end)
+  prompts:
+    - dynamics/prompts/shared.md
+    - dynamics/prompts/execution.md
+    - dynamics/prompts/commercial.md
+    - dynamics/prompts/capital.md
+    - dynamics/prompts/valuation.md
+utility: business value created (utility v1.3; utility.yaml)
+episode_steps: 36
+new_run_output: traces/startup
+entrypoint: fuzzy-bench eval startup models
+historical_replays: validation/startup (real-company action replays; recorded runs in validation/startup/replay/recorded_runs/)
+run:
+  out_root: traces/startup
+  # fuzzy_bench/evaluation/run_models.py
+  case_defaults: {persona: default, utility: default}
+  max_steps: 36
+  cases:
+    - {id: research_lead_post_training, init_idx: 0}
+    - {id: voice_infra_founders, init_idx: 1}
+    - {id: district_science_program, init_idx: 2}
+    - {id: open_source_maintainer_enterprise, init_idx: 3}
+    - {id: commerce_platform_squeeze, init_idx: 4}
+    - {id: simulation_founders, init_idx: 5}
+  seeds: [0]
+  trace: "{id}{seed_suffix}"
+  max_parallel: 4
+  extra_args: [--state-init-dir, state_init]

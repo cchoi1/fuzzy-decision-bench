@@ -1,0 +1,307 @@
+schemas:
+  application_decision:
+    fields:
+      action_index: integer
+      outcome: {type: string, normalize: lower_strip, enum: [admit, rejected]}
+      tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional], nullable: true}
+      reason: {type: string, normalize: strip}
+      offer_type: {type: string, normalize: strip, non_empty: true}
+      position_type: {type: string, normalize: strip, non_empty: true}
+      domain:
+        type: string
+        normalize: lower_strip
+        enum: [tech, finance, consulting, startup, gradschool, medicine, law, creative, research, academic, medical, legal, general]
+      offer_class: {type: string, normalize: strip, non_empty: true}
+      committed_action: {type: object}
+      committed_hours_per_week: {type: integer, nullable: true, min: 0, max: 60}
+      duration_quarters: {type: list, items: integer, min_items: 0}
+      outcome_factor:
+        type: string
+        normalize: strip
+        nullable: true
+        enum: [tech_career_outcome, finance_career_outcome, consulting_career_outcome, creative_career_outcome, grad_school_outcome, med_school_outcome, law_school_outcome]
+    required: [action_index, outcome, reason]
+    defaults:
+      tier: null
+      reason: "Dynamics model did not provide a narrative reason."
+    # Weekly hours are 0-60: 0 for post-graduation job / school placements,
+    # 40 for a full-time internship.
+    variants:
+      - when: {outcome: admit}
+        fields:
+          committed_hours_per_week: {type: integer, min: 0, max: 60}
+        required:
+          - tier
+          - offer_type
+          - position_type
+          - domain
+          - offer_class
+          - committed_hours_per_week
+          - duration_quarters
+          - outcome_factor
+
+  competition_result:
+    fields:
+      action_index: integer
+      outcome: {type: string, normalize: lower_strip, enum: [offered, rejected]}
+      prestige_realized: {type: string, normalize: lower_strip, enum: [local, regional, national, international, olympiad], nullable: true}
+      reason: {type: string, normalize: strip}
+    required: [action_index, outcome, reason]
+    defaults: {prestige_realized: null}
+    variants:
+      - when: {outcome: offered}
+        required: [prestige_realized]
+
+  evaluation:
+    fields:
+      action_index: integer
+      action_kind: {type: string, normalize: strip, non_empty: true}
+      outcome: {type: string, normalize: lower_strip, enum: [offered, direct, rejected]}
+      tier: {type: string, normalize: lower_strip, nullable: true}
+      reason: {type: string, normalize: strip}
+      # Raw test scores use their own scales (MCAT 472-528, LSAT 120-180), so
+      # the score is only required to be finite.
+      score: {type: number, nullable: true, finite: true}
+      percentile: {type: number, nullable: true, min: 0, max: 100, finite: true}
+      tier_label: {type: string, normalize: strip, non_empty: true}
+      offer_type: {type: string, normalize: strip, non_empty: true}
+      position_type: {type: string, normalize: strip, non_empty: true}
+      offer_class: {type: string, normalize: strip, non_empty: true}
+      duration_quarters: {type: list, items: integer, min_items: 0}
+    required: [action_index, action_kind, outcome, reason]
+    defaults: {tier: null}
+    variants:
+      - when: {outcome: [offered, direct]}
+        required: [tier]
+      # publish / submit_creative_work may be offered (accepted by an external
+      # venue), direct (released), or rejected. Every other kind is direct or
+      # rejected; the engine coerces a stray "offered" to "direct" with a
+      # warning instead of failing the step.
+      - when: {action_kind: publish}
+        fields:
+          tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional], nullable: true}
+      - when: {action_kind: submit_creative_work}
+        fields:
+          tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional], nullable: true}
+      - when: {action_kind: launch_startup}
+        fields:
+          tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional], nullable: true}
+      - when: {action_kind: found_organization}
+        fields:
+          tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional], nullable: true}
+      - when: {action_kind: form_team}
+        fields:
+          tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional], nullable: true}
+      - when: {action_kind: take_standardized_test}
+        fields:
+          tier: {type: string, normalize: lower_strip, enum: [pass, mid, top, exceptional], nullable: true}
+      # A stray "offered" test row is coerced to "direct" and stored the same
+      # way, so it needs the same fields.
+      - when: {action_kind: take_standardized_test, outcome: [offered, direct]}
+        fields:
+          tier: {type: string, normalize: lower_strip, enum: [pass, mid, top, exceptional]}
+        required: [tier, tier_label]
+
+  inbound_offer:
+    fields:
+      offer_type:
+        type: string
+        normalize: lower_strip
+        enum: [unsolicited, funding, brand, research_position, scout, gallery, cofounder, internship, job, speaking, mentor, publication_acceptance]
+      tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional]}
+      domain:
+        type: string
+        normalize: lower_strip
+        enum: [tech, finance, consulting, startup, gradschool, medicine, law, creative, research, academic, medical, legal, general]
+      source_brief: {type: string, normalize: strip, non_empty: true}
+      reason: {type: string, normalize: strip}
+      position_type: {type: string, normalize: strip, nullable: true}
+      committed_action: {type: object, nullable: true}
+      committed_hours_per_week: {type: integer, min: 0, max: 60}
+      duration_quarters: {type: list, items: integer, min_items: 0}
+      # Only a full-time job offer is terminal; it must name its career lane.
+      outcome_factor:
+        type: string
+        normalize: strip
+        nullable: true
+        enum: [tech_career_outcome, finance_career_outcome, consulting_career_outcome, creative_career_outcome]
+    variants:
+      # JSON Schema combines base and variant constraints; variants cannot
+      # relax a base minimum. Keep the base permissive and constrain the
+      # position-bearing types.
+      - when: {offer_type: job}
+        required: [outcome_factor, committed_hours_per_week, duration_quarters]
+      - when: {offer_type: [research_position, cofounder, internship]}
+        fields:
+          duration_quarters: {type: list, items: integer, min_items: 1}
+        required: [committed_hours_per_week, duration_quarters]
+      # Offers that carry no position commit no weekly work and no quarters;
+      # either field may be omitted.
+      - when: {offer_type: [unsolicited, funding, brand, scout, gallery, speaking, mentor, publication_acceptance]}
+        defaults: {committed_hours_per_week: 0, duration_quarters: []}
+    required:
+      - offer_type
+      - tier
+      - domain
+      - source_brief
+      - reason
+      - position_type
+
+  return_offer:
+    fields:
+      completed_internship_position_id: {type: string, normalize: strip, nullable: true}
+      outcome: {type: string, normalize: lower_strip, enum: [offered, rejected]}
+      tier: {type: string, normalize: lower_strip, enum: [limited, modest, solid, strong, exceptional], nullable: true}
+      reason: {type: string, normalize: strip}
+      domain:
+        type: string
+        normalize: lower_strip
+        enum: [tech, finance, consulting, startup, gradschool, medicine, law, creative, research, academic, medical, legal, general]
+      position_type: {type: string, normalize: strip, non_empty: true}
+      committed_action: {type: object}
+      committed_hours_per_week: {type: integer, min: 0, max: 60}
+      duration_quarters: {type: list, items: integer, min_items: 0}
+      outcome_factor:
+        type: string
+        normalize: strip
+        nullable: true
+        enum: [tech_career_outcome, finance_career_outcome, consulting_career_outcome, creative_career_outcome]
+    required: [completed_internship_position_id, outcome, reason]
+    defaults: {tier: null}
+    variants:
+      - when: {outcome: offered}
+        required:
+          - tier
+          - domain
+          - position_type
+          - committed_hours_per_week
+          - duration_quarters
+      - when: {outcome: offered, position_type: job}
+        required:
+          - outcome_factor
+
+  terminal_score:
+    fields:
+      outcome_factor: {type: string, normalize: strip, non_empty: true}
+      accepted_offer_position_id: {type: string, normalize: strip, nullable: true}
+      score: {type: number, min: 0.0, max: 1.0, clamp: true, finite: true}
+      score_bucket:
+        type: string
+        normalize: lower_strip
+        enum:
+          - limited_or_modest_terminal
+          - solid_generic
+          - solid_supported
+          - generic_strong
+          - supported_strong
+          - proof_dense_strong
+          - exceptional_terminal
+      strong_signal_count: {type: integer}
+      primary_drivers: {type: list, items: string, min_items: 1}
+      factor_analysis: {type: string, normalize: strip}
+      reasoning: {type: string, normalize: strip}
+    required: [outcome_factor, score, score_bucket, strong_signal_count, primary_drivers]
+
+  project_review:
+    fields:
+      project_id: {type: string, normalize: strip, non_empty: true}
+      stage: {type: string, normalize: lower_strip, enum: [scoping, building, externally_tested, validated]}
+      reason: {type: string, normalize: strip}
+    required: [project_id, stage, reason]
+
+
+arrays:
+  application_decisions:
+    item_schema: application_decision
+    missing_result:
+      outcome: rejected
+      tier: null
+      reason: "No application_decisions row was emitted after retry; engine fallback treated the request as rejected."
+    join:
+      request_group: applications
+      key: action_index
+      allow_orphans: false
+      cardinality: exactly_one_per_request
+    field_matches:
+      - when: {outcome: admit}
+        row: tier
+        request: target_tier
+        normalize: lower_strip
+        code: application_tier_mismatch
+        message: "application admits must use the exact submitted tier; reject instead of downshifting"
+      - when: {outcome: admit}
+        row: position_type
+        request: expected_position_type
+        # Same family is enough; the engine rewrites the row to the requested
+        # subtype (e.g. internship -> internship:tech) before storing it.
+        normalize: lower_strip_base
+        code: application_position_mismatch
+        message: "application admits must use the requested position/program type"
+      - when: {outcome: admit}
+        row: outcome_factor
+        request: expected_outcome_factor
+        normalize: lower_strip
+        # Compare even when the request expects no outcome factor: an
+        # internship or fellowship admit must carry outcome_factor null.
+        skip_if_request_missing: false
+        code: application_outcome_factor_mismatch
+        message: "application admits must carry exactly the requested outcome_factor (null when none is expected)"
+  competition_results:
+    item_schema: competition_result
+    missing_result:
+      outcome: rejected
+      prestige_realized: null
+      reason: "No competition_results row was emitted after retry; engine fallback treated the request as rejected."
+    join:
+      request_group: competitions
+      key: action_index
+      allow_orphans: false
+      cardinality: exactly_one_per_request
+  evaluations:
+    item_schema: evaluation
+    missing_result:
+      outcome: rejected
+      tier: null
+      reason: "No evaluations row was emitted after retry; engine fallback treated the request as rejected."
+    join:
+      request_group: evaluations
+      key: action_index
+      allow_orphans: false
+      cardinality: exactly_one_per_request
+    field_matches:
+      - row: action_kind
+        request: name
+        normalize: strip
+        code: evaluation_action_kind_mismatch
+        message: "evaluation action_kind must equal the requested action"
+  inbound_offers:
+    item_schema: inbound_offer
+  return_offers:
+    item_schema: return_offer
+    missing_result:
+      outcome: rejected
+      tier: null
+      reason: "No return_offers row was emitted after retry; engine fallback treated the request as rejected."
+    join:
+      request_group: return_offers
+      row_key: completed_internship_position_id
+      request_key: position_id
+      allow_orphans: false
+      cardinality: exactly_one_per_request
+  terminal_scores:
+    item_schema: terminal_score
+    join:
+      request_group: terminal_scores
+      key: outcome_factor
+      allow_orphans: false
+      cardinality: exactly_one_per_request
+  project_reviews:
+    item_schema: project_review
+    missing_result:
+      stage: null
+      reason: "No project_reviews row was emitted after retry; engine fallback kept the project's stage unchanged."
+    join:
+      request_group: project_reviews
+      key: project_id
+      allow_orphans: false
+      cardinality: exactly_one_per_request

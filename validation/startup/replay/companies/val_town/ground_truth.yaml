@@ -1,0 +1,213 @@
+schema_version: startup_replay_ground_truth_v1
+company: Val Town
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+  revenue_definition: 'The company published month-over-month growth, never a revenue level. The level is implied by its
+    own monthly sales targets, each stated as the number of $200-a-month team subscriptions needed for 20% monthly growth:
+    11 for March (MRR about $11.0K at end-February), 14 for April (about $14.0K at end-March) and 15 team or 150 Pro subscriptions
+    for May (about $15.0K-18.8K at end-April). ARR checkpoints chain the reported growth rates (Feb +2%, Mar +21%, Apr +8%,
+    May +3%, Jun -1%, Jul +6%) from the $11.0K end-February level. Subscriptions and the enterprise contracts are recurring,
+    so the sim basis is repeat-revenue ARR (12 x recurring MRR).'
+checkpoints:
+- step: 1
+  evaluation_month: 2026-02
+  factors:
+  - metric: unscored
+    source_path: unmapped.revenue_growth_mom
+    relation: reported
+    value: 0.02
+    evidence: 'Revenue grew 2% in February against a 20% monthly goal; most of the month went into one large enterprise
+      opportunity that could add 40% to revenue if it closed. Team of 5, one open product-engineer role. Unscored: no growth
+      metric; it enters the chained ARR checkpoints.'
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/2026-feb
+      published_at: '2026-03-17'
+    unscored_reason: no score.py metric for unmapped.revenue_growth_mom (context or tape input)
+- step: 2
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.revenue_growth_mom
+    relation: reported
+    value: 0.21
+    evidence: 'Revenue grew 21% in March by closing the enterprise deal from February (the second enterprise sale). Zero
+      $200-a-month team subscriptions were sold against a goal of 11 needed for 20% growth. Team of 5. Unscored: enters
+      the chained ARR checkpoints.'
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/2026-mar
+      published_at: '2026-04-07'
+    unscored_reason: no score.py metric for unmapped.revenue_growth_mom (context or tape input)
+  - metric: unscored
+    source_path: unmapped.team_subscriptions_sold
+    relation: reported
+    value: 0
+    evidence: 'Zero $200/month subscriptions in March against a goal of 11. Unscored: no per-offer new-customer metric in
+      score.py.'
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/2026-mar
+      published_at: '2026-04-07'
+    unscored_reason: no score.py metric for unmapped.team_subscriptions_sold (context or tape input)
+- step: 3
+  evaluation_month: 2026-04
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 172500
+    evidence: 'Derived: end-February MRR of about $11.0K (11 team subscriptions at $200 = the 20% March goal) grown 21%
+      in March and 8% in April = about $14.4K MRR, $172.5K ARR. Cross-check: the May goal of 15 team subscriptions for 20%
+      growth implies about $15.0K MRR at end-April. Company-reported rates, derived level.'
+    confidence: derived_from_company_reported
+    sources:
+    - url: https://blog.val.town/2026-mar
+      published_at: '2026-04-07'
+    - url: https://blog.val.town/2026-april
+      published_at: '2026-05-05'
+    - url: https://blog.val.town/2026-feb
+      published_at: '2026-03-17'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 5
+    evidence: Team of 5 (plus one person starting in June) in the April update.
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/2026-april
+      published_at: '2026-05-05'
+  - metric: unscored
+    source_path: unmapped.team_subscriptions_sold
+    relation: reported
+    value: 4
+    evidence: 'Four $200-a-month team plans closed in April against a goal of 14. Unscored: no per-offer metric.'
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/2026-april
+      published_at: '2026-05-05'
+    unscored_reason: no score.py metric for unmapped.team_subscriptions_sold (context or tape input)
+- step: 4
+  evaluation_month: 2026-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.revenue_growth_mom
+    relation: reported
+    value: 0.03
+    evidence: 'ARR grew 3% in May, mostly from Pro subscriptions; first fully self-serve Business subscriber. Team of 6
+      (a long-time friend of the CEO joined in June for operations, product and growth). Unscored: enters the chained ARR
+      checkpoints.'
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/2026-may
+      published_at: '2026-06-10'
+    unscored_reason: no score.py metric for unmapped.revenue_growth_mom (context or tape input)
+- step: 5
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.revenue_growth_mom
+    relation: reported
+    value: -0.01
+    evidence: 'ARR fell 1% in June; Pro subscriptions grew 16%; five Business customers were lost (three had shut down,
+      one payment issue, one churn). Team of 6. Unscored: enters the chained ARR checkpoints.'
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/june-2026
+      published_at: '2026-07-15'
+    unscored_reason: no score.py metric for unmapped.revenue_growth_mom (context or tape input)
+- step: 6
+  evaluation_month: 2026-07
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 186400
+    evidence: 'Derived: the step-3 level ($14.4K MRR at end-April) grown +3% (May), -1% (June) and +6% (July) = about $15.5K
+      MRR, $186.4K ARR. July: ARR +6% against a 20% target; Pro ARR +26%. Company-reported rates, derived level.'
+    confidence: derived_from_company_reported
+    sources:
+    - url: https://blog.val.town/2026-july
+      published_at: '2026-08-11'
+    - url: https://blog.val.town/june-2026
+      published_at: '2026-07-15'
+    - url: https://blog.val.town/2026-may
+      published_at: '2026-06-10'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 6
+    evidence: Team of 6 with one open infrastructure-engineer role in the July update; the About page lists six people (CEO
+      and co-founder, CTO and co-founder, COO, three engineers).
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/2026-july
+      published_at: '2026-08-11'
+    - url: https://www.val.town/about
+      published_at: null
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: equals
+    value: 2
+    evidence: The CEO and the CTO, both listed as co-founders on the About page, were active through the wind-down announcement
+      (Nov 2026).
+    confidence: company_reported
+    sources:
+    - url: https://www.val.town/about
+      published_at: null
+    - url: https://blog.val.town/winding-down
+      published_at: '2026-11-10'
+- step: 7
+  evaluation_month: 2026-08
+  factors: []
+- step: 8
+  evaluation_month: 2026-09
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_most
+    value: 7000000
+    evidence: $1.5M pre-seed (Aug 2022) and $5.5M seed led by Accel (Apr 2024); no later round was announced before the
+      wind-down, which thanked investors without naming new money. HN commenters at the wind-down cite $7M raised.
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/seed
+      published_at: '2024-04-09'
+    - url: https://blog.val.town/winding-down
+      published_at: '2026-11-10'
+    - url: https://news.ycombinator.com/item?id=50443427
+      published_at: '2026-11-10'
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: The company shipped a product changelog on Sep 10, 2026 and a community roundup on Oct 7, 2026; it announced
+      the wind-down only on Nov 10, 2026.
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/changelog-2026-09-10
+      published_at: '2026-09-10'
+    - url: https://blog.val.town/winding-down
+      published_at: '2026-11-10'
+- step: 10
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: company_status.status
+    relation: equals
+    value: shut_down
+    evidence: 'Wind-down announced Nov 10, 2026: signups and upgrades end, billing paused, read-only Dec 10, services end
+      Jan 10, 2027, open-sourcing Feb 1, 2027. Cause: ''we couldn''t compete in the cloud computing space''. No acquirer,
+      acqui-hire, license or asset sale reported as of 2026-11-12.'
+    unscored_reason: 'never scored: the wind-down is a management decision (failure brief rule 1); a tape that played it
+      would only check the tape'
+    confidence: company_reported
+    sources:
+    - url: https://blog.val.town/winding-down
+      title: Val Town is winding down
+      published_at: '2026-11-10'
+    - url: https://runtimewire.com/article/val-town-winding-down-steve-krouse
+      title: Val Town is winding down after four years
+      published_at: '2026-11-10'

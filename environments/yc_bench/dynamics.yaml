@@ -1,0 +1,6 @@
+phases:
+  - name: unified_dynamics
+    type: llm
+    owner: llm
+    prompt: dynamics/prompts/main.md
+    output: transition

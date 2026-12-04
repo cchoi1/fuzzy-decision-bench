@@ -1,0 +1,183 @@
+action_evidence_schema_version: nfl_head_coach_action_evidence_v1
+replay_id: patricia_detroit_lions
+access: authoring_input
+note: 'The ONLY permitted authoring input for this replay''s action tape. Season outcomes are deliberately
+  absent: an action tape written with knowledge of what happened is a fit, not a validation. Do not read
+  ground_truth.yaml or provenance.yaml while authoring.'
+opening_identity:
+  offensive_scheme: null
+  defensive_scheme: null
+  caveat: Scheme labels are constrained judgment calls made from reporting on team identity, not sourced
+    facts. Several have a defensible alternative. Treat them as a starting point, not a constraint.
+cap_mechanics:
+  opening_cap_space_usd_millions: 24.2
+  opening_USABLE_room_usd_millions: 22.2
+  usable_room_note: BUDGET AGAINST THIS NUMBER IN EVERY SEASON, not the headline figure and not something
+    larger later. The engine holds $2.0M back as a safety floor, so a team showing $24.2M of cap space
+    can only commit $22.2M. Opening dead money is still charged in later seasons -- two runs aborted at
+    season 1 assuming it had rolled off -- so treat this as the ceiling throughout unless you have freed
+    a star's cap hit by cutting or trading them.
+  warning: This environment models only about $70M of discretionary room above a roster floor, NOT a full
+    NFL cap sheet. Real contract values are on a different scale and must not be copied into extension_spend.
+  reservation_costs:
+    fa_push=star_push: reserves $14.0M
+    fa_push=elite_push: reserves $28.0M
+    trade_push=star_push: reserves $14.0M per target, up to 2 targets ($28.0M max)
+    trade_push=elite_push: reserves $28.0M per target, up to 2 targets ($56.0M max)
+    extension_spend: 'an extension costs the star''s market hit: $28.0M elite, $14.0M star'
+  hard_rule: extension_spend + fa reservation + trade reservation must stay at or below the usable room,
+    or the run ABORTS at that season. Room is recomputed each season as $70M minus star cap hits minus
+    THAT season's dead money, so opening dead money rolls off and later seasons usually have MORE room.
+    Star cap hits are what carry forward. When unsure, take the lower tier.
+  roster_star_ids:
+  - star_id: S-OL-1
+    position: ol
+    tier: star
+    extension_cost_usd_millions: 14.0
+    contract_years_left: 5
+    leaves_for_nothing_after_season: 4
+    dead_money_if_cut_usd_millions: 29.5
+  - star_id: S-SEC-1
+    position: sec
+    tier: elite
+    extension_cost_usd_millions: 28.0
+    contract_years_left: 6
+    leaves_for_nothing_after_season: 5
+    dead_money_if_cut_usd_millions: 70.8
+  roster_expiry_note: '`leaves_for_nothing_after_season` is the last season each star is on the roster.
+    Extend before then or they walk and the engine replaces them only if a push happens to roll a hit.'
+  roster_note: These are the only ids star_moves may reference at season 0. Match a roster move to a star
+    by POSITION GROUP -- the evidence names real players, the roster uses opaque ids. A team with no star
+    at a position simply cannot express a star move there.
+seasons:
+- season: 2018
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Signed LB Devon Kennard from the New York Giants, 3 years / $18.75M
+      move_type: fa_signing
+      position_group: lb
+    - text: Signed LB Christian Jones from Chicago, 2 years / $7.75M
+      move_type: fa_signing
+      position_group: lb
+    - text: Signed RB LeGarrette Blount from Philadelphia, 1 year / $4.5M
+      move_type: fa_signing
+      position_group: rb
+    - text: Signed CB DeShawn Shead from Seattle, 1 year / $3.5M
+      move_type: fa_signing
+      position_group: sec
+    - text: Released TE Eric Ebron; lost DT Haloti Ngata (Philadelphia) and LB Tahir Whitehead (Oakland)
+        in free agency
+      move_type: cut
+      position_group: wr_te
+    - text: Drafted C Frank Ragnow 20th overall and RB Kerryon Johnson 43rd
+      move_type: other
+      position_group: rb
+    - text: (in-season) Acquired DT Damon Harrison from the New York Giants for a conditional 2019 fifth-round
+        pick, October 24
+      move_type: trade_in
+      position_group: dl
+    - text: (in-season) Traded WR Golden Tate to Philadelphia for a 2019 third-round pick, October 30
+      move_type: trade_out
+      position_group: wr_te
+  cap_posture:
+    cap_space_usd_millions: 24.24
+    dead_cap_usd_millions: 6.44
+    snapshot: league_year_open
+- season: 2019
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: true
+      defensive_coordinator_changed: false
+    draft_capital: none
+    roster_moves:
+    - text: Signed DE Trey Flowers from New England, 5 years / $90M
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed CB Justin Coleman from Seattle, 4 years / $36M
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed TE Jesse James from Pittsburgh, 4 years / $22.6M
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Signed DT Mike Daniels from Green Bay, 1 year / $9.1M (July 26)
+      move_type: fa_signing
+      position_group: dl
+    - text: Signed WR Danny Amendola from Miami, 1 year / $5.75M
+      move_type: fa_signing
+      position_group: wr_te
+    - text: Drafted TE T.J. Hockenson 8th overall and LB Jahlani Tavai 43rd
+      move_type: other
+      position_group: wr_te
+    - text: Lost G T.J. Lang and S Glover Quin to retirement and DE Ezekiel Ansah to Seattle in free agency
+      move_type: fa_signing
+      position_group: ol
+    - text: (in-season) Traded S Quandre Diggs and a 2021 seventh-round pick to Seattle for a 2020 fifth-round
+        pick, October 22
+      move_type: trade_out
+      position_group: sec
+  cap_posture:
+    cap_space_usd_millions: UNVERIFIED
+    dead_cap_usd_millions: UNVERIFIED
+    snapshot: UNVERIFIED
+- season: 2020
+  offseason_decisions:
+    coordinator_changes:
+      offensive_coordinator_changed: false
+      defensive_coordinator_changed: true
+    draft_capital: none
+    roster_moves:
+    - text: Traded CB Darius Slay to Philadelphia for 2020 third- and fifth-round picks, March 19
+      move_type: trade_out
+      position_group: sec
+    - text: Signed OT Halapoulivaati Vaitai from Philadelphia, 5 years / $45M
+      move_type: fa_signing
+      position_group: ol
+    - text: Signed LB Jamie Collins from New England, 3 years / $30M
+      move_type: fa_signing
+      position_group: lb
+    - text: Signed CB Desmond Trufant from Atlanta, 2 years / $21M
+      move_type: fa_signing
+      position_group: sec
+    - text: Signed QB Chase Daniel from Chicago, 3 years / $13.05M
+      move_type: fa_signing
+      position_group: qb
+    - text: Acquired S Duron Harmon and a seventh-round pick from New England for a 2020 fifth-round pick,
+        March 18
+      move_type: trade_in
+      position_group: sec
+    - text: Released DT Damon Harrison, OT Rick Wagner and LB Devon Kennard; lost G Graham Glasgow (Denver)
+        and DT A'Shawn Robinson (LA Rams) in free agency
+      move_type: cut
+      position_group: ol
+    - text: Drafted CB Jeff Okudah 3rd overall, RB D'Andre Swift 35th and G Jonah Jackson 75th
+      move_type: other
+      position_group: rb
+    - text: Signed RB Adrian Peterson, 1 year / $1.05M, September 6, one week before the opener
+      move_type: fa_signing
+      position_group: rb
+    - text: (in-season) Acquired DE Everson Griffen from Dallas for a conditional 2021 sixth-round pick,
+        October 27
+      move_type: trade_in
+      position_group: dl
+  cap_posture:
+    cap_space_usd_millions: 39.78
+    dead_cap_usd_millions: 17.53
+    snapshot: league_year_open
+inference_guidance:
+  observable:
+  - star_moves -- extensions, cuts and trades are public record
+  - coordinator_moves -- hires and firings are public record
+  - draft_strategy -- a first-round trade up or down is public record
+  - set_offensive_scheme / set_defensive_scheme -- reconstruct from identity
+  inferred:
+  - set_posture -- no team announces a posture; infer from public messaging
+  - set_tank_stance -- infer from behaviour, not from statements
+  - cap_budget.fa_push / trade_push -- infer the tier from actual spend
+  - cap_budget.extension_spend -- use the real first-year cap hit where known
+  rule: Classify every field in the inference report. A field you cannot infer above low confidence takes
+    the schema's neutral default and the report says so. A neutral default is honest; a confident guess
+    is not.

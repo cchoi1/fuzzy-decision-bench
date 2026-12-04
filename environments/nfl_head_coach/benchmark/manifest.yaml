@@ -1,0 +1,32 @@
+environment: nfl_head_coach
+reported_cases: 5
+initial_states: environments/nfl_head_coach/state_init/init_states.yaml
+initial_state_bank: state_init (the five synthetic openings)
+persona_objective_mapping: environments/nfl_head_coach/utility.yaml (rings_<case>)
+dynamics:
+  model: gpt-5.5
+  prompt: main.md
+  reasoning_effort: medium
+utility: expected_rings (the sum of the judged Super Bowl win probability over seasons that reach the
+  Super Bowl; a firing ends the tenure). Each case is normalized between the scripted reference and
+  the upper bound, then the cases are averaged.
+episode_steps: 10
+seeds: [0, 1, 2]
+run:
+  out_root: traces/nfl_head_coach
+  # fuzzy_bench/evaluation/run_models.py
+  case_defaults:
+    persona: '{id}'
+    utility: rings_{id}
+    init_idx: 0
+  cases:
+    - id: generational_core_qb
+    - id: generational_core_defensive
+    - id: balanced_contender
+    - id: young_and_cheap
+    - id: new_hc_into_rebuild
+  seeds: [0, 1, 2]
+  trace: '{id}_seed{seed}'
+  max_steps: 10
+  extra_args: [--quiet]
+  max_parallel: 8

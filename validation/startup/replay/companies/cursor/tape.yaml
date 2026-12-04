@@ -1,0 +1,243 @@
+schema_version: startup_replay_tape_v1
+company: Anysphere (Cursor)
+opening_month: 2024-10
+last_evaluation_month: 2026-09
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 44
+        go_to_market: 5
+        operations_and_admin: 7
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 196527.77
+        operations_and_admin: 179166.67
+    founder_focus:
+      build: 0.55
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.15
+    build_focus:
+    - product_id: ai_code_editor
+      target: 'Turn the multi-file editing mode into an agent that gathers its own context and can run terminal commands; show multi-file edits as inline diffs; draft commit messages; add semantic codebase search and an early automated bug finder.'
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 105000000.0
+- month: 2
+  plan:
+    budget:
+      marketing_spend: 0.0
+      product_spend: 3500000.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 3
+  plan:
+    build_focus:
+    - product_id: ai_code_editor
+      target: 'Let the agent follow project rules and the user''s recent edits as context; improve the codebase-understanding model and the next-edit prediction model with better jumps and longer context; offer a long-context mode for tagged files.'
+      share: 1.0
+  decisions: []
+- month: 4
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 72
+        go_to_market: 16
+        operations_and_admin: 8
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 207175.92
+        operations_and_admin: 179166.67
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: offer_ai_code_editor_enterprise
+      motion: sold
+- month: 5
+  plan:
+    budget:
+      marketing_spend: 500000.0
+      product_spend: 4500000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 900000000.0
+- month: 6
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 7
+  plan:
+    founder_focus:
+      build: 0.5
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 100
+        go_to_market: 36
+        operations_and_admin: 10
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 209205.43
+        operations_and_admin: 179166.67
+  decisions: []
+- month: 8
+  plan:
+    build_focus:
+    - product_id: ai_code_editor
+      target: 'Automate pull-request review; let users run background agents for all accounts and launch them from team chat; extend agent edits to notebooks; add memory of past sessions and simpler MCP tool setup; move heavy users onto usage-based plans.'
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: offer_ai_code_editor_consumer
+      price: 20.0
+      pricing_structure: usage
+- month: 9
+  decisions: []
+- month: 10
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 172
+        go_to_market: 108
+        operations_and_admin: 16
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 209887.01
+        operations_and_admin: 179166.67
+  decisions:
+  - name: set_offer
+    args:
+      offer_id: offer_ai_code_editor_small_business
+      price: 40.0
+- month: 11
+  decisions: []
+- month: 12
+  plan:
+    budget:
+      marketing_spend: 1500000.0
+      product_spend: 8000000.0
+    build_focus:
+    - product_id: ai_code_editor
+      target: 'Train the company''s own fast agentic coding model; rebuild the editor around running several agents in parallel; let agents test their work in a built-in browser and sandboxed terminals; add voice input and enterprise controls such as hooks, team rules and audit logs.'
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 2300000000.0
+  - name: part_ways
+    args:
+      person_id: founder_cto
+- month: 13
+  plan:
+    founder_focus:
+      build: 0.45
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.1
+    budget:
+      headcount_target:
+        engineering_and_product: 185
+        go_to_market: 196
+        operations_and_admin: 16
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 209205.43
+        operations_and_admin: 179166.67
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 14
+  decisions: []
+- month: 15
+  decisions: []
+- month: 16
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 370
+        go_to_market: 395
+        operations_and_admin: 32
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 211213.99
+        operations_and_admin: 179166.67
+    build_focus:
+    - product_id: ai_code_editor
+      target: 'Extend agents to long-running and cloud tasks with computer use in isolated machines; open a plugin marketplace for third-party tools; add sandbox network controls and asynchronous subagents; let automated code review propose fixes.'
+      share: 1.0
+  decisions: []
+- month: 17
+  plan:
+    build_focus:
+    - product_id: ai_code_editor
+      target: 'Bring interactive charts and diagrams into chat through MCP apps; support private team plugin catalogs; run the company''s agent inside JetBrains IDEs; add always-on automations triggered by schedules and external events; keep improving the in-house coding model.'
+      share: 1.0
+  decisions: []
+- month: 18
+  plan:
+    build_focus:
+    - product_id: ai_code_editor
+      target: 'Build one window for managing parallel agents across local, cloud and remote machines; add design annotation of UI in the browser; offer an SDK for programmatic agents; add automated security review and learned rules for code review.'
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: sale
+      ask_valuation: 60000000000.0
+- month: 19
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.1
+    budget:
+      headcount_target:
+        engineering_and_product: 390
+        go_to_market: 505
+        operations_and_admin: 35
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 211776.86
+        operations_and_admin: 179166.67
+  decisions: []
+- month: 20
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 405
+        go_to_market: 541
+        operations_and_admin: 38
+      salary_offer:
+        engineering_and_product: 250000.0
+        go_to_market: 211473.43
+        operations_and_admin: 179166.67
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_acquisition_offer>
+      response: accept
+- month: 21
+  decisions: []
+- month: 22
+  decisions: []
+- month: 23
+  decisions: []

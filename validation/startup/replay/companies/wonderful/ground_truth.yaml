@@ -1,0 +1,475 @@
+schema_version: startup_replay_ground_truth_v1
+company: Wonderful
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-02
+  factors: []
+- step: 2
+  evaluation_month: 2025-03
+  factors: []
+- step: 3
+  evaluation_month: 2025-04
+  factors: []
+- step: 4
+  evaluation_month: 2025-05
+  factors: []
+- step: 5
+  evaluation_month: 2025-06
+  factors: []
+- step: 6
+  evaluation_month: 2025-07
+  factors:
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact_named_founders
+    value: 2
+    evidence: Bar Winkler (CEO) and Roey Lalazar (CTO) were named as the two founders.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/skluyjmblg
+      title: 'Calcalist (CTech): Wonderful raises $34 million seed'
+      published_at: '2025-07-02'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 34000000.0
+    evidence: Wonderful announced a $34M seed round led by Index Ventures with Bessemer and Vine Ventures. Close month not
+      reported. Calcalist separately quotes the CEO that the company had earlier raised $4M from angels; whether that is
+      inside the $34M is not stated.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/skluyjmblg
+      title: 'Calcalist (CTech): Wonderful raises $34 million seed'
+      published_at: '2025-07-02'
+    - url: https://www.indexventures.com/perspectives/wonderful-raises-34m-to-accelerate-enterprise-ai-adoption-in-non-english-speaking-markets
+      title: 'Index Ventures: Wonderful raises $34m'
+      published_at: '2025-07-02'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 50
+    evidence: The CEO said the company had built an engineering team of 50 employees; total headcount is at least that.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/skluyjmblg
+      title: 'Calcalist (CTech): Wonderful raises $34 million seed'
+      published_at: '2025-07-02'
+  - metric: unscored
+    source_path: unmapped.enterprise_customer_count
+    relation: approximate
+    value: 15
+    evidence: Index wrote that Wonderful was already powering hundreds of thousands of interactions for 15 market-leading
+      enterprises; Calcalist named Bezeq and Maccabi Health Services.
+    confidence: reported
+    sources:
+    - url: https://www.indexventures.com/perspectives/wonderful-raises-34m-to-accelerate-enterprise-ai-adoption-in-non-english-speaking-markets
+      title: 'Index Ventures: Wonderful raises $34m'
+      published_at: '2025-07-02'
+    - url: https://www.calcalistech.com/ctechnews/article/skluyjmblg
+      title: 'Calcalist (CTech): Wonderful raises $34 million seed'
+      published_at: '2025-07-02'
+    unscored_reason: no score.py metric for unmapped.enterprise_customer_count
+- step: 7
+  evaluation_month: 2025-08
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 1000000.0
+    evidence: 'Globes (2026-08-12), citing sources, gave the ARR path: about $1M in August 2025, $7M at the end of 2025,
+      an annual rate of $18M in Q1 2026 and about $55M in August 2026. Globes calls it ARR; the company''s own later figure
+      is an annualized revenue run rate, so this is read as total revenue x 12. This checkpoint is the August 2025 point.'
+    confidence: reported
+    sources:
+    - url: https://en.globes.co.il/en/article-1001552121
+      title: 'Globes: Israeli AI agents co Wonderful seeks to raise $500m'
+      published_at: '2026-08-12'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 90
+    evidence: Globes said LinkedIn showed about 630 employees in August 2026, up from 90 a year earlier.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://en.globes.co.il/en/article-1001552121
+      title: 'Globes: Israeli AI agents co Wonderful seeks to raise $500m'
+      published_at: '2026-08-12'
+- step: 8
+  evaluation_month: 2025-09
+  factors: []
+- step: 9
+  evaluation_month: 2025-10
+  factors: []
+- step: 10
+  evaluation_month: 2025-11
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 100000000.0
+    evidence: Wonderful announced a $100M Series A led by Index Ventures, with Insight Partners and IVP joining Bessemer
+      and Vine; the valuation was not stated in the announcement.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/sylnkhlezl
+      title: 'Calcalist (CTech): Wonderful raises $100 million Series A'
+      published_at: '2025-11-11'
+    - url: https://siliconcanals.com/wonderful-raises-100m/
+      title: 'Silicon Canals: Wonderful raises $100M'
+      published_at: '2025-11-11'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 721000000.0
+    evidence: Globes (Mar 2026) said the $2B Series B valuation was nearly triple the November 2025 round's valuation, which
+      implies roughly $0.67-0.8B; secondary coverage cites about $700M. No primary source states the figure directly.
+    confidence: reported_indirect
+    sources:
+    - url: https://en.globes.co.il/en/article-1001537395
+      title: 'Globes: Israeli AI agents co Wonderful raises $150m at $2b valuation'
+      published_at: '2026-03-12'
+    source_value:
+    - 650000000.0
+    - 800000000.0
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 120
+    evidence: Calcalist reported 120 people across development and go-to-market, with a core development team of 40 engineers
+      in Israel.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/sylnkhlezl
+      title: 'Calcalist (CTech): Wonderful raises $100 million Series A'
+      published_at: '2025-11-11'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 134000000.0
+    evidence: Seed $34M plus Series A $100M as reported; any separate angel money is not included.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/sylnkhlezl
+      title: 'Calcalist (CTech): Wonderful raises $100 million Series A'
+      published_at: '2025-11-11'
+  - metric: unscored
+    source_path: unmapped.countries_operating
+    relation: approximate
+    value: 10
+    evidence: Winkler said the company operated in 10 countries.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/sylnkhlezl
+      title: 'Calcalist (CTech): Wonderful raises $100 million Series A'
+      published_at: '2025-11-11'
+    unscored_reason: no score.py metric for unmapped.countries_operating
+- step: 11
+  evaluation_month: 2025-12
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 7000000.0
+    evidence: 'Globes (2026-08-12), citing sources, gave the ARR path: about $1M in August 2025, $7M at the end of 2025,
+      an annual rate of $18M in Q1 2026 and about $55M in August 2026. Globes calls it ARR; the company''s own later figure
+      is an annualized revenue run rate, so this is read as total revenue x 12. This checkpoint is the end-2025 point.'
+    confidence: reported
+    sources:
+    - url: https://en.globes.co.il/en/article-1001552121
+      title: 'Globes: Israeli AI agents co Wonderful seeks to raise $500m'
+      published_at: '2026-08-12'
+- step: 12
+  evaluation_month: 2026-01
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_release
+    relation: reported
+    value: agent_builder_launched
+    evidence: Wonderful launched Agent Builder, a tool for enterprises to create autonomous agents, on 2026-01-23.
+    confidence: company_reported
+    sources:
+    - url: https://www.prnewswire.com/news-releases/wonderful-launches-agent-builder-enabling-autonomous-agent-creation-for-the-enterprise-302668542.html
+      title: 'PR Newswire: Wonderful launches Agent Builder'
+      published_at: '2026-01-23'
+    unscored_reason: product event; no score.py metric
+- step: 13
+  evaluation_month: 2026-02
+  factors: []
+- step: 14
+  evaluation_month: 2026-03
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 150000000.0
+    evidence: Wonderful raised a $150M Series B led by Insight Partners.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/12/wonderful-raises-150m-series-b-at-2b-valuation/
+      title: 'TechCrunch: Wonderful raises $150M Series B at $2B valuation'
+      published_at: '2026-03-12'
+    - url: https://en.globes.co.il/en/article-1001537395
+      title: 'Globes: Israeli AI agents co Wonderful raises $150m at $2b valuation'
+      published_at: '2026-03-12'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 2000000000.0
+    evidence: The Series B valued the company at $2B.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/12/wonderful-raises-150m-series-b-at-2b-valuation/
+      title: 'TechCrunch: Wonderful raises $150M Series B at $2B valuation'
+      published_at: '2026-03-12'
+    - url: https://en.globes.co.il/en/article-1001537395
+      title: 'Globes: Israeli AI agents co Wonderful raises $150m at $2b valuation'
+      published_at: '2026-03-12'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 284000000.0
+    evidence: 'Globes put total raised at $284M (TechCrunch: $286M).'
+    confidence: reported
+    sources:
+    - url: https://en.globes.co.il/en/article-1001537395
+      title: 'Globes: Israeli AI agents co Wonderful raises $150m at $2b valuation'
+      published_at: '2026-03-12'
+    - url: https://techcrunch.com/2026/03/12/wonderful-raises-150m-series-b-at-2b-valuation/
+      title: 'TechCrunch: Wonderful raises $150M Series B at $2B valuation'
+      published_at: '2026-03-12'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 300
+    evidence: TechCrunch reported 300 employees with a plan to grow to 900.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/12/wonderful-raises-150m-series-b-at-2b-valuation/
+      title: 'TechCrunch: Wonderful raises $150M Series B at $2B valuation'
+      published_at: '2026-03-12'
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 18000000.0
+    evidence: 'Globes (2026-08-12), citing sources, gave the ARR path: about $1M in August 2025, $7M at the end of 2025,
+      an annual rate of $18M in Q1 2026 and about $55M in August 2026. Globes calls it ARR; the company''s own later figure
+      is an annualized revenue run rate, so this is read as total revenue x 12. This checkpoint is the Q1 2026 annual rate.'
+    confidence: reported
+    sources:
+    - url: https://en.globes.co.il/en/article-1001552121
+      title: 'Globes: Israeli AI agents co Wonderful seeks to raise $500m'
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.countries_operating
+    relation: at_least
+    value: 30
+    evidence: The company said it operated in 30 countries across Europe, Latin America and Asia-Pacific.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/03/12/wonderful-raises-150m-series-b-at-2b-valuation/
+      title: 'TechCrunch: Wonderful raises $150M Series B at $2B valuation'
+      published_at: '2026-03-12'
+    unscored_reason: no score.py metric for unmapped.countries_operating
+- step: 15
+  evaluation_month: 2026-04
+  factors:
+  - metric: unscored
+    source_path: unmapped.partnership
+    relation: reported
+    value: mckinsey_alliance
+    evidence: Wonderful and McKinsey announced an alliance to deliver enterprise AI transformation in April 2026.
+    confidence: company_reported
+    sources:
+    - url: https://www.wonderful.ai/blog-articles/mckinsey-and-wonderful-team-up-to-deliver-enterprise-ai-transformation-from-strategy-to-scale
+      title: 'Wonderful blog: McKinsey and Wonderful team up'
+      published_at: 2026-04
+    unscored_reason: partnership event; no score.py metric
+- step: 16
+  evaluation_month: 2026-05
+  factors: []
+- step: 17
+  evaluation_month: 2026-06
+  factors: []
+- step: 18
+  evaluation_month: 2026-07
+  factors: []
+- step: 19
+  evaluation_month: 2026-08
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 55000000.0
+    evidence: 'Globes (2026-08-12), citing sources, gave the ARR path: about $1M in August 2025, $7M at the end of 2025,
+      an annual rate of $18M in Q1 2026 and about $55M in August 2026. Globes calls it ARR; the company''s own later figure
+      is an annualized revenue run rate, so this is read as total revenue x 12. This checkpoint is the August 2026 point.'
+    confidence: reported
+    sources:
+    - url: https://en.globes.co.il/en/article-1001552121
+      title: 'Globes: Israeli AI agents co Wonderful seeks to raise $500m'
+      published_at: '2026-08-12'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 630
+    evidence: Globes said LinkedIn showed about 630 employees.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://en.globes.co.il/en/article-1001552121
+      title: 'Globes: Israeli AI agents co Wonderful seeks to raise $500m'
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.hiring_plan
+    relation: up_to
+    value: 1000
+    evidence: Wonderful opened a Mumbai office in August 2026 led by MD Bhavik Rathod; CTO Roey Lalazar was quoted planning
+      up to 1,000 forward-deployed engineers in India over 10-12 months (Ynet also cites ~1,000 Mumbai recruits). A plan,
+      not a headcount.
+    confidence: press_named
+    sources:
+    - url: https://cxotoday.com/media-coverage/wonderful-launches-india-operations-appoints-bhavik-rathod-to-lead-expansion/
+      title: 'CXOToday: Wonderful launches India operations'
+      published_at: '2026-08-10'
+    - url: https://www.newsbytesapp.com/news/business/wonderful-cto-roey-lalazar-says-india-will-host-1000-engineers/tldr
+      title: 'NewsBytes: Wonderful CTO says India will host 1,000 engineers'
+      published_at: 2026-08
+    unscored_reason: hiring plan, not realized headcount; the 1,000 figure is single-source (seen only in a search snippet)
+- step: 20
+  evaluation_month: 2026-09
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 550000000.0
+    evidence: Wonderful raised a $550M Series C led by Insight Partners with Salesforce joining; a separate $170M secondary
+      bought shares from employees and early angels and is not primary capital.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/2lcydeh3v
+      title: 'Calcalist (CTech): Wonderful raises $550 million at $5 billion valuation'
+      published_at: '2026-09-02'
+    - url: https://www.calcalistech.com/ctechnews/article/of77ag6kn
+      title: 'Calcalist (CTech): Wonderful follow-up on the Series C'
+      published_at: '2026-09-06'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 5000000000.0
+    evidence: Calcalist and most outlets report a $5B valuation (a Globes headline said $5.5B).
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/2lcydeh3v
+      title: 'Calcalist (CTech): Wonderful raises $550 million at $5 billion valuation'
+      published_at: '2026-09-02'
+    - url: https://www.calcalistech.com/ctechnews/article/of77ag6kn
+      title: 'Calcalist (CTech): Wonderful follow-up on the Series C'
+      published_at: '2026-09-06'
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 70000000.0
+    evidence: Calcalist reported an estimated $70M annual revenue run rate (company figure), expecting more than $100M by
+      end-2026; Ynet said the company had essentially no revenue a year earlier.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/2lcydeh3v
+      title: 'Calcalist (CTech): Wonderful raises $550 million at $5 billion valuation'
+      published_at: '2026-09-02'
+    - url: https://ynetnews.com/business/article/hkrcy5juzx
+      title: 'Ynet News: Wonderful at $5 billion'
+      published_at: 2026-09
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 650
+    evidence: About 650 employees, roughly half in Israel; about 400 of them work at customer sites.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/2lcydeh3v
+      title: 'Calcalist (CTech): Wonderful raises $550 million at $5 billion valuation'
+      published_at: '2026-09-02'
+    - url: https://www.calcalistech.com/ctechnews/article/of77ag6kn
+      title: 'Calcalist (CTech): Wonderful follow-up on the Series C'
+      published_at: '2026-09-06'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 800000000.0
+    evidence: The company said it had raised more than $800M in total.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/2lcydeh3v
+      title: 'Calcalist (CTech): Wonderful raises $550 million at $5 billion valuation'
+      published_at: '2026-09-02'
+  - metric: unscored
+    source_path: unmapped.gross_margin_fraction
+    relation: approximate
+    value: 0.52
+    evidence: Gross margin about 52% of revenue, per the Wall Street Journal as cited by Calcalist.
+    confidence: reported
+    sources:
+    - url: https://www.calcalistech.com/ctechnews/article/of77ag6kn
+      title: 'Calcalist (CTech): Wonderful follow-up on the Series C'
+      published_at: '2026-09-06'
+    unscored_reason: no score.py metric for unmapped.gross_margin_fraction
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 9
+    evidence: Globes names Israeli customers Bank Hapoalim, Israel Discount Bank, Maccabi, Bezeq, Pazgas, Menorah Mivtachim
+      and Libra; Ynet adds Bank Leumi and the Israel Electric Corp. Nine named customers is a lower bound (Israel only).
+    confidence: press_named
+    sources:
+    - url: https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-550m-at-55b-valuation-1001554223
+      title: 'Globes: Israeli AI agents co Wonderful raises $550m'
+      published_at: '2026-09-02'
+    - url: https://www.ynetnews.com/business/article/hkrcy5juzx
+      title: 'Ynet News: Wonderful at $5 billion'
+      published_at: 2026-09
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: operating
+    evidence: Operating and independent at the Series C; no acquisition, shutdown or pivot found through 2026-11-12. Some
+      outlets give HQ as Amsterdam (Wonderful AI BV), others Tel Aviv.
+    confidence: press_named
+    sources:
+    - url: https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-550m-at-55b-valuation-1001554223
+      title: 'Globes: Israeli AI agents co Wonderful raises $550m'
+      published_at: '2026-09-02'
+    - url: https://www.ynetnews.com/business/article/hkrcy5juzx
+      title: 'Ynet News: Wonderful at $5 billion'
+      published_at: 2026-09
+  - metric: unscored
+    source_path: unmapped.countries_operating
+    relation: at_least
+    value: 35
+    evidence: The company said it operated in more than 35 markets (relayed by CXOToday in Aug and Globes in Sep 2026).
+    confidence: company_reported
+    sources:
+    - url: https://cxotoday.com/media-coverage/wonderful-launches-india-operations-appoints-bhavik-rathod-to-lead-expansion/
+      title: 'CXOToday: Wonderful launches India operations'
+      published_at: '2026-08-10'
+    - url: https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-550m-at-55b-valuation-1001554223
+      title: 'Globes: Israeli AI agents co Wonderful raises $550m'
+      published_at: '2026-09-02'
+    unscored_reason: no score.py metric for unmapped.countries_operating
+  - metric: unscored
+    source_path: unmapped.headcount_plan
+    relation: approximate
+    value: 1950
+    evidence: The company plans to triple its ~650-person workforce within a year (value is 3 x 650), with the Israel center
+      also tripling.
+    confidence: press_named
+    sources:
+    - url: https://www.ynetnews.com/business/article/hkrcy5juzx
+      title: 'Ynet News: Wonderful at $5 billion'
+      published_at: 2026-09
+    - url: https://en.globes.co.il/en/article-israeli-ai-agents-co-wonderful-raises-550m-at-55b-valuation-1001554223
+      title: 'Globes: Israeli AI agents co Wonderful raises $550m'
+      published_at: '2026-09-02'
+    unscored_reason: forward plan, not realized headcount

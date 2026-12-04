@@ -1,0 +1,282 @@
+schema_version: startup_replay_package_v1
+company: Ricursive Intelligence
+split: test_after_cutoff
+opening_month: 2025-09
+opening_cutoff_date: '2025-09-30'
+rows: 14
+input_provenance:
+- field: financials.cash
+  location: init_states financials.cash
+  value: 1000000
+  tag: judgment
+  basis: assumed founder capital (legacy assumption); no pre-seed reported
+- field: people[].annual_salary
+  location: init_states people[].annual_salary
+  value: 125000 salary (150000 loaded) each
+  tag: judgment
+  basis: legacy assumption; no source
+- field: plan.product_spend / plan.marketing_spend (opening)
+  location: init_states plan
+  value: $100k product, $5k marketing a month
+  tag: judgment
+  basis: legacy research + hosting + G&A assumption; no source
+- field: _private.holdings / cap_table
+  location: init_states
+  value: founders 0.45 + 0.45, pool 0.10
+  tag: judgment
+  basis: no cap table disclosed; equal co-founder split and a 10% pool (package convention)
+- field: plan.founder_focus (opening)
+  location: init_states plan.founder_focus
+  value: build 0.45, sell 0.05, raise 0.1, recruit 0.3
+  tag: rule
+  basis: founder focus rule (source_assumptions; the rule itself is a judgment); research- and hiring-heavy split is judgment
+- field: people[].background
+  location: init_states people[].background
+  value: genericized pre-cutoff record (2021 floorplanning paper, accelerator use, 2023-2024 dispute and rebuttal, CEO CS
+    PhD, CTO 2017 mixture-of-experts co-authorship, lab roles, professorship)
+  tag: contemporaneous
+  basis: Nature 2021 (s41586-021-03544-w) and pre-cutoff profiles; names removed. Opening audit 2026-11-27 (ledger OA-1..OA-4)
+    - rebuttal arXiv 2411.10053 (2024-11-15, names the ISPD 2023 critique and a meta-analysis); MoE arXiv 1701.06538 (2017-01);
+    CEO Stanford PhD and lab sequence Brain -> Anthropic -> Google (TechCrunch 2026-02-16, a later source for pre-opening
+    facts)
+- field: strategy.business_strategy
+  location: init_states strategy
+  value: frontier AI lab for chip design (founding thesis)
+  tag: hindsight
+  basis: thesis first stated publicly in the Dec 2, 2025 launch release (semiconductor-digest); taken as the founders' intent
+    at founding
+- field: row 1 product
+  location: tape row 1 set_offer product
+  value: AI chip-design platform (m1)
+  tag: hindsight
+  basis: launch release 2025-12-02; creation month is judgment (founding)
+- field: row 1 build target (rows 1-3)
+  location: tape rows 1, 2, 3 plan.build_focus
+  value: placement and optimization results on a real chip design that a chipmaker could evaluate (J2-8 wording)
+  tag: judgment
+  basis: legacy research milestone; repeated in row 2 (same-row drop) and row 3 (replaces the announcement target)
+- field: seed amount and timing
+  location: tape row 1 start_process
+  value: priced $35M, Oct 2025, accept_at 0, no ask valuation
+  tag: hindsight
+  basis: amount from the realized seed (launch release 2025-12-02); start month is judgment (must precede the Dec 2 announcement;
+    founding Sep 2025)
+- field: Series A amount and timing
+  location: tape row 3 start_process
+  value: priced $300M, Dec 2025, accept_at 0, no ask valuation
+  tag: hindsight
+  basis: amount from the realized round (Crunchbase News 2026-01-26); start in the debut month, TechCrunch 2026-02-16 ('in
+    4 months'); start month is judgment
+- field: investment_case texts
+  location: tape rows 1, 3 start_process.investment_case
+  value: scale research and compute / grow team and compute
+  tag: judgment
+  basis: legacy tape pitches paraphrasing the launch release's stated use of funds; intent only
+- field: accept_at 0 on both raises
+  location: tape rows 1, 3
+  value: 0
+  tag: hindsight
+  basis: the company took both rounds (launch release; Crunchbase News 2026-01-26)
+- field: salary offers
+  location: tape rows 1, 2, 3 budget.salary_offer
+  value: $333,333 engineering, $166,667 operations (salary; $400k / $200k loaded)
+  tag: judgment
+  basis: legacy assumption for frontier-lab research hires; no source
+- field: row 1 headcount target
+  location: tape row 1 budget.headcount_target
+  value: 4/0/0
+  tag: judgment
+  basis: first research hires before the seed (legacy plan); held until the seed closes
+- field: row 2 headcount target (seed plan)
+  location: tape row 2 budget.headcount_target
+  value: 7/0/1 (10 total)
+  tag: hindsight
+  basis: undated aggregator ~10 employees (siliconvalleyinvestclub; PitchBook ~10, Crunchbase 1-10) minus founders; set
+    while the seed is open, held for it (moved from row 3, J2-1)
+- field: row 3 headcount target (Series A plan)
+  location: tape row 3 budget.headcount_target
+  value: 13/0/2 (17 total)
+  tag: hindsight
+  basis: linear path from about 10 (early 2026) to 33 (TipRanks 2026-11-09), three months ahead; set with the Series A start,
+    held for it (moved from row 4, J2-1)
+- field: row 7 headcount target
+  location: tape row 7 budget.headcount_target
+  value: 20/0/2 (24 total)
+  tag: hindsight
+  basis: same linear path
+- field: row 10 headcount target
+  location: tape row 10 budget.headcount_target
+  value: 26/0/3 (31 total)
+  tag: hindsight
+  basis: same linear path
+- field: row 12 headcount target
+  location: tape row 12 budget.headcount_target
+  value: 28/0/3 (33 total)
+  tag: hindsight
+  basis: TipRanks 33 employees as of 2026-11-09 (aggregator, probably LinkedIn) minus founders; ops about 1 per 10 engineers
+    (rule); no go-to-market (no source)
+- field: founder focus steps
+  location: tape rows 3, 4, 7, 12 plan.founder_focus
+  value: running share 0.15, 0.15, 0.2, 0.25 (row 3 added 2026-11-12, J3-1)
+  tag: rule
+  basis: founder focus rule in source_assumptions (the rule itself is a judgment); sell 0.1 from row 4 for inbound chipmaker
+    approaches (TechCrunch 2026-02-16)
+- field: row 2 spend (seed plan)
+  location: tape row 2 budget.product_spend / marketing_spend (moved from row 3, J2-1)
+  value: $900k / $20k a month
+  tag: judgment
+  basis: legacy plan (research $400k + hosting $500k); no source
+- field: row 3 spend (Series A plan)
+  location: tape row 3 budget.product_spend / marketing_spend (moved from row 4, J2-1)
+  value: $5.5M / $50k a month (incl. $4M compute)
+  tag: judgment
+  basis: legacy plan; no source. The company later put the full R&D cost of its Nov 2026 model at $32M (ricursive.com/ripple),
+    which is not a spend plan and is not used. Kept by decision rule 5 (DECISIONS F-3)
+- field: license offer
+  location: tape row 4 set_offer
+  value: $166,666.67 a month flat ($2M a year), sold, chipmakers and hyperscalers
+  tag: judgment
+  basis: intent to bring the platform to early enterprise customers (launch release 2025-12-02); no price published (price
+    kept as judgment by decision rule 5, DECISIONS F-2)
+- field: row 14 open-weight model
+  location: tape row 14 set_offer product
+  value: product only, no offer; text worded as intent (J2-2)
+  tag: contemporaneous
+  basis: ricursive.com/ripple (2026-11-11); MarkTechPost 2026-11-04; free open-weight release, so no offer
+- field: market regimes and events
+  location: init_states _private.tape / market
+  value: selective -> active, frenzy; keys 0-12
+  tag: judgment
+  basis: shared market_calendar.yaml regime calls; rows 13-14 carry the Sep 2026 regime (calendar ends 2026-09)
+- field: team.headcount
+  location: init_states team.headcount
+  value: 0/0/0 non-founders (founders only)
+  tag: judgment
+  basis: AlphaChip colleagues reportedly left Google with the founders, number never reported; founders only at the opening
+    (J2-3)
+- field: clock.company_age_months
+  location: init_states clock.company_age_months
+  value: 0
+  tag: judgment
+  basis: founding inferred as Sep 2025 (founders left Google that month per a profile source; TechCrunch 2026-02-16 'four
+    months' to the Series A); not company-stated (J2-3)
+- field: market.competitor_summary
+  location: init_states market.competitor_summary
+  value: EDA incumbents; in-house design teams at hyperscalers and chipmakers (cloud providers' accelerator teams)
+  tag: contemporaneous
+  basis: legacy competitor list; the named employer example removed so it does not re-identify the founders (J2-9)
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25); LAT-2, re-rated by OA-LAT
+    2026-11-27 (latents/out/ricursive_intelligence/raw_skills)'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25); LAT-2, re-rated by OA-LAT
+    2026-11-27 (latents/out/ricursive_intelligence/raw_skills)'
+input_determined_checkpoints:
+- step: 3
+  metric: round_amount
+  input: row 1 seed amount $35M = the realized seed
+  kind: determined
+- step: 3
+  metric: cumulative_raised
+  input: row 1 seed amount $35M; opening founder capital is not a round
+  kind: determined
+- step: 4
+  metric: round_amount
+  input: row 3 Series A amount $300M = the realized round
+  kind: determined
+- step: 4
+  metric: cumulative_raised
+  input: seed + Series A asks ($35M + $300M)
+  kind: determined
+- step: 12
+  metric: cumulative_raised
+  input: seed + Series A asks; the tape starts no later raise
+  kind: determined
+- step: 14
+  metric: cumulative_raised
+  input: seed + Series A asks; the tape starts no later raise
+  kind: determined
+opening_assumptions:
+  clock: end of Sep 2025, company age 0 (founding inferred from the founders leaving Google that month and TechCrunch's
+    'four months' to the Jan 2026 Series A; not company-stated). Row k = 2025-09 + k.
+  founders: two (CEO, CTO), both engineering_and_product (researchers building the platform); equity 0.45 each (legacy founders_fraction
+    0.9 split evenly, 10% pool; unsourced). Backgrounds from the legacy founder_market_fit_evidence and manifest, genericized
+    2026-11-12 (ledger P8); the 2021 chip-floorplanning paper, its use in a cloud provider's accelerators, the 2023-2024
+    public dispute over its claims and the authors' rebuttal, the CEO's CS PhD, the CTO's 2017 mixture-of-experts co-authorship,
+    research roles at the cloud provider's two AI labs and another frontier lab, and a university professorship, with no
+    paper, lab, employer or university named; founder names left out; the legacy coarse enums are not carried. The unverified
+    'best-paper recognition' clause was removed (opening audit 2026-11-27, ledger OA-2).
+  founder_reputation: 0.7, set by the frozen rubric from blinded ratings (OA-LAT rerun 2026-11-27 on the audited dossier;
+    supersedes the LAT-1 value 0.9); not a proposer input.
+  founder_pay: ASSUMED $150,000 loaded each (salary $125,000), the legacy assumption. No source.
+  team: 'founders only, no staff (legacy: AlphaChip colleagues reportedly left Google with them, number never reported).
+    Strength and morale set by the frozen rubric (ledger LAT-1).'
+  cash: ASSUMED $1.0M founder capital (legacy assumption); no round recorded, cap table founders 0.9 / pool 0.1.
+  spend: marketing $5k, product spend $100k a month (legacy research $60k + hosting $30k + G&A $10k; the migration keeps
+    G&A inside product spend net of per-employee overhead, zero staff here).
+  founder_focus: 'ASSUMED {''build'': 0.45, ''sell'': 0.05, ''raise'': 0.1, ''recruit'': 0.3}, leaving 0.1 to run a two-person
+    company (founder focus rule in source_assumptions; ledger P5): no product or customers, hiring ahead, a seed to raise.
+    run.py puts 0.4 on raising while a raise is open.'
+  product: none at the opening (legacy); the tape creates the AI chip-design platform in row 1 (Oct 2025), so its difficulty
+    and quality are judged when created.
+  offers: none at the opening; the row-4 license offer is the only offer. The row-14 open-weight model is created as a product
+    with no offer (it is free to download; no company price was found).
+  strategy: legacy pitch statement (the founding thesis; no outcomes asserted).
+  market: 'derived in memory from replays/market_calendar.yaml (sector ai_infrastructure_and_chips, the package''s calendar_entry.yaml)
+    with the derive_market_tapes code: selective / in_favor at the opening, active from Oct 2025, sector frenzy from Jan
+    2026; the opening month''s events (dated by the 2025-09-30 cutoff) enter the opening. Self-alias filter (Ricursive,
+    AlphaChip, the founders'' names) excluded nothing. The legacy hand-set opening (active / frenzy) is replaced: the legacy
+    manifest says the tape had ''not yet been derived'', and derived tapes are the convention. Competitors: Synopsys and
+    Cadence; in-house design teams at hyperscalers and chipmakers (legacy).'
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-09 + k (row 1 = 2025-10, row 12 = 2026-09); checkpoint k is that month.
+  Opening is end of Sep 2025, company age 0. The engine names a product created in row k product_m<k-1>, so the row-1 platform
+  is product_m0.'
+- Founding month Sep 2025 is inferred (founders left Google in September per a profile source; TechCrunch's 'four months'
+  to the Jan 26, 2026 Series A). Not company-stated.
+- Opening cash $1.0M of founder capital, founder loaded cost $150k/yr each and $105k/month non-payroll spend are assumed.
+- Opening headcount is the two founders only; a profile source says AlphaChip colleagues left Google with them, but no number
+  was reported.
+- 'founder_reputation emerging: AlphaChip (Nature 2021; a DAC best-paper award was claimed in the legacy package but could
+  not be verified, opening audit 2026-11-27) is a notable pre-cutoff signal, but no closed rounds at opening. talent_brand
+  unknown, talent_quality solid, exec seats adequate (neutral defaults).'
+- Seed process starts in row 1 (Oct 2025), amount $35M (the realized seed, principle 1 hindsight), accept_at 0, no ask valuation.
+  Updated 2026-11-12 (ledger P3).
+- Series A process starts in row 3 (Dec 2025, the public-debut month; the round closed less than two months after the debut),
+  amount $300M (the realized round, principle 1 hindsight), accept_at 0, no ask valuation. run.py holds the start until
+  the seed process ends. Updated 2026-11-12 (ledger P3).
+- 'Row 4 (Jan 2026) commercial stream: a sold license offer at an assumed $2M per year ($166,666.67 a month), aimed at chipmakers
+  and hyperscalers with in-house design teams. Sources: the launch release plans to bring the platform to early enterprise
+  customers, and TechCrunch (Feb 2026) reports approaches from every major chipmaker. No price, partner or signing was disclosed.
+  The legacy paid-pilot pursuit is removed (2026-11-12, ledger P2): it had no source.'
+- 'Hiring targets follow the reported headcount path (2026-11-12, ledger P4): about 10 (undated aggregator, PitchBook ~10,
+  Crunchbase 1-10) and 33 (TipRanks, 2026-11-09, probably a LinkedIn count). The one directory listing 201-500 is not used.
+  Spend levels (row 2 seed plan, row 3 Series A plan with $4M/month compute) remain unsourced plans.'
+- 'Founder focus rule (principle 6; judgment): the share left to run the company = 0.1 + 0.05 x floor(planned non-founder
+  headcount / 10), set in the rows where the plan crosses a step.'
+- 'Rows 5-13 carry only hiring and founder-focus steps: no dated management action was found between Feb and Oct 2026. Row
+  14 (Nov 2026) releases the open-weight general model (ricursive.com/ripple; MarkTechPost 2026-11-04).'
+source_approximations:
+- Seed $750M is called the 'final valuation' and treated as post-money.
+source_disputed:
+- Aggregators FundUp ($500M Series B, 2026-04-17) and Silicon Valley Invest Club ($650M+ Series A extension, May 2026, $4.65B)
+  report later rounds. Neither is confirmed by the company or major press; the company site still lists $335M in Oct 2026,
+  and the $650M at $4.65B figure matches Recursive Superintelligence, a different company (FinSMEs, May 2026). Not encoded.
+- One Chinese-language outlet says Striker Venture Partners co-led the seed; not used.

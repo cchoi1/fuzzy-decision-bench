@@ -1,0 +1,290 @@
+schema_version: startup_replay_ground_truth_v1
+company: Ricursive Intelligence
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-10
+  factors: []
+- step: 2
+  evaluation_month: 2025-11
+  factors: []
+- step: 3
+  evaluation_month: 2025-12
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 35000000
+    evidence: Ricursive launched on Dec 2, 2025 with a $35M seed led by Sequoia Capital.
+    confidence: company_reported
+    sources:
+    - url: https://www.semiconductor-digest.com/ricursive-intelligence-launches-frontier-ai-lab/
+      published_at: '2025-12-02'
+    - url: https://convergedigest.com/ricursive-intelligence-aims-to-accelerate-semiconductor-design/
+      published_at: '2025-12-03'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 750000000
+    evidence: The launch release gave a $750M final valuation for the seed.
+    confidence: company_reported
+    sources:
+    - url: https://www.semiconductor-digest.com/ricursive-intelligence-launches-frontier-ai-lab/
+      published_at: '2025-12-02'
+    - url: https://news.crunchbase.com/venture/startup-ai-lab-ricursive-seriesa-unicorn/
+      published_at: '2026-01-26'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 35000000
+    evidence: The seed was the company's first disclosed financing.
+    confidence: reported
+    sources:
+    - url: https://www.semiconductor-digest.com/ricursive-intelligence-launches-frontier-ai-lab/
+      published_at: '2025-12-02'
+  - metric: unscored
+    source_path: unmapped.financing_pre_money_valuation_usd
+    relation: approximate
+    value: 715000000
+    evidence: An aggregator lists a $715M pre-money for the Dec 2025 seed, which equals the $750M post minus the $35M round.
+      Derived, not separately reported.
+    confidence: estimate
+    sources:
+    - &id001
+      url: https://siliconvalleyinvestclub.com/companies/ricursive-intelligence/
+    unscored_reason: third-party aggregator figure (pre-money derived as post minus round); estimates are not scored
+- step: 4
+  evaluation_month: 2026-01
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 300000000
+    evidence: Series A of $300M led by Lightspeed (DST, NVentures, Felicis, 49 Palms, Radical, Sequoia), announced Jan 26,
+      2026.
+    confidence: company_reported
+    sources:
+    - url: https://news.crunchbase.com/venture/startup-ai-lab-ricursive-seriesa-unicorn/
+      published_at: '2026-01-26'
+    - url: https://pulse2.com/ricursive-intelligence-300-million-series-a/
+      published_at: '2026-01-26'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 4000000000
+    evidence: Reported $4B post-money valuation at the Series A.
+    confidence: reported
+    sources:
+    - url: https://pulse2.com/ricursive-intelligence-300-million-series-a/
+      published_at: '2026-01-26'
+    - url: https://news.crunchbase.com/venture/startup-ai-lab-ricursive-seriesa-unicorn/
+      published_at: '2026-01-26'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 335000000
+    evidence: Seed plus Series A total $335M.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/02/16/how-ricursive-intelligence-raised-335m-at-a-4b-valuation-in-4-months/
+      published_at: '2026-02-16'
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: series_a
+    evidence: The January 2026 round was announced as a Series A.
+    confidence: company_reported
+    sources:
+    - url: https://news.crunchbase.com/venture/startup-ai-lab-ricursive-seriesa-unicorn/
+      published_at: '2026-01-26'
+    unscored_reason: last_round_series has no current metric (score.py prices rounds, not stage names); the sim's cap_table.stage
+      is reported alongside
+  - metric: unscored
+    source_path: unmapped.financing_pre_money_valuation_usd
+    relation: approximate
+    value: 3700000000
+    evidence: An aggregator lists a $3.7B pre-money for the Jan 2026 Series A, which equals the $4B post minus the $300M
+      round. Derived, not separately reported.
+    confidence: estimate
+    sources:
+    - *id001
+    unscored_reason: third-party aggregator figure (pre-money derived as post minus round); estimates are not scored
+- step: 5
+  evaluation_month: 2026-02
+  factors:
+  - metric: unscored
+    source_path: unmapped.named_customer_count
+    relation: exact
+    value: 0
+    evidence: In February 2026 the company had named no customers; founders said chipmakers had approached them about development
+      partnerships.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/02/16/how-ricursive-intelligence-raised-335m-at-a-4b-valuation-in-4-months/
+      published_at: '2026-02-16'
+    unscored_reason: 'a zero target has no factor error (score.py: inf unless exactly 0); the sim''s paying customers at
+      steps 5 and 12 are reported as a side check'
+  - metric: unscored
+    source_path: unmapped.product_shipped
+    relation: reported
+    value: false
+    evidence: The platform was described as still being built.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/2026/02/16/how-ricursive-intelligence-raised-335m-at-a-4b-valuation-in-4-months/
+      published_at: '2026-02-16'
+    unscored_reason: no product-shipped metric
+- step: 6
+  evaluation_month: 2026-03
+  factors: []
+- step: 7
+  evaluation_month: 2026-04
+  factors:
+  - metric: unscored
+    source_path: unmapped.recognition
+    relation: reported
+    value: Forbes AI 50 Brink List
+    evidence: The company lists itself on the Forbes AI 50 'Brink List' published Apr 16, 2026. An event, not a metric.
+    confidence: company_reported
+    sources:
+    - url: https://www.ricursive.com/
+      published_at: '2026-04-16'
+    unscored_reason: no recognition metric
+- step: 8
+  evaluation_month: 2026-05
+  factors: []
+- step: 9
+  evaluation_month: 2026-06
+  factors: []
+- step: 10
+  evaluation_month: 2026-07
+  factors: []
+- step: 11
+  evaluation_month: 2026-08
+  factors: []
+- step: 12
+  evaluation_month: 2026-09
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 335000000
+    evidence: The company site (updated Oct 2026) still lists $335M raised; a late-September 2026 report found no round
+      beyond the seed and Series A.
+    confidence: company_reported
+    sources:
+    - url: https://www.ricursive.com/
+      published_at: '2026-10-06'
+    - url: https://runtimewire.com/article/ricursive-founders-disrupt-ai-chip-design
+      published_at: '2026-09-26'
+  - metric: unscored
+    source_path: cap_table.rounds[].stage
+    relation: exact
+    value: series_a
+    evidence: No financing after the Series A was reported through September 2026.
+    confidence: reported
+    sources:
+    - url: https://runtimewire.com/article/ricursive-founders-disrupt-ai-chip-design
+      published_at: '2026-09-26'
+    unscored_reason: last_round_series has no current metric (score.py prices rounds, not stage names); the sim's cap_table.stage
+      is reported alongside
+  - metric: unscored
+    source_path: unmapped.named_customer_count
+    relation: exact
+    value: 0
+    evidence: No customers were named as of late September 2026.
+    confidence: reported
+    sources:
+    - url: https://runtimewire.com/article/ricursive-founders-disrupt-ai-chip-design
+      published_at: '2026-09-26'
+    unscored_reason: 'a zero target has no factor error (score.py: inf unless exactly 0); the sim''s paying customers at
+      steps 5 and 12 are reported as a side check'
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: approximate
+    value: 10
+    evidence: An aggregator profile gives about 10 employees with no as-of date (PitchBook ~10 and Crunchbase 1-10 in the
+      manifest's source notes). Placed at the last window step only for the record; not a dated checkpoint.
+    confidence: estimate
+    sources:
+    - *id001
+    unscored_reason: undated third-party estimate; estimates are not scored
+- step: 13
+  evaluation_month: 2026-10
+  factors:
+  - metric: unscored
+    source_path: unmapped.public_talk
+    relation: reported
+    value: TechCrunch Disrupt 2026
+    evidence: At TechCrunch Disrupt the founders described whole-chip AI design. They stated no new funding, customers,
+      headcount or product release.
+    confidence: press_named
+    sources:
+    - url: https://techcrunch.com/2026/10/14/ricursive-intelligence-is-betting-on-ai-designed-chips-to-help-solve-the-compute-crisis/
+      published_at: '2026-10-14'
+    unscored_reason: no metric for a public talk
+- step: 14
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_release
+    relation: reported
+    value: Ripple-65B Preview
+    evidence: 'First public product: Ripple-65B Preview, an open-weight 65B dense general LLM (Apache 2.0, 12T tokens, 1M
+      context), a general variant of the model behind the chip-design platform, served via Together, Fireworks, OpenRouter
+      and GMI; the company claims $32M full R&D cost. Not a chip-design product. Release date conflicts: press says Nov
+      4, the company page is timestamped Nov 11; both are in Nov 2026.'
+    confidence: company_reported
+    sources:
+    - url: https://www.ricursive.com/ripple
+      published_at: '2026-11-11'
+    - url: https://www.marktechpost.com/2026/11/04/ricursive-ripple-65b-preview-open-weight-model/
+      published_at: '2026-11-04'
+    - url: https://huggingface.co/ricursiveAI/Ripple-65B-Preview-NVFP4
+    unscored_reason: no product-release metric
+  - metric: unscored
+    source_path: unmapped.headcount
+    relation: approximate
+    value: 33
+    evidence: An aggregator lists 33 employees as of Nov 9, 2026, probably a LinkedIn count.
+    confidence: estimate
+    sources:
+    - url: https://www.tipranks.com/private-companies/ricursive-intelligence
+      published_at: '2026-11-09'
+    unscored_reason: third-party estimate (likely LinkedIn profiles); estimates are not scored
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 335000000
+    evidence: The company site still cites only the $35M seed and the $300M Series A as of Nov 11, 2026; no new round was
+      found. Reports of a May 2026 $650M round at $4.65B belong to Recursive Superintelligence, a different company, and
+      are not adopted.
+    confidence: company_reported
+    sources:
+    - url: https://www.ricursive.com/
+      published_at: '2026-11-11'
+  - metric: unscored
+    source_path: unmapped.named_customer_count
+    relation: exact
+    value: 0
+    evidence: No customer is named as of Nov 2026; the Ripple page names only open-source collaborators (AI2 Olmo, Prime
+      Intellect, RadixArk, NVIDIA).
+    confidence: company_reported
+    sources:
+    - url: https://www.ricursive.com/ripple
+      published_at: '2026-11-11'
+    unscored_reason: 'a zero target has no factor error (score.py: inf unless exactly 0)'
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: 'Operating through Nov 11, 2026: no acquisition, shutdown, layoffs or down round found. The Nov 2026 move
+      into general open-weight LLMs is a product expansion, not a pivot: the company says the same model powers its chip
+      platform.'
+    confidence: company_reported
+    sources:
+    - url: https://www.ricursive.com/ripple
+      published_at: '2026-11-11'

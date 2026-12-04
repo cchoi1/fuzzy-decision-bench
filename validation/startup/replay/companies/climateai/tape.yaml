@@ -1,0 +1,70 @@
+schema_version: startup_replay_tape_v1
+company: ClimateAi
+opening_month: 2024-12
+last_evaluation_month: 2026-07
+rows:
+- month: 1
+  decisions: []
+- month: 2
+  decisions: []
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    founder_focus:
+      build: 0.15
+      sell: 0.35
+      raise: 0.05
+      recruit: 0.1
+    budget:
+      headcount_target:
+        engineering_and_product: 30
+        go_to_market: 14
+        operations_and_admin: 6
+  decisions: []
+- month: 5
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  decisions: []
+- month: 10
+  decisions: []
+- month: 11
+  decisions: []
+- month: 12
+  decisions: []
+- month: 13
+  plan:
+    build_focus:
+    - product_id: climate_risk_platform
+      target: 'Growers and sourcing teams need to time planting, harvest and procurement from accumulated heat units
+        per field against crop-stage thresholds and long-range forecasts, inside their own workflows: an AI-agent Growing
+        Degree Days tool, offered on free trial to prospective users.'
+      share: 0.7
+    - product_id: climate_risk_platform
+      target: Keep forecasts, data pipelines and customer deliveries reliable across crops and regions
+      share: 0.3
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: 'Long-range climate and weather risk forecasting sold as software to food, beverage and agriculture
+        companies for sourcing, growing-location, yield and quality decisions, now embedding AI agents into customers''
+        workflows, starting with a Growing Degree Days tool on free trial. Investing in the technical and AI team takes
+        priority over being immediately profitable, as long as unit economics stay favorable.'
+- month: 14
+  decisions: []
+- month: 15
+  decisions: []
+- month: 16
+  decisions: []
+- month: 17
+  decisions: []
+- month: 18
+  decisions: []
+- month: 19
+  decisions: []

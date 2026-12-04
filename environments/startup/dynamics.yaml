@@ -1,0 +1,12 @@
+# Three staged judgments, then one deterministic engine commit.
+runner: startup_staged
+phases:
+  - name: staged_dynamics
+    type: llm
+    owner: llm
+    prompt: dynamics/prompts/shared.md
+    output: transition
+  - {name: materialize_results, type: code, owner: engine, hook: plugin.materialize_results, output: patch}
+  - {name: close_transactions, type: code, owner: engine, hook: plugin.close_transactions, output: patch}
+  - {name: update_finance, type: code, owner: engine, hook: plugin.update_finance, output: patch}
+  - {name: finalize_terminal, type: code, owner: engine, hook: plugin.finalize_terminal, output: patch}

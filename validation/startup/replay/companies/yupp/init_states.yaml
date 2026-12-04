@@ -1,0 +1,333 @@
+default:
+- clock:
+    company_age_months: 4
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history:
+  - company_age_months: 1
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 140000.0
+    cash: 1386666.67
+    total_headcount: 4
+    paying_customers: 0
+  - company_age_months: 2
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 180000.0
+    cash: 1206666.67
+    total_headcount: 5
+    paying_customers: 0
+  - company_age_months: 3
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 206666.67
+    cash: 1000000.0
+    total_headcount: 6
+    paying_customers: 0
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.472222
+      founder_cto: 0.472222
+    pool_fraction: 0.055556
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '4':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released its o1-preview and o1-mini reasoning models (Sep 12, 2024).
+          active_through: 5
+      '6':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models
+            on grader-scored tasks.
+          active_through: 8
+      '9':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Turing raised a $111M Series E at a $2.2B valuation led by Khazanah Nasional; the round was priced
+            at $167M annualized revenue run rate.
+          active_through: 10
+      '10':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 11
+        - event_type: competitive
+          description: Bloomberg reported on Apr 2, 2025 that Scale AI generated about $870M of revenue in 2024, ended
+            the year at a $1.5B annualized run rate, expected about $2B of revenue in 2025, and was discussing a tender
+            offer at about a $25B valuation.
+          active_through: 11
+        - event_type: technology_shift
+          description: Cohere Labs-led researchers published 'The Leaderboard Illusion', alleging private-variant testing
+            and sampling asymmetries on Chatbot Arena; LMArena published a rebuttal.
+          active_through: 12
+      '11':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: LMArena, spun out of UC Berkeley's Chatbot Arena in April 2025, raised a $100M seed at a $600M
+            valuation co-led by a16z and UC Investments.
+          active_through: 12
+      '12':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Meta formed Meta Superintelligence Labs (Jun 30, 2025) under Alexandr Wang and recruited researchers
+            from rival labs with pay packages reported at up to $100M.
+          active_through: 13
+        - event_type: platform_or_supplier
+          description: Meta invested $14.3B for a 49% non-voting stake in Scale AI at a ~$29B valuation; founder Alexandr
+            Wang left to join Meta and Jason Droege became Scale's interim CEO.
+          active_through: 14
+        - event_type: platform_or_supplier
+          description: After the Meta deal, Google was reported to plan cutting ties with Scale AI (~$200M planned 2025
+            spend); OpenAI said it was winding down work with Scale.
+          active_through: 14
+      '13':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 14
+        - event_type: macro_or_capital_markets
+          description: Bootstrapped Surge AI was reported to seek its first outside capital, up to ~$1B, at a $15B+ valuation;
+            Reuters reported it generated more than $1B of revenue in 2024.
+          active_through: 14
+        - event_type: competitive
+          description: Scale AI laid off ~200 staff (14%), mostly in data labeling, and cut 500 contractors; interim
+            CEO Jason Droege said it would add enterprise and government sales staff.
+          active_through: 14
+      '15':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 16
+        - event_type: macro_or_capital_markets
+          description: micro1 raised a $35M Series A led by 01 Advisors at a $500M valuation, reporting ~$50M ARR, up
+            from $7M at the start of 2025.
+          active_through: 16
+        - event_type: macro_or_capital_markets
+          description: Invisible Technologies raised $100M led by Vanara Capital (a TPG spinout) at a valuation above
+            $2B; it reported $134M in 2024 revenue.
+          active_through: 16
+        - event_type: demand_shift
+          description: The Information reported Anthropic leaders discussed spending >$1B on RL environments over a year;
+            Mechanize, Prime Intellect, Surge and Mercor were building environments.
+          active_through: 17
+        - event_type: technology_shift
+          description: 'OpenAI released GDPval: 1,320 expert-built tasks across 44 occupations graded by head-to-head
+            expert comparison, with a 220-task gold subset open-sourced.'
+          active_through: 17
+      '16':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Mercor raised a $350M Series C led by Felicis at a $10B valuation, 5x its Series B valuation;
+            it said it pays contractors over $1.5M per day.
+          active_through: 17
+        - event_type: platform_or_supplier
+          description: Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training
+            of open-weight models such as Qwen-235B-A22B.
+          active_through: 18
+      '19':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: LMArena raised a $150M Series A led by Felicis and UC Investments at a $1.7B post-money valuation,
+            about 3x its May 2025 seed valuation.
+          active_through: 20
+      '20':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 21
+        - event_type: macro_or_capital_markets
+          description: AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an
+            $800M valuation.
+          active_through: 21
+      '21':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Mercor disclosed a breach tied to the LiteLLM PyPI supply-chain compromise; contractors sued,
+            and Meta reportedly paused Mercor contracts indefinitely.
+          active_through: 23
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 22
+    next_id: 1
+    active_events:
+    - description: OpenAI released its o1-preview and o1-mini reasoning models (Sep 12, 2024).
+      through: 5
+    market_changed_month: 4
+    tape_applied_through: 4
+    build_hours: 1375.4
+    build_allocation:
+    - product_id: comparison_app
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      comparison_app:
+        readiness: 0.4
+        quality: 1.0
+    changed_products: []
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: First in his computer-science class at a leading Indian engineering institute and best-dissertation PhD
+      from a top US computer-science program; co-founded and was CTO of a network-search startup acquired by a semiconductor
+      company (2002) and co-founded a music-search startup (2008) later acquired by a music-streaming service; ran recommendation
+      and personalization at a large consumer social network, then was CTO of an Indian online-lodging startup; founded
+      an AI startup that a large technology company acquired within months of founding (2017); led engineering for that
+      company's consumer mobile-payments app in India; VP of Engineering and India site lead at a large cryptocurrency
+      exchange from 2021. Fourth company as founder; the three earlier ones were acquired.
+    status: active
+    annual_salary: 133000.0
+    equity_fraction: 0.472222
+    joined_month: 0
+    skills:
+      engineering: 0.85
+      research: 0.7
+      product_design: 0.7
+      sales: 0.3
+      marketing: 0.3
+      fundraising: 0.6
+      recruiting_leadership: 0.8
+      operations: 0.6
+  - person_id: founder_cto
+    kind: founder
+    role: Head of AI
+    function: engineering_and_product
+    background: PhD in computer science (text analytics and information retrieval) from a European university (2007);
+      senior scientist on web search at a large internet portal, then director of search at a large consumer social network
+      (2012-2015); head of data science at a genomics startup, then senior engineering manager and machine-learning lead
+      at a large technology company and its moonshot lab (2019-2023). First-time founder.
+    status: active
+    annual_salary: 133000.0
+    equity_fraction: 0.472222
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.7
+      product_design: 0.5
+      sales: 0.15
+      marketing: 0.15
+      fundraising: 0.3
+      recruiting_leadership: 0.7
+      operations: 0.3
+  strategy:
+    business_strategy: Ask once and compare answers from many frontier and open AI models side by side for free; users
+      pick the better answer, say why and earn credits. The aggregated judgments produce a model leaderboard and human-preference
+      data for AI builders.
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: comparison_app
+    description: Web product that returns responses from multiple AI models to one prompt, asks the user which response
+      they prefer and why, aggregates the judgments into model rankings, and rewards participation with credits. In closed
+      testing with a few hundred invited users on a small model set; catalog breadth, cash payouts, and abuse controls
+      are not built yet.
+    difficulty_hours: 12000.0
+    effective_hours: 4800.0
+    readiness: 0.4
+    quality: 1.0
+  customer_groups: []
+  offers: []
+  team:
+    headcount:
+      engineering_and_product: 4
+      go_to_market: 0
+      operations_and_admin: 0
+    average_salary:
+      engineering_and_product: 172916.67
+      go_to_market: 0.0
+      operations_and_admin: 0.0
+    strength:
+      engineering_and_product: 0.8
+      go_to_market: 0.3
+      operations_and_admin: 0.3
+    founder_reputation: 0.8
+    morale: 0.8
+    build_hours: 1375.4
+    seller_ftes: 0.09
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.5
+      sell: 0.1
+      raise: 0.1
+      recruit: 0.2
+    headcount_target:
+      engineering_and_product: 6
+      go_to_market: 0
+      operations_and_admin: 0
+    salary_offer:
+      engineering_and_product: 173611.11
+      go_to_market: 141666.67
+      operations_and_admin: 108333.33
+    marketing_spend: 10000.0
+    product_spend: 94000.0
+  financials:
+    cash: 1000000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 205766.67
+    runway_months: 4.9
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 0.944444
+    employees_fraction: 0.055556
+    investors_fraction: 0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'Chatbot Arena / LMSYS (academic): Free crowd-sourced side-by-side model battles producing the
+      most cited public leaderboard; no payouts. First-party assistants (ChatGPT, Gemini, Claude): Keep users inside
+      one continuously improving model; free tiers with huge distribution. Poe (Quora) and multi-model subscription apps:
+      Paid access to many models in one app; monetized by subscription rather than data. Human-preference data vendors
+      (Scale AI and peers): Paid, managed labeling workforces selling RLHF and evaluation data directly to labs. Perplexity
+      and AI answer engines: Consumer AI search that abstracts the model choice away; large consumer AI funding.'
+    events:
+    - OpenAI released its o1-preview and o1-mini reasoning models (Sep 12, 2024).

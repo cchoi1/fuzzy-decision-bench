@@ -1,0 +1,515 @@
+default:
+- clock:
+    company_age_months: 20
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.45
+      founder_co-founder: 0.45
+    pool_fraction: 0.1
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '20':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from
+            33.4%) at unchanged price, plus a computer-use public beta.
+          active_through: 22
+      '21':
+        tam_growth: 1.139
+      '22':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released the full o1 reasoning model and launched ChatGPT Pro at $200/month with unlimited
+            o1 and o1 pro mode.
+          active_through: 24
+        - event_type: competitive
+          description: AI chip startup Tenstorrent raised a $693M Series D at a $2.7B valuation from investors including
+            Samsung Securities, AFW Partners and Bezos Expeditions.
+          active_through: 23
+        - event_type: technology_shift
+          description: DeepSeek open-sourced DeepSeek-V3 (671B-param MoE, 37B active), reporting training on 2.788M H800
+            GPU-hours (~$5.6M).
+          active_through: 24
+        tam_growth: 1.145
+      '23':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: regulatory_decision
+          description: 'BIS issued the AI Diffusion interim final rule: worldwide licensing for advanced AI chips and
+            for weights of closed models trained on >10^26 ops; compliance is due May 15 2025.'
+          active_through: 25
+        - event_type: technology_shift
+          description: DeepSeek released the open R1 reasoning model (Jan 20). On Jan 27 Nvidia fell 17%, losing $589B
+            in market cap, then a record one-day loss.
+          active_through: 25
+        - event_type: platform_or_supplier
+          description: OpenAI, SoftBank, Oracle and MGX announced Stargate, a JV planning $500B of US AI infrastructure
+            over four years, deploying $100B immediately.
+          active_through: 25
+        tam_growth: 1.152
+      '24':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: competitive
+          description: Inference/compute cloud Together AI raised a $305M Series B at a $3.3B valuation, co-led by General
+            Catalyst and Prosperity7, with Nvidia and Salesforce Ventures participating.
+          active_through: 25
+        - event_type: technology_shift
+          description: Anthropic released Claude 3.7 Sonnet (63.7% SWE-bench Verified, 70.3% high-compute; $3/$15) and
+            a research preview of Claude Code, a terminal coding agent.
+          active_through: 26
+        tam_growth: 1.158
+      '25':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: CoreWeave priced its Nasdaq IPO at $40 a share, below its $47-55 range, raising a reported $1.5B,
+            and closed flat at $40 on its first trading day, March 28, 2025.
+          active_through: 26
+        - event_type: technology_shift
+          description: 'Google released Gemini 2.5 Pro Experimental: 1M-token context, 63.8% on SWE-bench Verified with
+            a custom agent, and #1 on LMArena.'
+          active_through: 27
+        tam_growth: 1.308
+      '26':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 27
+        - event_type: technology_shift
+          description: Meta released open-weight Llama 4 Scout and Maverick (17B active params, MoE), distilled from
+            the unreleased 288B-active Llama 4 Behemoth.
+          active_through: 28
+        - event_type: technology_shift
+          description: 'OpenAI launched the API-only GPT-4.1 family: GPT-4.1 at $2/$8 per M tokens, plus mini and nano
+            ($0.10/$0.40).'
+          active_through: 28
+        - event_type: regulatory_decision
+          description: The US required licenses to export Nvidia H20 and equivalent chips to China indefinitely; Nvidia
+            disclosed up to $5.5B of related charges.
+          active_through: 28
+        tam_growth: 1.316
+      '27':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: regulatory_decision
+          description: BIS began rescinding the AI Diffusion Rule two days before compliance was due. It also warned
+            that using Huawei Ascend chips anywhere risks violating US export controls.
+          active_through: 29
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15,
+            and made Claude Code generally available with VS Code/JetBrains integrations.
+          active_through: 29
+        tam_growth: 1.317
+      '28':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: competitive
+          description: OpenAI cut o3 API prices 80%, from $10/$40 to $2/$8 per M input/output tokens, and launched o3-pro
+            at $20/$80.
+          active_through: 29
+        tam_growth: 1.304
+      '29':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 30
+        - event_type: technology_shift
+          description: xAI released Grok 4 and Grok 4 Heavy, trained with RL on its 200k-GPU Colossus cluster, via SuperGrok,
+            a new SuperGrok Heavy tier, and the xAI API.
+          active_through: 31
+        - event_type: regulatory_decision
+          description: Nvidia said the US government had assured it H20 export licenses to China would be granted, reversing
+            April's effective ban; it expected deliveries soon.
+          active_through: 31
+        - event_type: regulatory_decision
+          description: The White House released America's AI Action Plan (90+ actions) with executive orders on fast-tracking
+            data-center permitting and an American AI Exports Program.
+          active_through: 30
+        - event_type: technology_shift
+          description: Moonshot AI released Kimi K2, a 1T-parameter open-weight MoE model (32B active) marketed as 'Open
+            Agentic Intelligence'.
+          active_through: 31
+        tam_growth: 1.16
+      '30':
+        tam_growth: 1.125
+      '31':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 32
+        - event_type: demand_shift
+          description: Oracle reported $455B of remaining performance obligations (+359% YoY) and forecast cloud-infrastructure
+            revenue rising from $18B in FY26 to $144B by FY30.
+          active_through: 33
+        - event_type: competitive
+          description: Inference-chip maker Groq raised a $750M Series E at a $6.9B post-money valuation, up from $2.8B
+            in Aug 2024.
+          active_through: 32
+        - event_type: platform_or_supplier
+          description: Nvidia and OpenAI signed an LOI to deploy at least 10GW of Nvidia systems; Nvidia intends to invest
+            up to $100B as capacity comes online, the first GW on Vera Rubin in 2H 2026.
+          active_through: 33
+        - event_type: competitive
+          description: DeepSeek released V3.2-Exp and cut its API prices by more than 50%, effective immediately.
+          active_through: 32
+        tam_growth: 1.127
+      '32':
+        financing_climate: active
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake
+            if milestones are met.
+          active_through: 34
+        - event_type: platform_or_supplier
+          description: Anthropic agreed to use up to 1M Google Cloud TPUs (>1GW online in 2026), a deal worth tens of
+            billions of dollars, alongside Amazon Trainium and Nvidia GPUs.
+          active_through: 34
+        - event_type: competitive
+          description: Inference platform Fireworks AI raised a $250M Series C at a $4B valuation (Lightspeed, Index,
+            Evantic), reporting >$280M annualized revenue.
+          active_through: 33
+        tam_growth: 1.128
+      '33':
+        financing_climate: active
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: Anthropic committed to $30B of Azure compute (up to 1GW on Nvidia Grace Blackwell/Vera Rubin).
+            Nvidia committed up to $10B and Microsoft up to $5B in Anthropic.
+          active_through: 35
+        - event_type: demand_shift
+          description: Nvidia reported Q3 FY26 revenue of $57.0B (+62% YoY), data center $51.2B, and guided Q4 to $65B;
+            Huang said cloud GPUs were sold out.
+          active_through: 35
+        - event_type: platform_or_supplier
+          description: Anthropic released Claude Opus 4.5, leading SWE-bench Verified, priced at $5/$25 per M tokens
+            versus $15/$75 for Opus 4.
+          active_through: 35
+        tam_growth: 1.107
+      '34':
+        financing_climate: active
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini
+            3 Pro, following a reported internal 'code red' memo.
+          active_through: 36
+        - event_type: competitive
+          description: Nvidia signed a ~$20B non-exclusive license for Groq's inference technology; Groq founder Jonathan
+            Ross and president Sunny Madra joined Nvidia while Groq stays independent.
+          active_through: 35
+        tam_growth: 1.11
+      '35':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.
+          active_through: 37
+        - event_type: competitive
+          description: Inference platform Baseten raised a $300M Series E at a $5B valuation, led by IVP and CapitalG,
+            with Nvidia participating.
+          active_through: 36
+        tam_growth: 1.286
+      '36':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 37
+        - event_type: competitive
+          description: AI chip startup MatX raised a $500M Series B led by Jane Street and Situational Awareness.
+          active_through: 37
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 4.6 at $5/$25 with a 1M-token context beta, top Terminal-Bench
+            2.0 score, and agent teams in Claude Code.
+          active_through: 38
+        tam_growth: 1.291
+      '37':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: regulatory_decision
+          description: After a Feb 2026 US export license and Chinese approval, Nvidia said at GTC it had H200 purchase
+            orders from China and was restarting production. The US takes 25% of sales; volumes are capped.
+          active_through: 39
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 38
+        tam_growth: 1.296
+      '38':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft,
+            Apple, Google and AWS access via Project Glasswing.
+          active_through: 40
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting
+            82.7% on Terminal-Bench 2.0.
+          active_through: 40
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 39
+        tam_growth: 1.249
+      '39':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B.
+            It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.
+          active_through: 40
+        tam_growth: 1.25
+      '40':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 41
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 41
+        - event_type: competitive
+          description: Baseten raised a $1.5B Series F at $13B (Altimeter, Conviction, Spark), its 4th raise in 18 months,
+            citing 20x revenue and 40x inference-volume growth in a year.
+          active_through: 41
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 41
+        tam_growth: 1.082
+      '41':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Fireworks AI raised a $1.505B Series D at $17.5B (Atreides, Index, TCV; Nvidia participating),
+            reporting >$1B annualized revenue and 40T+ tokens/day.
+          active_through: 42
+        - event_type: technology_shift
+          description: Thinking Machines Lab released Inkling, a 975B-parameter model under the Apache license (Jul 15),
+            followed by 276B-parameter Inkling Small (Jul 31).
+          active_through: 43
+        - event_type: competitive
+          description: Inference-chip startup Etched raised a $300M Series C at $10.3B led by Sequoia (a16z, Jane Street,
+            SK Hynix), about double its $5B valuation of Dec 2025.
+          active_through: 42
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 42
+        tam_growth: 1.091
+      '42':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: demand_shift
+          description: Nvidia reported Q2 FY27 revenue of $96.2B (+106% YoY), data center $89.0B (+117%), and guided
+            Q3 to $108B.
+          active_through: 44
+        - event_type: platform_or_supplier
+          description: Nvidia is investing $3.5B in MediaTek, which will design custom AI chips for hyperscalers and
+            AI firms using Nvidia NVLink Fusion to connect to Nvidia-based data centers.
+          active_through: 44
+        tam_growth: 1.1
+    next_id: 1
+    active_events:
+    - description: Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%)
+        at unchanged price, plus a computer-use public beta.
+      through: 22
+    market_changed_month: 20
+    tape_applied_through: 20
+    build_hours: 743.9
+    build_allocation:
+    - product_id: model_router_api
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      model_router_api:
+        readiness: 0.55
+        quality: 1.3
+    changed_products: []
+    group_accounts:
+      developers: 250000.0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: Co-founded a leading NFT marketplace and was its CTO; that company was valued at $13.3B in its January
+      2022 round. In April 2023 launched an open-source browser extension that let users choose which AI model a web
+      app uses, the precursor of this company, which he started in early 2023 as a single API across many model providers.
+    status: active
+    annual_salary: 150000.0
+    equity_fraction: 0.45
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.1
+      product_design: 0.7
+      sales: 0.3
+      marketing: 0.5
+      fundraising: 0.7
+      recruiting_leadership: 0.7
+      operations: 0.5
+  - person_id: founder_co-founder
+    kind: founder
+    role: Co-founder
+    function: engineering_and_product
+    background: Engineer. Co-founded an open-source framework for building browser extensions (2022-2023), after a year
+      as a founding engineer at an early-stage startup (2021-2022); studied at a US technical university. Co-founded
+      this company in early 2023.
+    status: active
+    annual_salary: 150000.0
+    equity_fraction: 0.45
+    joined_month: 0
+    skills:
+      engineering: 0.6
+      research: 0.1
+      product_design: 0.5
+      sales: 0.2
+      marketing: 0.3
+      fundraising: 0.25
+      recruiting_leadership: 0.35
+      operations: 0.3
+  strategy:
+    business_strategy: A single standards-compatible API that routes developers and companies across hundreds of LLMs
+      from many providers, with unified billing and fallback; the company earns a fee on the inference spend it routes.
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: model_router_api
+    description: Unified API and marketplace for routing requests across LLM providers.
+    difficulty_hours: 6000.0
+    effective_hours: 3300.0
+    readiness: 0.55
+    quality: 1.3
+  customer_groups:
+  - group_id: developers
+    description: Developers and AI applications, from indie developers to coding agents and browser assistants
+    customer_unit: account
+    tam_annual_usd: 1000000000.0
+    sales_cycle_months: 0.25
+    decisions_per_seller: 30.0
+  offers:
+  - offer_id: offer_model_router_api_developers
+    product_id: model_router_api
+    group_id: developers
+    price: 5.0
+    price_basis: recurring
+    pricing_structure: usage
+    motion: self_serve
+    retired: false
+    lead_rate: 6819.9
+    referral_rate: 0.5
+    win_rate: 0.3
+    churn_rate: 0.05
+    pipeline: 0
+    paying_customers: 8333
+    new_customers: 3295
+    churned_customers: 416
+    starting_revenue_per_customer: 5.0
+    expansion_rate: 0.01
+    monthly_revenue: 41665.0
+    gross_margin: 0.8
+    top_blockers: []
+  team:
+    headcount:
+      engineering_and_product: 2
+      go_to_market: 0
+      operations_and_admin: 1
+    average_salary:
+      engineering_and_product: 266666.67
+      go_to_market: 0.0
+      operations_and_admin: 141666.67
+    strength:
+      engineering_and_product: 0.75
+      go_to_market: 0.3
+      operations_and_admin: 0.5
+    founder_reputation: 0.85
+    morale: 0.8
+    build_hours: 743.9
+    seller_ftes: 0.2
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.5
+      sell: 0.2
+      raise: 0.1
+      recruit: 0.1
+    headcount_target:
+      engineering_and_product: 2
+      go_to_market: 0
+      operations_and_admin: 1
+    salary_offer:
+      engineering_and_product: 266666.67
+      go_to_market: 187500.0
+      operations_and_admin: 141666.67
+    marketing_spend: 20000.0
+    product_spend: 135500.0
+  financials:
+    cash: 900000.0
+    monthly_revenue: 41665.0
+    arr: 499980.0
+    monthly_net_burn: 224168.0
+    runway_months: 4.0
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 0.9
+    employees_fraction: 0.1
+    investors_fraction: 0.0
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 0.0
+    last_post_money: null
+    rounds: []
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'Cloud model marketplaces (e.g. AWS Bedrock): Multi-model access bundled with a cloud provider.
+      Open-source LLM gateways: Self-hosted routing proxies.'
+    events:
+    - Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%) at unchanged
+      price, plus a computer-use public beta.

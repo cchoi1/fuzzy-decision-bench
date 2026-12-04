@@ -1,0 +1,4357 @@
+{
+ "company": "windsurf",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "env": "startup_v11",
+ "opening": {
+  "clock": {
+   "company_age_months": 45
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "strategy": {
+   "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "CEO",
+    "function": "engineering_and_product",
+    "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+    "status": "active",
+    "annual_salary": 200000.0,
+    "equity_fraction": 0.2,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.5,
+     "product_design": 0.65,
+     "sales": 0.55,
+     "marketing": 0.5,
+     "fundraising": 0.8,
+     "recruiting_leadership": 0.7,
+     "operations": 0.6
+    }
+   },
+   {
+    "person_id": "founder_president",
+    "kind": "founder",
+    "role": "President",
+    "function": "engineering_and_product",
+    "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+    "status": "active",
+    "annual_salary": 200000.0,
+    "equity_fraction": 0.2,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.7,
+     "research": 0.4,
+     "product_design": 0.65,
+     "sales": 0.5,
+     "marketing": 0.45,
+     "fundraising": 0.55,
+     "recruiting_leadership": 0.6,
+     "operations": 0.5
+    }
+   }
+  ],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 60,
+    "go_to_market": 15,
+    "operations_and_admin": 3
+   },
+   "average_salary": {
+    "engineering_and_product": 261827.96,
+    "go_to_market": 179444.44,
+    "operations_and_admin": 175000.0
+   },
+   "strength": {
+    "engineering_and_product": 0.8,
+    "go_to_market": 0.7,
+    "operations_and_admin": 0.5
+   },
+   "morale": 0.8,
+   "founder_reputation": 0.85,
+   "build_hours": 16777.5,
+   "seller_ftes": 21.42
+  },
+  "products": [
+   {
+    "product_id": "ide_assistant",
+    "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+    "difficulty_hours": 60000.0,
+    "effective_hours": 54000.0,
+    "readiness": 0.9,
+    "quality": 1.55
+   },
+   {
+    "product_id": "agentic_ide",
+    "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+    "difficulty_hours": 30000.0,
+    "effective_hours": 15000.0,
+    "readiness": 0.5,
+    "quality": 1.4
+   }
+  ],
+  "customer_groups": [
+   {
+    "group_id": "consumer",
+    "description": "Individual developers",
+    "customer_unit": "person",
+    "tam_annual_usd": 3000000000.0,
+    "sales_cycle_months": 0.1,
+    "decisions_per_seller": 40.0
+   },
+   {
+    "group_id": "enterprise",
+    "description": "Large enterprises",
+    "customer_unit": "company",
+    "tam_annual_usd": 8000000000.0,
+    "sales_cycle_months": 6.0,
+    "decisions_per_seller": 4.0
+   }
+  ],
+  "offers": [
+   {
+    "offer_id": "offer_ide_assistant_consumer",
+    "product_id": "ide_assistant",
+    "group_id": "consumer",
+    "price": 10.0,
+    "price_basis": "recurring",
+    "pricing_structure": "flat",
+    "motion": "self_serve",
+    "retired": false,
+    "lead_rate": 1000.0,
+    "referral_rate": 0.05,
+    "win_rate": 0.3,
+    "churn_rate": 0.08,
+    "pipeline": 0,
+    "paying_customers": 0,
+    "new_customers": 0,
+    "churned_customers": 0,
+    "starting_revenue_per_customer": 10.0,
+    "expansion_rate": 0.0,
+    "monthly_revenue": 0.0,
+    "gross_margin": 0.85,
+    "top_blockers": []
+   },
+   {
+    "offer_id": "offer_ide_assistant_enterprise",
+    "product_id": "ide_assistant",
+    "group_id": "enterprise",
+    "price": 24.0,
+    "price_basis": "recurring",
+    "pricing_structure": "per_seat",
+    "motion": "sold",
+    "retired": false,
+    "lead_rate": 365.0,
+    "referral_rate": 0.01,
+    "win_rate": 0.2,
+    "churn_rate": 0.008,
+    "pipeline": 562,
+    "paying_customers": 1000,
+    "new_customers": 75,
+    "churned_customers": 8,
+    "starting_revenue_per_customer": 833.33,
+    "expansion_rate": 0.015,
+    "monthly_revenue": 833333.33,
+    "gross_margin": 0.6,
+    "top_blockers": []
+   }
+  ],
+  "customer_deals": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "plan": {
+   "founder_focus": {
+    "build": 0.35,
+    "sell": 0.2,
+    "raise": 0.05,
+    "recruit": 0.1
+   },
+   "build_focus": [
+    {
+     "product_id": "ide_assistant",
+     "target": "Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers",
+     "share": 0.5
+    },
+    {
+     "product_id": "agentic_ide",
+     "target": "Prepare the agentic IDE and its agent (multi-file edits and terminal commands) for a public launch to all developers: stability, onboarding and performance on large codebases",
+     "share": 0.5
+    }
+   ],
+   "headcount_target": {
+    "engineering_and_product": 91,
+    "go_to_market": 24,
+    "operations_and_admin": 3
+   },
+   "salary_offer": {
+    "engineering_and_product": 261827.96,
+    "go_to_market": 182638.89,
+    "operations_and_admin": 175000.0
+   },
+   "marketing_spend": 500000.0,
+   "product_spend": 5500000.0
+  },
+  "financials": {
+   "cash": 200000000.0,
+   "monthly_revenue": 833333.33,
+   "arr": 9999999.96,
+   "monthly_net_burn": 7549634.42,
+   "runway_months": 26.5,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "financial_history": [],
+  "cap_table": {
+   "stage": "series_c",
+   "founders_fraction": 0.4,
+   "employees_fraction": 0.15,
+   "investors_fraction": 0.45,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 243000000.0,
+   "last_post_money": 1250000000.0,
+   "rounds": [
+    {
+     "stage": "seed",
+     "instrument": "priced",
+     "closed_month": 6,
+     "amount": 3000000.0,
+     "valuation": null
+    },
+    {
+     "stage": "series_a",
+     "instrument": "priced",
+     "closed_month": 15,
+     "amount": 25000000.0,
+     "valuation": null
+    },
+    {
+     "stage": "series_b",
+     "instrument": "priced",
+     "closed_month": 36,
+     "amount": 65000000.0,
+     "valuation": 435000000.0
+    },
+    {
+     "stage": "series_c",
+     "instrument": "priced",
+     "closed_month": 43,
+     "amount": 150000000.0,
+     "valuation": 1100000000.0
+    }
+   ]
+  },
+  "market": {
+   "financing_climate": 0.5,
+   "sector_heat": 0.6,
+   "competitor_summary": "GitHub Copilot: Coding assistant bundled with GitHub and Microsoft developer tools. Cursor (Anysphere): AI-native fork of VS Code with agentic editing.",
+   "events": [
+    "On Oct 3, 2024 Poolside, which trains its own foundation models for software development, raised a $500M Series B at a $3B valuation led by Bain Capital Ventures, before launching a commercial product; its total funding reached $626M.",
+    "On Oct 29, 2024 GitHub made Copilot multi-model, letting developers choose Anthropic's Claude 3.5 Sonnet, Google's Gemini 1.5 Pro or OpenAI's o1-preview and o1-mini besides GPT-4o, rolling out first in Copilot Chat.",
+    "Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%) at unchanged price, plus a computer-use public beta."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 91,
+       "go_to_market": 24,
+       "operations_and_admin": 3
+      },
+      "salary_offer": {
+       "engineering_and_product": 261827.96,
+       "go_to_market": 182638.89,
+       "operations_and_admin": 175000.0
+      },
+      "marketing_spend": 500000.0,
+      "product_spend": 5500000.0
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Launch the agentic IDE to all developers with no waitlist and keep improving its agent (codebase understanding, tool use, awareness of in-editor actions), next-intent edit predictions, a command mode for large edits and file generation, and autocomplete; keep the IDE and core agent features free with a trial of premium features",
+       "share": 0.5
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers",
+       "share": 0.5
+      }
+     ]
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Most build work this month went into the core IDE assistant and the new agentic IDE, both in ways that are well-aligned with product needs, so efficiency is around or slightly above 1.0. Hiring continues at a healthy but not hyper-aggressive pace for a ~80-person Series C company, with several senior engineering and GTM additions and no notable departures. Product quality perceptions do not materially change this month because there is no new customer evidence of shifting win rates or churn despite competitor activity. Morale and functional strengths remain high, though the absence of executives means founders are carrying a heavy management load as headcount grows.\ncommercial: The IDE assistant products remain stable in quality and positioning, with no major changes to pricing, motion, or market dynamics this month that would warrant large adjustments to commercial rates. Go-to-market headcount has increased slightly, but new hires are still ramping, so effective selling capacity and lead generation are only marginally affected. Enterprise penetration is still low relative to the TAM, and the consumer Pro tier remains early with no paying consumer customers recorded, so both offers continue operating under their previous lead, win, and retention dynamics. As a result, commercial parameters are largely carried forward with evidence updated to reflect the current team and product context.\ncapital: There is no active fundraising or sale process this month (`fundraising.process` is null), and the company recently closed a large Series C three months ago with over 24 months of runway, so management is not in market. In the current selective but positive financing environment, investors are more likely to observe progress than to preempt another round so soon at an already rich valuation relative to ARR. There is no sign of distress or a formal sale exploration that would attract acquisition bids. As a result, no new investment or acquisition offers materialize and there are no process updates or counter-negotiations this month.",
+   "one_time": 251162.637,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 46
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 65,
+      "go_to_market": 17,
+      "operations_and_admin": 3
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.95999999996,
+      "go_to_market": 179820.2576470588,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.7,
+      "operations_and_admin": 0.5
+     },
+     "morale": 0.8,
+     "founder_reputation": 0.85,
+     "build_hours": 16777.5,
+     "seller_ftes": 21.42
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 62808.2,
+      "readiness": 1.0,
+      "quality": 1.55
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 22969.3,
+      "readiness": 0.7656,
+      "quality": 1.4
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 1000.0,
+      "referral_rate": 0.05,
+      "win_rate": 0.3,
+      "churn_rate": 0.08,
+      "pipeline": 0,
+      "paying_customers": 300,
+      "new_customers": 300,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 3000.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.1
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 365.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.2,
+      "churn_rate": 0.008,
+      "pipeline": 851,
+      "paying_customers": 1009,
+      "new_customers": 17,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 853233.27,
+      "gross_margin": 0.6,
+      "top_blockers": [],
+      "advantage": 0.1
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.35,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.1
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Launch the agentic IDE to all developers with no waitlist and keep improving its agent (codebase understanding, tool use, awareness of in-editor actions), next-intent edit predictions, a command mode for large edits and file generation, and autocomplete; keep the IDE and core agent features free with a trial of premium features",
+       "share": 0.5
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers",
+       "share": 0.5
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 91,
+      "go_to_market": 24,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 192035751.15,
+     "monthly_revenue": 856233.27,
+     "arr": 10274799.24,
+     "monthly_net_burn": 7964248.85,
+     "runway_months": 24.1,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "GitHub Copilot: Coding assistant bundled with GitHub and Microsoft developer tools. Cursor (Anysphere): AI-native fork of VS Code with agentic editing.",
+     "events": [
+      "On Oct 3, 2024 Poolside, which trains its own foundation models for software development, raised a $500M Series B at a $3B valuation led by Bain Capital Ventures, before launching a commercial product; its total funding reached $626M.",
+      "On Oct 29, 2024 GitHub made Copilot multi-model, letting developers choose Anthropic's Claude 3.5 Sonnet, Google's Gemini 1.5 Pro or OpenAI's o1-preview and o1-mini besides GPT-4o, rolling out first in Copilot Chat.",
+      "Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%) at unchanged price, plus a computer-use public beta."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product_id": "agentic_ide",
+       "group_id": "consumer",
+       "price": 15.0,
+       "price_basis": "recurring",
+       "pricing_structure": "flat",
+       "motion": "self_serve"
+      }
+     },
+     {
+      "name": "set_offer",
+      "args": {
+       "offer_id": "offer_ide_assistant_consumer",
+       "retired": true
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Product work this month stayed focused on maturing the agentic IDE and keeping the IDE extensions strong for enterprises, but without clearly defined customer blockers, so I treated progress as solid but not maximally leveraged. Hiring continued at a high-growth but realistic pace given strong cash, brand, and compensation, with no notable attrition as morale remains high. There were no strategy changes or discrete research results that would visibly shift product quality or team condition this month. Product quality ratings therefore stay where they were, pending future evidence from customer behavior or resolved blockers.\ncommercial: The company has retired its original consumer IDE-assistant plan and is now routing self-serve demand to the new agentic IDE, so self-serve leads should stay in the same order of magnitude but convert worse while the new product is still early. Enterprise sales remain solid with many accounts reached and low churn, but new Copilot, ChatGPT Pro and Claude 3.5 releases raise price and quality expectations, modestly pressuring win rates and introducing clearer competitive blockers. The retired consumer offer will no longer see paid acquisition or referrals, and its remaining customers will simply churn down over time. No new named deals or group-sizings arise this month, so changes are confined to offer-level rates and competitive context.\ncapital: There is no active fundraising or sale process this month: `fundraising.process` is null and there are no existing investor offers under negotiation. The company recently closed a large Series C, has over $180M in cash, and more than 22 months of runway, so it is not under pressure to raise or sell now. Management\u2019s actions this month were exclusively around product and go-to-market (retiring the legacy consumer assistant offer and launching the agentic IDE offer) rather than capital formation. Accordingly, no new investor or acquisition interest is triggered this month, and no capital-related negotiations occur.",
+   "one_time": 290436.831,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 47
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 71,
+      "go_to_market": 19,
+      "operations_and_admin": 3
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 180116.9557894737,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.7,
+      "operations_and_admin": 0.5
+     },
+     "morale": 0.8,
+     "founder_reputation": 0.85,
+     "build_hours": 18161.5,
+     "seller_ftes": 24.22
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 70526.8,
+      "readiness": 1.0,
+      "quality": 1.55
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 31142.0,
+      "readiness": 1.0,
+      "quality": 1.4
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.08,
+      "pipeline": 0,
+      "paying_customers": 276,
+      "new_customers": 0,
+      "churned_customers": 24,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 2760.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.1
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 380.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.008,
+      "pipeline": 1145,
+      "paying_customers": 1018,
+      "new_customers": 17,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 873331.92,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Hard ROI and feature differentiation vs GitHub Copilot, which is tightly bundled with GitHub and VS Code",
+       "Perceived model-quality gap vs ChatGPT Pro and Claude 3.5 for complex reasoning and code understanding",
+       "Concerns about inference cost and complexity of large-scale self-hosted or on-prem deployments"
+      ],
+      "advantage": 0.1
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 1000.0,
+      "referral_rate": 0.05,
+      "win_rate": 0.2,
+      "churn_rate": 0.09,
+      "pipeline": 0,
+      "paying_customers": 200,
+      "new_customers": 200,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 3000.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Agentic multi-file edits and IDE experience are still early and less polished than Cursor and Copilot-based workflows",
+       "Friction and risk perceived in switching primary IDE or setting up a separate AI IDE alongside existing tools",
+       "Unclear differentiated value vs simply using Copilot, Cursor, or ChatGPT/Claude alongside a standard VS Code setup"
+      ],
+      "advantage": -0.2
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.35,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.1
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Launch the agentic IDE to all developers with no waitlist and keep improving its agent (codebase understanding, tool use, awareness of in-editor actions), next-intent edit predictions, a command mode for large edits and file generation, and autocomplete; keep the IDE and core agent features free with a trial of premium features",
+       "share": 0.5
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers",
+       "share": 0.5
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 91,
+      "go_to_market": 24,
+      "operations_and_admin": 3
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 183840258.74,
+     "monthly_revenue": 879091.92,
+     "arr": 10549103.04,
+     "monthly_net_burn": 8195492.41,
+     "runway_months": 22.4,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "During this period, Anthropic upgraded Claude 3.5 Sonnet, OpenAI launched ChatGPT Pro with full o1 access, and GitHub introduced Copilot Free inside VS Code using Claude 3.5 Sonnet or GPT-4o, which together raise the baseline expectations for quality and lower the perceived price of strong coding assistance, intensifying head-to-head comparisons and making differentiation and ROI vs Copilot- and LLM-centric workflows a more frequent blocker in both self-serve and enterprise sales.",
+     "events": [
+      "Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%) at unchanged price, plus a computer-use public beta.",
+      "OpenAI released the full o1 reasoning model and launched ChatGPT Pro at $200/month with unlimited o1 and o1 pro mode.",
+      "GitHub launched Copilot Free in VS Code: 2,000 code completions and 50 chat messages per month, with Claude 3.5 Sonnet or GPT-4o."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 132,
+       "go_to_market": 34,
+       "operations_and_admin": 5
+      }
+     },
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.1
+     }
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product_id": "agentic_ide",
+       "customer": "Small teams and startups",
+       "customer_unit": "company",
+       "price": 35.0,
+       "price_basis": "recurring",
+       "pricing_structure": "per_seat",
+       "motion": "self_serve"
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Engineering effort was split between improving the mature IDE extensions for enterprises and rapidly iterating on the new agentic IDE, with most work aimed at real customer blockers, so build efficiency is around normal to slightly above for the more focused work. Hiring continued at a healthy Series C pace given strong brand, generous compensation, and many open roles, with only minimal voluntary attrition. No major customer blockers were fully resolved this month, so product quality levels remain unchanged despite competitive pressure. Team morale and functional strengths stay high, supported by ample runway and sufficient founder time to run a ~100-person organization.\ncommercial: Enterprise IDE-assistant dynamics are largely unchanged: modestly more sellers work a still-low-penetration enterprise pool, so outbound leads tick up slightly while the same Copilot/LLM and self-hosting blockers keep win rate, churn, and expansion near prior levels. The agentic IDE, by contrast, shipped concrete improvements to multi-file edits, IDE UX, and positioning, which removes two earlier top blockers and supports higher conversion, lower churn, and somewhat stronger word of mouth for individual buyers. Marketing spend is now split between the individual and new small-teams agentic IDE offers, so self-serve leads shift: mature individual campaigns see sublinear declines in leads on half the spend, while the new SMB/startup plan starts with lower awareness and more modest lead volume. A new small-teams/startups customer group is sized as a subset of the broader developer base with SMB-like buying behavior and a roughly $1B annual TAM for AI coding IDE tooling.\ncapital: There is no active fundraising or sale process, and the company recently closed a large Series C with over 20 months of runway, so management is not in the market for new capital. Growth is solid but not explosive enough, in a merely selective funding climate, to trigger a likely pre-emptive Series D or serious acquisition bid at or above the last round valuation. Investors and potential acquirers will mostly watch progress rather than move now. As a result, no new offers or process updates occur this month.",
+   "one_time": 316686.831,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 48
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 76,
+      "go_to_market": 21,
+      "operations_and_admin": 4
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.96000000002,
+      "go_to_market": 180357.14,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.7,
+      "operations_and_admin": 0.5
+     },
+     "morale": 0.8,
+     "founder_reputation": 0.85,
+     "build_hours": 19798.1,
+     "seller_ftes": 27.02
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 80425.9,
+      "readiness": 1.0,
+      "quality": 1.55
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 40051.1,
+      "readiness": 1.0,
+      "quality": 1.4
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.08,
+      "pipeline": 0,
+      "paying_customers": 254,
+      "new_customers": 0,
+      "churned_customers": 22,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 2540.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.1
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 400.0,
+      "referral_rate": 0.01,
+      "win_rate": 0.18,
+      "churn_rate": 0.008,
+      "pipeline": 1447,
+      "paying_customers": 1030,
+      "new_customers": 20,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 896132.43,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Hard ROI and feature differentiation vs GitHub Copilot, which is tightly bundled with GitHub and VS Code",
+       "Perceived model-quality gap vs ChatGPT Pro and Claude 3.5 for complex reasoning and code understanding",
+       "Concerns about inference cost and complexity of large-scale self-hosted or on-prem deployments"
+      ],
+      "advantage": 0.1
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 650.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.25,
+      "churn_rate": 0.07,
+      "pipeline": 0,
+      "paying_customers": 352,
+      "new_customers": 166,
+      "churned_customers": 14,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 5280.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Friction and risk perceived in switching primary IDE or setting up a separate AI IDE alongside existing tools"
+      ],
+      "advantage": -0.2
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 35.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 350.0,
+      "referral_rate": 0.03,
+      "win_rate": 0.18,
+      "churn_rate": 0.08,
+      "pipeline": 117,
+      "paying_customers": 41,
+      "new_customers": 41,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 210.0,
+      "expansion_rate": 0.005,
+      "monthly_revenue": 8610.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Friction and perceived risk in having a whole team adopt a new AI IDE or add a second IDE alongside existing tools",
+       "Preference for existing Copilot/Cursor setups at the individual developer level, reducing urgency to move to a team-wide agentic IDE"
+      ],
+      "advantage": -0.2
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.2,
+      "raise": 0.05,
+      "recruit": 0.1
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Launch the agentic IDE to all developers with no waitlist and keep improving its agent (codebase understanding, tool use, awareness of in-editor actions), next-intent edit predictions, a command mode for large edits and file generation, and autocomplete; keep the IDE and core agent features free with a trial of premium features",
+       "share": 0.5
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers",
+       "share": 0.5
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 132,
+      "go_to_market": 34,
+      "operations_and_admin": 5
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 175441601.88,
+     "monthly_revenue": 912562.43,
+     "arr": 10950749.16,
+     "monthly_net_burn": 8398656.86,
+     "runway_months": 20.9,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "During this period, Anthropic upgraded Claude 3.5 Sonnet, OpenAI launched ChatGPT Pro with full o1 access, and GitHub introduced Copilot Free inside VS Code using Claude 3.5 Sonnet or GPT-4o, which together raise the baseline expectations for quality and lower the perceived price of strong coding assistance, intensifying head-to-head comparisons and making differentiation and ROI vs Copilot- and LLM-centric workflows a more frequent blocker in both self-serve and enterprise sales.",
+     "events": [
+      "OpenAI released the full o1 reasoning model and launched ChatGPT Pro at $200/month with unlimited o1 and o1 pro mode.",
+      "GitHub launched Copilot Free in VS Code: 2,000 code completions and 50 chat messages per month, with Claude 3.5 Sonnet or GPT-4o.",
+      "Anysphere, maker of the Cursor AI code editor, announced a $105M Series B led by Thrive Capital and Andreessen Horowitz with Benchmark, at a reported $2.6B valuation."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 150000000.0,
+       "ask_valuation": 2700000000.0
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.195,
+      "sell": 0.13,
+      "recruit": 0.065,
+      "raise": 0.4
+     }
+    }
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Engineering time on the IDE extensions is tightly focused on the main enterprise blockers and is well supported by substantial product spend, so it converts into progress efficiently. Work on the agentic IDE is somewhat diffused across launch/readiness and multiple feature tracks, only partially addressing the current adoption blockers, so it is moderately less efficient. Product quality for both offerings appears stable: no new blockers were fully resolved and customer metrics show steady but not dramatically changing win rates or churn. Heavy founder focus on fundraising with no executive layer slightly strains organizational bandwidth, leading to a small softening in functional strength and morale, but hiring continues at a healthy pace for a ~100-person, well-funded Series C company.\ncommercial: Enterprise IDE extensions saw meaningful product work land this month that directly addressed prior blockers around ROI vs Copilot, model quality vs frontier chatbots, and self-hosting cost/complexity, so their win rate, churn, expansion, and margin improve modestly despite intensifying competition from GitHub, OpenAI, and Anthropic. The agentic IDE continues to be held back primarily by friction in switching IDEs, but resolving the explicit 'preference for existing Copilot/Cursor setups' blocker for teams slightly boosts win rates and retention in the small-team offer while leaving the consumer offer mostly constrained by switching risk. Lead volumes for all offers are kept close to observed history, adjusted only where seller headcount changed, and self-serve inflow is judged from current marketing spend with no extra lift attributed to broader category growth. No new named deals or customer groups were added this month, and there were no discrete competitive shocks beyond the already-assumed elevated baseline, so competition and group sizing remain unchanged.\ncapital: The company is trying to raise another very large round only a few quarters after a $150M Series C at a $1.1B pre-money, now asking $150M at a $2.7B pre despite modest ARR growth and increasing competitive pressure from Copilot and foundation-model vendors. That ask is ahead of what the current $11.5M ARR, ~56% annualized growth, and recent progress alone would justify, but strong founder reputation, solid enterprise traction, and continued AI sector interest still attract several late-stage and crossover investors into diligence. Given 40% founder time on fundraising and ample runway, the process is active but investors are cautious on price, so no one rushes to issue a term sheet in the first month. The raise therefore continues with a moderate but not competitive investor set engaged, and price/size pressure is likely later in the process.",
+   "one_time": 223766.8035,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 49
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 80,
+      "go_to_market": 22,
+      "operations_and_admin": 4
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.96000000002,
+      "go_to_market": 180460.85590909093,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.79,
+      "go_to_market": 0.69,
+      "operations_and_admin": 0.49
+     },
+     "morale": 0.78,
+     "founder_reputation": 0.85,
+     "build_hours": 21131.3,
+     "seller_ftes": 29.67
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 92048.1,
+      "readiness": 1.0,
+      "quality": 1.55
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 48503.6,
+      "readiness": 1.0,
+      "quality": 1.4
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.08,
+      "pipeline": 0,
+      "paying_customers": 234,
+      "new_customers": 0,
+      "churned_customers": 20,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 2340.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.1
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 430.0,
+      "referral_rate": 0.012,
+      "win_rate": 0.21,
+      "churn_rate": 0.007,
+      "pipeline": 1770,
+      "paying_customers": 1047,
+      "new_customers": 24,
+      "churned_customers": 7,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.018,
+      "monthly_revenue": 926062.89,
+      "gross_margin": 0.61,
+      "top_blockers": [
+       "Hard to justify adopting or expanding a separate coding assistant when many developers already have GitHub Copilot (including new Copilot Free) bundled into their workflows",
+       "Perception that general-purpose tools like ChatGPT Pro and Claude already cover most advanced coding and reasoning needs, reducing urgency for a dedicated coding assistant vendor",
+       "Procurement and security friction of adding a new AI vendor versus expanding existing Microsoft/GitHub or hyperscaler relationships"
+      ],
+      "advantage": 0.1
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 650.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.27,
+      "churn_rate": 0.065,
+      "pipeline": 0,
+      "paying_customers": 512,
+      "new_customers": 182,
+      "churned_customers": 22,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 7680.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Friction and risk perceived in switching primary IDE or setting up a separate AI IDE alongside existing tools"
+      ],
+      "advantage": -0.2
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 35.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 350.0,
+      "referral_rate": 0.03,
+      "win_rate": 0.21,
+      "churn_rate": 0.07,
+      "pipeline": 156,
+      "paying_customers": 105,
+      "new_customers": 66,
+      "churned_customers": 2,
+      "starting_revenue_per_customer": 210.0,
+      "expansion_rate": 0.007,
+      "monthly_revenue": 22107.33,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Friction and perceived risk in having a whole team adopt a new AI IDE or add a second IDE alongside existing tools"
+      ],
+      "advantage": -0.2
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 150000000.0,
+      "ask_valuation": 2700000000.0,
+      "deadline_month": 51,
+      "investors_engaged": 6,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.195,
+      "sell": 0.13,
+      "raise": 0.4,
+      "recruit": 0.065
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Launch the agentic IDE to all developers with no waitlist and keep improving its agent (codebase understanding, tool use, awareness of in-editor actions), next-intent edit predictions, a command mode for large edits and file generation, and autocomplete; keep the IDE and core agent features free with a trial of premium features",
+       "share": 0.5
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers",
+       "share": 0.5
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 132,
+      "go_to_market": 34,
+      "operations_and_admin": 5
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 167041957.27,
+     "monthly_revenue": 958190.22,
+     "arr": 11498282.64,
+     "monthly_net_burn": 8399644.61,
+     "runway_months": 19.9,
+     "revenue_growth_3m": 0.0382,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 958190.22,
+      "arr": 11498282.64,
+      "monthly_net_burn": 8399644.61,
+      "cash": 167041957.27,
+      "total_headcount": 108,
+      "paying_customers": 1898
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "During this period, Anthropic upgraded Claude 3.5 Sonnet, OpenAI launched ChatGPT Pro with full o1 access, and GitHub introduced Copilot Free inside VS Code using Claude 3.5 Sonnet or GPT-4o, which together raise the baseline expectations for quality and lower the perceived price of strong coding assistance, intensifying head-to-head comparisons and making differentiation and ROI vs Copilot- and LLM-centric workflows a more frequent blocker in both self-serve and enterprise sales.",
+     "events": [
+      "OpenAI released the full o1 reasoning model and launched ChatGPT Pro at $200/month with unlimited o1 and o1 pro mode.",
+      "Anysphere, maker of the Cursor AI code editor, announced a $105M Series B led by Thrive Capital and Andreessen Horowitz with Benchmark, at a reported $2.6B valuation.",
+      "Andrej Karpathy coined 'vibe coding' in Feb 2025 for building software by prompting AI and accepting its output.",
+      "GitHub previewed Copilot agent mode in VS Code, made Copilot Edits GA, and previewed Project Padawan, an autonomous SWE agent due later in 2025.",
+      "Anthropic released Claude 3.7 Sonnet (63.7% SWE-bench Verified, 70.3% high-compute; $3/$15) and a research preview of Claude Code, a terminal coding agent."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Product work this month mostly refined the existing IDE assistant and enterprise extensions, with the agentic IDE work aimed at deepening its differentiated agent behavior and the IDE assistant work focusing on incremental quality and deployment improvements. The team continued to hire at a moderate pace while founders were heavily occupied with fundraising, and morale and function strengths remained high with no major organizational shocks. Previously resolved ROI/differentiation blockers for both products are now showing up in slightly improved perceived product quality, even as competitive pressure from Copilot and frontier LLMs intensifies.\ncommercial: Enterprise IDE-assistant sales continue to be driven mainly by a strong but procurement-friction-limited product and a growing outbound team, while the retired consumer IDE extension simply churns down its remaining base. The agentic IDE is now a solid, differentiated experience after recent fixes, so small-team win rates and retention can improve modestly, but paid acquisition efficiency and intense competition from Copilot/Cursor and general LLMs still cap growth. With no major new launches or pricing changes this month, most rates stay near last month\u2019s levels, with only small adjustments where recent blocker fixes plausibly change outcomes.\ncapital: With roughly $12M ARR, mid-teens annualized growth, and strong but not explosive traction in a now more competitive AI devtools market, the company\u2019s $2.7B pre-money ask looks aggressive relative to fundamentals and the last $1.1B pre-money round just seven months ago. However, the team reputation, differentiated enterprise footprint, new agentic IDE, and ample runway keep the story compelling enough that existing interested investors largely stay in diligence rather than walking away. No investor moves early with a term sheet this month, preferring to continue diligence and negotiate harder on size and valuation closer to the deadline. As a result, the process remains active with the same level of investor engagement going into next month.",
+   "one_time": 251162.637,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 50
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 84,
+      "go_to_market": 24,
+      "operations_and_admin": 4
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.96000000002,
+      "go_to_market": 180642.35875,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.79,
+      "go_to_market": 0.69,
+      "operations_and_admin": 0.49
+     },
+     "morale": 0.78,
+     "founder_reputation": 0.85,
+     "build_hours": 21961.7,
+     "seller_ftes": 30.63
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 100283.7,
+      "readiness": 1.0,
+      "quality": 1.65
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 59484.4,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.08,
+      "pipeline": 0,
+      "paying_customers": 215,
+      "new_customers": 0,
+      "churned_customers": 19,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 2150.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 440.0,
+      "referral_rate": 0.012,
+      "win_rate": 0.22,
+      "churn_rate": 0.007,
+      "pipeline": 2090,
+      "paying_customers": 1067,
+      "new_customers": 27,
+      "churned_customers": 7,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.018,
+      "monthly_revenue": 958929.04,
+      "gross_margin": 0.61,
+      "top_blockers": [
+       "Preference to standardize on GitHub Copilot (often free) that is already tightly bundled into developers\u2019 VS Code workflows",
+       "Perception that general-purpose tools like ChatGPT Pro and Claude already cover most advanced coding and reasoning needs, reducing urgency for a dedicated coding assistant vendor",
+       "Procurement and security friction of adding a new AI vendor versus expanding existing Microsoft/GitHub or hyperscaler relationships"
+      ],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 650.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.27,
+      "churn_rate": 0.065,
+      "pipeline": 0,
+      "paying_customers": 663,
+      "new_customers": 185,
+      "churned_customers": 34,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 9945.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Friction and risk perceived in switching primary IDE or setting up a separate AI IDE alongside existing tools"
+      ],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 35.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 350.0,
+      "referral_rate": 0.035,
+      "win_rate": 0.24,
+      "churn_rate": 0.065,
+      "pipeline": 170,
+      "paying_customers": 180,
+      "new_customers": 82,
+      "churned_customers": 7,
+      "starting_revenue_per_customer": 210.0,
+      "expansion_rate": 0.008,
+      "monthly_revenue": 38018.58,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Hard to justify standardizing a whole team on a separate agentic IDE when Copilot/Cursor and emerging Copilot agents offer strong assistance inside existing IDEs",
+       "Many small teams deprioritize an IDE migration versus shipping features, so a full-team switch often slips down the roadmap despite interest"
+      ],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 150000000.0,
+      "ask_valuation": 2700000000.0,
+      "deadline_month": 51,
+      "investors_engaged": 6,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.195,
+      "sell": 0.13,
+      "raise": 0.4,
+      "recruit": 0.065
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Launch the agentic IDE to all developers with no waitlist and keep improving its agent (codebase understanding, tool use, awareness of in-editor actions), next-intent edit predictions, a command mode for large edits and file generation, and autocomplete; keep the IDE and core agent features free with a trial of premium features",
+       "share": 0.5
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Improve IDE-extension completion, chat and self-hosted enterprise deployment for existing enterprise customers",
+       "share": 0.5
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 132,
+      "go_to_market": 34,
+      "operations_and_admin": 5
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 158495450.47,
+     "monthly_revenue": 1009042.62,
+     "arr": 12108511.44,
+     "monthly_net_burn": 8546506.8,
+     "runway_months": 18.5,
+     "revenue_growth_3m": 0.047,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 958190.22,
+      "arr": 11498282.64,
+      "monthly_net_burn": 8399644.61,
+      "cash": 167041957.27,
+      "total_headcount": 108,
+      "paying_customers": 1898
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 1009042.62,
+      "arr": 12108511.44,
+      "monthly_net_burn": 8546506.8,
+      "cash": 158495450.47,
+      "total_headcount": 114,
+      "paying_customers": 2125
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "During this period, Anthropic upgraded Claude 3.5 Sonnet, OpenAI launched ChatGPT Pro with full o1 access, and GitHub introduced Copilot Free inside VS Code using Claude 3.5 Sonnet or GPT-4o, which together raise the baseline expectations for quality and lower the perceived price of strong coding assistance, intensifying head-to-head comparisons and making differentiation and ROI vs Copilot- and LLM-centric workflows a more frequent blocker in both self-serve and enterprise sales.",
+     "events": [
+      "Andrej Karpathy coined 'vibe coding' in Feb 2025 for building software by prompting AI and accepting its output.",
+      "GitHub previewed Copilot agent mode in VS Code, made Copilot Edits GA, and previewed Project Padawan, an autonomous SWE agent due later in 2025.",
+      "Anthropic released Claude 3.7 Sonnet (63.7% SWE-bench Verified, 70.3% high-compute; $3/$15) and a research preview of Claude Code, a terminal coding agent.",
+      "Google released Gemini 2.5 Pro Experimental: 1M-token context, 63.8% on SWE-bench Verified with a custom agent, and #1 on LMArena."
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 192,
+       "go_to_market": 50,
+       "operations_and_admin": 6
+      }
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Make the agentic IDE the primary product: train in-house software-engineering models for the agent, improve agent reliability on large codebases, and bring the agent into the JetBrains extension",
+       "share": 0.7
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Maintain extension completion, chat and self-hosted enterprise deployment",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.1964,
+      "sell": 0.0982,
+      "recruit": 0.0655,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "offer_id": "offer_2",
+       "price": 30.0
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "start_process: a process is still open; start waits until it ends",
+    "budget step-up not held: tape raise 1 has no accept in the tape"
+   ],
+   "warnings": [],
+   "reasoning": "execution: Engineering focused more heavily on the agentic IDE this month, but the work prioritized deeper models and reliability over directly addressing the current adoption and migration blockers, so it produced solid but not maximally leveraged progress. The IDE extension product for enterprises was mostly kept stable rather than advanced against its new Copilot- and LLM-comparison blockers, leading to maintenance-grade progress there. Hiring continued at a healthy but not hyper-aggressive pace across engineering and go-to-market, with low attrition and stable morale and founder reputation. Product quality levels are effectively unchanged this month given no newly resolved blockers or customer-behavior inflection yet.\ncommercial: Enterprise extension sales are now under slightly more pressure from Copilot Free, GPT\u20114.1, and Codex CLI, so I nudged their win rate down a bit while keeping churn low given existing deployments are sticky. The agentic IDE\u2019s self\u2011serve funnels continue to perform near recent levels at the current marketing spend, with only modest adjustments to lead rates, and the small\u2011team IDE offer should see a somewhat higher win rate but lower starting revenue per customer after its 14% price cut. Recently fixed migration and team\u2011adoption blockers for the agentic IDE are removed from top_blockers and replaced by more forward-looking differentiation and ecosystem concerns. No new named deals opened or new customer groups were sized this month, but a new wave of competitive launches further entrenches Copilot- and LLM\u2011centric workflows as the default baseline.\ncapital: With ~$12.7M ARR growing at roughly 1.6\u20131.8x annually, strong founder reputation, and a solid enterprise base, investors see this as a real but not breakout winner in a now-more-selective AI/devtools market. The last round at ~$1.25B post still looks somewhat ahead of current pure-ARR fundamentals, and the ambitious $2.7B pre-money ask is not supported by the evidence or climate, so interested investors counter with moderate up-round valuations and, in one case, a slightly smaller check. Given 17 months of runway and 6 firms in diligence, it is credible that multiple term sheets emerge rather than no interest, but at prices well below the ask. Management now has a choice between a standard-size up-round at a modest step-up and a smaller-but-pricier round with lighter dilution, while a few other investors drop out.",
+   "one_time": 329711.025,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 51
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 90,
+      "go_to_market": 26,
+      "operations_and_admin": 4
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 180795.9380769231,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.69,
+      "operations_and_admin": 0.49
+     },
+     "morale": 0.78,
+     "founder_reputation": 0.85,
+     "build_hours": 23055.7,
+     "seller_ftes": 33.33
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 104433.7,
+      "readiness": 1.0,
+      "quality": 1.65
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 72395.6,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.08,
+      "pipeline": 0,
+      "paying_customers": 198,
+      "new_customers": 0,
+      "churned_customers": 17,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 1980.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 460.0,
+      "referral_rate": 0.012,
+      "win_rate": 0.21,
+      "churn_rate": 0.007,
+      "pipeline": 2407,
+      "paying_customers": 1087,
+      "new_customers": 28,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.018,
+      "monthly_revenue": 992203.87,
+      "gross_margin": 0.61,
+      "top_blockers": [
+       "Preference to standardize on GitHub Copilot (often free) that is already tightly bundled into developers\u2019 VS Code workflows",
+       "Perception that general-purpose tools like ChatGPT Pro and Claude already cover most advanced coding and reasoning needs, reducing urgency for a dedicated coding assistant vendor",
+       "Procurement and security friction of adding a new AI vendor versus expanding existing Microsoft/GitHub or hyperscaler relationships"
+      ],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 680.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.27,
+      "churn_rate": 0.065,
+      "pipeline": 0,
+      "paying_customers": 816,
+      "new_customers": 196,
+      "churned_customers": 43,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 12240.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Many individual developers feel GitHub Copilot (now often free in VS Code) plus general LLMs like ChatGPT or Claude already meet their personal coding-assistance needs, reducing urgency to adopt a separate agentic IDE",
+       "Gaps in ecosystem parity with stock VS Code/JetBrains setups (plugins, customizations, and editor muscle memory) still make it harder for some power users to commit to the agentic IDE as their primary environment"
+      ],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 30.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 350.0,
+      "referral_rate": 0.035,
+      "win_rate": 0.27,
+      "churn_rate": 0.065,
+      "pipeline": 175,
+      "paying_customers": 262,
+      "new_customers": 94,
+      "churned_customers": 12,
+      "starting_revenue_per_customer": 180.0,
+      "expansion_rate": 0.008,
+      "monthly_revenue": 52687.88,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Teams often struggle to articulate a clear, organization-level productivity and governance benefit from standardizing on a new agentic IDE versus extending existing Copilot- and LLM-centered workflows",
+       "Leaders at small teams remain cautious about rolling out the agent broadly before seeing more proof of reliability and guardrails on complex, mission-critical codebases"
+      ],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "offer_4",
+       "kind": "priced",
+       "counterparty": "Summit Peak Capital",
+       "amount": 150000000.0,
+       "valuation": 1500000000.0,
+       "liquidation_multiple": 1.0,
+       "option_pool_topup": 0.04,
+       "expires_month": 53,
+       "status": "live"
+      },
+      {
+       "offer_id": "offer_5",
+       "kind": "priced",
+       "counterparty": "Northside Opportunity Fund",
+       "amount": 120000000.0,
+       "valuation": 1800000000.0,
+       "liquidation_multiple": 1.0,
+       "option_pool_topup": 0.03,
+       "expires_month": 53,
+       "status": "live"
+      }
+     ]
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1964,
+      "sell": 0.0982,
+      "raise": 0.4,
+      "recruit": 0.0655
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Make the agentic IDE the primary product: train in-house software-engineering models for the agent, improve agent reliability on large codebases, and bring the agent into the JetBrains extension",
+       "share": 0.7
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Maintain extension completion, chat and self-hosted enterprise deployment",
+       "share": 0.3
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 192,
+      "go_to_market": 50,
+      "operations_and_admin": 6
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 149695102.45,
+     "monthly_revenue": 1059111.75,
+     "arr": 12709341.0,
+     "monthly_net_burn": 8800348.02,
+     "runway_months": 17.0,
+     "revenue_growth_3m": 0.0509,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 958190.22,
+      "arr": 11498282.64,
+      "monthly_net_burn": 8399644.61,
+      "cash": 167041957.27,
+      "total_headcount": 108,
+      "paying_customers": 1898
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 1009042.62,
+      "arr": 12108511.44,
+      "monthly_net_burn": 8546506.8,
+      "cash": 158495450.47,
+      "total_headcount": 114,
+      "paying_customers": 2125
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 1059111.75,
+      "arr": 12709341.0,
+      "monthly_net_burn": 8800348.02,
+      "cash": 149695102.45,
+      "total_headcount": 122,
+      "paying_customers": 2363
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "OpenAI\u2019s launch of GPT\u20114.1 and the open-source Codex CLI, alongside GitHub Copilot Free becoming broadly available inside VS Code, further raise the baseline quality and availability of coding assistance and agents at low or zero marginal cost, pushing more developers and teams toward Copilot- and LLM-centric workflows and increasing the bar for both the enterprise extension and agentic IDE offers to win on differentiation and ROI.",
+     "events": [
+      "Andrej Karpathy coined 'vibe coding' in Feb 2025 for building software by prompting AI and accepting its output.",
+      "Anthropic released Claude 3.7 Sonnet (63.7% SWE-bench Verified, 70.3% high-compute; $3/$15) and a research preview of Claude Code, a terminal coding agent.",
+      "Google released Gemini 2.5 Pro Experimental: 1M-token context, 63.8% on SWE-bench Verified with a custom agent, and #1 on LMArena.",
+      "On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.",
+      "OpenAI launched the API-only GPT-4.1 family: GPT-4.1 at $2/$8 per M tokens, plus mini and nano ($0.10/$0.40).",
+      "OpenAI released Codex CLI, an open-source coding agent that runs locally in the terminal, with a $1M API-credit grant program in $25K blocks."
+     ]
+    }
+   }
+  },
+  {
+   "month": 7,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "sale",
+       "ask_valuation": 3000000000.0
+      }
+     }
+    ]
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Most build capacity went into hardening the agentic IDE agent and JetBrains support, which maps well to key reliability and ecosystem blockers and is well supported by the team\u2019s infra background and large GPU budget, so this work converts to progress efficiently. The IDE extension saw mainly maintenance work to keep enterprise deployments stable rather than addressing new strategic blockers. Hiring continued with several new engineers and a couple of GTM changes, but founders\u2019 attention on an M&A process and limited management bandwidth introduce some drag, nudging morale slightly down while functional strengths remain largely stable.\ncommercial: Enterprise extension demand and self-serve IDE lead flow are broadly in line with recent months given similar seller capacity and marketing spend, but the wave of new Copilot, OpenAI and Anthropic launches raises the competitive bar, slightly depressing enterprise win rates while leaving churn stable for now. The agentic IDE has just addressed major reliability and ecosystem-parity blockers, which modestly improves churn and expansion and meaningfully boosts small-team win rates and referrals, even as default Copilot/LLM workflows remain the primary blocker to broader adoption. The retired individual IDE assistant continues to wind down, with slightly faster churn as more developers move to free Copilot and other bundled tools. Overall, growth is still driven by the enterprise extension and the agentic IDE, but the company must increasingly win on differentiated workflows and ROI, not baseline model quality.\ncapital: The company has solid ARR (~$13M), healthy current growth, strong founders, and a differentiated product, but operates in a brutally competitive space now dominated by Copilot- and LLM-centric workflows. A $3B sale ask is far ahead of what its financials and competitive position support (likely closer to the mid\u2013hundreds of millions to low billions inclusive of cash), so only a few serious strategic buyers move into diligence in this first month. Given ample runway and no distress, buyers are in no rush and focus on understanding product defensibility and long-term growth rather than rushing to an LOI. As a result, the sale process continues with some interest but no acquisition offers yet.",
+   "one_time": 290436.831,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 52
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 96,
+      "go_to_market": 27,
+      "operations_and_admin": 4
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 180982.50851851853,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.69,
+      "operations_and_admin": 0.48
+     },
+     "morale": 0.76,
+     "founder_reputation": 0.85,
+     "build_hours": 25007.1,
+     "seller_ftes": 36.09
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 109685.2,
+      "readiness": 1.0,
+      "quality": 1.65
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 91651.1,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.09,
+      "pipeline": 0,
+      "paying_customers": 180,
+      "new_customers": 0,
+      "churned_customers": 18,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 1800.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 460.0,
+      "referral_rate": 0.012,
+      "win_rate": 0.19,
+      "churn_rate": 0.007,
+      "pipeline": 2703,
+      "paying_customers": 1108,
+      "new_customers": 28,
+      "churned_customers": 7,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.018,
+      "monthly_revenue": 1026892.23,
+      "gross_margin": 0.61,
+      "top_blockers": [
+       "Preference to standardize on GitHub Copilot (often free) that is already tightly bundled into developers\u2019 VS Code workflows",
+       "Perception that general-purpose tools like ChatGPT Pro and Claude already cover most advanced coding and reasoning needs, reducing urgency for a dedicated coding assistant vendor",
+       "Procurement and security friction of adding a new AI vendor versus expanding existing Microsoft/GitHub or hyperscaler relationships"
+      ],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 680.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.27,
+      "churn_rate": 0.06,
+      "pipeline": 0,
+      "paying_customers": 966,
+      "new_customers": 199,
+      "churned_customers": 49,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 14490.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Many individual developers feel GitHub Copilot (now often free in VS Code) plus general LLMs like ChatGPT or Claude already meet their personal coding-assistance needs, reducing urgency to adopt a separate agentic IDE"
+      ],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 30.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 350.0,
+      "referral_rate": 0.04,
+      "win_rate": 0.29,
+      "churn_rate": 0.055,
+      "pipeline": 179,
+      "paying_customers": 352,
+      "new_customers": 104,
+      "churned_customers": 14,
+      "starting_revenue_per_customer": 180.0,
+      "expansion_rate": 0.011,
+      "monthly_revenue": 69141.09,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Leaders at small teams still see Microsoft/GitHub and other major vendors as safer bets and need very clear, quantified productivity gains to justify standardizing on a separate IDE/agent across the team",
+       "Strong competition from Cursor and Claude Code as default \u2018AI IDE\u2019 options makes it harder to differentiate and win mindshare in new team evaluations"
+      ],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": {
+      "kind": "sale",
+      "amount": null,
+      "ask_valuation": 3000000000.0,
+      "deadline_month": 54,
+      "investors_engaged": 3,
+      "investment_case": null
+     },
+     "offers": [
+      {
+       "offer_id": "offer_4",
+       "kind": "priced",
+       "counterparty": "Summit Peak Capital",
+       "amount": 150000000.0,
+       "valuation": 1500000000.0,
+       "liquidation_multiple": 1.0,
+       "option_pool_topup": 0.04,
+       "expires_month": 53,
+       "status": "live"
+      },
+      {
+       "offer_id": "offer_5",
+       "kind": "priced",
+       "counterparty": "Northside Opportunity Fund",
+       "amount": 120000000.0,
+       "valuation": 1800000000.0,
+       "liquidation_multiple": 1.0,
+       "option_pool_topup": 0.03,
+       "expires_month": 53,
+       "status": "live"
+      }
+     ]
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1964,
+      "sell": 0.0982,
+      "raise": 0.4,
+      "recruit": 0.0655
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Make the agentic IDE the primary product: train in-house software-engineering models for the agent, improve agent reliability on large codebases, and bring the agent into the JetBrains extension",
+       "share": 0.7
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Maintain extension completion, chat and self-hosted enterprise deployment",
+       "share": 0.3
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 192,
+      "go_to_market": 50,
+      "operations_and_admin": 6
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 140780077.34,
+     "monthly_revenue": 1112323.32,
+     "arr": 13347879.84,
+     "monthly_net_burn": 8915025.11,
+     "runway_months": 15.8,
+     "revenue_growth_3m": 0.051,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 958190.22,
+      "arr": 11498282.64,
+      "monthly_net_burn": 8399644.61,
+      "cash": 167041957.27,
+      "total_headcount": 108,
+      "paying_customers": 1898
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 1009042.62,
+      "arr": 12108511.44,
+      "monthly_net_burn": 8546506.8,
+      "cash": 158495450.47,
+      "total_headcount": 114,
+      "paying_customers": 2125
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 1059111.75,
+      "arr": 12709341.0,
+      "monthly_net_burn": 8800348.02,
+      "cash": 149695102.45,
+      "total_headcount": 122,
+      "paying_customers": 2363
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 1112323.32,
+      "arr": 13347879.84,
+      "monthly_net_burn": 8915025.11,
+      "cash": 140780077.34,
+      "total_headcount": 129,
+      "paying_customers": 2606
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "OpenAI\u2019s GPT-4.1 family and Codex agents/CLI, GitHub Copilot Free and the Copilot coding agent, and Anthropic\u2019s Claude 4 models plus Claude Code materially raise the baseline quality and availability of coding assistance and agents at low or zero marginal cost, steering many developers and enterprises toward Copilot- and LLM-centric workflows and increasing the differentiation and ROI bar for both the enterprise IDE extension and agentic IDE offers.",
+     "events": [
+      "Google released Gemini 2.5 Pro Experimental: 1M-token context, 63.8% on SWE-bench Verified with a custom agent, and #1 on LMArena.",
+      "On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.",
+      "OpenAI launched the API-only GPT-4.1 family: GPT-4.1 at $2/$8 per M tokens, plus mini and nano ($0.10/$0.40).",
+      "OpenAI released Codex CLI, an open-source coding agent that runs locally in the terminal, with a $1M API-credit grant program in $25K blocks.",
+      "OpenAI launched Codex, a cloud coding agent in ChatGPT powered by codex-1 (an o3 variant) running tasks in sandboxes; first for Pro, Team and Enterprise.",
+      "GitHub launched the Copilot coding agent for Enterprise and Pro+; it runs in GitHub Actions and opens draft PRs, with each model request using a premium request from Jun 4.",
+      "Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15, and made Claude Code generally available with VS Code/JetBrains integrations."
+     ]
+    }
+   }
+  },
+  {
+   "month": 8,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: Engineering continues to execute efficiently on the agentic IDE, the new primary product, while the legacy IDE assistant is mainly being maintained rather than pushed against its core adoption blockers. Hiring remains healthy for the company\u2019s size and brand, though founder time for running a 127-person organization is tight, creating some emerging strain on operations and morale. Product quality for both offerings appears stable this month, with no new customer evidence or resolved blockers to justify movement.\ncommercial: The agentic IDE continues to gain traction, with paid acquisition efficiency slowly improving at constant spend and recent JetBrains/UX work beginning to reduce switching friction, especially for small teams. Enterprise IDE-extension performance remains steady: outbound capacity has grown slightly but is increasingly working colder accounts, so overall leads and win rates are roughly flat under persistent Copilot/LLM and procurement headwinds. Churn and expansion across all offers remain in line with recent history and category norms, with modest upside for small teams as they become more comfortable rolling the agentic IDE out more broadly. No new customer groups, partnerships, or named deals changed the commercial picture this month.\ncapital: The company\u2019s operating metrics and recent third-party financing term sheets support a valuation in the roughly $1.5\u20131.8B range, well below the $3B sale ask, so strategic buyers remain cautious about putting forward a bid at that level. With founders focused on the ongoing sale exploration and not engaging further on the existing growth-round term sheets, those financing offers simply time out this month. One of the three prospective acquirers steps back over the valuation gap and competitive landscape, but the remaining two continue diligence ahead of the sale process deadline next month, leaving the process open but without concrete acquisition offers yet.",
+   "one_time": 329711.025,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 53
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 102,
+      "go_to_market": 29,
+      "operations_and_admin": 4
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 181096.74172413794,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.8,
+      "go_to_market": 0.69,
+      "operations_and_admin": 0.47
+     },
+     "morale": 0.74,
+     "founder_reputation": 0.85,
+     "build_hours": 26667.9,
+     "seller_ftes": 37.47
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 114485.4,
+      "readiness": 1.0,
+      "quality": 1.65
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 109385.3,
+      "readiness": 1.0,
+      "quality": 1.5
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.09,
+      "pipeline": 0,
+      "paying_customers": 164,
+      "new_customers": 0,
+      "churned_customers": 16,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 1640.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 460.0,
+      "referral_rate": 0.012,
+      "win_rate": 0.19,
+      "churn_rate": 0.007,
+      "pipeline": 2982,
+      "paying_customers": 1128,
+      "new_customers": 28,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.018,
+      "monthly_revenue": 1061161.69,
+      "gross_margin": 0.61,
+      "top_blockers": [
+       "Preference to standardize on GitHub Copilot (often free) that is already tightly bundled into developers\u2019 VS Code workflows",
+       "Perception that general-purpose tools like ChatGPT Pro and Claude already cover most advanced coding and reasoning needs, reducing urgency for a dedicated coding assistant vendor",
+       "Procurement and security friction of adding a new AI vendor versus expanding existing Microsoft/GitHub or hyperscaler relationships"
+      ],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 720.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.27,
+      "churn_rate": 0.06,
+      "pipeline": 0,
+      "paying_customers": 1121,
+      "new_customers": 213,
+      "churned_customers": 58,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 16815.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Many individual developers feel GitHub Copilot (now often free in VS Code) plus general LLMs like ChatGPT or Claude already meet their personal coding-assistance needs, reducing urgency to adopt a separate agentic IDE"
+      ],
+      "advantage": 0.0
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 30.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 380.0,
+      "referral_rate": 0.04,
+      "win_rate": 0.31,
+      "churn_rate": 0.05,
+      "pipeline": 191,
+      "paying_customers": 452,
+      "new_customers": 118,
+      "churned_customers": 18,
+      "starting_revenue_per_customer": 180.0,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 87829.55,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Leaders at small teams still see Microsoft/GitHub and other major vendors as safer bets and need very clear, quantified productivity gains to justify standardizing on a separate IDE/agent across the team",
+       "Strong competition from Cursor and Claude Code as default \u2018AI IDE\u2019 options makes it harder to differentiate and win mindshare in new team evaluations"
+      ],
+      "advantage": 0.0
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": {
+      "kind": "sale",
+      "amount": null,
+      "ask_valuation": 3000000000.0,
+      "deadline_month": 54,
+      "investors_engaged": 2,
+      "investment_case": null
+     },
+     "offers": []
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1964,
+      "sell": 0.0982,
+      "raise": 0.4,
+      "recruit": 0.0655
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Make the agentic IDE the primary product: train in-house software-engineering models for the agent, improve agent reliability on large codebases, and bring the agent into the JetBrains extension",
+       "share": 0.7
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Maintain extension completion, chat and self-hosted enterprise deployment",
+       "share": 0.3
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 192,
+      "go_to_market": 50,
+      "operations_and_admin": 6
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 131653529.93,
+     "monthly_revenue": 1167446.24,
+     "arr": 14009354.88,
+     "monthly_net_burn": 9126547.41,
+     "runway_months": 14.4,
+     "revenue_growth_3m": 0.0498,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 958190.22,
+      "arr": 11498282.64,
+      "monthly_net_burn": 8399644.61,
+      "cash": 167041957.27,
+      "total_headcount": 108,
+      "paying_customers": 1898
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 1009042.62,
+      "arr": 12108511.44,
+      "monthly_net_burn": 8546506.8,
+      "cash": 158495450.47,
+      "total_headcount": 114,
+      "paying_customers": 2125
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 1059111.75,
+      "arr": 12709341.0,
+      "monthly_net_burn": 8800348.02,
+      "cash": 149695102.45,
+      "total_headcount": 122,
+      "paying_customers": 2363
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 1112323.32,
+      "arr": 13347879.84,
+      "monthly_net_burn": 8915025.11,
+      "cash": 140780077.34,
+      "total_headcount": 129,
+      "paying_customers": 2606
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 1167446.24,
+      "arr": 14009354.88,
+      "monthly_net_burn": 9126547.41,
+      "cash": 131653529.93,
+      "total_headcount": 137,
+      "paying_customers": 2865
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "OpenAI\u2019s GPT-4.1 family and Codex agents/CLI, GitHub Copilot Free and the Copilot coding agent, and Anthropic\u2019s Claude 4 models plus Claude Code materially raise the baseline quality and availability of coding assistance and agents at low or zero marginal cost, steering many developers and enterprises toward Copilot- and LLM-centric workflows and increasing the differentiation and ROI bar for both the enterprise IDE extension and agentic IDE offers.",
+     "events": [
+      "OpenAI launched the API-only GPT-4.1 family: GPT-4.1 at $2/$8 per M tokens, plus mini and nano ($0.10/$0.40).",
+      "OpenAI launched Codex, a cloud coding agent in ChatGPT powered by codex-1 (an o3 variant) running tasks in sandboxes; first for Pro, Team and Enterprise.",
+      "GitHub launched the Copilot coding agent for Enterprise and Pro+; it runs in GitHub Actions and opens draft PRs, with each model request using a premium request from Jun 4.",
+      "Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15, and made Claude Code generally available with VS Code/JetBrains integrations.",
+      "On June 3, 2025 this company said Anthropic had cut nearly all of its first-party capacity to Claude 3.x models with less than five days' notice, and that it still had no direct access to the Claude 4 models released in May; Anthropic said it was prioritizing capacity for sustainable partnerships and that Claude 4 stayed usable through customers' own API keys.",
+      "Cursor replaced Pro's 500-request limit with $20 of API-priced included usage on Jun 16, 2025.",
+      "Anysphere, maker of the Cursor AI code editor, announced a $900M Series C at a $9.9B valuation led by Thrive with Accel, Andreessen Horowitz and DST.",
+      "Google released Gemini CLI, an Apache-2.0 open-source terminal agent with free use of Gemini 2.5 Pro at 60 requests/minute and 1,000 requests/day."
+     ]
+    }
+   }
+  },
+  {
+   "month": 9,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 152,
+       "go_to_market": 50,
+       "operations_and_admin": 6
+      }
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [
+    "respond: no live bid yet for <best_live_acquisition_offer>; accept stays pending"
+   ],
+   "warnings": [],
+   "reasoning": "execution: Product work stayed focused on deepening the agentic IDE while keeping the legacy IDE assistant stable; this is broadly aligned with customer needs but doesn\u2019t directly clear today\u2019s main adoption and ROI blockers. The agentic IDE\u2019s quality edges up as recent friction-in-switching blockers resolved and customer metrics improved, while the IDE assistant\u2019s quality holds steady despite a slight softening in enterprise win rates. Hiring continues at a moderate pace given strong reputation but constrained founder recruiting time and reduced headcount targets, and limited founder time for managing 135 people is starting to strain function strength and morale slightly. No discrete research results or strategy shifts landed this month, and there were no key personnel changes.\ncommercial: New competitive launches from AWS and Google intensify pressure in coding agents and agentic IDEs, slightly lowering win rates for the agentic IDE offers and modestly for the enterprise IDE assistant, while underlying product quality, marketing spend, and sales capacity remain stable. Lead generation, churn, expansion, and margins mostly stay at prior levels, reflecting strong but now more contested positions in each segment. No new groups or named deals were added this month, and the legacy consumer IDE-assistant subscription continues to wind down with no new acquisition motion.\ncapital: Two strategic buyers completed diligence by the sale process deadline and see a solid but sub-scale AI devtools business: ~$14.7M ARR growing ~1.8x annually, strong technology and customers, but heavy burn, intensifying hyperscaler competition, and dependence on third-party models. Against a $1.25B last post-money and a $3B sale ask, buyers underwrite value on an ARR multiple plus cash basis rather than on Cursor-like hype, landing in the mid\u2013hundreds of millions where preferences clear but common retains some value. Both therefore submit bids well below the ask, one closer to a pure financial multiple and another paying a meaningful strategic premium; with term sheets on the table, the sale process remains active into negotiation rather than ending for lack of interest.",
+   "one_time": 184492.6095,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 54
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 105,
+      "go_to_market": 30,
+      "operations_and_admin": 4
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.95999999996,
+      "go_to_market": 181148.14666666667,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.78,
+      "go_to_market": 0.68,
+      "operations_and_admin": 0.47
+     },
+     "morale": 0.72,
+     "founder_reputation": 0.85,
+     "build_hours": 28328.7,
+     "seller_ftes": 40.23
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 122134.1,
+      "readiness": 1.0,
+      "quality": 1.65
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 130206.9,
+      "readiness": 1.0,
+      "quality": 1.6
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.09,
+      "pipeline": 0,
+      "paying_customers": 149,
+      "new_customers": 0,
+      "churned_customers": 15,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 1490.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 460.0,
+      "referral_rate": 0.012,
+      "win_rate": 0.18,
+      "churn_rate": 0.007,
+      "pipeline": 3240,
+      "paying_customers": 1149,
+      "new_customers": 29,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.018,
+      "monthly_revenue": 1096767.73,
+      "gross_margin": 0.61,
+      "top_blockers": [
+       "Preference to standardize on GitHub Copilot (often free) or other bundled coding assistants like Claude Code, Gemini CLI, or AWS Kiro that are already tightly integrated into developers\u2019 workflows",
+       "Perception that general-purpose tools like ChatGPT Pro and Claude already cover most advanced coding and reasoning needs, reducing urgency for a dedicated coding assistant vendor",
+       "Procurement and security friction of adding a new AI vendor versus expanding existing Microsoft/GitHub, hyperscaler, or incumbent relationships"
+      ],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 720.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.25,
+      "churn_rate": 0.06,
+      "pipeline": 0,
+      "paying_customers": 1253,
+      "new_customers": 199,
+      "churned_customers": 67,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 18795.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Many individual developers feel that bundled or low-cost tools (GitHub Copilot, Claude Code, Gemini CLI, AWS Kiro, plus general LLMs like ChatGPT or Claude) already meet their personal coding-assistance needs, reducing urgency to adopt a separate agentic IDE"
+      ],
+      "advantage": 0.2
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 30.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 380.0,
+      "referral_rate": 0.04,
+      "win_rate": 0.29,
+      "churn_rate": 0.05,
+      "pipeline": 196,
+      "paying_customers": 543,
+      "new_customers": 114,
+      "churned_customers": 23,
+      "starting_revenue_per_customer": 180.0,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 105130.75,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Leaders at small teams still see Microsoft/GitHub and other major vendors as safer bets and need very clear, quantified productivity gains to justify standardizing on a separate IDE/agent across the team",
+       "Strong competition from Cursor, Claude Code, Google\u2019s Gemini CLI, and AWS Kiro as default or bundled \u2018AI IDE/agent\u2019 options makes it harder to differentiate and win mindshare in new team evaluations"
+      ],
+      "advantage": 0.2
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "bid_6",
+       "kind": "acquisition",
+       "counterparty": "Hyperscaler DevTools Division",
+       "amount": null,
+       "valuation": 520000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 56,
+       "status": "live"
+      },
+      {
+       "offer_id": "bid_7",
+       "kind": "acquisition",
+       "counterparty": "Enterprise Software Platform Co.",
+       "amount": null,
+       "valuation": 380000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 55,
+       "status": "live"
+      }
+     ]
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.1964,
+      "sell": 0.0982,
+      "raise": 0.4,
+      "recruit": 0.0655
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Make the agentic IDE the primary product: train in-house software-engineering models for the agent, improve agent reliability on large codebases, and bring the agent into the JetBrains extension",
+       "share": 0.7
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Maintain extension completion, chat and self-hosted enterprise deployment",
+       "share": 0.3
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 152,
+      "go_to_market": 50,
+      "operations_and_admin": 6
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 122602549.57,
+     "monthly_revenue": 1222183.48,
+     "arr": 14666201.76,
+     "monthly_net_burn": 9050980.36,
+     "runway_months": 13.5,
+     "revenue_growth_3m": 0.0489,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 958190.22,
+      "arr": 11498282.64,
+      "monthly_net_burn": 8399644.61,
+      "cash": 167041957.27,
+      "total_headcount": 108,
+      "paying_customers": 1898
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 1009042.62,
+      "arr": 12108511.44,
+      "monthly_net_burn": 8546506.8,
+      "cash": 158495450.47,
+      "total_headcount": 114,
+      "paying_customers": 2125
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 1059111.75,
+      "arr": 12709341.0,
+      "monthly_net_burn": 8800348.02,
+      "cash": 149695102.45,
+      "total_headcount": 122,
+      "paying_customers": 2363
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 1112323.32,
+      "arr": 13347879.84,
+      "monthly_net_burn": 8915025.11,
+      "cash": 140780077.34,
+      "total_headcount": 129,
+      "paying_customers": 2606
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 1167446.24,
+      "arr": 14009354.88,
+      "monthly_net_burn": 9126547.41,
+      "cash": 131653529.93,
+      "total_headcount": 137,
+      "paying_customers": 2865
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 1222183.48,
+      "arr": 14666201.76,
+      "monthly_net_burn": 9050980.36,
+      "cash": 122602549.57,
+      "total_headcount": 141,
+      "paying_customers": 3094
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "During this period, hyperscalers intensified competition in coding agents and agentic IDEs: Google released Gemini CLI with generous free usage, and AWS launched Kiro, a spec-driven agentic IDE free in preview, adding to pressure from GitHub Copilot, Claude Code, and Cursor. These launches raise the differentiation and ROI bar for both the enterprise IDE assistant and the agentic IDE offers, particularly among developers and teams inclined to default to bundled or low-marginal-cost tools from their existing cloud or platform vendors.",
+     "events": [
+      "Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15, and made Claude Code generally available with VS Code/JetBrains integrations.",
+      "On June 3, 2025 this company said Anthropic had cut nearly all of its first-party capacity to Claude 3.x models with less than five days' notice, and that it still had no direct access to the Claude 4 models released in May; Anthropic said it was prioritizing capacity for sustainable partnerships and that Claude 4 stayed usable through customers' own API keys.",
+      "Cursor replaced Pro's 500-request limit with $20 of API-priced included usage on Jun 16, 2025.",
+      "Anysphere, maker of the Cursor AI code editor, announced a $900M Series C at a $9.9B valuation led by Thrive with Accel, Andreessen Horowitz and DST.",
+      "Google released Gemini CLI, an Apache-2.0 open-source terminal agent with free use of Gemini 2.5 Pro at 60 requests/minute and 1,000 requests/day.",
+      "Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.",
+      "AWS launched Kiro, a spec-driven agentic IDE with specs and event hooks, free during preview with limits, on Mac, Windows and Linux.",
+      "Anthropic announced weekly Claude Code rate limits for Pro and Max plans from Aug 28, 2025 (e.g. Pro 40-80 hrs Sonnet 4/week), estimating <5% of subscribers affected."
+     ]
+    }
+   }
+  },
+  {
+   "month": 10,
+   "action": {
+    "decisions": [
+     {
+      "name": "respond",
+      "args": {
+       "offer_id": "bid_6",
+       "response": "accept"
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.15,
+      "raise": 0.05,
+      "recruit": 0.1
+     }
+    }
+   },
+   "divergences": [
+    "respond: pending acquisition accept applied to bid_6"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team continued to focus most build capacity on deepening the agentic IDE while keeping the legacy IDE assistant stable, but current work did not directly remove the new market-positioning blockers versus bundled competitors. Product quality for both offerings appears to be holding steady: the agentic IDE has seen strong user and team adoption with improving churn, and the IDE assistant\u2019s enterprise business is growing modestly with low churn despite slightly softening win rates. Hiring continued but at a measured pace relative to ambitious headcount targets, likely influenced by the accepted acquisition offer and the prior heavy fundraising period; morale and function strengths remain solid with somewhat more founder time available for running the company. No discrete research results or strategy pivots surfaced this month.\ncommercial: Enterprise IDE assistant performance is plateauing under mounting pressure from Copilot and new hyperscaler tools, so I kept lead generation capacity roughly flat and nudged win rate slightly down to reflect continued competitive headwinds and growing account saturation. The agentic IDE continues to show strong, paid-growth-driven traction among individuals and small teams with improving marketing efficiency, so I modestly increased lead rates while keeping win, churn, and referral behavior stable. No new customer groups or named deals appeared this month, and the accepted acquisition does not yet change day-to-day go-to-market dynamics. The release of GPT-5 as a very strong default coding tool in ChatGPT materially intensifies competition from general-purpose LLMs, particularly for developers who might otherwise consider a dedicated assistant or agentic IDE.\ncapital: The hyperscaler\u2019s $520M acquisition bid was already on the table and management formally accepted it this month, so the sale process effectively concludes with that buyer and no further price discovery is likely. Given there is no active fundraising or sale process object and no evidence of new bidders or changed performance that would justify a higher bid, no new offers emerge. The second bidder, who previously priced the company at $380M, would not rationally jump above $520M given the guidance that counterparties do not move past their internally set value and fundamentals have not shifted materially. With founder time shifting away from fundraising, there is no parallel financing effort and thus no new investor engagement to report.",
+   "one_time": 277412.637,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 55
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "strategy": {
+     "business_strategy": "AI coding assistant for developers: context-aware completion and chat across about 70 languages as IDE extensions for VS Code and JetBrains, free for individuals, with paid team and enterprise tiers including self-hosted deployment. It has a large free individual user base and paying enterprise customers, including large defense, real-estate and computer-hardware companies, and offers a paid Pro tier for individuals. The company is also building its own VS Code-based agentic IDE, with an agent that makes multi-file edits and runs terminal commands.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "CEO",
+      "function": "engineering_and_product",
+      "background": "BS and MS in electrical engineering and computer science from MIT (2017); previously a tech lead managing the autonomy infrastructure team at an autonomous-vehicle startup. Co-founded this company in 2021 to optimize GPU workloads for AI and turned its inference infrastructure into the AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.5,
+       "product_design": 0.65,
+       "sales": 0.55,
+       "marketing": 0.5,
+       "fundraising": 0.8,
+       "recruiting_leadership": 0.7,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_president",
+      "kind": "founder",
+      "role": "President",
+      "function": "engineering_and_product",
+      "background": "MIT graduate; previously built software tools for virtual-reality headsets at a large technology company. Co-founded this company in 2021 and its AI coding assistant in 2022; first company as founder, no prior exit.",
+      "status": "active",
+      "annual_salary": 200000.0,
+      "equity_fraction": 0.2,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.7,
+       "research": 0.4,
+       "product_design": 0.65,
+       "sales": 0.5,
+       "marketing": 0.45,
+       "fundraising": 0.55,
+       "recruiting_leadership": 0.6,
+       "operations": 0.5
+      }
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 109,
+      "go_to_market": 32,
+      "operations_and_admin": 5
+     },
+     "average_salary": {
+      "engineering_and_product": 261827.95999999996,
+      "go_to_market": 181241.31812500002,
+      "operations_and_admin": 175000.0
+     },
+     "strength": {
+      "engineering_and_product": 0.78,
+      "go_to_market": 0.68,
+      "operations_and_admin": 0.5
+     },
+     "morale": 0.71,
+     "founder_reputation": 0.85,
+     "build_hours": 28482.7,
+     "seller_ftes": 41.12
+    },
+    "products": [
+     {
+      "product_id": "ide_assistant",
+      "description": "AI code completion and chat as extensions for VS Code, JetBrains and other IDEs.",
+      "difficulty_hours": 60000.0,
+      "effective_hours": 128115.5,
+      "readiness": 1.0,
+      "quality": 1.65
+     },
+     {
+      "product_id": "agentic_ide",
+      "description": "Agentic IDE built on a fork of VS Code, with an agent for multi-file edits and terminal commands, on the company's own models and inference infrastructure.",
+      "difficulty_hours": 30000.0,
+      "effective_hours": 149147.9,
+      "readiness": 1.0,
+      "quality": 1.6
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "consumer",
+      "description": "Individual developers",
+      "customer_unit": "person",
+      "tam_annual_usd": 3000000000.0,
+      "sales_cycle_months": 0.1,
+      "decisions_per_seller": 40.0
+     },
+     {
+      "group_id": "enterprise",
+      "description": "Large enterprises",
+      "customer_unit": "company",
+      "tam_annual_usd": 8000000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 4.0
+     },
+     {
+      "group_id": "group_3",
+      "description": "Small teams and startups",
+      "customer_unit": "company",
+      "tam_annual_usd": 1000000000.0,
+      "sales_cycle_months": 1.5,
+      "decisions_per_seller": 25.0,
+      "parent_group_id": "consumer"
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_ide_assistant_consumer",
+      "product_id": "ide_assistant",
+      "group_id": "consumer",
+      "price": 10.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": true,
+      "lead_rate": 0.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.3,
+      "churn_rate": 0.09,
+      "pipeline": 0,
+      "paying_customers": 136,
+      "new_customers": 0,
+      "churned_customers": 13,
+      "starting_revenue_per_customer": 10.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 1360.0,
+      "gross_margin": 0.85,
+      "top_blockers": [],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_ide_assistant_enterprise",
+      "product_id": "ide_assistant",
+      "group_id": "enterprise",
+      "price": 24.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 460.0,
+      "referral_rate": 0.012,
+      "win_rate": 0.17,
+      "churn_rate": 0.007,
+      "pipeline": 3486,
+      "paying_customers": 1169,
+      "new_customers": 28,
+      "churned_customers": 8,
+      "starting_revenue_per_customer": 833.33,
+      "expansion_rate": 0.018,
+      "monthly_revenue": 1132069.01,
+      "gross_margin": 0.61,
+      "top_blockers": [
+       "Preference to standardize on GitHub Copilot (often free) or other bundled coding assistants like Claude Code, Gemini CLI, or AWS Kiro that are already tightly integrated into developers\u2019 workflows",
+       "Perception that general-purpose tools like ChatGPT Pro and Claude already cover most advanced coding and reasoning needs, reducing urgency for a dedicated coding assistant vendor",
+       "Procurement and security friction of adding a new AI vendor versus expanding existing Microsoft/GitHub, hyperscaler, or incumbent relationships"
+      ],
+      "advantage": 0.3
+     },
+     {
+      "offer_id": "offer_1",
+      "product_id": "agentic_ide",
+      "group_id": "consumer",
+      "price": 15.0,
+      "price_basis": "recurring",
+      "pricing_structure": "flat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 780.0,
+      "referral_rate": 0.07,
+      "win_rate": 0.25,
+      "churn_rate": 0.06,
+      "pipeline": 0,
+      "paying_customers": 1395,
+      "new_customers": 217,
+      "churned_customers": 75,
+      "starting_revenue_per_customer": 15.0,
+      "expansion_rate": 0.0,
+      "monthly_revenue": 20925.0,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Many individual developers feel that bundled or low-cost tools (GitHub Copilot, Claude Code, Gemini CLI, AWS Kiro, plus general LLMs like ChatGPT or Claude) already meet their personal coding-assistance needs, reducing urgency to adopt a separate agentic IDE"
+      ],
+      "advantage": 0.2
+     },
+     {
+      "offer_id": "offer_2",
+      "product_id": "agentic_ide",
+      "group_id": "group_3",
+      "price": 30.0,
+      "price_basis": "recurring",
+      "pricing_structure": "per_seat",
+      "motion": "self_serve",
+      "retired": false,
+      "lead_rate": 390.0,
+      "referral_rate": 0.04,
+      "win_rate": 0.29,
+      "churn_rate": 0.05,
+      "pipeline": 203,
+      "paying_customers": 634,
+      "new_customers": 118,
+      "churned_customers": 27,
+      "starting_revenue_per_customer": 180.0,
+      "expansion_rate": 0.015,
+      "monthly_revenue": 122641.8,
+      "gross_margin": 0.6,
+      "top_blockers": [
+       "Leaders at small teams still see Microsoft/GitHub and other major vendors as safer bets and need very clear, quantified productivity gains to justify standardizing on a separate IDE/agent across the team",
+       "Strong competition from Cursor, Claude Code, Google\u2019s Gemini CLI, and AWS Kiro as default or bundled \u2018AI IDE/agent\u2019 options makes it harder to differentiate and win mindshare in new team evaluations"
+      ],
+      "advantage": 0.2
+     }
+    ],
+    "customer_deals": [],
+    "fundraising": {
+     "process": null,
+     "offers": [
+      {
+       "offer_id": "bid_6",
+       "kind": "acquisition",
+       "counterparty": "Hyperscaler DevTools Division",
+       "amount": null,
+       "valuation": 520000000.0,
+       "liquidation_multiple": 0.0,
+       "option_pool_topup": 0.0,
+       "expires_month": 56,
+       "status": "accepted"
+      }
+     ]
+    },
+    "plan": {
+     "founder_focus": {
+      "build": 0.3,
+      "sell": 0.15,
+      "raise": 0.05,
+      "recruit": 0.1
+     },
+     "build_focus": [
+      {
+       "product_id": "agentic_ide",
+       "target": "Make the agentic IDE the primary product: train in-house software-engineering models for the agent, improve agent reliability on large codebases, and bring the agent into the JetBrains extension",
+       "share": 0.7
+      },
+      {
+       "product_id": "ide_assistant",
+       "target": "Maintain extension completion, chat and self-hosted enterprise deployment",
+       "share": 0.3
+      }
+     ],
+     "headcount_target": {
+      "engineering_and_product": 152,
+      "go_to_market": 50,
+      "operations_and_admin": 6
+     },
+     "salary_offer": {
+      "engineering_and_product": 261827.96,
+      "go_to_market": 182638.89,
+      "operations_and_admin": 175000.0
+     },
+     "marketing_spend": 500000.0,
+     "product_spend": 5500000.0
+    },
+    "financials": {
+     "cash": 113322598.13,
+     "monthly_revenue": 1276995.81,
+     "arr": 15323949.72,
+     "monthly_net_burn": 9279951.44,
+     "runway_months": 12.2,
+     "revenue_growth_3m": 0.0471,
+     "revenue_growth_annualized": null
+    },
+    "financial_history": [
+     {
+      "company_age_months": 46,
+      "monthly_revenue": 856233.27,
+      "arr": 10274799.24,
+      "monthly_net_burn": 7964248.85,
+      "cash": 192035751.15,
+      "total_headcount": 87,
+      "paying_customers": 1309
+     },
+     {
+      "company_age_months": 47,
+      "monthly_revenue": 879091.92,
+      "arr": 10549103.04,
+      "monthly_net_burn": 8195492.41,
+      "cash": 183840258.74,
+      "total_headcount": 95,
+      "paying_customers": 1494
+     },
+     {
+      "company_age_months": 48,
+      "monthly_revenue": 912562.43,
+      "arr": 10950749.16,
+      "monthly_net_burn": 8398656.86,
+      "cash": 175441601.88,
+      "total_headcount": 103,
+      "paying_customers": 1677
+     },
+     {
+      "company_age_months": 49,
+      "monthly_revenue": 958190.22,
+      "arr": 11498282.64,
+      "monthly_net_burn": 8399644.61,
+      "cash": 167041957.27,
+      "total_headcount": 108,
+      "paying_customers": 1898
+     },
+     {
+      "company_age_months": 50,
+      "monthly_revenue": 1009042.62,
+      "arr": 12108511.44,
+      "monthly_net_burn": 8546506.8,
+      "cash": 158495450.47,
+      "total_headcount": 114,
+      "paying_customers": 2125
+     },
+     {
+      "company_age_months": 51,
+      "monthly_revenue": 1059111.75,
+      "arr": 12709341.0,
+      "monthly_net_burn": 8800348.02,
+      "cash": 149695102.45,
+      "total_headcount": 122,
+      "paying_customers": 2363
+     },
+     {
+      "company_age_months": 52,
+      "monthly_revenue": 1112323.32,
+      "arr": 13347879.84,
+      "monthly_net_burn": 8915025.11,
+      "cash": 140780077.34,
+      "total_headcount": 129,
+      "paying_customers": 2606
+     },
+     {
+      "company_age_months": 53,
+      "monthly_revenue": 1167446.24,
+      "arr": 14009354.88,
+      "monthly_net_burn": 9126547.41,
+      "cash": 131653529.93,
+      "total_headcount": 137,
+      "paying_customers": 2865
+     },
+     {
+      "company_age_months": 54,
+      "monthly_revenue": 1222183.48,
+      "arr": 14666201.76,
+      "monthly_net_burn": 9050980.36,
+      "cash": 122602549.57,
+      "total_headcount": 141,
+      "paying_customers": 3094
+     },
+     {
+      "company_age_months": 55,
+      "monthly_revenue": 1276995.81,
+      "arr": 15323949.72,
+      "monthly_net_burn": 9279951.44,
+      "cash": 113322598.13,
+      "total_headcount": 148,
+      "paying_customers": 3334
+     }
+    ],
+    "cap_table": {
+     "stage": "series_c",
+     "founders_fraction": 0.4,
+     "employees_fraction": 0.15,
+     "investors_fraction": 0.45,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 243000000.0,
+     "last_post_money": 1250000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 6,
+       "amount": 3000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_a",
+       "instrument": "priced",
+       "closed_month": 15,
+       "amount": 25000000.0,
+       "valuation": null
+      },
+      {
+       "stage": "series_b",
+       "instrument": "priced",
+       "closed_month": 36,
+       "amount": 65000000.0,
+       "valuation": 435000000.0
+      },
+      {
+       "stage": "series_c",
+       "instrument": "priced",
+       "closed_month": 43,
+       "amount": 150000000.0,
+       "valuation": 1100000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.5,
+     "sector_heat": 0.6,
+     "competitor_summary": "OpenAI\u2019s release of GPT-5 as the default model in ChatGPT, with very strong coding performance (e.g., 74.9% on SWE-bench Verified), further strengthens general-purpose LLMs as a go-to coding assistant for many developers, raising the bar for specialized coding assistants and agentic IDEs and intensifying pressure on both the enterprise IDE assistant and agentic IDE offers.",
+     "events": [
+      "On June 3, 2025 this company said Anthropic had cut nearly all of its first-party capacity to Claude 3.x models with less than five days' notice, and that it still had no direct access to the Claude 4 models released in May; Anthropic said it was prioritizing capacity for sustainable partnerships and that Claude 4 stayed usable through customers' own API keys.",
+      "Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.",
+      "AWS launched Kiro, a spec-driven agentic IDE with specs and event hooks, free during preview with limits, on Mac, Windows and Linux.",
+      "Anthropic announced weekly Claude Code rate limits for Pro and Max plans from Aug 28, 2025 (e.g. Pro 40-80 hrs Sonnet 4/week), estimating <5% of subscribers affected.",
+      "OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the API at $1.25/$10 per M input/output tokens, reporting 74.9% on SWE-bench Verified."
+     ]
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 313422,
+  "total_output_tokens": 144892,
+  "total_api_calls": 32,
+  "total_retries": 2
+ }
+}

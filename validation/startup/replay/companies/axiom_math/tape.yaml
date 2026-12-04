@@ -1,0 +1,195 @@
+schema_version: startup_replay_tape_v1
+company: Axiom Math
+opening_month: 2025-03
+last_evaluation_month: 2026-10
+rows:
+- month: 1
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Train the prover to produce Lean-verified solutions to competition-level problems from a held-out
+        exam.
+      share: 1.0
+    budget:
+      salary_offer:
+        engineering_and_product: 277777.78
+        operations_and_admin: 166666.67
+  decisions:
+  - name: set_offer
+    args:
+      product: AI prover that generates mathematical proofs and verifies every step in Lean.
+    bind:
+      product: m1
+  - name: start_process
+    args:
+      kind: priced
+      amount: 50000000.0
+      ask_valuation: 250000000.0
+- month: 2
+  decisions: []
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Train the prover to produce Lean-verified solutions to competition-level problems from a held-out
+        exam.
+      share: 1.0
+    budget:
+      headcount_target:
+        engineering_and_product: 7
+        go_to_market: 0
+        operations_and_admin: 1
+      marketing_spend: 0.0
+      product_spend: 300000.0
+- month: 3
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 282407.41
+        operations_and_admin: 166666.67
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 4
+  decisions: []
+- month: 5
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 284090.91
+        operations_and_admin: 166666.67
+      marketing_spend: 0.0
+      product_spend: 900000.0
+  decisions: []
+- month: 6
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: 'Build an AI mathematician: a large model that proves hard mathematics and verifies every
+        step in Lean, and that will turn textbooks, journals and papers into software generating new problems with
+        checkable solutions, later applied to fields such as finance, chip design and quantitative trading.'
+  plan:
+    founder_focus:
+      build: 0.45
+      sell: 0.0
+      raise: 0.1
+      recruit: 0.3
+    budget:
+      headcount_target:
+        engineering_and_product: 13
+        go_to_market: 0
+        operations_and_admin: 1
+      marketing_spend: 20000.0
+- month: 7
+  decisions: []
+- month: 8
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 286111.11
+        operations_and_admin: 166666.67
+  decisions:
+  - name: hire_key_person
+    args:
+      role: Founding Mathematician (senior number theorist leaving a tenured professorship)
+      function: engineering_and_product
+      salary: 416666.67
+      equity: 0.005
+- month: 9
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.0
+      raise: 0.1
+      recruit: 0.3
+    build_focus:
+    - product_id: <product:m1>
+      target: Attempt the Putnam 2025 competition problems with Lean-verified proofs and publish the attempt after
+        the exam.
+      share: 1.0
+    budget:
+      headcount_target:
+        engineering_and_product: 25
+        go_to_market: 0
+        operations_and_admin: 3
+      marketing_spend: 50000.0
+      product_spend: 3500000.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 200000000.0
+      ask_valuation: 1300000000.0
+- month: 10
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Write up the Putnam 2025 attempt and publish its Lean-verified proofs.
+      share: 1.0
+  decisions: []
+- month: 11
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Point the prover at open research-level conjectures, aiming for an autonomous Lean-verified proof,
+        and publish paper and code for any result.
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 12
+  plan:
+    build_focus:
+    - product_id: <product:m12>
+      target: Release a free hosted Lean sandbox and API for checking and running formal proofs, with a way for
+        heavy users to ask for more capacity.
+      share: 0.5
+    - product_id: <product:m1>
+      target: Open-source an implementation of the PatternBoost method for searching mathematical constructions.
+      share: 0.5
+    budget:
+      salary_offer:
+        engineering_and_product: 285256.41
+        operations_and_admin: 166666.67
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: 'Carry the company''s formal-mathematics work into Verified AI: AI whose outputs are checked
+        by formal proof, starting with mathematics and moving into code, cryptography and quantitative finance.'
+  - name: set_offer
+    args:
+      product: Hosted Lean sandbox and API for checking and running formal proofs.
+    bind:
+      product: m12
+- month: 13
+  decisions: []
+  plan:
+    build_focus:
+    - product_id: <product:m12>
+      target: Maintain and improve the free hosted Lean sandbox and proof-checking API, adding capacity for heavy
+        users.
+      share: 0.5
+    - product_id: <product:m1>
+      target: Continue research on autonomous Lean-verified proofs of open research-level conjectures, and maintain
+        the open-source mathematical-construction search tool.
+      share: 0.5
+    budget:
+      headcount_target:
+        engineering_and_product: 26
+        go_to_market: 0
+        operations_and_admin: 3
+- month: 14
+  decisions: []
+- month: 15
+  decisions: []
+- month: 16
+  decisions: []
+- month: 17
+  decisions: []
+- month: 18
+  decisions: []
+- month: 19
+  decisions: []

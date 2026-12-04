@@ -1,0 +1,426 @@
+schema_version: startup_replay_tape_v1
+company: Wonderful
+opening_month: 2025-01
+last_evaluation_month: 2026-09
+rows:
+- month: 1
+  decisions:
+  - name: set_offer
+    args:
+      product: Enterprise platform for AI agents that answer customer-service conversations by voice, chat and email
+        in local languages, starting with Hebrew.
+    bind:
+      product: m1
+  - name: start_process
+    args:
+      kind: safe
+      amount: 4000000.0
+- month: 2
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 124561.4
+        go_to_market: 94444.44
+        operations_and_admin: 83333.33
+      marketing_spend: 10000.0
+      product_spend: 70000.0
+      headcount_target:
+        engineering_and_product: 6
+        go_to_market: 0
+        operations_and_admin: 0
+    build_focus:
+    - product_id: <product:m1>
+      target: Build agents that can resolve live Hebrew-language customer-service conversations by voice and chat
+        accurately, and hand a conversation to a human agent when they cannot, so that an enterprise contact center
+        could put them on live traffic.
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 3
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 124712.64
+        go_to_market: 90277.78
+        operations_and_admin: 83333.33
+      marketing_spend: 30000.0
+      product_spend: 190000.0
+  decisions:
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in Israel, the first of several non-English-speaking markets the company
+        intends to enter
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|enterprise
+      group: enterprise
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|enterprise>
+      customer: a national telecommunications operator's customer-service center in Israel
+      ask: contract
+      terms: Paid pilot of voice and chat agents on a defined share of customer-service traffic, monthly subscription
+        after scoping.
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|enterprise>
+      customer: a large Israeli health-maintenance organization's member call center
+      ask: contract
+      terms: Paid pilot of Hebrew-language agents for member inquiries, monthly subscription after scoping.
+- month: 4
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 124786.32
+        go_to_market: 87500.0
+        operations_and_admin: 83333.33
+      headcount_target:
+        engineering_and_product: 55
+        go_to_market: 28
+        operations_and_admin: 5
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 30000000.0
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|enterprise>
+      customer: an Israeli bank's retail contact center
+      ask: contract
+      terms: Paid pilot of voice and chat agents for routine banking inquiries, monthly subscription after scoping.
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|enterprise>
+      customer: an Israeli insurer's customer-service operation
+      ask: contract
+      terms: Paid pilot of agents for policy and claims inquiries, monthly subscription after scoping.
+- month: 5
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Add email handling alongside voice and chat, and integrations with enterprise contact-center and CRM
+        systems to read and update customer records, which an enterprise would need before moving more of its traffic
+        to the agents.
+      share: 1.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 6
+  plan:
+    founder_focus:
+      build: 0.2
+      sell: 0.3
+      raise: 0.1
+      recruit: 0.2
+    budget:
+      salary_offer:
+        engineering_and_product: 124836.6
+        go_to_market: 87666.67
+        operations_and_admin: 83333.33
+      marketing_spend: 200000.0
+      product_spend: 450000.0
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: The company builds AI agents that run enterprise customer service by voice, chat and email
+        in non-English-speaking markets, adapted to each market's language, culture and regulation. Start in Israel,
+        then enter Greece, Italy, France and other markets, appointing a local manager in each country. Win large
+        contact centers in telecom, healthcare, banking and insurance country by country, starting where English-first
+        vendors are weakest, and expand inside each account.
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in Greece, Italy and France
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|europe_south
+      group: europe_south
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|europe_south>
+      customer: a large telecommunications operator in Greece
+      ask: contract
+      terms: Greek-language voice and chat agents for customer service, twelve-month subscription priced after scoping.
+- month: 7
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|europe_south>
+      customer: a large Italian utility's customer-service center
+      ask: contract
+      terms: Italian-language voice and chat agents, twelve-month subscription priced after scoping.
+- month: 8
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Make the agents hold accurate customer-service conversations in Greek, Italian and French and meet
+        each country's regulatory and data-handling requirements, which contact centers there would need before
+        going live.
+      share: 1.0
+    budget:
+      headcount_target:
+        engineering_and_product: 74
+        go_to_market: 37
+        operations_and_admin: 7
+      salary_offer:
+        engineering_and_product: 124836.6
+        go_to_market: 87666.67
+        operations_and_admin: 83333.33
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 100000000.0
+- month: 9
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 124479.17
+        go_to_market: 85849.06
+        operations_and_admin: 83333.33
+      marketing_spend: 500000.0
+      product_spend: 800000.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in Central and South-Eastern Europe and the CIS (Romania, Poland, the Czech Republic,
+        the Baltic states, the Adriatic countries, Moldova, Ukraine, Uzbekistan and Kazakhstan)
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|europe_cee_cis
+      group: europe_cee_cis
+- month: 10
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|europe_cee_cis>
+      customer: a large bank in Central and Eastern Europe
+      ask: contract
+      terms: Local-language voice and chat agents for retail banking service, twelve-month subscription priced after
+        scoping.
+  - name: set_strategy
+    args:
+      product_strategy: 'Deliver each deployment with a dedicated team on the ground at the customer: the company''s
+        engineers integrate, configure and run the agents inside the customer''s contact center, on top of the shared
+        platform.'
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in the Netherlands, Switzerland, Germany, Austria, the Nordic countries and Portugal
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|europe_north_west
+      group: europe_north_west
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in the United Arab Emirates
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|middle_east_uae
+      group: middle_east_uae
+- month: 11
+  plan:
+    founder_focus:
+      build: 0.1
+      sell: 0.3
+      raise: 0.1
+      recruit: 0.2
+    budget:
+      salary_offer:
+        engineering_and_product: 124242.43
+        go_to_market: 82876.71
+        operations_and_admin: 83333.33
+      marketing_spend: 1000000.0
+      product_spend: 1400000.0
+      headcount_target:
+        engineering_and_product: 186
+        go_to_market: 93
+        operations_and_admin: 19
+    build_focus:
+    - product_id: <product:m1>
+      target: Build tooling for engineers deployed at customer sites to configure, evaluate and monitor agents per
+        customer and market, to shorten the time a deployment would take to go live.
+      share: 1.0
+  decisions: []
+- month: 12
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 150000000.0
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 124242.43
+        go_to_market: 82876.71
+        operations_and_admin: 83333.33
+- month: 13
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 124166.67
+        go_to_market: 83156.02
+        operations_and_admin: 83333.33
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 14
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 124074.08
+        go_to_market: 82142.86
+        operations_and_admin: 83333.33
+      marketing_spend: 2000000.0
+      product_spend: 2400000.0
+    build_focus:
+    - product_id: <product:m1>
+      target: Make the agents work in the languages of the markets the company is entering in Europe, the Middle
+        East, Asia-Pacific and Latin America, and meet the compliance and data-residency rules of telecom,
+        financial-services, healthcare and manufacturing customers there.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in Asia-Pacific markets
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|apac
+      group: apac
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in Latin America
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|latam
+      group: latam
+- month: 15
+  plan:
+    founder_focus:
+      build: 0.1
+      sell: 0.25
+      raise: 0.1
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 393
+        go_to_market: 196
+        operations_and_admin: 39
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|europe_north_west>
+      customer: a global management consulting firm that runs enterprise AI transformation programs for large clients
+      ask: partnership
+      partnership_kind: distribution
+      terms: Alliance to deliver enterprise AI transformation from strategy to deployment, with the consulting firm
+        bringing the company's agent platform into its client programs.
+- month: 16
+  plan:
+    budget:
+      salary_offer:
+        engineering_and_product: 123958.33
+        go_to_market: 81018.52
+        operations_and_admin: 83333.33
+      marketing_spend: 2500000.0
+      product_spend: 3000000.0
+  decisions: []
+- month: 17
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Extend the platform so that enterprises could build and manage agents for internal operations (staff
+        support and back-office workflows) alongside customer-facing service.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Large enterprises' customer-service operations (contact centers of telecom operators, health providers,
+        banks, insurers and utilities) in Spain
+      customer_unit: company
+      price: 10000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      offer: m1|spain
+      group: spain
+- month: 18
+  decisions: []
+- month: 19
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 405
+        go_to_market: 203
+        operations_and_admin: 40
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 500000000.0
+      ask_valuation: 4500000000.0
+- month: 20
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+  - name: set_strategy
+    args:
+      business_strategy: 'The company is an AI operating system for enterprises: AI agents for customer service
+        and internal operations, deployed with engineers embedded at customer sites, mostly in non-English-speaking
+        markets.'

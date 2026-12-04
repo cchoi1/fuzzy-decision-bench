@@ -1,0 +1,156 @@
+schema_version: startup_replay_tape_v1
+company: Ricursive Intelligence
+opening_month: 2025-09
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 4
+        go_to_market: 0
+        operations_and_admin: 0
+      salary_offer:
+        engineering_and_product: 333333.33
+    build_focus:
+    - product_id: <product:m1>
+      target: The platform produces placement and optimization results on a real chip design that a chipmaker could
+        evaluate against its own flow.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product: AI models and agents that automate and optimize chip design stages, from component placement through
+        design verification, and learn across chips.
+    bind:
+      product: m1
+  - name: start_process
+    args:
+      kind: priced
+      amount: 35000000.0
+      accept_at: 0.0
+      investment_case: Scale AI research and compute for an AI chip-design platform, then bring it to early enterprise
+        customers.
+- month: 2
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 7
+        go_to_market: 0
+        operations_and_admin: 1
+      salary_offer:
+        engineering_and_product: 333333.33
+        operations_and_admin: 166666.67
+      marketing_spend: 20000.0
+      product_spend: 900000.0
+    build_focus:
+    - product_id: <product:m1>
+      target: The platform produces placement and optimization results on a real chip design that a chipmaker could
+        evaluate against its own flow.
+      share: 1.0
+  decisions: []
+- month: 3
+  plan:
+    founder_focus:
+      build: 0.45
+      sell: 0.05
+      raise: 0.1
+      recruit: 0.25
+    budget:
+      headcount_target:
+        engineering_and_product: 13
+        go_to_market: 0
+        operations_and_admin: 2
+      salary_offer:
+        engineering_and_product: 333333.33
+        operations_and_admin: 166666.67
+      marketing_spend: 50000.0
+      product_spend: 5500000.0
+    build_focus:
+    - product_id: <product:m1>
+      target: The platform produces placement and optimization results on a real chip design that a chipmaker could
+        evaluate against its own flow.
+      share: 1.0
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 300000000.0
+      accept_at: 0.0
+      investment_case: Grow the research and engineering team and substantially scale compute to build the chip-design
+        platform.
+- month: 4
+  plan:
+    founder_focus:
+      build: 0.5
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.2
+  decisions:
+  - name: set_offer
+    args:
+      product_id: <product:m1>
+      customer: Semiconductor companies and hyperscalers with in-house chip-design teams
+      customer_unit: company
+      price: 166666.67
+      price_basis: recurring
+      pricing_structure: flat
+      motion: sold
+    bind:
+      offer: m1|enterprise
+      group: enterprise
+- month: 5
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  plan:
+    founder_focus:
+      build: 0.5
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.15
+    budget:
+      headcount_target:
+        engineering_and_product: 20
+        go_to_market: 0
+        operations_and_admin: 2
+  decisions: []
+- month: 8
+  decisions: []
+- month: 9
+  decisions: []
+- month: 10
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 26
+        go_to_market: 0
+        operations_and_admin: 3
+  decisions: []
+- month: 11
+  decisions: []
+- month: 12
+  plan:
+    founder_focus:
+      build: 0.5
+      sell: 0.1
+      raise: 0.05
+      recruit: 0.1
+    budget:
+      headcount_target:
+        engineering_and_product: 28
+        go_to_market: 0
+        operations_and_admin: 3
+  decisions: []
+- month: 13
+  decisions: []
+- month: 14
+  decisions:
+  - name: set_offer
+    args:
+      product: An open-weight 65-billion-parameter general language model, a general variant of the model behind the
+        chip-design platform, to be published free under a permissive license for use through third-party inference
+        providers.
+    bind:
+      product: m14

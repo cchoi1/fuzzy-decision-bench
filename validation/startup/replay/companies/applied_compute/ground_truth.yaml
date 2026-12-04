@@ -1,0 +1,596 @@
+schema_version: startup_replay_ground_truth_v1
+company: Applied Compute
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+checkpoints:
+- step: 1
+  evaluation_month: 2025-06
+  factors:
+  - metric: active_founders
+    source_path: founding_team.founders
+    relation: exact_named_founders
+    value: 3
+    evidence: Contemporaneous reporting named Yash Patil, Rhythm Garg, and Linden Li as the three former OpenAI founders.
+    confidence: reported
+    sources:
+    - url: https://www.upstartsmedia.com/p/ex-openai-applied-compute-raises-20m
+      title: Upstarts
+      published_at: '2025-06-27'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 20000000.0
+    evidence: The report said Applied Compute raised $20M in a pre-launch round described as effectively Series A-sized.
+    confidence: reported
+    sources:
+    - url: https://www.upstartsmedia.com/p/ex-openai-applied-compute-raises-20m
+      title: Upstarts
+      published_at: '2025-06-27'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 100000000.0
+    evidence: The report placed the company's valuation at $100M after the $20M round.
+    confidence: reported
+    sources:
+    - url: https://www.upstartsmedia.com/p/ex-openai-applied-compute-raises-20m
+      title: Upstarts
+      published_at: '2025-06-27'
+- step: 2
+  evaluation_month: 2025-07
+  factors: []
+- step: 3
+  evaluation_month: 2025-08
+  factors: []
+- step: 4
+  evaluation_month: 2025-09
+  factors: []
+- step: 5
+  evaluation_month: 2025-10
+  factors:
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 80000000.0
+    evidence: Applied Compute said it was backed by $80M at launch.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/company/its-time-to-get-specific
+      title: Applied Compute launch announcement
+      published_at: '2025-10-29'
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 60400000.0
+    evidence: Forge lists a $60.4M Series A on October 29, 2025; the first-party launch separately supports roughly $80M
+      cumulative funding after the earlier $20M round.
+    confidence: reported
+    sources:
+    - url: https://forgeglobal.com/applied-compute_ipo/
+      title: Forge Applied Compute funding history
+      published_at: '2025-10-29'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 500000000.0
+    evidence: Forge lists the October Series A at a $500M valuation; later contemporaneous reporting also described the
+      prior round at about $500M.
+    confidence: reported
+    sources:
+    - url: https://forgeglobal.com/applied-compute_ipo/
+      title: Forge Applied Compute funding history
+      published_at: '2025-10-29'
+  - metric: unscored
+    source_path: products[].stage
+    relation: reported
+    value: limited_release
+    evidence: Applied Compute publicly introduced its Specific Intelligence platform and named enterprise customers. The
+      announcement supports a limited enterprise release, not unrestricted self-serve availability.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/company/its-time-to-get-specific
+      title: Applied Compute launch announcement
+      published_at: '2025-10-29'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 3
+    evidence: The launch identified Cognition, DoorDash, and Mercor as customers. Pricing and contract values were not disclosed.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/company/its-time-to-get-specific
+      title: Applied Compute launch announcement
+      published_at: '2025-10-29'
+- step: 6
+  evaluation_month: 2025-11
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 12800000.0
+    evidence: Yash Patil wrote that Applied Compute reached $12.8M annualized six months after incorporation. The post did
+      not call the metric ARR.
+    confidence: reported
+    sources:
+    - url: https://x.com/ypatil125/status/1992660427843817869
+      title: Yash Patil founder post
+      published_at: '2025-11-23'
+- step: 7
+  evaluation_month: 2025-12
+  factors:
+  - metric: unscored
+    source_path: unmapped.fiscal_year_total_revenue_usd
+    relation: approximate
+    value: 13963000.0
+    evidence: PitchBook reports total revenue of $13.963M for fiscal year 2025. This is a full-year revenue total, not an
+      annualized run rate and not ARR. It is a different quantity from the November 2025 $12.8M annualized run rate recorded
+      above and must not be compared with it.
+    confidence: reported
+    sources:
+    - url: https://my.pitchbook.com/profile/893596-78/company/financials
+      title: PitchBook company profile, income statement
+      published_at: '2026-08-13'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 11
+    evidence: An Internet Archive capture of Applied Compute's LinkedIn page on December 8, 2025 showed 11 members listing
+      the company (self-declared band 11-50); no reported headcount exists nearby.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20251208182354/https://www.linkedin.com/company/appliedcompute/
+      title: Internet Archive capture of Applied Compute LinkedIn page
+      published_at: '2025-12-08'
+  - metric: unscored
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 15600000.0
+    evidence: Sacra estimates about $15.6M annualized revenue at end-2025. A third-party estimate, not comparable with PitchBook's
+      FY2025 total revenue above.
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/applied-compute/
+      title: 'Sacra: Applied Compute'
+      published_at: 2026-11
+    unscored_reason: third-party estimate (Sacra)
+- step: 8
+  evaluation_month: 2026-01
+  factors: []
+- step: 9
+  evaluation_month: 2026-02
+  factors:
+  - metric: unscored
+    source_path: unmapped.relative_error_reduction
+    relation: approximate
+    value: 0.3
+    evidence: Applied Compute reported 30% fewer erroneous menus after the production rollout.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/doordash
+      title: Applied Compute DoorDash case study
+      published_at: '2026-02-17'
+  - metric: unscored
+    source_path: unmapped.annual_operational_hours_saved
+    relation: at_least
+    value: 1000
+    evidence: The case study reported more than 1,000 annual operational hours saved and rollout to all U.S. menu traffic.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/doordash
+      title: Applied Compute DoorDash case study
+      published_at: '2026-02-17'
+  - metric: unscored
+    source_path: unmapped.benchmark_pass_at_1
+    relation: exact_reported
+    value: 26.6
+    evidence: The case-study summary reports Pass@1 increasing from 4.7% to 26.6% across the evaluation. This is not the
+      corporate-law-specific result.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/mercor
+      title: Applied Compute Mercor case study
+      published_at: '2026-02-24'
+  - metric: unscored
+    source_path: unmapped.benchmark_pass_at_1
+    relation: exact_reported
+    value: 16.3
+    evidence: The case-study body says corporate-law Pass@1 tripled from 4.4% to 16.3%.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/mercor
+      title: Applied Compute Mercor case study
+      published_at: '2026-02-24'
+  - metric: unscored
+    source_path: unmapped.relative_inference_cost_reduction_multiple
+    relation: up_to
+    value: 10.9
+    evidence: The case study reported up to 10.9x lower inference cost.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/mercor
+      title: Applied Compute Mercor case study
+      published_at: '2026-02-24'
+  - metric: unscored
+    source_path: unmapped.relative_reasoning_step_reduction
+    relation: exact_reported
+    value: 0.4
+    evidence: The case study reported 40% fewer reasoning steps.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/mercor
+      title: Applied Compute Mercor case study
+      published_at: '2026-02-24'
+- step: 10
+  evaluation_month: 2026-03
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_result
+    relation: reported
+    value: same_or_better_evaluation_with_faster_sample_processing
+    evidence: Every published thresholded run reached the same or better evaluation result while processing samples faster.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/research/speeding-up-rl-with-high-leverage-samples
+      title: Applied Compute high-leverage samples research
+      published_at: '2026-03-24'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 19
+    evidence: An Internet Archive capture of Applied Compute's LinkedIn page on March 1, 2026 showed 19 members listing
+      the company (self-declared band 11-50); no reported headcount exists nearby.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20260301163825/https://www.linkedin.com/company/appliedcompute/
+      title: Internet Archive capture of Applied Compute LinkedIn page
+      published_at: '2026-03-01'
+- step: 11
+  evaluation_month: 2026-04
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 80000000.0
+    evidence: Applied Compute announced $80M in new financing led by Kleiner Perkins.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/company/fundraise
+      title: Applied Compute financing announcement
+      published_at: '2026-04-08'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 1300000000.0
+    evidence: Applied Compute announced a $1.3B post-money valuation.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/company/fundraise
+      title: Applied Compute financing announcement
+      published_at: '2026-04-08'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 160000000.0
+    evidence: Applied Compute said total funding reached $160M.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/company/fundraise
+      title: Applied Compute financing announcement
+      published_at: '2026-04-08'
+  - metric: unscored
+    source_path: unmapped.research_release
+    relation: reported
+    value: agentic_workload_inference_benchmark_published
+    evidence: Applied Compute published a benchmark of inference engines on agentic workloads.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/research/inference-benchmark
+      title: Applied Compute inference benchmark
+      published_at: '2026-04-22'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 25
+    evidence: An Internet Archive capture of Applied Compute's LinkedIn page on April 29, 2026 showed 25 members listing
+      the company (self-declared band 11-50); no reported headcount exists nearby.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20260429020523/https://www.linkedin.com/company/appliedcompute/
+      title: Internet Archive capture of Applied Compute LinkedIn page
+      published_at: '2026-04-29'
+- step: 12
+  evaluation_month: 2026-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.product_release
+    relation: reported
+    value: context_engine_released
+    evidence: Applied Compute introduced Remember, Refine, Retrieve as its Context Engine for enterprise agents.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/research/remember-refine-retrieve
+      title: Applied Compute Context Engine research
+      published_at: '2026-05-01'
+  - metric: unscored
+    source_path: unmapped.task_critical_memory_retrieval_improvement_multiple
+    relation: approximate
+    value: 2.0
+    evidence: The evaluation reported roughly twice the rate of retrieving task-critical memories.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/research/memory-in-the-wild
+      title: Applied Compute memory-in-the-wild research
+      published_at: '2026-05-08'
+  - metric: unscored
+    source_path: unmapped.bug_detection_speed_improvement_multiple
+    relation: approximate
+    value: 10.0
+    evidence: Applied Compute reported 10x faster bug detection at frontier accuracy.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/cognition
+      title: Applied Compute Cognition case study
+      published_at: '2026-05-11'
+- step: 13
+  evaluation_month: 2026-06
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_result
+    relation: reported
+    value: agentic_router_outperformed_non_agentic_baseline
+    evidence: Applied Compute evaluated an agentic router across frontier models and reported stronger cost-performance
+      than a non-agentic router.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/research/training-an-agentic-router
+      title: Applied Compute agentic router research
+      published_at: '2026-06-04'
+  - metric: unscored
+    source_path: unmapped.benchmark_rubric_pass_rate
+    relation: exact_reported
+    value: 0.913
+    evidence: The GLM-5.1 legal agent's rubric pass rate improved from 0.853 to 0.913; the case study also reported materially
+      lower cost than comparison models.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/case-studies/harvey
+      title: Applied Compute Harvey case study
+      published_at: '2026-06-22'
+  - metric: unscored
+    source_path: unmapped.research_release
+    relation: reported
+    value: neural_cheat_sheets_method_published
+    evidence: Applied Compute published its reinforcement-learning method for training task-adaptive neural cheat sheets.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/research/neural-cheat-sheets-learning-to-summarize-with-reinforcement-learning
+      title: Applied Compute neural cheat sheets research
+      published_at: '2026-06-26'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 29
+    evidence: An Internet Archive capture of Applied Compute's LinkedIn page on June 23, 2026 showed 29 members listing
+      the company (self-declared band 11-50); no reported headcount exists nearby. Wing's directory listed 21 employees
+      in July 2026.
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://web.archive.org/web/20260623062234/https://www.linkedin.com/company/appliedcompute/
+      title: Internet Archive capture of Applied Compute LinkedIn page
+      published_at: '2026-06-23'
+- step: 14
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.research_result
+    relation: reported
+    value: closed_form_predictor_validated_within_fraction_of_step
+    evidence: Applied Compute reported that its closed-form formula predicted measured policy staleness within a fraction
+      of a training step.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/research/staleness-in-fully-async-rl
+      title: Applied Compute asynchronous RL research
+      published_at: '2026-07-03'
+  - metric: unscored
+    source_path: unmapped.public_profile_employee_count
+    relation: exact_listed
+    value: 21
+    evidence: Wing's public profile listed 21 employees. A directory listing is not treated as an exact payroll observation.
+    confidence: reported
+    sources:
+    - url: https://www.wing.vc/list-items/applied-compute
+      title: Wing Applied Compute public profile
+      published_at: '2026-07-27'
+- step: 15
+  evaluation_month: 2026-08
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: approximate
+    value: 50000000.0
+    evidence: The Information reported Applied Compute "recently was generating ~$50m annualized rev" (consulting plus compute
+      charges per Dealroom's summary). Annualized total revenue, not contracted ARR; secondhand, not company-confirmed.
+    confidence: reported
+    sources:
+    - url: https://www.theinformation.com/articles/applied-compute-talks-double-valuation-3-billion-open-source-demand
+      title: 'The Information: Applied Compute in talks to double valuation to $3B'
+      published_at: '2026-08-10'
+    - url: https://dealroom.co/news/144691-applied-compute-in-talks-to-double-valuation-to-3b-on-open-source-demand/
+      title: Dealroom summary
+      published_at: '2026-08-12'
+  - metric: unscored
+    source_path: unmapped.financing_talks_reported
+    relation: reported
+    value: raising_at_about_3b_valuation_elad_gil_in_talks_to_lead
+    evidence: The Information reported Applied Compute was raising "hundreds of millions" at about a $3B valuation with
+      Elad Gil in talks to lead. Talks, not a close.
+    confidence: reported
+    sources:
+    - url: https://x.com/steph_palazzolo/status/2086916085916324085
+      title: Stephanie Palazzolo (The Information) post
+      published_at: '2026-08-10'
+  - metric: unscored
+    source_path: unmapped.product_release
+    relation: reported
+    value: ac2_agent_cloud_private_beta
+    evidence: Applied Compute introduced AC2, a training and inference cloud for open weights, in private beta via book-a-demo;
+      no pricing published. Launch timing is a tape input.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/platform/introducing-ac2
+      title: Introducing AC2
+      published_at: '2026-08-25'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 6
+    evidence: The AC2 launch page lists Microsoft, NVIDIA, Cognition, Mercor, DoorDash and Harvey as customers. Contract
+      values were not disclosed.
+    confidence: reported
+    sources:
+    - url: https://www.appliedcompute.com/platform/introducing-ac2
+      title: Introducing AC2
+      published_at: '2026-08-25'
+- step: 16
+  evaluation_month: 2026-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.financing_talks_reported
+    relation: reported
+    value: 350m_at_3_25b_led_by_elad_gil_not_closed
+    evidence: Forbes reported the company confirmed talks to raise $350M at a $3.25B valuation led by Elad Gil, with Lux
+      and Kleiner participating, and said it had not closed and numbers could change. PitchBook (Sep 10) and Forge (Sep
+      18, Series C-1 $332.81M + C-2 $17.19M) list it as completed, but no company announcement of a close was found, so
+      the round is held unmapped rather than scored.
+    confidence: reported
+    sources:
+    - url: https://www.forbes.com/sites/richardnieva/2026/09/01/applied-compute-openai-the-ex-openai-guys-building-cheaper-open-source-alternative/
+      title: 'Forbes: Applied Compute'
+      published_at: '2026-09-01'
+    - url: https://www.forbes.com.au/news/innovation/meet-the-ex-openai-guys-building-a-cheaper-open-source-alternative/
+      title: Forbes Australia syndication
+      published_at: '2026-09-03'
+    - url: https://www.forbesargentina.com/innovacion/dejaron-openai-15-meses-crearon-una-startup-vale-us-3250-millones-n97060
+      title: Forbes Argentina syndication
+      published_at: '2026-09-03'
+    - url: https://forgeglobal.com/applied-compute_ipo/
+      title: Forge Applied Compute funding history
+      published_at: '2026-09-18'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 46
+    evidence: Applied Compute's LinkedIn page on September 22, 2026 showed 46 members listing the company (self-declared
+      band 11-50).
+    confidence: linkedin_profile_proxy
+    sources:
+    - url: https://www.linkedin.com/company/appliedcompute/
+      title: Applied Compute LinkedIn page (captured 2026-09-22)
+      published_at: '2026-09-22'
+- step: 17
+  evaluation_month: 2026-10
+  factors: []
+- step: 18
+  evaluation_month: 2026-11
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 350000000.0
+    evidence: Applied Compute announced a $350M round on 2026-11-02 led by Elad Gil, with Nvidia, Shopify Ventures and HubSpot
+      Ventures (other reports add Kleiner Perkins, Lux, Blackstone, Hanabi Capital). This closes the Sep 2026 talks held
+      unmapped at step 16. No primary source gives a series label (aggregators say B or C).
+    confidence: company_reported
+    sources:
+    - url: https://siliconangle.com/2026/11/03/ai-cloud-startup-applied-compute-raises-350m-after-reaching-key-revenue-milestone/
+      title: 'SiliconANGLE: Applied Compute raises $350M after reaching key revenue milestone'
+      published_at: '2026-11-03'
+    - url: https://x.com/appliedcompute/status/2117306954309931091
+      title: Applied Compute company post
+      published_at: '2026-11-02'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 3250000000.0
+    evidence: The announcement gives a $3.25B valuation without saying pre- or post-money; scored as post-money under the
+      file's valuation basis.
+    confidence: company_reported
+    sources:
+    - url: https://siliconangle.com/2026/11/03/ai-cloud-startup-applied-compute-raises-350m-after-reaching-key-revenue-milestone/
+      title: 'SiliconANGLE: Applied Compute raises $350M after reaching key revenue milestone'
+      published_at: '2026-11-03'
+    - url: https://x.com/appliedcompute/status/2117306954309931091
+      title: Applied Compute company post
+      published_at: '2026-11-02'
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 100000000.0
+    evidence: The company said it had crossed a $100M annualized run rate, with no as-of month (read as Oct-Nov 2026; Sacra
+      puts ~$100M in Oct 2026). Company-stated, unaudited.
+    confidence: company_reported
+    sources:
+    - url: https://siliconangle.com/2026/11/03/ai-cloud-startup-applied-compute-raises-350m-after-reaching-key-revenue-milestone/
+      title: 'SiliconANGLE: Applied Compute raises $350M after reaching key revenue milestone'
+      published_at: '2026-11-03'
+    - url: https://x.com/appliedcompute/status/2117306954309931091
+      title: Applied Compute company post
+      published_at: '2026-11-02'
+  - metric: status
+    source_path: company_status.status
+    relation: equals
+    value: acquired
+    evidence: Palo Alto Networks agreed to acquire Applied Compute for $4.5B in an all-stock deal, announced 2026-11-18;
+      close expected in PANW fiscal Q3 2027, subject to regulatory clearance. Scored as acquired at signing, as for OpenRouter
+      and Windsurf. Headcount about 50 at announcement (BankInfoSecurity 2026-11-18; single secondary source, unscored).
+    confidence: company_reported
+    sources:
+    - url: https://www.sec.gov/Archives/edgar/data/0001327567/000132756726000030/ex992pressrelease_november.htm
+      title: Palo Alto Networks 8-K Ex. 99.2 press release
+      published_at: '2026-11-18'
+    - url: https://www.securityweek.com/palo-alto-networks-to-buy-ai-startup-applied-compute-for-4-5-billion/
+      title: 'SecurityWeek: Palo Alto Networks to Buy AI Startup Applied Compute for $4.5 Billion'
+      published_at: '2026-11-18'
+    - url: https://siliconangle.com/2026/11/03/ai-cloud-startup-applied-compute-raises-350m-after-reaching-key-revenue-milestone/
+      title: 'SiliconANGLE: Applied Compute raises $350M after reaching key revenue milestone'
+      published_at: '2026-11-03'
+  - metric: unscored
+    source_path: financials.cumulative_capital_raised
+    relation: approximate
+    value: 510000000.0
+    evidence: $160M through Apr 2026 (company) plus the $350M round; arithmetic, not stated by the company.
+    confidence: estimate
+    sources:
+    - url: https://siliconangle.com/2026/11/03/ai-cloud-startup-applied-compute-raises-350m-after-reaching-key-revenue-milestone/
+      title: 'SiliconANGLE: Applied Compute raises $350M after reaching key revenue milestone'
+      published_at: '2026-11-03'
+    - url: https://www.appliedcompute.com/company/fundraise
+      title: Applied Compute financing announcement
+      published_at: '2026-04-08'
+    unscored_reason: derived total, not a stated figure
+  - metric: unscored
+    source_path: unmapped.customer_mix_training_and_inference_fraction
+    relation: approximate
+    value: 0.4
+    evidence: The company said 40% of customers use it for both training and inference (seen only in a search snippet of
+      the company post).
+    confidence: company_reported
+    sources:
+    - url: https://x.com/appliedcompute/status/2117306954309931091
+      title: Applied Compute company post
+      published_at: '2026-11-02'
+    unscored_reason: no score.py metric; seen only in a search snippet
+  - metric: unscored
+    source_path: team.headcount_by_function
+    relation: reported
+    value: tripled_since_jan_2026
+    evidence: Sacra says the team tripled since January 2026, with 85% researchers and engineers.
+    confidence: estimate
+    sources:
+    - url: https://sacra.com/c/applied-compute/
+      title: 'Sacra: Applied Compute'
+      published_at: 2026-11
+    unscored_reason: third-party estimate (Sacra); no count given

@@ -1,0 +1,508 @@
+schema_version: startup_replay_package_v1
+company: Mercor
+split: test_before_cutoff
+opening_month: 2024-10
+rows: 25
+input_provenance:
+- field: financials.monthly_revenue / offers[0].monthly_revenue
+  tag: hindsight
+  basis: Sep 2024 $1.0M gross billings back-cast from WSJ 2025-01-28 ($50M run rate, 40%/mo) and Foody 2025-03-20 (41%/mo
+    average in 2024), x1.41 for October. Exposure to steps 3-5 noted in source_assumptions.
+- field: offers[0].price / starting_revenue_per_customer / paying_customers
+  tag: judgment
+  basis: '8 accounts at $125k a month (no account count published; Forbes Sep 2024: several AI labs plus other employers).'
+- field: offers[0].gross_margin
+  tag: hindsight
+  basis: '0.30: gross billings with expert payouts in cost of goods; The Information (relayed 2026-07): 60-70% of topline
+    paid to contractors.'
+- field: offers[0].lead_rate / pipeline / win_rate / churn_rate / referral_rate / expansion_rate
+  tag: judgment
+  basis: Funnel seeded from 41%/mo growth (Foody) split by assumption (manifest opening_assumptions.funnel_seed).
+- field: people[*].annual_salary / equity_fraction
+  tag: judgment
+  basis: v9 payroll basis; equity 0.69 split evenly (no split published).
+- field: plan.founder_focus (opening)
+  tag: judgment
+  basis: Default 0.5/0.3/0.1/0.1; replaced by tape row 1 at step 1.
+- field: tape row 1 founder_focus
+  tag: judgment
+  basis: build 0.35, sell 0.30, raise 0.10, recruit 0.15; 0.10 runs a ~30-person company (principle 6).
+- field: tape row 4 founder_focus
+  tag: judgment
+  basis: build 0.25, sell 0.25, raise 0.10, recruit 0.15; 0.25 runs a company scaling to ~120.
+- field: tape row 12 founder_focus
+  tag: judgment
+  basis: build 0.20, sell 0.20, raise 0.05, recruit 0.10; 0.45 runs a company scaling to ~300 (a President from row 6).
+- field: tape row 1 headcount_target (27)
+  tag: hindsight
+  basis: About 30 employees in Jan 2025 (WSJ 2025-01-28) minus 3 founders.
+- field: tape row 4 headcount_target (116)
+  tag: judgment
+  basis: Geometric path between 30 (Jan 2025, WSJ) and almost 300 (Apr 2026, Forbes 2026-04-15) read at Oct 2025, minus
+    founders.
+- field: tape row 12 headcount_target (297)
+  tag: hindsight
+  basis: Almost 300 employees in Apr 2026 (Forbes 2026-04-15) minus 3 founders.
+- field: tape headcount_target function mix (rows 1, 4, 12)
+  tag: judgment
+  basis: v9 per-row function shares; no functional split was published.
+- field: tape salary_offer (rows 1, 4, 12)
+  tag: judgment
+  basis: v9 loaded offers / 1.2; unsourced.
+- field: tape marketing_spend / product_spend (rows 1, 4, 12)
+  tag: rule
+  basis: 'v9 rule: non-payroll 0.5 x loaded payroll implied by the targets; 30% marketing, 40% product (Lighter Capital
+    benchmark, rounded down).'
+- field: tape row 2 start_process amount ($75M) and timing
+  tag: contemporaneous
+  basis: 'WSJ 2025-01-28: $75M round at $2B being raised; active by Dec 2024.'
+- field: tape row 4 respond accept (Series B)
+  tag: hindsight
+  basis: Round closed Feb 2025, Felicis lead (TechCrunch 2025-02-20).
+- field: tape row 10 start_process amount ($350M) and timing
+  tag: hindsight
+  basis: Realized Series C $350M (mercor.com/blog/series-c, 2025-10-27); start Aug 2025 (offers in hand by 2025-09-09, TechCrunch).
+- field: tape row 12 respond accept (Series C)
+  tag: hindsight
+  basis: Closed Oct 2025 (mercor.com/blog/series-c).
+- field: tape row 6 hire_key_person President (salary, equity, month)
+  tag: judgment
+  basis: First president joined May 2025 (Forbes 2026-04-15); search month, $416,667 salary and 1% equity are v9 assumptions.
+- field: tape rows 5, 11, 12, 17 set_strategy
+  tag: contemporaneous
+  basis: Company posts dated in each row month (master plan 2025-03-03; RL environments 2025-09-15; 2025-10-24; 2026-03-03).
+- field: tape rows 8, 16 product creation months
+  tag: hindsight
+  basis: Building starts before the first public release (benchmark 2025-10-01; Enterprise AI 2026-03-26); months are judgment.
+    Row 8 product text limited to expert-authored benchmark tasks with rubrics; RL environments and simulated workplaces
+    stay with the row-11/15 targets (R10-5).
+- field: tape row 9 build_focus benchmark (m8) target
+  tag: hindsight
+  basis: Intention ahead of the first benchmark release (2025-10-01); the row-9 text states the goal only.
+- field: tape row 9 build_focus expert_talent_platform target and 0.5 / 0.5 split
+  tag: contemporaneous
+  basis: 'Target paraphrases the row-5 master plan (2025-03-03: improve automated talent assessment); the split follows
+    rows 11-15 (rule; J3-2).'
+- field: tape build_focus targets (rows 11-21, except the row-21 platform target)
+  tag: contemporaneous
+  basis: Each target paraphrases a company release or disclosure dated in or before its row month (v9 tape_audit_2026_09_22
+    list); the row-18 leaderboard target is worded as proposed (J3-4).
+- field: tape row 21 build_focus expert_talent_platform target (return to the core target)
+  tag: hindsight
+  basis: Timing from the 2026-06-25 incident update (row 20 month); text repeats the rows 11-15 target (J3-3).
+- field: tape row 17 Enterprise AI offer price ($83,333/month)
+  tag: judgment
+  basis: No price published; v9 order-of-magnitude placeholder.
+- field: tape row 21 AI-startup offer group (AI startups and application developers)
+  tag: hindsight
+  basis: Customer segment described in later company posts and press; segment existence before Jul 2026 assumed.
+- field: tape row 21 AI-startup offer motion (sold) and month
+  tag: judgment
+  basis: Sold like the opening expert offer; month is the author's placement, no launch date published.
+- field: tape row 21 AI-startup offer price ($18,360/month)
+  tag: judgment
+  basis: $85/hour average expert pay (TechCrunch 2025-10-27) + ~35% markup (Contrary Research) x 160 hours; volume assumed.
+- field: tape row 20 start_process (2026 raise, $750M) and timing
+  tag: hindsight
+  basis: Term sheet at $20B in hand by 2026-07-09 (TechCrunch/Bloomberg), so open by Jun 2026; amount is the Nov 2026 Series
+    D total ($750M incl. an employee tender, mercor.com/blog/series-d).
+- field: tape row 23 start_process restart ($750M)
+  tag: judgment
+  basis: Restart after the engine's three-month lapse; Nvidia talks reported 2026-08-20 (Dealroom relay of The Information).
+- field: tape row 25 respond accept (Series D)
+  tag: hindsight
+  basis: Series D announced 2026-11-10 (mercor.com/blog/series-d).
+- field: financials.cash (round proceeds)
+  tag: contemporaneous
+  basis: $3.6M seed + $30M Series A (PR Newswire 2024-09-19).
+- field: financials.cash (accumulated free cash flow) / financials.monthly_net_burn
+  tag: hindsight
+  basis: v9 fitted Jan-Oct 2024 free cash flow on the back-cast revenue path; total cash $33,898,915.
+- field: team.headcount (total 15)
+  tag: contemporaneous
+  basis: 15 people incl. founders (Forbes 2024-09-18).
+- field: team.headcount function mix / team.average_salary
+  tag: judgment
+  basis: v9 6/1/5 staff split and loaded costs / 1.2; unsourced.
+- field: cap_table.rounds / last_post_money
+  tag: contemporaneous
+  basis: Seed $3.6M (2023), Series A $30M at $250M post (Forbes 2024-09-18, PR Newswire 2024-09-19).
+- field: cap_table.rounds[seed].instrument (safe) / conversion
+  tag: judgment
+  basis: Seed instrument undisclosed; recorded as a SAFE converted at the Series A (v9).
+- field: people[*].function
+  tag: judgment
+  basis: Assumed from Forbes 2024-09-18 roles (CEO product and sales, CTO engineering, COO operations).
+- field: people[*].background
+  tag: contemporaneous
+  basis: Forbes 2024-09-18 and the seed / Series A financing announcements. CTO and COO 2021 national policy-debate championships
+    from the NSDA 2021 national champions page (speechanddebate.org, 2021) and the NDCA tournament history (debatecoaches.org);
+    opening audit OA-1. Series A individual participants (Peter Thiel, Jack Dorsey, Adam D'Angelo, Larry Summers, Chris
+    Re; PR Newswire 2024-09-19) have no state field (cap_table carries no investor list) and are noted here only (OA-2).
+- field: tape rows 20, 23 start_process amount ($750M incl. employee tender) as all primary
+  tag: judgment
+  basis: 'Final F-6: tender share undisclosed, v11 has no secondary sale; the reported total is kept as the ask.'
+- field: offers[0].new_customers (0)
+  tag: judgment
+  basis: 'Final F-5: matches the flat 8-account history (no logo count published).'
+- field: cap_table fractions / _private.holdings / pool_fraction / preference_stack
+  tag: judgment
+  basis: Founders 0.69 (even split), pool 0.10, investors 0.21 (assumed ~10% seed stake), 1x non-participating $33.6M stack.
+- field: financial_history (revenue, burn, cash, headcount series)
+  tag: hindsight
+  basis: v9 fitted path between Jan 2024 "7-figures" and the back-cast Sep 2024 level; headcount ramp assumed and floored
+    at 3 founders (J2-5); age-21 row copies the opening financials (rule, J2-2).
+- field: _private.tape regimes (financing_climate, sector_heat)
+  tag: judgment
+  basis: v9 regime levels by month; not from the shared calendar.
+- field: _private.tape market_events
+  tag: contemporaneous
+  basis: Each event dated at or before its tape month (v9 sources).
+- field: _private.tape['24'] market_events (DeepSeek R1 and the Nvidia sell-off)
+  tag: contemporaneous
+  basis: shared calendar event deepseek_r1_and_nvidia_selloff dated 2025-01-27 (Wikipedia DeepSeek; Tom's Hardware 2025-01-27),
+    text copied from the calendar; regimes carried from key 23 (R10-7)
+- field: market.competitor_summary
+  tag: contemporaneous
+  basis: Pre-opening sources (Forbes Sep 2024; Scale AI May 2024; Turing Jul 2024; Andela Aug 2024).
+- field: team.build_hours / seller_ftes / _private.build_hours
+  tag: rule
+  basis: Engine-derived from headcount, founder focus and skills.
+- field: customer_groups.ai_labs_and_tech_employers.tam_annual_usd 15e9 / sales_cycle_months 2 / decisions_per_seller 10
+  tag: judgment
+  basis: rubric 0db73e058c3a medians (LAT-1), kept by OA-LAT (pre-OA ratings.yaml) (R10-3)
+- field: _private.group_accounts.ai_labs_and_tech_employers 50,000
+  tag: judgment
+  basis: rubric 0db73e058c3a median (LAT-1), kept by OA-LAT (pre-OA ratings.yaml) (R10-3)
+- field: products.expert_talent_platform.effective_hours
+  tag: rule
+  basis: readiness x difficulty_hours = 0.8 x 15,000 = 12,000 (roster rule, J2-1).
+- field: _private.products_at_start.expert_talent_platform
+  tag: rule
+  basis: Copy of the opening readiness 0.8 and quality 1.6.
+- field: tape row 17 pursue_customer partnership (co_development, leaderboard)
+  tag: hindsight
+  basis: Collaboration announced 2026-04-08 (Artificial Analysis on X; company LinkedIn); row 17 timing is judgment (one
+    month before announcement); no payment disclosed.
+- field: products.expert_talent_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 5000.0)'
+- field: products.expert_talent_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: products.expert_talent_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.45)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_cto.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_coo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.25; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 3
+  metric: total_headcount
+  input: tape row 1 headcount_target 27 + 3 founders
+  kind: input_capped
+- step: 18
+  metric: total_headcount
+  input: tape row 12 headcount_target 297 + 3 founders
+  kind: input_capped
+- step: 4
+  metric: round_amount
+  input: tape row 2 ask $75M (0.75x the realized $100M; the ask sets the round size)
+  kind: determined
+- step: 12
+  metric: round_amount
+  input: tape row 10 ask $350M = realized round
+  kind: determined
+- step: 25
+  metric: round_amount
+  input: tape rows 20/23 ask $750M = reported round total
+  kind: determined
+opening_assumptions:
+  opening_month: 'End of October 2024 (company age 21), v9''s opening unchanged: October billings $1.41M (Sep $1.0M x 1.41,
+    Foody''s 2024 average monthly growth), cash $33.9M after the $30M Series A. Sources and fits are in source_assumptions
+    (v9 items 0, 7, 13, 17).'
+  product: 'Difficulty 15,000 effective hours, readiness 0.8 and quality 1.6 are rubric medians (LAT-1); effective_hours
+    12,000 = readiness x difficulty (roster rule, round 2 J2-1). Evidence: the fully automated platform (resume review,
+    20-minute AI video interviews, matching, contractor payments) launched January 2024 and had evaluated 300,000 people
+    and run 100,000+ interviews by September 2024 (Forbes).'
+  founders: 'Three founders, backgrounds from the source''s founder_market_fit_evidence (Forbes 2024-09-18; seed and Series
+    A announcements): ages 21, left Georgetown (CEO, COO) and Harvard (CTO) in 2023, Thiel Fellows March 2024, bootstrapped
+    to a $1M run rate and $80K profit, built the AI interviewer, CEO''s high-school web business. Names left out. Functions
+    ASSUMED from Forbes'' roles: CEO go_to_market (ran product and sales), CTO engineering_and_product, COO operations_and_admin
+    (enterprise contracts and operations).'
+  founder_reputation: 0.6, rubric median, OA-LAT rerun 2026-11-27 (ratings.yaml; supersedes the LAT-1 value 0.35 and the
+    F-10 decision that kept it). First-time founders with no prior company, Thiel Fellows who closed a Benchmark-preempted
+    Series A with tier-1 angels; the company's own traction is in its revenue and cap table, not here.
+  founder_pay_and_equity: 'ASSUMED founder loaded pay $160,667 a year (salary $133,889): v9''s history payroll basis ($13,389
+    a head a month over all 15 people, founders included). Equity 0.69 split evenly (0.23 each; v9 cap table, no split published).'
+  team: '15 people (Forbes, Sep 2024), founders included: staff engineering_and_product 6, go_to_market 1 (Forbes: one sales
+    employee), operations_and_admin 5 (split unsourced, judgment). Salaries are v9''s loaded costs / 1.2. Strength 0.6 /
+    0.6 / 0.5 and morale 0.8 are rubric medians (OA-LAT rerun 2026-11-27, superseding the LAT-1 0.6 / 0.65 / 0.6 and 0.85).'
+  customer_group: 'One group: AI labs hiring expert contractors plus technology, consulting, engineering, finance and law
+    employers (Forbes). Buyer accounts 50,000, TAM $15B a year, sales cycle 2 months and 10 decisions per seller are rubric
+    medians (LAT-1).'
+  offer: 'Usage-priced, sold. Price and starting revenue per customer ASSUMED $125,000 a month: September 2024 billings
+    $1.0M over v9''s 8 accounts (no count was published; v9: a few AI labs carrying most revenue plus other employers).
+    Billings are gross (expert pay plus an hourly fee, hourly work with no volume commitment, Forbes) and expert payouts
+    are cost of goods, so gross margin is 0.30 (v9). October revenue $1.41M across 8 paying customers ($176k each). pricing_structure
+    usage because customers buy more expert hours as they grow (v9 expansion_basis usage).'
+  funnel_seed: 'Seeded like port.opening_cursor so the pre-opening growth is the steady state, then judged as levels in
+    month 1: growth 0.41 a month (Foody) split ASSUMED as expansion 0.10 (the anchor''s floor for usage surges while customers
+    take up new headroom; v9 attributed growth to existing accounts buying more hours) and the rest new accounts (8 x (0.41
+    - 0.10 + churn 0.01) = 2.6 a month); win rate 0.30 (top of typical B2B), churn 0.01 (enterprise), referral 0.05 (top
+    of B2B with strong references: Benchmark''s partner wrote that top tech companies were heavy users), sales cycle 2.5
+    months (v9) for the pipeline. The split is not from data and is not fitted to the score.'
+  plan: 'Opening plan: targets equal current staff (v9), offers at current salaries, marketing $27k, product spend $45k,
+    default founder focus (build 0.5, sell 0.3, raise 0.1, recruit 0.1; no source). Tape row 1 replaces focus, targets and
+    spend at step 1.'
+  history: 'financial_history is v9''s Jan-Sep 2024 path (revenue, burn = -free cash flow, cash; fitted, see source_assumptions)
+    plus an October 2024 row (age 21) copied from the opening financials (round 2 J2-2), so the engine''s three-month growth
+    in months 1-3 spans three months. Headcount is floored at the 3 founders (J2-5): 3, 3, 3, 3, 3, 4, 6, 10, 15, 15. paying_customers
+    ASSUMED 8 in every row (no logo path was published; the schema needs an integer); the opening offer''s new_customers
+    is 0 to match the flat history (final F-5). The funnel seed still implies about 2.6 new accounts a month from month
+    1. revenue_growth_annualized is null, as the engine computes it with under 12 history rows.'
+  cap_table: 'v9: seed $3.6M SAFE (Sep 2023, converted), Series A $30M at $220M pre / $250M post (Sep 2024), founders 0.69,
+    pool 0.10, investors 0.21, preference stack $33.6M.'
+  market: Climate selective, sector in favor, competitors Scale AI, Turing, Andela and staffing incumbents (v9, pre-opening
+    sources); the dated market tape is v9's, keyed by company age.
+source_assumptions:
+- 'Opening is the close of Oct 2024 (the replay convention: `conditioning.evaluated_month`; anthropic and cursor likewise
+  sit one month past their Sep 2024 history row). October monthly gross billings = the fitted Sep 2024 $1.0M x 1.41 (Foody,
+  2025-03-20: "averaged 41% monthly growth in 2024") = $1.41M; cash adds October''s free cash flow.'
+- 'SUPERSEDED 2026-10-19 (see tape_assumptions.raises, audit_fixes_20261019): the Series C ask is $240M, not v9''s $300M
+  assumption. Original v9 text: Series C ask (row 10, 2025-08) is an assumption of $300M: TechCrunch (2025-09-09) reported
+  talks at a $10B+ target valuation but no amount before the $350M close. The migrated tape asked for $1.'
+- Series B ask (row 2, 2024-12) is an ASSUMED $75M. No ask was reported. $75M is the round size first reported before the
+  close (WSJ, 2025-01-28; Silicon Valley Investclub, 2025-02-03, https://siliconvalleyinvestclub.com/2025/02/03/mercor-raises-75-million-at-a-2-billion-valuation/).
+  The round closed upsized at $100M (TechCrunch, 2025-02-20), which is held out. The tape previously asked for exactly the
+  realized $100M. The raise closes only through the explicit row 4 (2025-02) respond_to_term_sheet accept, which has no
+  2x cap, so no follow-up accept row is needed. Start month 2024-12 follows the WSJ report that the round was active by
+  December.
+- 'SUPERSEDED (round 1/2; see tape_assumptions): accepts are v11 respond accepts in rows 4, 12 and 25; the 2026 raise is
+  accepted in row 25. Original: Financing rows use explicit respond_to_term_sheet accepts (Series B row 4, Series C row
+  12) instead of a standing accept_if, because Mercor picked a specific lead (Felicis) in both rounds. The 2026 raise (row
+  20) was, before round 1, started but never accepted: Forbes and TechCrunch (2026-07-09) and later August 2026 reports
+  describe early talks with a term sheet, and no close is reported through the last checkpoint (2026-08).'
+- 'Row 6 (2025-04) president search: Sundeep Jain joined as first president in May 2025 (Forbes, 2026-04-15). The search
+  opens a month before he joined. That month and the $500K cash / 1% equity offer are assumptions.'
+- 'SUPERSEDED (round 1/2; see tape_assumptions): no acquisition pursuits are on the v11 tape. Original: Row 15 (2026-01)
+  Sepal pursuit start and row 20 (2026-06) Deeptune pursuit start are assumptions, one month before each deal was announced
+  (Sepal 2026-02-04; Deeptune 2026-07-09). Pursuit terms surface at the earliest in the month after the start. max_price
+  $25M and $150M are assumed caps; neither price was disclosed. The engine allows one active pursuit, so Deeptune can start
+  only if the Sepal pursuit has closed. Each pursuit also has a retry accept one row after its announcement-month accept
+  (Sepal row 17, Deeptune row 22; analysis_fix_2026_09_23), the acquisition analogue of the financing "accept a month late
+  instead of never" rule. A retry that finds no live target terms (the deal already closed, or no terms surfaced) is rejected
+  harmlessly.'
+- 'SUPERSEDED 2026-10-19: the build target now uses only the 2026-03-31 disclosure (LiteLLM supply-chain compromise, remediation
+  under way); the 2026-06-25 controls are not used. Original v9 text: Row 17 (2026-03) security-remediation goal: Mercor
+  disclosed the LiteLLM supply-chain compromise and said it was remediating on 2026-03-31 (https://x.com/mercor/status/2039101220670111971).
+  The completion condition lists the controls in the 2026-06-25 incident update. The goal month is the disclosure month.'
+- 'Opening revenue level: financials.monthly_revenue is September 2024 gross billings (the latest full month before the
+  October 2024 opening), set to $1,000,000 ($12M annualized run rate). Fitted range $0.83M-$1.09M/month ($10M-$13M run rate);
+  $1.0M chosen. No exact figure was published before the opening, so the level is fitted to dated points. (1) Mercor blog,
+  2024-01-10 (https://www.mercor.com/blog/1/): "7-figures in annual recurring revenue". (2) Forbes, 2024-09-18 (https://www.forbes.com/sites/alexkonrad/2024/09/18/mercor-ai-interviewer-reaches-250-million-valuation/)
+  and Benchmark''s Victor Lazarte the same day (https://x.com/victoralazarte/status/1836470929020588400): run rate "in the
+  tens of millions", growing 50 percent a month, profitable. (3) WSJ, 2025-01-28 (https://www.wsj.com/public/resources/documents/Aa2wXm31NHrzYiPqy31r-WSJNewsPaper-1-28-2025.pdf,
+  p. B4): Mercor "says it has a $50 million annual revenue run rate and is growing at 40% month over month". (4) TechCrunch,
+  2025-02-20: $75M ARR; run rate defined as latest monthly revenue x 12. (5) Brendan Foody on X, 2025-03-20 (https://x.com/BrendanFoody/status/1902786197732409569):
+  "scaled from $1M - $100M in annual revenue run rate in 11 months", "averaged 41% monthly growth in 2024, then grew 55%
+  in January, and 87% in February". (6) Foody, 20VC 2025-09-15 (https://www.thetwentyminutevc.com/brendan-foody): $1M to
+  $500M in 17 months. Points 5 and 6 both put the $1M run rate at about Mar-Apr 2024. Fit: the founder series gives Feb
+  2025 = $8.33M/month, Jan 2025 = $4.46M ($53M run rate, matching WSJ''s $50M) and Dec 2024 = $2.88M (WSJ''s $50M with the
+  55 percent January gives $2.69M). Back-casting Dec 2024 three months at 41-50 percent a month (founder''s 2024 average;
+  Forbes'' September rate) gives Sep 2024 $0.80M-$1.03M; WSJ''s Jan figure back-cast four months at its own 40 percent gives
+  $1.08M; the $1M run rate in Mar 2024 carried forward at 50 percent gives $0.95M (from Apr 2024, $0.63M). Forbes'' "tens
+  of millions" read as at least $10M sets the floor at $0.83M. Within $0.83M-$1.09M, $1.0M was chosen because (a) the two
+  numeric near-opening sources back-cast at their stated rates give $1.03M-$1.08M, while the forward route rests on a rounded
+  "11 months"; (b) it makes Mar-Sep 2024 growth 51 percent a month (Forbes: 50) and Sep-Dec 2024 growth 42 percent a month
+  (founder: 41 average); and (c) Forbes reports the company profitable in Sep 2024, which at 30 percent gross margin and
+  15 staff needs about $1.0M/month. Conflict: Forbes'' "tens of millions" read literally ($20M+, $1.67M+/month) cannot be
+  reconciled with WSJ''s $50M run rate four months later at the reported 40-55 percent monthly growth, or with the founder''s
+  $1M to $100M in 11 months; the later founder and WSJ figures are followed because they are numeric and company-sourced,
+  and Forbes is read as the low end of "tens of millions". Rejected: readthesignal.co (2025-03-24) "about $10M ARR by end
+  of 2023", unsourced and contradicted by the Jan 2024 "7-figures" and by its own 4,900 percent growth to $50M; Turpentine
+  (2024-09-04) "mid seven-figure revenue in one year", which reads as trailing revenue rather than run rate. The level was
+  not chosen to fit any checkpoint. It replaces the earlier $2.5M/month ($30M annualized), which was a point inside Forbes''
+  range with no fit to dated evidence.'
+- 'Customer book: 8 active accounts at $125,000/month average ($1.0M / 8). Forbes (Sep 2024) says several leading AI labs
+  (unnamed) plus consulting, engineering, finance and law employers used Mercor; no count was published, so 8 means a few
+  AI labs carrying most revenue plus a handful of other employers. It is a single stream: the evidence does not support
+  splitting the book by segment, market side or breadth, so the existing identity (expert_talent_platform, enterprise, large_enterprise,
+  null, null) is kept.'
+- Revenue basis changed from customer_average to direct_bridge with expansion_basis usage. Customers buy flexible hourly
+  expert capacity (Forbes), so revenue can grow from existing accounts buying more hours. The activity basis was not used
+  because no billed hourly price or hours volume was published before the opening, and the dynamics contract forbids inventing
+  a meter or price. With 250 logos at $10K the only growth path was new logos, capped by the 4 sales and customer-success
+  staff.
+- 'Motion changed from field_sales to founder_led: Forbes reports the CEO ran product and sales and the COO ran enterprise
+  contracts, and there was one sales employee. Sales cycle (2.5 months), delivery model and gross margin were left as they
+  were.'
+- gross_margin_fraction 0.30 is unchanged. Revenue is gross billings and expert payouts are cost of goods. Later reporting
+  (Sacra; Yahoo/Forbes 2025) says contractors keep 60-70 percent of gross revenue, which makes 0.30 the low end of that
+  range. This is a structural check, not an outcome encoded in the state.
+- 'largest_customer_revenue_fraction set to null: no pre-opening concentration figure exists. The 0.4 was a template value.
+  The >90 percent three-lab concentration reported in 2026 is held out.'
+- 'financial_history 2024-01..2024-09. The last row (2024-09) is the month financials describes, so its revenue, costs and
+  cash equal financials. Revenue anchors: $83,333/month ($1M run rate) in Jan 2024, the lower bound of the ''7-figures in
+  annual recurring revenue'' in the Jan 2024 seed announcement; still $1M in Mar 2024, per Foody''s "$1M - $100M in 11 months"
+  to Feb 2025 (Mar 20 2025) and "$1M to $500M in 17 months" (Sep 2025); Jan-Mar are therefore flat at $83,333. Sep 2024
+  is $1,000,000 (see the opening-level assumption). Apr-Aug are geometric between Mar and Sep at 51.3 percent a month (Forbes:
+  50 percent month over month): Apr $126,090, May $190,786, Jun $288,675, Jul $436,790, Aug $660,901. (SUPERSEDED: the v11
+  state carries revenue_growth_3m 0.4779, Oct vs Jul 2024.) revenue_growth_3m_fraction is 2.4641, the engine''s formula
+  at the close of Sep 2024 (Sep / Jun - 1, the lag-3 row of the history before Sep was appended). Forbes'' $1M run rate
+  "a few months" after the Jan 2023 launch predates the Jan 2024 platform relaunch and is not a separate anchor.'
+- History logos (total_active_logos, new_logos) are null in every history row since analysis_fix_2026_09_23 (they were held
+  at 8 with zero new logos, which stated an unsourced flat path as data). The opening book keeps 8 accounts (see approximations).
+  No logo path was published.
+- 'SUPERSEDED (round 1/2; see tape_assumptions): history headcount is floored at 3 founders (opening_assumptions.history).
+  Original: History headcount: 0 in Jan 2024, then 1, 1, 1, 2, 4, 6, 10, 15 (Feb-Sep). Forbes says Mercor used only its
+  own contractors until Feb 2024 and had 15 employees in Sep 2024. The back-loaded ramp between those points is an assumption
+  chosen to keep every month profitable, as Forbes describes (''still profitable''): each month has the most heads its 30
+  percent gross profit covers. It was 1, 2, 3, 5, 7, 9, 12, 15 before the opening level was lowered (opening_level_fix_2026_09_23).
+  Payroll = heads x the opening team''s blended loaded cost ($13,389/head/month). The opening team (15 heads, functional
+  split and loaded costs) is unchanged.'
+- History non-payroll = max(0.45 x payroll, $10K/month), and Sep 2024 equals the opening plan ($90K). The $10K floor covers
+  tooling, compute and internal contractor work while there were few or no employees. Both were lowered (from 0.5 x payroll
+  and $20K) with the opening level so that the months Forbes describes as profitable stay profitable at a 30 percent gross
+  margin.
+- History cash starts at $3.68M in Jan 2024 (the $3.6M seed plus Forbes' $80K bootstrapped profit, assuming the late-2023
+  months broke even). It accumulates monthly free cash flow (gross profit - payroll - non-payroll) and adds the $30M Series
+  A in Sep 2024, which gives an opening cash of $33,767,867 (was $34,060,120 at the $2.5M level; originally an unsourced
+  $33M). Every history month has positive free cash flow ($1,611-$18,408) and Sep 2024 operating income is $9,167 (0.9 percent
+  margin), consistent with Forbes'' ''still profitable''.
+- Seed closed_month 8 (2023-09). A Crunchbase round listing, seen only in a search snippet (403 on fetch), says Sep 2023,
+  and General Catalyst says it led the seed 'in 2023'. It was publicly announced Jan 10 2024. Instrument and valuation were
+  undisclosed; it is recorded as safe_or_note with null prices and treated as converted at the Series A, so no SAFE is outstanding.
+- Series A closed_month 20 (2024-09), the announcement month (Forbes Sep 18, PR Newswire Sep 19). Tracxn lists a Jun 13
+  2024 date, which may be a first-close or filing date. The $250M valuation is read as post-money ('now valued at $250 million,
+  following a $32 million Series A'), so pre-money is $220M and dilution is 12 percent. competing_term_sheets 2 reflects
+  Forbes' 'Benchmark fended off other firms to preempt'. The number of rival sheets is unknown.
+- 'Cap-table fractions: investors 0.21 = Series A 12 percent plus an ASSUMED ~10 percent seed stake diluted by the A (8.8
+  percent); employees 0.10 (unchanged pool); founders 0.69. Preference stack = $33.6M at an assumed 1x non-participating.
+  Board: Victor Lazarte (Benchmark) joined (Forbes), so there is 1 investor seat. The founder seat count was left at 2.'
+- 'SUPERSEDED (round 1/2; see tape_assumptions): spend now follows the round-1 targets (27/116/297 non-founders), split
+  30% marketing / 40% product (tape_assumptions.spend). Original: Tape non-payroll spend is set at 0.5 x the loaded payroll
+  the same row''s hiring plan implies at target headcount. Lighter Capital''s private-SaaS benchmark puts salary at 57.7
+  percent of opex, so non-salary is about 0.73x salary, or about 0.59x loaded payroll at a 1.25 loading. That is rounded
+  down to 0.5 because Mercor''s main delivery cost (expert payouts) already sits in cost of goods. Split 40 percent product_and_research
+  (AI-interview inference, cloud, tooling), 30 percent sales_and_marketing (expert supply acquisition, referrals, ads),
+  30 percent general_and_administrative (rent, legal, compliance, insurance), 0 hosting_and_delivery. Row 1 (2024-11, 22
+  target heads, $299K payroll): $150K. Row 4 (2025-02, 51 heads, $770K): $386K. Row 12 (2025-10, 162 heads, $2.91M): $1.46M.
+  Opening plan (15 heads, $201K): $90K (0.45x, split $36K/$27K/$27K), lowered from $100K so the Sep 2024 month Forbes calls
+  profitable is profitable at the $1.0M level; at 0.5x it would lose $1,250. Tape row 1 replaces the opening plan at step
+  1, so this changes only the opening financials.'
+- hosting_and_delivery is 0 on every row. The engine already charges cost of goods = revenue x (1 - 0.30), which is where
+  expert payouts sit, and the ledger treats hosting_and_delivery as extra delivery cost. Platform compute for AI interviews
+  is budgeted in product_and_research instead.
+- 'Template residue from another company (a support-automation startup) was removed from the opening: its founders, investor
+  network, helpdesk competitors, `resolve` segment and pipeline, ''resolution quality'' goal, team narrative and hiring
+  plan. All replacements come from Forbes (Sep 18 2024) or the round announcements unless listed here.'
+- 'Founders: the three co-founders (CEO Foody, CTO Hiremath, COO Midha) are all early_career with adjacent domain depth,
+  since they were college dropouts who built Mercor itself. prior_outcome_scale is small for Foody (a high-school web business)
+  and none for the others. founder_reputation stays emerging (21-year-old Thiel Fellows with one Forbes profile); that enum
+  is a judgment call.'
+- 'Investor network: Benchmark and General Catalyst (the round leads, matching the cap-table lead_investor_ids), Series
+  A angels Thiel, Dorsey, D''Angelo, Summers and Re, and seed participants Sandell, Soma Capital and Link Ventures, all
+  committed_insider. last_contact_month is the round month (8 or 20). Tier and reserves are assumptions: tier_1 for the
+  leads and well-known angels, tier_2 for Re and the seed funds; ample reserves for General Catalyst, null for Benchmark
+  (unknown), none for angels, limited for seed funds. 2|Twelve Angels and Blue Moon were omitted as minor. Intro sources
+  are the two lead investors plus the Thiel Fellowship (accelerator type; Forbes cites its founder and executive network).
+  Their quality ratings are assumptions. talent_brand is unknown (no pre-opening source; see lean_opening_2026_09_22).'
+- 'Competitors come from pre-opening sources: Scale AI (Series F, $1B at $13.8B, May 2024), Turing (last priced round at
+  $1.1B, later SAFEs at a $4B cap, AI-lab post-training services; Jul 2024 release, stage recorded as series_d), Andela
+  (named by Forbes; 2021 Series E at $1.5B; new CEO Aug 2024) and incumbent staffing firms (Forbes). Threat levels are assumptions.
+  Surge AI was not added because no pre-opening funding stage or business description was found.'
+- 'commercial_opportunity has one segment for the existing stream, reachability proven (the Forbes run rate). commercial_pipeline
+  is empty: no pipeline, backlog or signed-not-live figures were published.'
+- 'Product goal: a research milestone to publish the AI performance-prediction methodology paper. Foody told Forbes (Sep
+  2024) it would come out in November 2024, so the target month is 22. execution_evidence was rewritten from Forbes'' description
+  of the AI interviewer and its model stack.'
+- 'approach.last_change_month 12 and last_change_kind refinement: the move from manual placement to the fully automated
+  AI platform, launched Jan 2024 (Mercor blog, Jan 10 2024; Forbes). The rest of approach is unchanged.'
+- The COO executive seat is now filled by a founder (Midha). Quality adequate is a neutral assumption.
+- 'Opening hiring plan: target equals the opening headcount per function (15, no open roles) at each function''s opening
+  average loaded cost, with equity per hire from tape row 1 (marketing 0.0003, a documented default). No pre-opening hiring
+  plan was published, and tape row 1 replaces this plan at step 1. The functional split of the 15 staff (6/1/1/0/3/4) predates
+  this rebuild and is unsourced; only the total of 15 is from Forbes.'
+- 'Go-to-market decisions (added 2026-09-22). Row convention: an event in calendar month M goes in row (M - 2024-10), the
+  row whose checkpoint month is M. This matches the rest of the tape, e.g. Enterprise AI GA at row 17 = 2026-03. Each row
+  encodes a decision management made, never a customer win. No customer is named anywhere on the tape.'
+- 'Row 17 (2026-03) set_customer_targeting configures a new stream: product_m36 (Mercor Enterprise AI) x enterprise x large_enterprise
+  x demand x horizontal. It is distinct from the opening expert_talent_platform stream by product_id. This depends on the
+  find_stream fix in updates/core.py: a named product_id no longer resolves onto another product''s stream. Before that
+  fix, this configure rebound the lab book. Source: Mercor blog "Introducing Mercor Enterprise AI" (2026-03-26, https://www.mercor.com/blog/introducing-mercor-enterprise-ai/).
+  It launches the product for enterprises in law, finance, HR, accounting and software engineering, routed to "Contact sales".
+  The product page (https://www.mercor.com/enterprise/, read 2026-09) shows Book-a-demo and Contact-sales entry points,
+  engagements with 1,000+ employee organizations, and forward-deployed engineers who build and deploy AI into customer workflows.
+  That supports field_sales, large_enterprise and custom_integration delivery; the page is undated, so it serves only as
+  a description of the offer. Enterprise AI job postings (Enterprise AI Lead, Enterprise Applied AI Leader, Sales Lead;
+  https://www.mercor.com/careers/) are consistent with this motion but undated, so they are not encoded as a separate hire.'
+- 'ASSUMPTION (row 17 price): no Enterprise AI price was published; the blog and the product page are silent on pricing.
+  pricing_model license_or_contract with list_price $1,000,000 per_year is an order-of-magnitude placeholder for an enterprise
+  platform engagement staffed with forward-deployed engineers. contract_length, billing and collection are left unset, so
+  the engine uses its defaults. The derived gross margin (0.62) and sales cycle (11 months: large_enterprise plus field_sales)
+  come from the engine, not from Mercor data.'
+- 'Row 18 (2026-04), manage_partnership distribution_partner with Artificial Analysis for APEX-Agents-AA, an independent
+  live leaderboard built on Mercor''s open-source APEX-Agents benchmark (480 tasks across investment banking, management
+  consulting and corporate law). Sources: the Artificial Analysis announcement on X, status 2041896261826310598, whose snowflake
+  timestamp decodes to 2026-04-08 (https://x.com/ArtificialAnlys/status/2041896261826310598); the Mercor LinkedIn post announcing
+  the collaboration, activity 7447689604167540736, which decodes to 2026-04-08 (https://www.linkedin.com/posts/mercor-ai_we-are-excited-to-announce-our-collaboration-activity-7447689604167540736-RGDj);
+  and https://artificialanalysis.ai/evaluations/apex-agents-aa. ASSUMPTION: max_committed_spend 0, because no payment or
+  other consideration was disclosed.'
+- 'Row 21 (2026-07), set_customer_targeting configures a new stream, expert_talent_platform x enterprise x mid_sized_business
+  x demand x horizontal, for AI startups and application developers buying expert data. It does not collide with the opening
+  stream, because the segment differs. Source: The Information (2026-07-22), as relayed by BigGo Finance (https://finance.biggo.com/news/865c23cb-3e0d-4c21-aa0d-6bf2a7fc8d1a).
+  It reports that Mercor''s fundraising materials plan for revenue from AI startups and Fortune 2000 companies to exceed
+  foundation-model revenue by 2028. The Fortune 2000 half is already covered by the opening large_enterprise stream and
+  by the row 17 Enterprise AI stream. Contrary Research (https://research.contrary.com/company/mercor, undated) says Mercor
+  was expanding into "enterprises building AI applications". The named financial-institution clients in the same report
+  are outcomes and are not used. This targeting is dated to the July 2026 disclosure because no earlier start date was published,
+  so it is conservative: the real start was probably earlier.'
+- 'SUPERSEDED (v11 port): v11 set_offer has no list_price or unit_cost; row 21 prices the offer at one billed expert-month
+  ($18,360) and states the gross billing basis in the group text (tape_assumptions.ai_startups_offer). Original v9 text:
+  Row 21 price. list_price $114.75 per_unit is one billed expert-hour: average expert pay of $85/hour (TechCrunch, 2025-10-27,
+  https://techcrunch.com/2025/10/27/mercor-quintuples-valuation-to-10b-with-350m-series-c/) plus the ~35 percent hourly
+  markup cited by Contrary Research (from a Feb 2024 Medium source). unit_cost $85 is the expert payout. Setting it keeps
+  this stream on the same gross-billing basis as the opening stream (derived margin 0.26 vs the opening 0.30); without it
+  the engine would apply the 0.75 take-rate prior and treat billings as net fees. ASSUMPTIONS: the mid_sized_business segment
+  (AI startups are mostly not large enterprises); the inside_sales motion (by 2026 Mercor had a sales function and was posting
+  a Sales Lead role, but no motion for AI-startup accounts was reported); and assisted_implementation delivery, copied from
+  the opening stream.'
+- 'Considered and not encoded. (1) A pursue_customer_contract for additional frontier labs or big-tech AI groups: no pursuit
+  was publicly reported before it closed, and a pursuit chosen with hindsight would encode the outcome. (2) Any change to
+  the opening lab stream''s founder_led motion: no dated sales-leadership hire or motion change was found, and reconfiguring
+  that stream would need an unsourced list price and would re-derive its margin and sales cycle. Sales headcount growth
+  stays in the existing hiring plan. (3) Foody''s statement that Mercor plans to "partner with other industries in the future"
+  (TechCrunch, 2025-10-29) and the Series C post''s "leading AI labs and enterprises" (2025-10-27): intent only, first acted
+  on by the existing Enterprise AI create (row 16) and by row 17. (4) Mercor Data, which pays enterprises for anonymized
+  workflow data (LinkedIn post decoding to 2026-05-29, https://www.mercor.com/data/), and the purchase of shuttered startups''
+  archives (The Information, reported 2026-08): these are supply-side data procurement, not customer go-to-market. (5) Commercial
+  initiatives: no program budget was published for any campaign.'
+- Customer book revenue is recorded as gross billings with expert payouts in cost of goods, and uncommitted hourly work
+  is recorded as nonrecurring revenue; the state text states only the billing arrangement.
+- The seed (instrument and price undisclosed) is treated as converted into investors_fraction at the Series A; the state
+  text no longer says so.

@@ -1,0 +1,151 @@
+schema_version: startup_replay_tape_v1
+company: Arda Industries
+opening_month: 2025-10
+last_evaluation_month: 2026-10
+rows:
+- month: 1
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 2
+        go_to_market: 0
+        operations_and_admin: 0
+      salary_offer:
+        engineering_and_product: 225000.0
+      marketing_spend: 5000.0
+      product_spend: 50000.0
+  decisions:
+  - name: set_offer
+    args:
+      product: An AI agent and engineering workspace that reads a product's CAD files and design documents and produces
+        the manufacturing engineering for its assembly line (assembly sequence, work instructions, station layouts),
+        then updates them when the design changes.
+      customer: US defense and aerospace hardware manufacturers scaling new products into production
+      customer_unit: company
+      price: 50000.0
+      price_basis: recurring
+      pricing_structure: usage
+      motion: sold
+    bind:
+      product: m1
+      offer: m1|enterprise
+      group: enterprise
+  - name: pursue_customer
+    args:
+      customer: a fast-growing US defense hardware manufacturer scaling several new production lines, as the first
+        design partner
+      ask: partnership
+      partnership_kind: co_development
+      terms: 'Design partnership with no fee: the founders and engineers build the agent inside the customer''s
+        own manufacturing software on its assembly work, and the customer gives engineering time, design data and
+        feedback.'
+- month: 2
+  decisions:
+  - name: hire_key_person
+    args:
+      role: Chief AI Officer
+      function: engineering_and_product
+      salary: 125000.0
+      equity: 0.1
+      cofounder: true
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Turn a real product's CAD files and design documents into a usable assembly sequence, work instructions
+        and station layout that a manufacturing engineer can run on the floor, and carry a design change through
+        to the affected stations.
+      share: 1.0
+- month: 3
+  decisions: []
+- month: 4
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 10
+        go_to_market: 0
+        operations_and_admin: 1
+      salary_offer:
+        engineering_and_product: 225000.0
+        operations_and_admin: 150000.0
+      marketing_spend: 20000.0
+      product_spend: 500000.0
+    founder_focus:
+      build: 0.45
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.15
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 70000000.0
+      accept_at: 0.0
+      investment_case: Grow the engineering and research team and deploy the manufacturing-engineering agent with
+        defense manufacturers, then build models that train factory robots.
+- month: 5
+  decisions:
+  - name: set_strategy
+    args:
+      product_strategy: Start with the manufacturing-engineering agent for assembly lines; then build a video model
+        that learns assembly tasks from factory-floor footage and uses it to train robots, so lines can be automated
+        and reconfigured as fast as people are retrained.
+- month: 6
+  decisions: []
+- month: 7
+  decisions: []
+- month: 8
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 18
+        go_to_market: 1
+        operations_and_admin: 2
+      salary_offer:
+        engineering_and_product: 225000.0
+        go_to_market: 180000.0
+        operations_and_admin: 150000.0
+    founder_focus:
+      build: 0.4
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.15
+  decisions: []
+- month: 9
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 160000000.0
+      accept_at: 0.0
+      investment_case: Expand engineering and research, deploy the agent with more manufacturers across defense,
+        electronics and the data-center supply chain, and develop robotics models for automated assembly.
+- month: 10
+  decisions: []
+- month: 11
+  plan:
+    budget:
+      headcount_target:
+        engineering_and_product: 26
+        go_to_market: 2
+        operations_and_admin: 3
+      salary_offer:
+        engineering_and_product: 225000.0
+        go_to_market: 180000.0
+        operations_and_admin: 150000.0
+      marketing_spend: 50000.0
+      product_spend: 2000000.0
+    founder_focus:
+      build: 0.4
+      sell: 0.2
+      raise: 0.05
+      recruit: 0.1
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m1|enterprise>
+      customer: a US maker of transformers and electrical equipment for data centers
+      ask: contract
+      terms: Deployment of the agent on the customer's assembly lines, billed per completed engineering task, about
+        $50,000 a month.
+- month: 12
+  decisions: []

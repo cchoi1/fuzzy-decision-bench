@@ -1,0 +1,245 @@
+schema_version: startup_replay_package_v1
+company: Flapping Airplanes
+split: test_after_cutoff
+opening_month: 2025-10
+opening_cutoff_date: '2025-10-31'
+rows: 12
+input_provenance:
+- field: clock.company_age_months / opening month
+  value: 0 at 2025-10
+  tag: judgment
+  basis: Founded 'late 2025' (TNW, GCN); 'year-old' and 'about a year after it was founded' on 2026-10-21 (TechCrunch, SiliconANGLE);
+    aggregator (Baidu Baike, undated) says the CEO paused his PhD in Sep 2025 - UNVERIFIED (opening audit 2026-11-27, no
+    primary dated source; investor posts 2026-01-28 and SiliconANGLE 2026-10-21 still call him a PhD student), used only
+    as weak evidence of the founding month and never in model-facing text. Month not company-stated.
+- field: people[].background (dated technical work and valuation figures)
+  tag: contemporaneous
+  basis: 'Dated pre-opening sources: ThunderKittens, ICLR 2025 (proceedings.iclr.cc; iclr.cc poster 31243: matches cuBLAS/FlashAttention-3,
+    8x on state-space and 14x on linear attention); Together AI Blackwell ThunderKittens kernels 2025-03-15 (together.ai/blog/thunderkittens-nvidia-blackwell-gpus);
+    Hazy Research megakernel 2025-05-27; Annals of Statistics 50(1), Feb 2022, doi 10.1214/21-AOS2104; Fortune 2025-08-16
+    (fellowship alumni 11+ unicorns, over $100B); Cursor $9.9B (2025-06, cursor.com/blog/series-c), Mercor $10B (TechCrunch
+    2025-10-27), Decart $3.1B (Fortune 2025-08-07) = $23B. POSTRUN-2. Names removed. Opening audit 2026-11-27 (OA-1/OA-2):
+    CEO 2023 Hertz Fellowship and MIT SB (CS, math) and MEng (CS) (Stanford News 2023-05, news.stanford.edu/stories/2023/05/six-stanford-affiliates-named-2023-hertz-fellows;
+    MIT News 2023-06-21, news.mit.edu/2023/hertz-foundation-fellowships-0621); statistics co-founder: Harvard Statistics
+    affiliation on arXiv 2011.14625 (2020-11-30), Stanford Statistics PhD-student page with dissertation advisor Candes
+    (Wayback snapshot 2025-02-17), first-author arXiv 2203.17208 "Controlled Discovery and Localization of Signals via Bayesian
+    Linear Programming" (2022-03-31) and arXiv 2404.15017 "The mosaic permutation test" (2024-04-23).'
+- field: people[].background (alumni link; lab, incubator, debate and employer facts)
+  tag: hindsight
+  basis: 'Later descriptions of pre-opening careers: GV, Index, Sequoia posts 2026-01-28; TechCrunch and SiliconANGLE 2026-10-21
+    (incubator alumni companies, Stanford ML-systems lab, debate title, brain-computer-interface employer). POSTRUN-2. Names
+    removed.'
+- field: strategy.business_strategy
+  tag: hindsight
+  basis: 'Thesis as stated at the 2026-01-28 launch (Sequoia, Index, GV posts; TechCrunch 2026-01-29 and 2026-02-16): data-efficient
+    training, several long-horizon bets, small-scale tests first, in-house GPU software. Taken as the founding intent (judgment
+    that it dates from founding).'
+- field: people[].annual_salary
+  value: 133000.0
+  tag: judgment
+  basis: 'POSTRUN-2. Comparable: Kruze Consulting payroll data on 450+ seed-stage startups, average CEO $132k and CTO $134k
+    salary (TechCrunch 2024-12-02, techcrunch.com/2024/12/04/132k-149k-...); midpoint $133k.'
+- field: plan.product_spend / plan.marketing_spend (opening)
+  tag: judgment
+  basis: POSTRUN-2. Compute $20k a month = 16 H100 GPUs x $1.70 per GPU-hour (SemiAnalysis Oct 2025 average, via cryptobriefing.com/nvidia-h100-gpu-rental-costs-surge)
+    x 730 h; GPU count is a judgment from the stated small-scale-first method (TechCrunch 2026-02-16). Software, legal and
+    admin $10k and marketing $5k a month assumed.
+- field: plan.founder_focus (opening, row 4)
+  tag: judgment
+  basis: No source allocation. Opening build 0.45 / recruit 0.25 / raise 0.1 (humans_and convention; the founders hired
+    the first team during the seed, Sequoia 2026-01-28); row 4 build 0.6 / recruit 0.2 after the seed. Sums to 0.8. run.py
+    moves raise to 0.4 while a raise is open.
+- field: financials.cash
+  tag: judgment
+  basis: 'POSTRUN-2 (replaces the 3-months-of-burn rule, which made a three-month runway an artifact). $1M founder capital:
+    the roster''s research-lab founding-stage comparable (ricursive_intelligence) and the top of the most common US pre-seed
+    band (Carta State of Pre-Seed Q1 2025: 3,400 rounds under $1M vs 1,700 above). Nothing disclosed; not a round, so cumulative
+    raised stays 0.'
+  value: 1000000.0
+- field: _private.holdings (0.3 per founder) / pool 0.1
+  tag: judgment
+  basis: Equal founder split and a 10% pool assumed; no cap table disclosed.
+- field: market.competitor_summary
+  tag: contemporaneous
+  basis: 'Pre-opening facts: SSI $2B at $32B (Apr 2025, builtinsf 2025-04-15); TML $2B seed at $12B (Jul 2025, calendar
+    event thinking_machines seed); the three incumbents; Periodic Labs $300M seed, 2025-09-30 (POSTRUN-2: maginative.com/article/periodic-labs-launches-with-300m-to-build-an-ai-scientist;
+    WSGR release; named, as the sibling names other companies).'
+- field: tape row 1 product (research program, m1) and build targets rows 1-2, 4, 7
+  tag: hindsight
+  basis: Research agenda from the launch posts (2026-01-28) and TechCrunch 2026-02-16 (small-scale tests, radically different
+    methods) and 2026-10-21 (megakernel framework); written as intentions. The row-7 'first in-house pretraining run' is
+    reported only by Oct 2026 (Sacra); its row is a judgment.
+- field: tape row 1 start_process (seed)
+  value: priced $180M, no ask valuation
+  tag: hindsight
+  basis: Amount = the realized seed (TechCrunch 2026-01-29); no ask was reported. Start month is judgment (must precede
+    the 2026-01-28 launch; process open rows 1-3).
+- field: tape row 3 respond accept
+  tag: hindsight
+  basis: The company took its seed (launch 2026-01-28, row 3); last month the row-1 process is open.
+- field: tape row 9 start_process (Series A)
+  value: priced $1B, ask_valuation $4B pre
+  tag: hindsight
+  basis: Amount = the realized round (TechCrunch 2026-10-21; Forbes 2026-07-31 talks said only 'hundreds of millions').
+    Start month = the month Forbes reported talks led by Index and Lux (contemporaneous).
+- field: tape row 9 ask_valuation $4B pre-money
+  tag: rule
+  basis: 'Rule: the $5B figure is contemporaneous (Forbes 2026-07-31: talks at a $5B valuation, basis not stated); it is
+    read as post-money by the v9 convention (humans_and F-1), and the $1B subtracted is the hindsight realized round amount,
+    so pre = $5B - $1B = $4B. Not the realized ~$6B.'
+- field: tape row 11 respond accept
+  tag: hindsight
+  basis: The company took the round (announced 2026-10-21); the accept goes in the last month the row-9 process is open
+    (humans_and convention).
+- field: investment_case texts (rows 1, 9)
+  tag: judgment
+  basis: Paraphrase of the stated use of funds (research team, compute, GPU software; TechCrunch 2026-02-16, Sacra Oct 2026
+    'fund hiring and research'); intent only, no price.
+- field: tape row 1 budget.headcount_target
+  value: 7/0/1 non-founders (11 total)
+  tag: hindsight
+  basis: About 11 people incl. a high-school student (Baidu Baike, aggregator, undated, read as the launch-era team); Sequoia
+    (2026-01-28) says its partner met every hire, so hiring overlapped the seed. Set with the seed start, so run.py holds
+    it until the seed closes. Ops about 1 per 10 engineers (rule).
+- field: tape row 4 budget.headcount_target
+  value: 13/0/1 (17 total)
+  tag: hindsight
+  basis: Linear path from about 11 (Jan 2026) to 24 (Oct 2026), set about three months ahead.
+- field: tape row 7 budget.headcount_target
+  value: 19/0/2 (24 total)
+  tag: hindsight
+  basis: '''A couple dozen people'' (Index via SiliconANGLE 2026-10-21; Tracxn 22 at 2026-09-30) minus 3 founders; set about
+    five months ahead, from seed money, before the Series A opens. Held at 21 non-founders afterwards (no later report).'
+- field: tape salary_offer (rows 1, 4, 7)
+  value: $375,000 / $208,333 salary ($450k / $250k loaded)
+  tag: judgment
+  basis: Roster convention for an early frontier lab (humans_and F-3, periodic_labs); Sequoia 2026-01-28 says the lab narrows
+    the pay gap with big tech. No figure disclosed.
+- field: tape row 1 budget.product_spend $4.5M
+  tag: rule
+  basis: 'Declared compute rule (humans_and): 0.6 of the tape''s seed ask over 24 months; held by run.py until the seed
+    closes, scaled by raised / $180M asked.'
+- field: tape row 1 budget.marketing_spend $20k
+  tag: judgment
+  basis: Marketing (recruiting events, site) assumed; no figure disclosed.
+- field: tape row 9 budget.product_spend $25M
+  tag: rule
+  basis: Same rule on the $1B Series A ask (0.6 x $1B / 24); set with the raise, held until it closes and scaled.
+- field: tape row 9 budget.marketing_spend $50k
+  tag: judgment
+  basis: Marketing assumed (humans_and value); no figure disclosed.
+- field: market regimes and events
+  location: init_states _private.tape / market
+  tag: judgment
+  basis: Shared market_calendar.yaml regime calls (sector frontier_ai_labs); keys 0-11; row 12 carries the Sep 2026 regime
+    (calendar ends 2026-09).
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.02)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.3)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3)'
+- field: people.founder_statistics.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+- field: people.founder_engineering.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.2)'
+input_determined_checkpoints:
+- step: 3
+  metric: round_amount
+  input: row 1 seed amount $180M = the realized seed
+  kind: determined
+- step: 3
+  metric: cumulative_raised
+  input: row 1 seed amount $180M; opening founder capital is not a round
+  kind: determined
+- step: 12
+  metric: round_amount
+  input: row 9 Series A amount $1B = the realized round
+  kind: determined
+- step: 12
+  metric: cumulative_raised
+  input: seed + Series A asks ($180M + $1B)
+  kind: determined
+- step: 12
+  metric: total_headcount
+  input: row 7 headcount_target 21 non-founders + 3 founders = 24
+  kind: input_capped
+opening_assumptions:
+- 'Opening: end of Oct 2025, company age 0 (founded late 2025; month is a judgment), cutoff 2025-10-31. Only the three co-founders,
+  their pre-existing careers and the founding thesis are in the opening; nothing about the company was public until 2026-01-28.'
+- 'Founders: all three in engineering_and_product, no other staff.'
+- 'Founder backgrounds from dated pre-opening records, no names (POSTRUN-2): a leading Stanford ML-systems lab; an open-source
+  GPU-kernel framework (ICLR 2025) a GPU cloud built kernels on (Mar 2025); the 2025 megakernel; a student incubator whose
+  alumni founded AI companies worth over $20B combined by Oct 2025; a 2022 Annals of Statistics paper with software; a two-year
+  fellowship whose alumni founded 11+ unicorns worth over $100B (Aug 2025); a brain-computer-interface company. Added OA-1/OA-2
+  (opening audit 2026-11-27): the CEO''s MIT undergraduate and master''s degrees and 2023 five-year graduate fellowship
+  (still described as a PhD student); the statistics co-founder as a PhD candidate since 2021 in the dissertation stage
+  (not a completed PhD at the opening), prior Harvard statistics research and two further first-author papers (2022, 2024).'
+- 'Founder salary $133,000 each (POSTRUN-2): Kruze Consulting seed-stage founder averages (CEO $132k, CTO $134k; TechCrunch
+  2024-12-02).'
+- 'Opening latents are rubric 0db73e058c3a ratings (LAT-1/LAT-2, re-rated LAT-3, then OA-LAT 2026-11-27 (rubric rerun on
+  the audited dossiers; supersedes the LAT-3 and J2-1 values), latents/out/flapping_airplanes/): founder_reputation 0.55,
+  strength engineering_and_product 0.7 / go_to_market 0.0 / operations_and_admin 0.2, morale 0.8, founder skills rated on
+  the eight named keys. The rubric''s evidence is the pre-opening record: lead author of a widely used GPU-kernel toolkit
+  and the 2025 megakernel post; founder of a student incubator known to investors; a Thiel Fellow; no closed rounds at opening.
+  talent_brand unknown (neutral default).'
+- Founder focus ASSUMED build 0.45 / sell 0 / raise 0.1 / recruit 0.25 at the opening (sums to 0.8, leaving 0.2 to run the
+  company; humans_and convention); row 4 (Feb 2026, after the seed) build 0.6 / recruit 0.2.
+- 'Opening cash $1,000,000 of founder capital (POSTRUN-2; nothing disclosed), no round, cumulative raised 0: the roster''s
+  research-lab founding-stage comparable (ricursive_intelligence $1M) and the top of the most common US pre-seed band (Carta
+  Q1 2025: twice as many pre-seed rounds under $1M as above). Runway follows from the spend and pay inputs (about 13 months).'
+- No product at the opening; row 1 creates the research program as a product with no offer.
+- 'Opening non-payroll spend (POSTRUN-2): compute $20,000 a month (16 H100 GPUs full time at $1.70 per GPU-hour, the Oct
+  2025 average rental rate) plus $10,000 software, legal and admin as product spend; marketing $5,000.'
+- 'Competitor summary: OpenAI, Anthropic, Google DeepMind, Safe Superintelligence ($2B at $32B, Apr 2025), Thinking Machines
+  Lab ($2B seed at $12B, Jul 2025) and Periodic Labs ($300M seed, Sep 2025, added POSTRUN-2), all public before the cutoff.'
+source_assumptions:
+- 'Month convention: row k is calendar month 2025-10 + k (row 1 = 2025-11, row 12 = 2026-10); checkpoint k is that month.
+  The opening is end of Oct 2025 (company age 0). Row 1 creates the research program, which the engine names product_m0
+  (legacy) / <product:m1> (current tape).'
+- '[SUPERSEDED by POSTRUN-2, see opening_assumptions] Opening cash is founder capital (nothing disclosed), recorded with
+  no round and cumulative raised 0; the current-schema value is set by rule in the port (three months of opening burn, rows
+  1-3, until the seed can close).'
+- '[SUPERSEDED by POSTRUN-2, see opening_assumptions] Founder loaded cost $150k a year each (roster convention); opening
+  non-payroll spend about $110k a month (research compute $100k, marketing $5k, admin), assumed.'
+- All three co-founders are counted as engineering_and_research headcount. Only the CEO title is reported (Sacra, SiliconANGLE);
+  other roles are descriptive.
+- 'Opening latents are rubric 0db73e058c3a ratings (LAT-1/LAT-2, re-rated LAT-3, then OA-LAT 2026-11-27 (rubric rerun on
+  the audited dossiers; supersedes the LAT-3 and J2-1 values), latents/out/flapping_airplanes/): founder_reputation 0.55,
+  strength engineering_and_product 0.7 / go_to_market 0.0 / operations_and_admin 0.2, morale 0.8, founder skills rated on
+  the eight named keys. The rubric''s evidence is the pre-opening record: lead author of a widely used GPU-kernel toolkit
+  and the 2025 megakernel post; founder of a student incubator known to investors; a Thiel Fellow; no closed rounds at opening.
+  talent_brand unknown (neutral default).'
+- 'Seed: priced round started in row 1 (Nov 2025) for $180M, the realized amount (no ask was reported; hindsight, determined),
+  no ask valuation; accept in row 3 (Jan 2026), the last month the row-1 process is open and the launch month. Floor non-binding
+  (1 / 1e13).'
+- 'Series A: priced round started in row 9 (Jul 2026), the month Forbes reported talks led by Index and Lux, for $1B (the
+  realized amount; Forbes said only "hundreds of millions"; hindsight, determined) at a $4B pre-money ask (rule - Forbes''s
+  contemporaneous $5B figure read as post-money, less the hindsight $1B round amount). Accept in row 11 (Sep 2026), the
+  last month the row-9 process is open; the round was announced Oct 21, 2026.'
+- 'Hiring targets follow the reported path: about 11 people around the launch (Baidu Baike, aggregator, undated) and "a
+  couple dozen" (24) in Oct 2026 (Index via SiliconANGLE). Totals with founders: 11 in row 1 (held until the seed closes),
+  17 in row 4, 24 in row 7 (set about five months before the Oct 2026 report). Ops about 1 per 10 engineers. Offers $450k
+  loaded engineering/research, $250k operations (roster convention for an early frontier lab).'
+- 'Compute spend by a declared rule (as humans_and): 0.6 of the tape''s ask spent over 24 months. Seed plan in row 1: $4.5M
+  a month research and hosting (0.6 x $180M / 24); Series A plan in row 9: $25M a month (0.6 x $1B / 24). Both are set with
+  their raise, so run.py holds them until the round closes and scales them by raised / asked.'
+- Build targets state intentions (small-scale data-efficiency result; parallel bets and the single-kernel framework; a first
+  in-house pretraining run). The pretraining run is reported only by Oct 2026 (Sacra); its timing (row 7) is a judgment.
+- No offer is configured (no product sold, no price published); the lab says it may eventually sell its technology.
+source_not_encodable:
+- Investor mix and board seat (Index partner joining the board) have no state field.

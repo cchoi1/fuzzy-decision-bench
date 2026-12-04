@@ -1,0 +1,499 @@
+default:
+- clock:
+    company_age_months: 14
+  company_status:
+    status: operating
+  customer_deals: []
+  financial_history: []
+  fundraising:
+    process: null
+    offers: []
+  _private:
+    terminal:
+      company_equity_value: 0.0
+    requests: []
+    holdings:
+      founder_ceo: 0.3
+      founder_cto: 0.3
+    pool_fraction: 0.11
+    pool_granted: 0.0
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '14':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from
+            33.4%) at unchanged price, plus a computer-use public beta.
+          active_through: 16
+        - event_type: competitive
+          description: Salesforce made Agentforce generally available on Oct 25, 2024 at $2 per conversation.
+          active_through: 15
+      '15':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic open-sourced the Model Context Protocol (MCP), a standard for connecting AI assistants
+            to data sources and tools, with SDKs and prebuilt servers.
+          active_through: 17
+        - event_type: macro_or_capital_markets
+          description: On November 7, 2024 the FOMC cut the federal funds target range 25bp to 4.50-4.75%.
+          active_through: 15
+      '16':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: platform_or_supplier
+          description: OpenAI announced a reinforcement fine-tuning (RFT) research program for training domain models
+            on grader-scored tasks.
+          active_through: 18
+        - event_type: macro_or_capital_markets
+          description: On December 18, 2024 the FOMC cut the federal funds target range 25bp to 4.25-4.50%, with one
+            dissent (Hammack) in favor of holding.
+          active_through: 16
+      '17':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: competitive
+          description: OpenAI launched Operator, a browser-using agent powered by its Computer-Using Agent model, as
+            a research preview for US ChatGPT Pro subscribers.
+          active_through: 18
+      '18':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic released Claude 3.7 Sonnet (62.3% SWE-bench Verified, 70.3% with a custom scaffold;
+            $3/$15) and a research preview of Claude Code, a terminal coding agent.
+          active_through: 20
+        - event_type: competitive
+          description: OpenAI launched deep research in ChatGPT, an o3-based agent that runs multi-step web research
+            and writes cited reports; Pro first, then Plus and Team.
+          active_through: 19
+      '19':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: competitive
+          description: Butterfly Effect launched Manus, a general-purpose autonomous agent, in invite-only beta on Mar
+            6, 2025; its demo drew over 1M views in 20 hours.
+          active_through: 20
+      '20':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 20
+        - event_type: technology_shift
+          description: Google announced the open Agent2Agent (A2A) protocol for agent-to-agent communication with 50+
+            partners, positioned as complementary to MCP.
+          active_through: 22
+        - event_type: macro_or_capital_markets
+          description: On April 9, 2025 President Trump paused the higher country-specific reciprocal tariffs for 90
+            days, leaving a 10% baseline, while raising tariffs on Chinese goods further. The S&P 500 rose 9.5% and the
+            Nasdaq Composite 12.2% that day.
+          active_through: 20
+      '21':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15,
+            and made Claude Code generally available with VS Code/JetBrains integrations.
+          active_through: 23
+        - event_type: regulatory_decision
+          description: The US Treasury began reviewing Benchmark's April 2025 investment in Manus (~$75M at ~$500M valuation)
+            under the Outbound Investment Security Program.
+          active_through: 23
+        - event_type: macro_or_capital_markets
+          description: On May 12, 2025 the US and China agreed a 90-day truce. The US cut tariffs on Chinese goods from
+            145% to 30%, and China cut its tariffs on US goods from 125% to 10%.
+          active_through: 21
+      '23':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 23
+        - event_type: macro_or_capital_markets
+          description: On Jul 15, 2025 Thinking Machines Lab, founded in Feb 2025 by former OpenAI CTO Mira Murati, closed
+            a $2B seed round at a $12B valuation led by Andreessen Horowitz, with Nvidia, AMD, Accel, ServiceNow, Cisco
+            and Jane Street, before releasing a product.
+          active_through: 24
+        - event_type: competitive
+          description: OpenAI launched ChatGPT agent, combining Operator's remote browser with deep research and connectors,
+            rolling out to Pro, Plus and Team subscribers.
+          active_through: 24
+        - event_type: technology_shift
+          description: Moonshot AI released Kimi K2, a 1T-parameter open-weight MoE model (32B active) marketed as 'Open
+            Agentic Intelligence'.
+          active_through: 25
+      '24':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the
+            API at $1.25/$10 per M input/output tokens, reporting 74.9% on SWE-bench Verified.
+          active_through: 26
+        - event_type: demand_shift
+          description: MIT Project NANDA's 'The GenAI Divide' report said ~95% of enterprise gen-AI pilots showed no
+            measurable P&L return; vendor-purchased tools succeeded ~67% of the time.
+          active_through: 26
+        - event_type: macro_or_capital_markets
+          description: On August 7, 2025 the country-specific reciprocal tariff rates took effect after several delays.
+            On August 27 an extra 25% tariff on India raised its rate to 50%, and on August 29 the de minimis exemption
+            ended globally.
+          active_through: 24
+      '25':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 25
+        - event_type: technology_shift
+          description: Anthropic released Claude Sonnet 4.5 on Sep 29 2025.
+          active_through: 27
+        - event_type: macro_or_capital_markets
+          description: Customer-service agent startup Sierra raised $350M led by Greenoaks at a $10B valuation, up from
+            $4.5B in Oct 2024.
+          active_through: 26
+      '26':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: Thinking Machines Lab launched Tinker, a managed API for LoRA fine-tuning and RL post-training
+            of open-weight models such as Qwen-235B-A22B.
+          active_through: 28
+        - event_type: platform_or_supplier
+          description: 'At DevDay OpenAI launched AgentKit: Agent Builder visual workflow tool, embeddable ChatKit UI,
+            Evals for Agents and a Connector Registry.'
+          active_through: 28
+        - event_type: macro_or_capital_markets
+          description: A US federal government shutdown began on October 1, 2025. About 900,000 federal employees were
+            furloughed, and BLS and Census economic data releases were suspended.
+          active_through: 26
+        - event_type: macro_or_capital_markets
+          description: On October 29, 2025 the FOMC cut the federal funds target range 25bp to 3.75-4.00% and said it
+            would end the reduction of its securities holdings on December 1. Miran dissented for a 50bp cut and Schmid
+            for no change.
+          active_through: 26
+      '27':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Genspark raised an oversubscribed $275M Series B led by Emergence Capital at a $1.25B post-money
+            valuation and launched Genspark AI Workspace.
+          active_through: 28
+        - event_type: macro_or_capital_markets
+          description: The US federal government shutdown that began on October 1, 2025 ended on November 12, 2025, when
+            a continuing resolution was signed. At 43 days it was the longest full shutdown on record, and delayed BLS
+            and Census releases began to resume.
+          active_through: 27
+      '28':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: Meta agreed to acquire Singapore-based general-agent developer Manus, founded in China as Butterfly
+            Effect, in a deal valuing it at over $2B.
+          active_through: 29
+        - event_type: macro_or_capital_markets
+          description: On December 10, 2025 the FOMC cut the federal funds target range 25bp to 3.50-3.75%, its third
+            straight cut, with three dissents (Miran for 50bp; Goolsbee and Schmid for no change). It also said it would
+            begin reserve-management purchases of shorter-term Treasuries.
+          active_through: 28
+      '30':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 30
+        - event_type: macro_or_capital_markets
+          description: AI evaluation and observability platform Braintrust raised an $80M Series B led by ICONIQ at an
+            $800M valuation.
+          active_through: 31
+        - event_type: macro_or_capital_markets
+          description: After Anthropic released 11 Claude Cowork plugins (legal, finance, sales) on Jan 30, 2026, global
+            software and data-services stocks sold off sharply on Feb 3-4.
+          active_through: 31
+        - event_type: competitive
+          description: OpenAI launched Frontier, an enterprise platform to build, onboard and manage AI agents, including
+            third-party agents; early customers included HP, Oracle, State Farm, Uber.
+          active_through: 31
+        - event_type: regulatory_decision
+          description: On February 20, 2026 the Supreme Court ruled 6-3 in Learning Resources v. Trump that IEEPA does
+            not authorize the President to impose tariffs. That day President Trump announced replacement global tariffs
+            under Section 122 of the Trade Act of 1974. IEEPA collection stopped and a 10% Section 122 tariff took effect
+            on February 24.
+          active_through: 30
+      '31':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 31
+      '32':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: regulatory_decision
+          description: After a MOFCOM review opened Jan 2026, China's NDRC blocked Meta's acquisition of Manus on Apr
+            27, 2026 and ordered the deal withdrawn.
+          active_through: 34
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 32
+      '33':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell.
+          active_through: 33
+      '34':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 34
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 34
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 34
+      '35':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 35
+      '37':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%,
+            its first change since December 2025, saying inflation "remains elevated."
+          active_through: 37
+        - event_type: platform_or_supplier
+          description: Anthropic released Claude Fable 5.1 on Sep 1, 2026; it said token-billed workloads cost about
+            25% less than on Fable 5 and agentic workloads up to about 45% less.
+          active_through: 39
+        - event_type: technology_shift
+          description: OpenAI unveiled GPT-6 Astra in limited preview on Sep 3, 2026, with a restricted version for paid
+            ChatGPT users the next day; it claimed state-of-the-art coding, math and computer-use results.
+          active_through: 39
+        - event_type: technology_shift
+          description: OpenAI released GPT-6 Sol and GPT-6 Luna on Sep 22, 2026, following the GPT-6 Astra preview.
+          active_through: 39
+    next_id: 1
+    build_hours: 7423.4
+    build_allocation:
+    - product_id: agent_platform
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      agent_platform:
+        readiness: 0.8
+        quality: 1.65
+    blocker_catalog:
+      agent_platform: []
+    active_events:
+    - description: Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%)
+        at unchanged price, plus a computer-use public beta.
+      through: 16
+    - description: Salesforce made Agentforce generally available on Oct 25, 2024 at $2 per conversation.
+      through: 15
+    market_changed_month: 14
+    tape_applied_through: 14
+    changed_products: []
+    group_accounts:
+      enterprise: 25000.0
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: go_to_market
+    background: 'Repeat founder: former software engineer at a large technology company and trading intern at a major
+      market maker; founded an accelerator-backed consumer gaming app startup that raised about $7M from a top-tier venture
+      firm, passed a million users and was acquired by a larger company in 2021 (deal size undisclosed). Leads enterprise
+      selling.'
+    status: active
+    annual_salary: 166666.67
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.6
+      research: 0.1
+      product_design: 0.7
+      sales: 0.7
+      marketing: 0.6
+      fundraising: 0.8
+      recruiting_leadership: 0.6
+      operations: 0.5
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: 'Repeat founder: computer science bachelor''s and master''s from a top US university; former forward-deployed
+      strategist at an enterprise data-software company; co-founded an AI startup that was sold to a larger AI company
+      in 2020 (deal size undisclosed).'
+    status: active
+    annual_salary: 166666.67
+    equity_fraction: 0.3
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.45
+      product_design: 0.7
+      sales: 0.45
+      marketing: 0.3
+      fundraising: 0.6
+      recruiting_leadership: 0.55
+      operations: 0.45
+  strategy:
+    business_strategy: AI agents that resolve customer-support conversations for enterprises and high-growth consumer
+      businesses, fine-tuned on each business's knowledge base and past conversations and combining third-party language
+      models with the company's own fine-tuned models; agents take actions such as creating tickets and processing complaints,
+      starting with chat and email.
+    product_strategy: ''
+    last_change_kind: none
+  products:
+  - product_id: agent_platform
+    description: A platform for building enterprise customer-support AI agents that ingest a business's knowledge base
+      and historical conversations, combine third-party language models with fine-tuned models, take actions in the business's
+      systems, and hand off to human agents; chat and email channels.
+    difficulty_hours: 20000.0
+    effective_hours: 16000.0
+    readiness: 0.8
+    quality: 1.65
+  customer_groups:
+  - group_id: enterprise
+    description: Enterprises and high-growth consumer businesses (language learning, workspace and HR software, ticketing,
+      rewards, publishing, consumer fintech) that run large customer-support operations
+    customer_unit: company
+    tam_annual_usd: 5000000000.0
+    sales_cycle_months: 6.0
+    decisions_per_seller: 3.0
+  offers:
+  - offer_id: offer_agent_platform_enterprise
+    product_id: agent_platform
+    group_id: enterprise
+    price: 25000.0
+    price_basis: recurring
+    motion: sold
+    lead_rate: 9.8
+    referral_rate: 0.01
+    win_rate: 0.2
+    churn_rate: 0.008
+    pipeline: 50
+    paying_customers: 20
+    new_customers: 2
+    churned_customers: 0
+    starting_revenue_per_customer: 25000.0
+    expansion_rate: 0.015
+    monthly_revenue: 500000.0
+    gross_margin: 0.6
+    top_blockers: []
+    retired: false
+    pricing_structure: usage
+  team:
+    headcount:
+      engineering_and_product: 30
+      go_to_market: 15
+      operations_and_admin: 3
+    average_salary:
+      engineering_and_product: 208333.33
+      go_to_market: 166666.67
+      operations_and_admin: 133333.33
+    strength:
+      engineering_and_product: 0.7
+      go_to_market: 0.7
+      operations_and_admin: 0.5
+    founder_reputation: 0.6
+    morale: 0.8
+    build_hours: 7423.4
+    seller_ftes: 21.69
+  plan:
+    build_focus: []
+    founder_focus:
+      build: 0.35
+      sell: 0.3
+      raise: 0.05
+      recruit: 0.15
+    headcount_target:
+      engineering_and_product: 30
+      go_to_market: 15
+      operations_and_admin: 3
+    salary_offer:
+      engineering_and_product: 208333.33
+      go_to_market: 166666.67
+      operations_and_admin: 133333.33
+    marketing_spend: 150000.0
+    product_spend: 550000.0
+  financials:
+    cash: 90000000.0
+    monthly_revenue: 500000.0
+    arr: 6000000.0
+    monthly_net_burn: 1420333.33
+    runway_months: 63.4
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  cap_table:
+    stage: series_b
+    founders_fraction: 0.6
+    employees_fraction: 0.11
+    investors_fraction: 0.29
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 100000000.0
+    last_post_money: 650000000.0
+    rounds:
+    - stage: series_a
+      instrument: priced
+      closed_month: 10
+      amount: 35000000.0
+      valuation: 127500000.0
+    - stage: series_b
+      instrument: priced
+      closed_month: 14
+      amount: 65000000.0
+      valuation: 585000000.0
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'Sierra: venture-backed startup selling AI customer-service agents to large consumer brands.
+      Salesforce Agentforce: the CRM incumbent''s AI agents for service and sales, sold to its installed base. Intercom
+      Fin and Zendesk AI agents: help-desk vendors adding AI agents inside their own products. Parloa, Cognigy and Retell
+      AI: startups building AI agents for contact centers, voice-first.'
+    events:
+    - Anthropic released an upgraded Claude 3.5 Sonnet scoring 49.0% on SWE-bench Verified (up from 33.4%) at unchanged
+      price, plus a computer-use public beta.
+    - Salesforce made Agentforce generally available on Oct 25, 2024 at $2 per conversation.

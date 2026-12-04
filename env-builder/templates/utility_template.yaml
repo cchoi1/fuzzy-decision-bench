@@ -1,0 +1,25 @@
+# utility.yaml: what the benchmark rewards. fuzzy_bench/runtime/utility.py scores
+# the final state (and, for code terms, the trajectory).
+# Field reference: env-builder/references/state-and-actions.md, section 5.
+domain: example_environment
+
+# Named terms that persona formulas use by name. Each term is either a `formula`
+# or Python code named as `computed_by: <module>:<function>` (module relative to
+# the environment folder, called as fn(state, trajectory, include_terminal=...)).
+# Code terms are computed first, then formula terms.
+shared:
+  capability_score:
+    description: Supporting factor, kept separate from the terminal outcome.
+    formula: min(1, max(0, capability))
+  sustained_capability:
+    description: Episode-level average, so a late spike does not erase a weak path.
+    computed_by: updates.common:sustained_capability   # you write this function
+
+# One entry per objective. `--utility NAME` picks one (separate from `--persona`,
+# which picks a key in the initial-state bank).
+personas:
+  - name: default
+    display_name: Default objective
+    description: Mostly the terminal outcome, with some weight on sustainability.
+    vague_goal: Plain-language goal shown to the agent.
+    formula: 0.7 * terminal_score + 0.1 * capability_score + 0.2 * sustained_capability

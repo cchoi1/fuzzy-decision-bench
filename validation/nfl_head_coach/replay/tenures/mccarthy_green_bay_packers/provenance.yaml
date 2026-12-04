@@ -1,0 +1,466 @@
+replay_id: mccarthy_green_bay_packers
+fixture_id: tenure_0b5961fb
+team: Green Bay Packers
+coach: Mike McCarthy
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2009
+  head_coach: Mike McCarthy
+  offensive_coordinator: Joe Philbin
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Hired DC Dom Capers on January 19, 2009, replacing Bob Sanders, and converted the front from a 4-3
+    to a 3-4
+  - Drafted DT B.J. Raji No. 9 overall and OLB Clay Matthews No. 26 overall
+  - Drafted OL T.J. Lang in round 4, No. 109 overall
+  - Signed S Anthony Smith from Pittsburgh on March 9, 2009
+  - Signed C Duke Preston from Buffalo on March 30, 2009
+  - Lost DT Colin Cole to Seattle on March 1, 2009
+  - IN-SEASON, traded OL Tony Moll to Baltimore for S Derrick Martin on September 5, 2009
+  notes: 'McCarthy''s fourth Green Bay season and the first of this window. Joe Philbin had been the titled
+    offensive coordinator since 2007, so oc_changed is false; McCarthy himself called the offensive plays,
+    as he did every year from 2006 through 2014. dc_changed is true: Dom Capers arrived from Miami on
+    2009-01-19 to replace Bob Sanders, who had held the job since 2006, and scrapped the 4-3 the franchise
+    had run since 1992 in favour of a 3-4. Capers then held the job for nine straight seasons. DRAFT:
+    Green Bay''s own record-earned slot in the 2010 draft was No. 23 and Green Bay exercised it itself
+    (OT Bryan Bulaga); no other team''s round-1 line carries a "from Green Bay" annotation, so own_first_round_slot
+    and next_draft_first_round_pick agree and traded_up_or_down is none. CAP: no Over The Cap capture
+    exists for the 2009 league year -- the archive of that page starts 2014-08-12 -- so both cap fields
+    are UNVERIFIED.'
+  sources:
+  - name: Wikipedia 2009 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2009_Green_Bay_Packers_season
+    covers: games_played, record, playoff_result, head_coach, coordinator titles, 2009 draft picks, the
+      Smith and Preston signings with dates, the Cole departure, the Moll-for-Martin trade
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check (11-5, lost at Arizona 45-51 in overtime)
+  - name: Wikipedia Dom Capers
+    url: https://en.wikipedia.org/wiki/Dom_Capers
+    covers: dc_changed -- hired 2009-01-19, replaced the 4-3 with a 3-4, held the job through the 2017
+      season
+  - name: Wikipedia 2010 NFL draft
+    url: https://en.wikipedia.org/wiki/2010_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 23, Bryan Bulaga, no trade annotation
+- season: 2010
+  head_coach: Mike McCarthy
+  offensive_coordinator: Joe Philbin
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Re-signed LT Chad Clifton and RT Mark Tauscher
+  - Retained S Nick Collins and CB Charles Woodson
+  - Lost DE Aaron Kampman to Jacksonville in free agency
+  - Drafted OT Bryan Bulaga No. 23 overall
+  - Drafted S Morgan Burnett in round 3, No. 71 overall, and RB James Starks in round 6, No. 193 overall
+  - Traded picks No. 86 and No. 122 to Philadelphia for a third-round pick
+  notes: 'THE RING SEASON. 10-6, second in the NFC North, in as the sixth seed, and four road postseason
+    wins later they beat Pittsburgh 31-25 in Super Bowl XLV. NOTE THE LABELLING CONVENTION: this is the
+    2010 SEASON because that is the calendar year it started; the game itself was played 2011-02-06. Coordinators
+    unchanged in both chairs. DRAFT: the reigning champion picks last, so Green Bay''s own record-earned
+    slot in the 2011 draft was No. 32 and Green Bay exercised it itself (OT Derek Sherrod), with no "from
+    Green Bay" annotation anywhere in round 1. CAP FIELDS ARE UNDEFINED, NOT MERELY UNCITED. 2010 was
+    an UNCAPPED LEAGUE YEAR: the final capped season of the 2006 CBA extension was 2009, the owners had
+    opted out, and no salary cap existed until the 2011 CBA restored one. There was no cap space and no
+    cap-charged dead money to record, which is why cap_snapshot reads uncapped_league_year here and UNVERIFIED
+    elsewhere.'
+  sources:
+  - name: Wikipedia 2010 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2010_Green_Bay_Packers_season
+    covers: games_played, record, playoff_result, coordinator titles, 2010 draft picks, the Clifton/Tauscher/Collins/Woodson
+      retentions, the Kampman departure, the Philadelphia pick swap
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 10-6, "Won Super Bowl XLV"
+  - name: Wikipedia 2011 NFL draft
+    url: https://en.wikipedia.org/wiki/2011_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 32, Derek Sherrod, no trade annotation
+- season: 2011
+  head_coach: Mike McCarthy
+  offensive_coordinator: Joe Philbin
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Released LB Nick Barnett, LB Brady Poppinga, LB Brandon Chillar, DT Justin Harrell and OT Mark Tauscher
+    on July 27, 2011
+  - Released LB A.J. Hawk on March 2, 2011 and re-signed him the following day
+  - Re-signed K Mason Crosby on July 27, 2011 and FB John Kuhn and WR James Jones on July 31, 2011
+  - Re-signed SS Charlie Peprah on March 5, 2011
+  - Lost DE Cullen Jenkins to Philadelphia and RB Brandon Jackson to Cleveland
+  - Drafted OT Derek Sherrod No. 32 overall and WR Randall Cobb in round 2, No. 64 overall
+  notes: '15-1, the best regular-season mark in franchise history and the best ever by a defending champion,
+    and then a 20-37 home exit to the Giants in the second round. Coordinators unchanged. THE 2011 LOCKOUT
+    DISTORTS THE TRANSACTION DATES: the lockout ran 2011-03-11 to 2011-07-25, which is why the Crosby,
+    Kuhn and Jones re-signings and the five-player release wave all cluster in late July rather than March.
+    The Hawk release-and-immediate-re-signing on 2011-03-02 was a pre-lockout contract restructure, not
+    a roster decision. DRAFT: own record-earned slot in the 2012 draft was No. 28, exercised by Green
+    Bay itself on OLB Nick Perry, no trade annotation anywhere in round 1. CAP: the 2011 league year did
+    not open until 2011-07-25 and no Over The Cap capture exists for it, so both fields are UNVERIFIED.'
+  sources:
+  - name: Wikipedia 2011 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2011_Green_Bay_Packers_season
+    covers: games_played, record, playoff_result, coordinator titles, 2011 draft picks, every release
+      and re-signing above with dates, the Jenkins and Jackson departures
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 15-1, lost in the second round to the Giants 20-37
+  - name: Wikipedia 2011 NFL lockout
+    url: https://en.wikipedia.org/wiki/2011_NFL_lockout
+    covers: the 2011-03-11 to 2011-07-25 lockout window that compressed free agency into late July
+  - name: Wikipedia 2012 NFL draft
+    url: https://en.wikipedia.org/wiki/2012_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 28, Nick Perry, no trade annotation
+- season: 2012
+  head_coach: Mike McCarthy
+  offensive_coordinator: Tom Clements
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Promoted QB coach Tom Clements to offensive coordinator after Joe Philbin left to become Miami's head
+    coach
+  - Signed C Jeff Saturday
+  - Signed RB Cedric Benson
+  - Signed DE Anthony Hargrove
+  - Released S Nick Collins after a career-ending neck injury and OT Chad Clifton after a failed physical
+  - Lost QB Matt Flynn to Seattle and C Scott Wells to St. Louis
+  - Drafted OLB Nick Perry No. 28 overall, DE Jerel Worthy at No. 51 and CB Casey Hayward at No. 62
+  notes: '11-5 and a division title, one round won, then a 31-45 exit at San Francisco. THE OC CHANGE
+    IS A TITLE CHANGE ONLY. Joe Philbin left to become Miami''s head coach and Tom Clements was promoted
+    from quarterbacks coach, so the named coordinator changed and oc_changed is true -- but McCarthy was
+    the offensive play-caller before and after, as he was every season from 2006 through 2014, so under
+    a "who runs the unit" reading this should be false. See header note 3. DRAFT: own record-earned slot
+    in the 2013 draft was No. 26, exercised by Green Bay itself on DE Datone Jones, no trade annotation.
+    CAP: no Over The Cap capture exists for the 2012 league year, so both fields are UNVERIFIED.'
+  sources:
+  - name: Wikipedia 2012 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2012_Green_Bay_Packers_season
+    covers: games_played, record, playoff_result, Clements's promotion and Philbin's departure to Miami,
+      2012 draft picks, the Saturday/Benson/Hargrove signings, the Collins and Clifton releases, the Flynn
+      and Wells departures
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 11-5, lost at San Francisco 31-45 in the second round
+  - name: Wikipedia 2013 NFL draft
+    url: https://en.wikipedia.org/wiki/2013_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 26, Datone Jones, no trade annotation
+- season: 2013
+  head_coach: Mike McCarthy
+  offensive_coordinator: Tom Clements
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Extended QB Aaron Rodgers on April 26, 2013, 5 years / $110M with $62.5M guaranteed
+  - Extended OLB Clay Matthews in April 2013, 5 years / $66M with a $20.5M signing bonus
+  - Released CB Charles Woodson on February 15, 2013
+  - Lost WR Greg Jennings to Minnesota on March 15, 2013 and LB Erik Walden to Indianapolis on March 12,
+    2013
+  - WR Donald Driver retired on January 30, 2013
+  - Drafted DE Datone Jones No. 26 overall, RB Eddie Lacy at No. 61 and OT David Bakhtiari at No. 109
+  notes: 'THIS IS THE SEASON WITH THE TIE: 8-7-1, which sums to 16 with the tie counted. It was still
+    good enough to win the NFC North, and they lost 20-23 at home to San Francisco in the opening round
+    in five-degree cold. Coordinators unchanged in both chairs. The two April extensions are the largest
+    single-offseason commitments of the tenure; Rodgers''s $62.5M guarantee was an NFL record at signing.
+    DRAFT: own record-earned slot in the 2014 draft was No. 21, exercised by Green Bay itself on S Ha
+    Ha Clinton-Dix, no trade annotation. CAP: no Over The Cap capture exists for the 2013 league year,
+    so both fields are UNVERIFIED.'
+  sources:
+  - name: Wikipedia 2013 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2013_Green_Bay_Packers_season
+    covers: games_played, the 8-7-1 record including the tie, playoff_result, coordinator titles, 2013
+      draft picks, the Jennings/Walden departures and Driver's retirement with dates
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 8-7-1, first in the division, lost 20-23 to San Francisco
+      in the opening round
+  - name: ESPN, Packers sign Aaron Rodgers to five-year, $110 million extension
+    url: https://www.espn.com/nfl/story/_/id/9215794/green-bay-packers-sign-aaron-rodgers-five-year-110-million-contract-extension-according-source
+    covers: the Rodgers extension -- 2013-04-26, five years, $110M, $62.5M guaranteed
+  - name: ESPN, Clay Matthews signs extension with Green Bay Packers
+    url: https://www.espn.com/nfl/story/_/id/9183033/clay-matthews-signs-extension-green-bay-packers
+    covers: the Matthews extension -- April 2013, five years, $66M, $20.5M signing bonus
+  - name: ESPN, Charles Woodson released by Green Bay Packers
+    url: https://www.espn.com/nfl/story/_/id/8951703/charles-woodson-released-green-bay-packers
+    covers: the Woodson release, 2013-02-15
+  - name: Wikipedia 2014 NFL draft
+    url: https://en.wikipedia.org/wiki/2014_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 21, Ha Ha Clinton-Dix, no trade
+      annotation
+- season: 2014
+  head_coach: Mike McCarthy
+  offensive_coordinator: Tom Clements
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Signed DE Julius Peppers in March 2014, 3 years / $30M with $7.5M guaranteed
+  - Signed NT Letroy Guion
+  - Re-signed QB Matt Flynn, RB James Starks and FB John Kuhn
+  - Lost WR James Jones to Oakland
+  - Drafted S Ha Ha Clinton-Dix No. 21 overall, WR Davante Adams at No. 53 and C Corey Linsley at No.
+    161
+  notes: '12-4, tied for the league''s best record, a fourth straight division title, and then a 22-28
+    overtime collapse at Seattle one round from the title game. Coordinators unchanged. Peppers, 34 and
+    just released by Chicago, was the marquee outside addition of the tenure. DRAFT: own record-earned
+    slot in the 2015 draft was No. 30, exercised by Green Bay itself on CB Damarious Randall, no trade
+    annotation. CAP IS DELIBERATELY UNVERIFIED DESPITE A READABLE CAPTURE: the only Over The Cap capture
+    inside the 2014 league year is 2014-08-12 17:53:44 UTC, five months after the 2014-03-11 open and
+    after free agency, the draft and rookie signings had processed. Its Green Bay row reads $12,094,119
+    cap space and $2,778,851 dead money, validated against the same row ($141,835,480 team cap minus $126,962,510
+    active spending minus $2,778,851 dead = $12,094,119, to the dollar). That is a genuine number but
+    it is NOT the start-of-league-year quantity the environment models, and the descriptor builder labels
+    whatever it is handed "at the start of the 2014 league year" without reading cap_snapshot, so it is
+    kept in prose here rather than entered into the scored fields.'
+  sources:
+  - name: Wikipedia 2014 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2014_Green_Bay_Packers_season
+    covers: games_played, record, playoff_result, coordinator titles, 2014 draft picks, the Peppers and
+      Guion signings, the Flynn/Starks/Kuhn re-signings, the James Jones departure
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 12-4, lost at Seattle 22-28 in overtime one round
+      from the Super Bowl
+  - name: Sports Illustrated, Julius Peppers agrees to three-year deal with Green Bay Packers
+    url: https://www.si.com/nfl/2014/03/15/julius-peppers-signs-green-bay-packers
+    covers: the Peppers contract -- three years, $30M, $7.5M guaranteed, March 2014
+  - name: Wikipedia 2015 NFL draft
+    url: https://en.wikipedia.org/wiki/2015_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 30, Damarious Randall, no trade
+      annotation
+  - name: Over The Cap salary cap space, Wayback capture 2014-08-12
+    url: https://web.archive.org/web/20140812175344/http://overthecap.com/salary-cap-space
+    covers: 'the August 2014 figures quoted in notes, from the table headed "Base Salary Cap: $133,000,000";
+      recorded as prose only because the capture is five months past the league-year open'
+- season: 2015
+  head_coach: Mike McCarthy
+  offensive_coordinator: Edgar Bennett
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Promoted Edgar Bennett to offensive coordinator and Tom Clements to associate head coach in February
+    2015, handing offensive play-calling to Clements
+  - Re-signed WR Randall Cobb and OT Bryan Bulaga
+  - Re-signed NT B.J. Raji, NT Letroy Guion and FB John Kuhn
+  - Drafted CB Damarious Randall No. 30 overall and CB Quinten Rollins at No. 62
+  - Lost WR Jordy Nelson for the year to a torn ACL in the preseason
+  - IN-SEASON, McCarthy reclaimed offensive play-calling from Clements in December 2015
+  notes: '10-6 and the fifth seed; one round won, then a 20-26 overtime exit at Arizona. THE ONE YEAR
+    THE PLAY-CALLER GENUINELY CHANGED. In February 2015 McCarthy promoted Tom Clements to associate head
+    coach/offense and gave him the play sheet, promoting Edgar Bennett into the OC title. McCarthy took
+    play-calling back in December 2015, ahead of the Dallas game, and never gave it up again. oc_changed
+    is therefore true under both the title reading and the play-caller reading -- the only season in this
+    window where the two agree on a change. Nelson''s preseason ACL tear is recorded because it removed
+    the offense''s best receiver before a snap was played; it is an injury, not a transaction. DRAFT:
+    own record-earned slot in the 2016 draft was No. 27, exercised by Green Bay itself on NT Kenny Clark,
+    no trade annotation. CAP: read from the Over The Cap capture of 2015-03-11 02:47:07 UTC, the earliest
+    at or after the 2015-03-10 20:00 UTC league-year open, a lag of 0.28 days. Table headed "Base Salary
+    Cap: $143,280,000" (the real 2015 cap). Exact figures $27,592,792 space / $3,183,352 dead, validated
+    against the same row: 150,909,506 minus 120,133,362 minus 3,183,352 = 27,592,792, to the dollar. The
+    FIRST table on that capture is the frozen 2014 league year and reading it would be silently wrong.'
+  sources:
+  - name: Wikipedia 2015 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2015_Green_Bay_Packers_season
+    covers: games_played, record, playoff_result, coordinator titles, 2015 draft picks, the Cobb/Bulaga/Raji/Guion/Kuhn
+      re-signings, Nelson's preseason ACL tear
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 10-6, lost at Arizona 20-26 in overtime in the second
+      round
+  - name: Acme Packing Company, Tom Clements to assume play-calling duties, Edgar Bennett to offensive
+      coordinator
+    url: https://www.acmepackingcompany.com/2015/2/8/8001887/packers-mike-mccarthy-tom-clements-edgar-bennett-play-calling-duties
+    covers: oc_changed -- the February 2015 promotion of Bennett to OC and Clements to associate head
+      coach with the play sheet
+  - name: ESPN, Mike McCarthy reclaims play-calling responsibilities
+    url: https://www.espn.com/nfl/story/_/id/14356004/mike-mccarthy-green-bay-packers-coach-reclaims-play-calling-responsibilities
+    covers: the December 2015 in-season reversal, McCarthy taking play-calling back before the Dallas
+      game
+  - name: Wikipedia 2016 NFL draft
+    url: https://en.wikipedia.org/wiki/2016_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 27, Kenny Clark, no trade annotation
+  - name: Over The Cap salary cap space, Wayback capture 2015-03-11
+    url: https://web.archive.org/web/20150311024707/http://overthecap.com/salary-cap-space
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, from the table headed "Base Salary Cap:
+      $143,280,000"'
+- season: 2016
+  head_coach: Mike McCarthy
+  offensive_coordinator: Edgar Bennett
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Re-signed K Mason Crosby on March 1, 2016, OLB Nick Perry on March 11, 2016 and DE Letroy Guion on
+    February 12, 2016
+  - Re-signed RB James Starks on March 22, 2016 and G Lane Taylor on March 8, 2016
+  - Lost CB Casey Hayward to San Diego on March 13, 2016 and QB Scott Tolzien to Indianapolis on March
+    11, 2016
+  - NT B.J. Raji stepped away from football rather than play the 2016 season
+  - Drafted NT Kenny Clark No. 27 overall and OT Jason Spriggs at No. 48, trading three selections to
+    Indianapolis to acquire the extra second-rounder
+  - Lost WR James Jones to San Diego on August 2, 2016 and FB John Kuhn to New Orleans on August 5, 2016
+  notes: '10-6 and a division title after starting 4-6 and then winning the last six; two rounds won,
+    then a 21-44 exit at Atlanta one round from the Super Bowl. Coordinators unchanged for a second straight
+    year, and this is McCarthy''s last winning season in Green Bay. DRAFT -- THE FIRST OF THE TWO SEASONS
+    WHERE THE FIELDS DIVERGE. Green Bay''s own record-earned slot in the 2017 draft was No. 29, and it
+    is observable because Cleveland exercised it on TE David Njoku with the board annotating the pick
+    "from Green Bay". Green Bay held no first-round pick at all as a result and opened the draft at No.
+    33 (CB Kevin King), the first pick of round 2, acquired from Cleveland along with No. 108 in that
+    same trade -- hence next_draft_first_round_pick NONE_TRADED_AWAY and traded_up_or_down down. Only
+    the No. 29 is a record-earned slot and only it is a valid scoring target. CAP: read from the Over
+    The Cap capture of 2016-03-10 09:52:47 UTC, the earliest at or after the 2016-03-09 21:00 UTC league-year
+    open, a lag of 0.54 days. Table headed "Base Salary Cap: $155,270,000" (the real 2016 cap). Exact
+    figures $19,292,706 space / $678,593 dead, validated two ways -- arithmetically against the same row
+    (162,877,689 minus 142,906,390 minus 678,593 = 19,292,706, to the dollar) and against tenure_jackson_cle_2016_2018.yaml,
+    which reads Cleveland $43,923,387 / $1,613,828 off this identical capture and matches exactly.'
+  sources:
+  - name: Wikipedia 2016 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2016_Green_Bay_Packers_season
+    covers: games_played, record, playoff_result, coordinator titles, 2016 draft picks and the Indianapolis
+      pick trade, every re-signing and departure above with dates, Raji's hiatus
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 10-6, first in the division, lost at Atlanta 21-44
+      one round from the Super Bowl
+  - name: Wikipedia 2017 NFL draft
+    url: https://en.wikipedia.org/wiki/2017_NFL_draft
+    covers: own_first_round_slot -- No. 29 used by Cleveland on David Njoku, annotated "from Green Bay";
+      Green Bay's first selection was No. 33 in round 2
+  - name: Wikipedia 2017 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2017_Green_Bay_Packers_season
+    covers: the trade itself -- Green Bay's No. 29 to Cleveland for Cleveland's No. 33 and No. 108
+  - name: Over The Cap salary cap space, Wayback capture 2016-03-10
+    url: https://web.archive.org/web/20160310095247/http://overthecap.com/salary-cap-space
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, from the table headed "Base Salary Cap:
+      $155,270,000"'
+- season: 2017
+  head_coach: Mike McCarthy
+  offensive_coordinator: Edgar Bennett
+  defensive_coordinator: Dom Capers
+  notable_moves:
+  - Signed TE Martellus Bennett from New England and TE Lance Kendricks from the Rams
+  - Signed G Jahri Evans from New Orleans
+  - Signed CB Davon House from Jacksonville
+  - Lost G T.J. Lang to Detroit, DE Julius Peppers to Carolina, TE Jared Cook to Oakland, RB Eddie Lacy
+    to Seattle and S Micah Hyde to Buffalo
+  - Drafted CB Kevin King at No. 33 and S Josh Jones at No. 61, holding no first-round pick after the
+    prior trade with Cleveland
+  - IN-SEASON, traded LB Jayrone Elliott to Dallas for a conditional 2018 seventh-round pick on September
+    3, 2017
+  notes: '7-9, third in the division, and the first year out of the postseason since 2008 -- the first
+    of the two seasons that end the tenure. Aaron Rodgers broke his collarbone in week 6 and the team
+    went 3-6 in the games he missed. Coordinators unchanged for a third straight year; Capers was fired
+    2018-01-01, which belongs to the 2018 entry. DRAFT -- THE SECOND OF THE TWO DIVERGENT SEASONS, and
+    the more complicated one. Green Bay''s own record-earned slot in the 2018 draft was No. 14, observable
+    because New Orleans exercised it on DE Marcus Davenport with the board annotating it "from Green Bay".
+    The chain was two steps: Green Bay traded No. 14 to New Orleans for No. 27, No. 147 and New Orleans''
+    2019 first-rounder, then traded No. 27 to Seattle to move up to No. 18, where they took CB Jaire Alexander.
+    So the pick they used was No. 18, four slots BEHIND their own No. 14, and traded_up_or_down records
+    that net movement as `down` -- see header note 2. Reading only the second leg of the chain would suggest
+    `up`, which is why the whole chain is written out here. CAP: read from the Over The Cap capture of
+    2017-03-10 18:01:19 UTC, the earliest at or after the 2017-03-09 21:00 UTC league-year open, a lag
+    of 0.88 days. Table headed "Base Salary Cap: $167,000,000" (the real 2017 cap). Exact figures $33,411,470
+    space / $3,945,915 dead, validated against the same row: 176,313,176 minus 138,955,791 minus 3,945,915
+    = 33,411,470, to the dollar.'
+  sources:
+  - name: Wikipedia 2017 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2017_Green_Bay_Packers_season
+    covers: games_played, record, missing the postseason, coordinator titles, 2017 draft picks, the Bennett/Kendricks/Evans/House
+      signings, the Lang/Peppers/Cook/Lacy/Hyde departures, the Elliott trade with date
+  - name: Wikipedia List of Green Bay Packers seasons
+    url: https://en.wikipedia.org/wiki/List_of_Green_Bay_Packers_seasons
+    covers: record and playoff_result cross-check -- 7-9, third in the NFC North, no postseason
+  - name: Wikipedia 2018 NFL draft
+    url: https://en.wikipedia.org/wiki/2018_NFL_draft
+    covers: own_first_round_slot -- No. 14 used by New Orleans on Marcus Davenport, annotated "from Green
+      Bay"; No. 27 to Seattle "from New Orleans via Green Bay"; Green Bay using No. 18 on Jaire Alexander
+  - name: ESPN, Saints move up 13 spots to draft Marcus Davenport, trade 2019 first-round pick to Packers
+    url: https://www.espn.com/nfl/draft2018/story/_/id/23329753/new-orleans-saints-move-13-spots-draft-de-marcus-davenport-trade-2019-first-round-pick-green-bay-packers
+    covers: the full two-step chain 14 -> 27 -> 18 and the 2019 first-rounder Green Bay received
+  - name: Over The Cap salary cap space, Wayback capture 2017-03-10
+    url: https://web.archive.org/web/20170310180119/https://overthecap.com/salary-cap-space
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, from the table headed "Base Salary Cap:
+      $167,000,000"'
+- season: 2018
+  head_coach: Mike McCarthy
+  offensive_coordinator: Joe Philbin
+  defensive_coordinator: Mike Pettine
+  notable_moves:
+  - Fired DC Dom Capers on January 1, 2018 after nine seasons and hired DC Mike Pettine
+  - Hired OC Joe Philbin, replacing Edgar Bennett
+  - Signed TE Jimmy Graham in March 2018, 3 years / $30M with $11M guaranteed
+  - Signed DL Muhammad Wilkerson in March 2018, 1 year / $4.7M with $1.5M guaranteed
+  - Signed CB Tramon Williams and TE Marcedes Lewis
+  - Lost WR Jordy Nelson to Oakland and S Morgan Burnett to Pittsburgh
+  - Traded CB Damarious Randall to Cleveland for QB DeShone Kizer, and traded QB Brett Hundley to Seattle
+  - Traded No. 14 to New Orleans for No. 27, No. 147 and a 2019 first-rounder, then traded No. 27 to Seattle
+    to move up to No. 18 and draft CB Jaire Alexander
+  - PRESEASON, extended QB Aaron Rodgers on August 29, 2018, 4 years / $134M
+  - IN-SEASON, traded S Ha Ha Clinton-Dix to Washington for a 2019 fourth-round pick on October 30, 2018
+  notes: 'THE DEPARTURE SEASON, AND THE MOST IMPORTANT ENTRY IN THIS FILE. See head_coach_departure_note
+    for the dismissal itself. THE FULL-SEASON 6-9-1 IS RECORDED BUT MUST NOT BE SCORED AGAINST THIS TENURE,
+    which is what scoreable_override false and record_attributable_to_coach false encode: four of the
+    sixteen games were coached by Joe Philbin, so grading a simulator against the combined record would
+    charge it for a quarter of a season the tenure never coached. The thing being tested is the firing,
+    and that lives in the termination record. COACH_GAMES_COACHED IS 12, NOT 13. The dismissal came after
+    WEEK 13, but Green Bay''s bye fell in week 7, so week 13 was only their twelfth game -- and 4 wins
+    + 7 losses + 1 tie confirms twelve independently. Philbin''s four games (weeks 14-17) bring the total
+    back to sixteen. Anything recording 13 here has mistaken the week number for the game count. BOTH
+    COORDINATOR CHAIRS TURNED OVER for the only time in the window: Capers was fired 2018-01-01 after
+    nine seasons and replaced by Mike Pettine, and Edgar Bennett was replaced by Joe Philbin, returning
+    to Green Bay six years after leaving for Miami -- which is why Philbin, the offensive coordinator,
+    was the man available to finish the season. There was also a front-office handover: Brian Gutekunst
+    replaced Ted Thompson as general manager on 2018-01-08, so the aggressive first-round trading and
+    outside free-agent spending in this offseason is his, not Thompson''s. DRAFT: own record-earned slot
+    in the 2019 draft was No. 12 and Green Bay exercised it itself on OLB Rashan Gary, so the two fields
+    agree and traded_up_or_down is none. Green Bay ALSO held a second first-rounder that year and used
+    it at No. 21 on S Darnell Savage, moving up from the No. 30 they had acquired from New Orleans in
+    the 2018 trade above -- that slot came from another team''s record, is unreachable in the environment''s
+    action space, and is deliberately not recorded in either field. CAP: read from the Over The Cap capture
+    of 2018-03-15 18:19:11 UTC, the earliest safely at or after the 2018-03-14 20:00 UTC league-year open,
+    a lag of 0.93 days. Table headed "Base Salary Cap: $177,200,000" (the real 2018 cap). Exact figures
+    $29,506,141 space / $8,022,756 dead. The 2018 table drops the "Team Salary Cap" column in favour of
+    an "Effective Cap Space" column, so the row-arithmetic cross-check available for 2015-2017 cannot
+    be run here; the table was selected by its cap heading. A same-day 2018-03-14 16:12 UTC capture predates
+    the 4:00pm ET open by roughly four hours and reads $30,031,141 / $8,022,756 -- it was discarded in
+    favour of the post-open one.'
+  sources:
+  - name: Wikipedia 2018 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2018_Green_Bay_Packers_season
+    covers: games_played, the 6-9-1 full-season record, missing the postseason, the week-by-week game
+      log establishing the week 7 bye and twelve games through week 13, McCarthy's 2018-12-02 firing at
+      4-7-1, Philbin as interim at 2-2, both coordinator changes, 2018 draft picks, the Graham/Wilkerson/Williams/Lewis
+      signings, the Nelson and Burnett departures, the Randall/Kizer and Hundley trades
+  - name: Wikipedia Mike McCarthy
+    url: https://en.wikipedia.org/wiki/Mike_McCarthy
+    covers: head_coach_departed_after, the 2018-12-02 dismissal date, the 4-7-1 record at dismissal, the
+      year-by-year Green Bay record 2006-2018
+  - name: Pro Football Reference, Mike McCarthy coaching record
+    url: https://www.pro-football-reference.com/coaches/McCaMi0.htm
+    covers: the 125-77-2 regular-season and 10-8 postseason career totals in Green Bay (PFR returns 403
+      to non-browser agents; opened in a browser during collection)
+  - name: NFL.com, Packers fire coach Mike McCarthy after 13 seasons
+    url: https://www.nfl.com/news/packers-fire-coach-mike-mccarthy-after-13-seasons-0ap3000000995203
+    covers: the firing roughly three hours after the 17-20 home loss to Arizona, and Philbin's appointment
+      as interim head coach
+  - name: Wikipedia Dom Capers
+    url: https://en.wikipedia.org/wiki/Dom_Capers
+    covers: dc_changed -- Capers terminated 2018-01-01 after nine seasons as Green Bay's defensive coordinator
+  - name: NFL.com, Packers hire Brian Gutekunst as general manager
+    url: https://www.nfl.com/news/packers-hire-brian-gutekunst-as-general-manager-0ap3000000903698
+    covers: the 2018-01-08 general-manager handover from Ted Thompson to Brian Gutekunst
+  - name: Acme Packing Company, Packers-Jimmy Graham contract details
+    url: https://www.acmepackingcompany.com/2018/3/19/17138502/packers-free-agency-jimmy-graham-contract-tight-end-11m-guaranteed-30m-3-years
+    covers: the Graham contract -- three years, $30M, $11M guaranteed
+  - name: Packers News, Muhammad Wilkerson's contract
+    url: https://www.packersnews.com/story/sports/nfl/packers/2018/03/19/muhammad-wilkerson-gets-1-5-million-guaranteed-packers/437834002/
+    covers: the Wilkerson contract -- one year, $4.7M, $1.5M guaranteed
+  - name: Sports Illustrated, Aaron Rodgers signs $134-million extension
+    url: https://www.si.com/nfl/2018/08/29/aaron-rodgers-contract-extension-green-bay-packers
+    covers: the Rodgers extension -- 2018-08-29, four years, $134M
+  - name: Packers News, Packers send safety Ha Ha Clinton-Dix to Washington
+    url: https://eu.packersnews.com/story/sports/nfl/packers/2018/10/30/packers-trade-safety-ha-ha-clinton-dix-washington/1823061002/
+    covers: the 2018-10-30 deadline trade of Clinton-Dix TO Washington for a 2019 fourth-round pick --
+      see contradictions at the bottom of this file
+  - name: Wikipedia 2019 Green Bay Packers season
+    url: https://en.wikipedia.org/wiki/2019_Green_Bay_Packers_season
+    covers: next_draft_first_round_pick and own_first_round_slot -- No. 12, Rashan Gary; the separate
+      No. 21 acquired from Seattle; Matt LaFleur's hire
+  - name: Wikipedia 2019 NFL draft
+    url: https://en.wikipedia.org/wiki/2019_NFL_draft
+    covers: own_first_round_slot cross-check -- No. 12 is Green Bay's own selection, No. 21 is annotated
+      "from Seattle"
+  - name: Over The Cap salary cap space, Wayback capture 2018-03-15
+    url: https://web.archive.org/web/20180315181911/https://overthecap.com/salary-cap-space
+    covers: 'cap_space_usd_millions and dead_cap_usd_millions, from the table headed "Base Salary Cap:
+      $177,200,000"'

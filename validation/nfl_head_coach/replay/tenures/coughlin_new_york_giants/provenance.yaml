@@ -1,0 +1,393 @@
+replay_id: coughlin_new_york_giants
+fixture_id: tenure_c56bd0ed
+team: New York Giants
+coach: Tom Coughlin
+note: De-anonymising record and citation trail. Never an input to a replay run — the opening fixture is
+  blinded on purpose. `fixture_id` is the opaque name the blinded fixture and its directory carry.
+seasons:
+- season: 2006
+  head_coach: Tom Coughlin
+  offensive_coordinator: John Hufnagel
+  defensive_coordinator: Tim Lewis
+  notable_moves:
+  - Signed LB LaVar Arrington, a three-time Pro Bowler released by Washington
+  - Signed CB Sam Madison, a four-time Pro Bowler released by Miami
+  - Signed S Will Demps from Baltimore
+  - Signed CB R. W. McQuarters from Detroit
+  - Signed LB Brandon Short from Carolina
+  - Drafted DE Mathias Kiwanuka 32nd overall, and WR Sinorice Moss in round 2
+  notes: 'Third season of Coughlin''s twelve, first inside this window. Started 6-2, then went 2-6 to
+    finish 8-8 and back into the NFC''s sixth seed; lost the wild-card game at Philadelphia 20-23 on 2007-01-07.
+    Both coordinator-change flags are FALSE because Hufnagel (OC 2004-2006) and Lewis (DC 2004-2006) had
+    both been in place since Coughlin''s arrival, so nothing changed relative to 2005. There IS an in-season
+    coaching change worth recording, but it does not move either flag: on 2006-12-26, after a 7-30 loss
+    to New Orleans, Coughlin stripped Hufnagel of PLAY-CALLING duties and handed them to quarterbacks
+    coach Kevin Gilbride. Hufnagel kept the offensive-coordinator TITLE through the end of the season
+    and stayed on in an administrative role; Gilbride was formally given the title only after the season
+    ended, which is why `oc_changed` becomes true on 2007 rather than 2006. Cap fields UNVERIFIED -- five
+    years before the 2011 CBA, no citable start-of-league-year figure.'
+  sources:
+  - name: Wikipedia 2006 New York Giants season
+    url: https://en.wikipedia.org/wiki/2006_New_York_Giants_season
+    covers: record, division finish, wild-card loss to Philadelphia and its score, head coach, offensive
+      and defensive coordinators, free-agent signings, 2006 draft class
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and playoff result (independent confirmation)
+  - name: Wikipedia 2007 NFL draft
+    url: https://en.wikipedia.org/wiki/2007_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 20, exercised by the New York
+      Giants on CB Aaron Ross, with no trade annotation anywhere in round one
+  - name: ESPN - Giants offensive coordinator stripped of play-calling
+    url: https://www.espn.com.sg/nfl/news/story?id=2708820
+    covers: Hufnagel losing play-calling duties in December 2006 and Gilbride taking them over while Hufnagel
+      retained the coordinator title
+  - name: Pro Football History - New York Giants offensive coordinator history
+    url: https://pro-football-history.com/franchpos/4/7/new-york-giants-offensive-coordinator-history
+    covers: Hufnagel as OC for 2004-2006, which is what makes oc_changed false here
+  - name: Pro Football History - New York Giants defensive coordinator history
+    url: https://pro-football-history.com/franchpos/4/8/new-york-giants-defensive-coordinator-history
+    covers: Lewis as DC for 2004-2006, which is what makes dc_changed false here
+- season: 2007
+  head_coach: Tom Coughlin
+  offensive_coordinator: Kevin Gilbride
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Promoted QB coach Kevin Gilbride to offensive coordinator, replacing John Hufnagel
+  - Hired DC Steve Spagnuolo, replacing Tim Lewis
+  - RB Tiki Barber retired to go into broadcasting
+  - TE Visanthe Shiancoe left in free agency for Minnesota
+  - CB Frank Walker left in free agency for Green Bay
+  - Drafted CB Aaron Ross 20th overall, and WR Steve Smith in round 2
+  notes: 'SUPER BOWL XLII CHAMPIONS. 10-6, SECOND in the NFC East behind Dallas, in as the #5 seed --
+    a modest regular season that ended in a title, which is exactly the pattern this file warns about
+    up top. Postseason path, all three of the first games on the road: beat Tampa Bay 24-14 in the wild-card
+    round, beat Dallas 21-17 in the divisional round, beat Green Bay 23-20 in overtime in the NFC Championship,
+    then beat the 18-0 New England Patriots 17-14 in Super Bowl XLII on 2008-02-03. Both coordinators
+    are new, hence both change flags true; Gilbride''s promotion formalised the play-calling handover
+    that had already happened in late December 2006. On the following draft slot: a Super Bowl champion
+    normally picks 32nd, but New England forfeited its own 2008 first-round pick over Spygate, leaving
+    31 selections in round one, so the Giants'' observed slot is 31 -- pick 32 was the first pick of round
+    two. Cap fields UNVERIFIED (pre-2011-CBA).'
+  sources:
+  - name: Wikipedia 2007 New York Giants season
+    url: https://en.wikipedia.org/wiki/2007_New_York_Giants_season
+    covers: record, division finish, the full four-game playoff run with opponents and scores including
+      Super Bowl XLII, coordinators and their hires, Barber's retirement, departures, draft class
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and "Won Super Bowl XLII" (independent confirmation of the playoff result)
+  - name: Wikipedia 2008 NFL draft
+    url: https://en.wikipedia.org/wiki/2008_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 31, exercised by the New York
+      Giants on S Kenny Phillips; also the forfeited New England selection that left round one one pick
+      short
+- season: 2008
+  head_coach: Tom Coughlin
+  offensive_coordinator: Kevin Gilbride
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - DE Michael Strahan retired on June 9, 2008 after fifteen seasons
+  - LB Kawika Mitchell left in free agency
+  - S Gibril Wilson left in free agency
+  - LB Reggie Torbor left in free agency
+  - DT William Joseph left in free agency for Oakland
+  - Drafted S Kenny Phillips 31st overall
+  notes: 'Best regular season of the tenure -- 12-4, NFC East champions, #1 seed and a first-round bye.
+    It ended immediately: lost the divisional-round home game to Philadelphia 11-23 on 2009-01-11. IN-SEASON
+    EVENT, recorded here rather than in notable_moves because it is not an offseason move -- on 2008-11-28
+    WR Plaxico Burress shot himself in the thigh with an unlicensed handgun at a Manhattan nightclub,
+    was charged with criminal possession, and was suspended without pay by the team for the rest of the
+    season. He was released the following April, which is why the release appears under 2009. Spagnuolo
+    left after this season to become head coach of the St. Louis Rams, which drives the 2009 dc_changed.
+    Cap fields UNVERIFIED.'
+  sources:
+  - name: Wikipedia 2008 New York Giants season
+    url: https://en.wikipedia.org/wiki/2008_New_York_Giants_season
+    covers: record, division title, divisional-round loss to Philadelphia and its score, coordinators,
+      Strahan's retirement date, free-agent departures, first-round pick, the Burress incident and suspension
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and "Lost Divisional playoffs" (independent confirmation)
+  - name: Wikipedia 2009 NFL draft
+    url: https://en.wikipedia.org/wiki/2009_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 29, exercised by the New York
+      Giants on WR Hakeem Nicks, with no trade annotation
+- season: 2009
+  head_coach: Tom Coughlin
+  offensive_coordinator: Kevin Gilbride
+  defensive_coordinator: Bill Sheridan
+  notable_moves:
+  - Promoted LB coach Bill Sheridan to defensive coordinator on January 19, 2009
+  - Signed DE Chris Canty from Dallas, who moved inside to defensive tackle
+  - Signed QB David Carr
+  - Released WR Plaxico Burress on April 3, 2009
+  - Drafted WR Hakeem Nicks 29th overall
+  notes: Started 5-0 and then went 3-8 over the last eleven, finishing 8-8 and third in the division;
+    eliminated in week 16. Spagnuolo took the St. Louis head-coaching job on 2009-01-17 and Sheridan was
+    promoted two days later, hence dc_changed true; Sheridan lasted this one season. The Burress release
+    closes out the November 2008 shooting. Cap fields UNVERIFIED -- 2009 was the last CAPPED year under
+    the old CBA, but no start-of-league-year Giants figure is citable.
+  sources:
+  - name: Wikipedia 2009 New York Giants season
+    url: https://en.wikipedia.org/wiki/2009_New_York_Giants_season
+    covers: record, division finish, missing the playoffs, coordinators, Spagnuolo's departure date, Sheridan's
+      promotion date, Canty and Carr signings, Burress release date, first-round pick
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and no playoff appearance (independent confirmation)
+  - name: Wikipedia 2010 NFL draft
+    url: https://en.wikipedia.org/wiki/2010_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 15, exercised by the New York
+      Giants on DE Jason Pierre-Paul, with no trade annotation
+  - name: Pro Football History - New York Giants defensive coordinator history
+    url: https://pro-football-history.com/franchpos/4/8/new-york-giants-defensive-coordinator-history
+    covers: Sheridan as DC for 2009 only
+- season: 2010
+  head_coach: Tom Coughlin
+  offensive_coordinator: Kevin Gilbride
+  defensive_coordinator: Perry Fewell
+  notable_moves:
+  - Hired DC Perry Fewell on January 14, 2010, replacing Bill Sheridan
+  - Signed S Antrel Rolle, 5 years / $37M, on March 5, 2010
+  - Signed QB Jim Sorgi on March 9, 2010
+  - Signed S Deon Grant on April 1, 2010
+  - Re-signed P Jeff Feagles on April 1, 2010 for his seventh Giants season
+  - Released LB Antonio Pierce, who then retired
+  - Drafted DE Jason Pierre-Paul 15th overall, and DT Linval Joseph in round 2
+  notes: '10-6 and MISSED THE PLAYOFFS -- second in the NFC East and out on tiebreakers, the best non-playoff
+    record of the tenure. Fewell arrived from Buffalo after one season of Sheridan, hence dc_changed true;
+    he stayed five years. CAP FIELDS ARE UNDEFINED, NOT MERELY UNCITED. 2010 was an UNCAPPED LEAGUE YEAR:
+    the final capped season of the 2006 CBA extension was 2009, the owners had opted out, and no salary
+    cap existed in 2010 until the 2011 CBA restored one. There was no cap space and no cap-charged dead
+    money to record, which is why `cap_snapshot` reads `uncapped_league_year` here and `UNVERIFIED` everywhere
+    else. The Rolle contract is recorded at its reported five-year / $37M terms; that is a contract value,
+    not a cap figure.'
+  sources:
+  - name: Wikipedia 2010 New York Giants season
+    url: https://en.wikipedia.org/wiki/2010_New_York_Giants_season
+    covers: record, division finish, missing the playoffs, coordinators, Fewell's hire date, the Rolle
+      / Sorgi / Grant / Feagles signings with dates and Rolle's terms, Pierce's release, the first-round
+      and second-round picks
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and no playoff appearance (independent confirmation)
+  - name: Wikipedia 2011 NFL draft
+    url: https://en.wikipedia.org/wiki/2011_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 19, exercised by the New York
+      Giants on CB Prince Amukamara, with no trade annotation
+  - name: Wikipedia 2010 NFL season
+    url: https://en.wikipedia.org/wiki/2010_NFL_season
+    covers: 2010 being played without a salary cap after the owners opted out of the 2006 CBA extension
+- season: 2011
+  head_coach: Tom Coughlin
+  offensive_coordinator: Kevin Gilbride
+  defensive_coordinator: Perry Fewell
+  notable_moves:
+  - Extended RB D. J. Ware, 2 years, on March 2, 2011
+  - Extended WR Domenik Hixon, 1 year, on March 3, 2011
+  - Extended WR Darius Reynaud, 2 years, on March 3, 2011
+  - DT Barry Cofield left in free agency for Washington
+  - TE Kevin Boss left in free agency for Oakland
+  - WR Steve Smith left in free agency for Philadelphia
+  - Drafted CB Prince Amukamara 19th overall, and DT Marvin Austin in round 2
+  notes: 'SUPER BOWL XLVI CHAMPIONS off a 9-7 regular season with a NEGATIVE point differential of -6
+    -- the first team in NFL history to reach a Super Bowl having been outscored over the regular season.
+    Won the NFC East, seeded #4. Postseason path: beat Atlanta 24-2 at home in the wild-card round, beat
+    the 15-1 Green Bay Packers 37-20 on the road in the divisional round, beat San Francisco 20-17 in
+    overtime in the NFC Championship, then beat New England 21-17 in Super Bowl XLVI on 2012-02-05. Do
+    NOT read this 9-7 as an early exit. OFFSEASON CONTEXT: the 2011 NFL lockout ran from March to late
+    July, so there was no normal March free-agency period; the March moves above are contract extensions
+    and tenders executed just before the lockout began, and the veteran market did not open until the
+    last week of July. Cap fields UNVERIFIED -- 2011 is the first year of the restored cap but no citable
+    start-of-league-year Giants reading was obtainable.'
+  sources:
+  - name: Wikipedia 2011 New York Giants season
+    url: https://en.wikipedia.org/wiki/2011_New_York_Giants_season
+    covers: record, division title, the full four-game playoff run with opponents and scores including
+      Super Bowl XLVI, coordinators, the March extensions with dates, free agents lost, the draft class,
+      the negative point differential
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and "Won Super Bowl XLVI" (independent confirmation of the playoff result)
+  - name: Wikipedia 2012 NFL draft
+    url: https://en.wikipedia.org/wiki/2012_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 32, exercised by the New York
+      Giants on RB David Wilson, with no trade annotation
+- season: 2012
+  head_coach: Tom Coughlin
+  offensive_coordinator: Kevin Gilbride
+  defensive_coordinator: Perry Fewell
+  notable_moves:
+  - Re-signed CB Terrell Thomas to a four-year deal
+  - Re-signed P Steve Weatherford to a five-year deal
+  - Re-signed LB Chase Blackburn
+  - Re-signed WR Domenik Hixon
+  - WR Mario Manningham left in free agency for San Francisco
+  - RB Brandon Jacobs left in free agency for San Francisco
+  - CB Aaron Ross left in free agency for Jacksonville
+  - Drafted RB David Wilson 32nd overall
+  notes: Defending champions; 9-7 again but this time OUT. Started 6-2, went 3-5 after, finished second
+    in the NFC East and missed the field. Same 9-7 record as the title season, opposite outcome -- a useful
+    pair for anything that tries to infer playoff result from record. DE Dave Tollefson also left for
+    Oakland. Cap fields UNVERIFIED.
+  sources:
+  - name: Wikipedia 2012 New York Giants season
+    url: https://en.wikipedia.org/wiki/2012_New_York_Giants_season
+    covers: record, division finish, missing the playoffs, coordinators, the Thomas / Weatherford / Blackburn
+      / Hixon re-signings, the Manningham / Jacobs / Ross / Tollefson departures, the first-round pick
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and no playoff appearance (independent confirmation)
+  - name: Wikipedia 2013 NFL draft
+    url: https://en.wikipedia.org/wiki/2013_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 19, exercised by the New York
+      Giants on T Justin Pugh, with no trade annotation
+- season: 2013
+  head_coach: Tom Coughlin
+  offensive_coordinator: Kevin Gilbride
+  defensive_coordinator: Perry Fewell
+  notable_moves:
+  - Re-signed OT Will Beatty, 5 years / $38.75M
+  - Signed DE Cullen Jenkins from Philadelphia, 3 years / $8M
+  - Signed TE Brandon Myers from Oakland
+  - Signed K Josh Brown from Cincinnati
+  - RB Ahmad Bradshaw left for Indianapolis and DE Osi Umenyiora left for Atlanta
+  - Drafted OT Justin Pugh 19th overall, and DT Johnathan Hankins in round 2
+  - Extended WR Victor Cruz on July 9, 2013, through the 2018 season (in-summer, not March)
+  notes: 'First losing season since Eli Manning''s rookie year in 2004. Started 0-6, then won 7 of the
+    last 10 to finish 7-9, third in the NFC East, mathematically eliminated in week 14 -- a second straight
+    year out. Gilbride''s last season as coordinator; he announced his retirement two days after it ended.
+    NOTE ON SOURCING: the Wikipedia season page for 2013 carries a draft class and a staff table but NO
+    offseason-transactions section, so the free-agency moves above are cited to a third-party offseason
+    tracker and the Cruz extension to the team''s own site. The Cruz extension''s total value is deliberately
+    omitted -- reports of it conflict (a widely repeated "5 years / $43M" against "6 years / $46.9M"),
+    and the team release states only that it runs through 2018. Cap fields UNVERIFIED.'
+  sources:
+  - name: Wikipedia 2013 New York Giants season
+    url: https://en.wikipedia.org/wiki/2013_New_York_Giants_season
+    covers: record, division finish, missing the playoffs, the 0-6 start, coordinators, staff, and the
+      2013 draft class including Pugh at 19 and Hankins in round two
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and no playoff appearance (independent confirmation)
+  - name: WalterFootball 2013 NFL Offseason - New York Giants
+    url: https://walterfootball.com/offseason2013nyg.php
+    covers: the 2013 free-agency additions with terms (Jenkins 3/$8M, Myers, Brown, Beatty 5/$38.75M re-signing)
+      and the departures (Bradshaw to Indianapolis, Umenyiora to Atlanta, Bennett to Chicago, Canty, Phillips,
+      Blackburn, Hixon)
+  - name: Giants.com - WR Victor Cruz signs contract extension
+    url: https://www.giants.com/news/wr-victor-cruz-signs-contract-extension-10441080
+    covers: the Cruz extension date (July 9, 2013) and that it runs through the 2018 season
+  - name: Wikipedia 2014 NFL draft
+    url: https://en.wikipedia.org/wiki/2014_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 12, exercised by the New York
+      Giants on WR Odell Beckham Jr., with no trade annotation
+- season: 2014
+  head_coach: Tom Coughlin
+  offensive_coordinator: Ben McAdoo
+  defensive_coordinator: Perry Fewell
+  notable_moves:
+  - Hired OC Ben McAdoo on January 15, 2014, after Kevin Gilbride retired on January 2
+  - Signed CB Dominique Rodgers-Cromartie, 5 years / $35M
+  - Signed G Geoff Schwartz, 4 years / $16.8M
+  - Signed RB Rashad Jennings, 4 years / $10M
+  - Signed LB Jameel McClain, 2 years / $4.5M
+  - Signed DE Robert Ayers, 2 years / $3.75M
+  - Drafted WR Odell Beckham Jr. 12th overall
+  notes: 'Worst record of the tenure to that point and the first double-digit-loss season since 2004;
+    back-to-back losing seasons for the first time since 2003-2004. A seven-game losing streak in the
+    middle of it, and a league-leading 22 players finished on injured reserve, Victor Cruz among them.
+    The one bright spot was Beckham, who set franchise rookie records for receptions and receiving yards
+    and made the Pro Bowl. This is the only oc_changed in the window besides 2007: Gilbride announced
+    his retirement on 2014-01-02 and McAdoo was hired from Green Bay on 2014-01-15. NOTE ON SOURCING:
+    as with 2013, the Wikipedia season page has no offseason- transactions section, so the free-agency
+    terms are cited to a third-party review. CB Walter Thurmond was also signed in this class but is deliberately
+    omitted from notable_moves -- his one-year terms are reported inconsistently ($3M against $3.5M) and
+    nothing depends on him. Cap fields UNVERIFIED.'
+  sources:
+  - name: Wikipedia 2014 New York Giants season
+    url: https://en.wikipedia.org/wiki/2014_New_York_Giants_season
+    covers: record, division finish, missing the playoffs, McAdoo as offensive coordinator, Fewell as
+      defensive coordinator, the 22 players on injured reserve, Beckham's rookie season and Pro Bowl selection,
+      the 2014 draft class
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and no playoff appearance (independent confirmation)
+  - name: Wikipedia Ben McAdoo
+    url: https://en.wikipedia.org/wiki/Ben_McAdoo
+    covers: McAdoo hired as Giants offensive coordinator on January 15, 2014
+  - name: Giants.com - Kevin Gilbride announces retirement
+    url: https://www.giants.com/news/kevin-gilbride-announces-retirement-12347760
+    covers: Gilbride's retirement announcement on January 2, 2014 and his coordinator title
+  - name: Bleacher Report - Revisiting the Giants' 2014 free-agency decisions
+    url: https://bleacherreport.com/articles/2351841-revisiting-the-giants-2014-free-agency-decisions
+    covers: contract terms for Rodgers-Cromartie (5/$35M), Schwartz (4/$16.8M), Jennings (4/$10M), McClain
+      (2/$4.5M), Ayers (2/$3.75M) and the rest of the 2014 signing class
+  - name: Wikipedia 2015 NFL draft
+    url: https://en.wikipedia.org/wiki/2015_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 9, exercised by the New York
+      Giants on T Ereck Flowers, with no trade annotation
+- season: 2015
+  head_coach: Tom Coughlin
+  offensive_coordinator: Ben McAdoo
+  defensive_coordinator: Steve Spagnuolo
+  notable_moves:
+  - Fired DC Perry Fewell on January 7, 2015
+  - Hired DC Steve Spagnuolo on January 15, 2015, returning after his 2007-2008 stint
+  - Signed RB Shane Vereen from New England
+  - Signed WR Dwayne Harris from Dallas
+  - Signed LB Jonathan Casillas
+  - Released DE Mathias Kiwanuka
+  - S Antrel Rolle left for Chicago and CB Walter Thurmond left for Philadelphia
+  - Drafted OT Ereck Flowers 9th overall, then traded up into pick 33 for S Landon Collins
+  notes: 'COUGHLIN''S LAST SEASON, AND HE COACHED ALL SIXTEEN GAMES OF IT -- no interim coach, no mid-season
+    change, so the 6-10 record is entirely his and no scoreable_override applies. Third straight losing
+    season and third straight year out of the playoffs; six of the ten losses came by four points or fewer,
+    in a division the Giants could have won at 9-7. DEPARTURE CIRCUMSTANCES. What the sources actually
+    say, in the order they said it: on 2016-01-04, the day after a 30-35 season-ending loss to Philadelphia,
+    Coughlin met with co-owners John Mara and Steve Tisch and then announced he was stepping down. His
+    own statement reads, "I met with John Mara and Steve Tisch this afternoon, and I informed them that
+    it is in the best interest of the organization that I step down as head coach." Mara''s statement
+    in response called him someone who "represented us with class and dignity." Contemporaneous reporting
+    framed it as a resignation offered in place of a firing -- the Associated Press account has Coughlin
+    resigning "rather than force" Mara and Tisch to fire him. LATER, Coughlin himself contradicted the
+    resignation framing, saying he was hurt by the team''s decision to move on and that the decision was
+    the organisation''s rather than his; the Wikipedia biography summarises this as the Giants having
+    forced him to resign. Both readings are recorded because the sources genuinely differ: the CONTEMPORANEOUS,
+    ON-THE-RECORD form was a resignation announced by Coughlin on 2016-01-04, and the LATER characterisation
+    by Coughlin and by much of the press is that he was pushed out. He was 69, and he was retained by
+    the Giants in a front-office advisory role immediately afterwards; Ben McAdoo, his own offensive coordinator,
+    was promoted to head coach. Cap fields UNVERIFIED. On the draft: the Collins trade-up moved SECOND-round
+    capital, not the first-round pick, so `traded_up_or_down` is still `none` -- the Giants used their
+    own slot 9 on Flowers, and their own 2016 first-round slot 10 on CB Eli Apple.'
+  sources:
+  - name: Wikipedia 2015 New York Giants season
+    url: https://en.wikipedia.org/wiki/2015_New_York_Giants_season
+    covers: record, division finish, missing the playoffs, coordinators, Fewell's firing on January 7
+      and Spagnuolo's hiring on January 15, the Vereen / Harris / Casillas signings, the Rolle and Thurmond
+      departures, the Kiwanuka release, the 2015 draft class and the trade up to pick 33 for Landon Collins,
+      and the sentence that Coughlin "resigned as head coach"
+  - name: Wikipedia List of New York Giants seasons
+    url: https://en.wikipedia.org/wiki/List_of_New_York_Giants_seasons
+    covers: record and no playoff appearance (independent confirmation)
+  - name: ESPN - Tom Coughlin steps down after 12 seasons as Giants coach
+    url: https://www.espn.com/espn/print?id=14502429
+    covers: the January 4, 2016 date, the meeting with Mara and Tisch, Coughlin's own step-down statement
+      and Mara's response
+  - name: Sports Illustrated / AP - Two-time Super Bowl winner Coughlin resigns as Giants coach
+    url: https://www.si.com/nfl/2016/01/04/ap-fbn-giants-coughlin
+    covers: the AP framing that Coughlin resigned rather than force Mara and Tisch to fire him, and that
+      it followed a third consecutive losing season
+  - name: CBS Sports - Tom Coughlin admits that the Giants forced him out as coach
+    url: https://www.cbssports.com/nfl/news/tom-coughlin-admits-that-the-giants-forced-him-out-as-coach
+    covers: Coughlin's later statement that he was hurt by the team's decision and that the decision to
+      move on was the organisation's, not his -- the contradiction recorded in the notes
+  - name: Wikipedia Tom Coughlin
+    url: https://en.wikipedia.org/wiki/Tom_Coughlin
+    covers: the January 4, 2016 announcement, his twelve Giants seasons and year-by-year record, and the
+      summary that he later revealed the Giants had forced him to resign
+  - name: Wikipedia 2016 NFL draft
+    url: https://en.wikipedia.org/wiki/2016_NFL_draft
+    covers: next_draft_first_round_pick and own_first_round_slot -- pick 10, exercised by the New York
+      Giants on CB Eli Apple, with no trade annotation

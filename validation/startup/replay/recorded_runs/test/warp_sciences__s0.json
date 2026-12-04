@@ -1,0 +1,1936 @@
+{
+ "company": "warp_sciences",
+ "seed": 0,
+ "model": "gpt-5.1",
+ "env": "startup_v11",
+ "opening": {
+  "clock": {
+   "company_age_months": 0
+  },
+  "company_status": {
+   "status": "operating"
+  },
+  "customer_deals": [],
+  "financial_history": [],
+  "fundraising": {
+   "process": null,
+   "offers": []
+  },
+  "people": [
+   {
+    "person_id": "founder_ceo",
+    "kind": "founder",
+    "role": "Co-founder and CEO (product and AI for science)",
+    "function": "engineering_and_product",
+    "background": "OpenAI's Chief Product Officer from 2024, then led its science research effort until April 2026; earlier led product at Instagram and Twitter and was president of product and business at the satellite company Planet; left a physics PhD program.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.225,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.4,
+     "research": 0.5,
+     "product_design": 0.9,
+     "sales": 0.6,
+     "marketing": 0.7,
+     "fundraising": 0.7,
+     "recruiting_leadership": 0.85,
+     "operations": 0.6
+    }
+   },
+   {
+    "person_id": "founder_cto",
+    "kind": "founder",
+    "role": "Co-founder and CTO (AI research)",
+    "function": "engineering_and_product",
+    "background": "About a decade at Meta: part of the team that started Facebook AI Research, worked on the Llama models, most recently a vice president leading multimodal work at Meta Superintelligence Labs; left a computer science PhD program.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.225,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.85,
+     "research": 0.9,
+     "product_design": 0.5,
+     "sales": 0.3,
+     "marketing": 0.3,
+     "fundraising": 0.35,
+     "recruiting_leadership": 0.7,
+     "operations": 0.5
+    }
+   },
+   {
+    "person_id": "founder_cso",
+    "kind": "founder",
+    "role": "Co-founder and CSO (medicinal chemistry)",
+    "function": "engineering_and_product",
+    "background": "PhD synthetic chemist with about two decades of medicinal chemistry leadership; took five drug candidates into clinical trials at Gilead and Schrodinger, then a co-founder and medicinal chemistry lead at the biotech company Terremoto Biosciences.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.225,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.2,
+     "research": 0.85,
+     "product_design": 0.5,
+     "sales": 0.3,
+     "marketing": 0.3,
+     "fundraising": 0.45,
+     "recruiting_leadership": 0.7,
+     "operations": 0.5
+    }
+   },
+   {
+    "person_id": "founder_coo",
+    "kind": "founder",
+    "role": "Co-founder and COO (data science and operations)",
+    "function": "operations_and_admin",
+    "background": "PhD mathematician; the first US Chief Data Scientist (from 2015); co-coined the term \"data scientist\"; earlier helped build data teams at LinkedIn and RelateIQ; later a founding executive at the health insurer Devoted Health.",
+    "status": "active",
+    "annual_salary": 125000.0,
+    "equity_fraction": 0.225,
+    "joined_month": 0,
+    "skills": {
+     "engineering": 0.6,
+     "research": 0.7,
+     "product_design": 0.6,
+     "sales": 0.4,
+     "marketing": 0.65,
+     "fundraising": 0.5,
+     "recruiting_leadership": 0.8,
+     "operations": 0.7
+    }
+   }
+  ],
+  "strategy": {
+   "business_strategy": "An AI-for-science company that generates its own experimental data: build automated chemistry labs, designed for robots from the start, whose experiments, failures included, train the company's own AI models, starting with the small-molecule chemistry that drug discovery depends on.",
+   "product_strategy": "",
+   "last_change_kind": "none"
+  },
+  "products": [],
+  "customer_groups": [],
+  "offers": [],
+  "team": {
+   "headcount": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "average_salary": {
+    "engineering_and_product": 0.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 0.0
+   },
+   "strength": {
+    "engineering_and_product": 0.9,
+    "go_to_market": 0.5,
+    "operations_and_admin": 0.7
+   },
+   "founder_reputation": 0.85,
+   "morale": 0.8,
+   "build_hours": 459.3,
+   "seller_ftes": 0.16
+  },
+  "plan": {
+   "build_focus": [],
+   "founder_focus": {
+    "build": 0.45,
+    "sell": 0.05,
+    "raise": 0.1,
+    "recruit": 0.3
+   },
+   "headcount_target": {
+    "engineering_and_product": 0,
+    "go_to_market": 0,
+    "operations_and_admin": 0
+   },
+   "salary_offer": {
+    "engineering_and_product": 125000.0,
+    "go_to_market": 0.0,
+    "operations_and_admin": 125000.0
+   },
+   "marketing_spend": 5000.0,
+   "product_spend": 100000.0
+  },
+  "financials": {
+   "cash": 10000000.0,
+   "monthly_revenue": 0.0,
+   "arr": 0.0,
+   "monthly_net_burn": 155000.0,
+   "runway_months": 64.5,
+   "revenue_growth_3m": null,
+   "revenue_growth_annualized": null
+  },
+  "cap_table": {
+   "stage": "pre_seed",
+   "founders_fraction": 0.9,
+   "employees_fraction": 0.1,
+   "investors_fraction": -0.0,
+   "safe_principal_outstanding": 0.0,
+   "safe_promised_fraction": 0.0,
+   "preference_stack": 0.0,
+   "last_post_money": null,
+   "rounds": []
+  },
+  "market": {
+   "financing_climate": 0.65,
+   "sector_heat": 0.4,
+   "competitor_summary": "WuXi AppTec: Large China-based contract research and manufacturing organization; a main offshore supplier of drug-discovery chemistry to US drugmakers. Lila Sciences: Flagship Pioneering company building AI with autonomous labs for life, chemical and materials science; $200M seed (Mar 2025) and a $350M Series A (2025). Periodic Labs: AI lab for the physical sciences that trains models on experiments run in its own automated labs, starting with materials; $300M seed (Sep 2025).",
+   "events": [
+    "A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026."
+   ]
+  }
+ },
+ "months": [
+  {
+   "month": 1,
+   "action": {
+    "plan": {
+     "build_focus": []
+    },
+    "decisions": [
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "An automated chemistry lab, built for robots from the start, in which chemists run experiments whose results and failures are recorded to train the company's own AI models for small-molecule chemistry."
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "build_focus row for an unbound product dropped"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The founding team spent their first month defining and beginning foundational work on the automated chemistry lab platform, but without a focused build target, so progress was somewhat less efficient than it could be. Given the ambition and deep-tech nature of a robot-first automated chemistry lab plus AI models, the product is judged to be a large, multi-year effort. No hiring or leadership changes occurred, and morale and functional strengths remain high with a long runway. There were no discrete research results or strategy changes this month.\ncapital: There is no active fundraising or sale process this month, and the cap table and financials show no new capital events having closed. While the founding team has very strong reputations and spent some time on fundraising, they are only one month in, fully pre-product, and have ample runway, so no formal process has been launched and no concrete term sheets or acquisition offers materialized yet. As a result, there are no investor diligence updates or offers to record this month.",
+   "one_time": 0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 1
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 155000.0,
+      "cash": 9845000.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "Co-founder and CEO (product and AI for science)",
+      "function": "engineering_and_product",
+      "background": "OpenAI's Chief Product Officer from 2024, then led its science research effort until April 2026; earlier led product at Instagram and Twitter and was president of product and business at the satellite company Planet; left a physics PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.4,
+       "research": 0.5,
+       "product_design": 0.9,
+       "sales": 0.6,
+       "marketing": 0.7,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.85,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "Co-founder and CTO (AI research)",
+      "function": "engineering_and_product",
+      "background": "About a decade at Meta: part of the team that started Facebook AI Research, worked on the Llama models, most recently a vice president leading multimodal work at Meta Superintelligence Labs; left a computer science PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.85,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.35,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cso",
+      "kind": "founder",
+      "role": "Co-founder and CSO (medicinal chemistry)",
+      "function": "engineering_and_product",
+      "background": "PhD synthetic chemist with about two decades of medicinal chemistry leadership; took five drug candidates into clinical trials at Gilead and Schrodinger, then a co-founder and medicinal chemistry lead at the biotech company Terremoto Biosciences.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.2,
+       "research": 0.85,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.45,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_coo",
+      "kind": "founder",
+      "role": "Co-founder and COO (data science and operations)",
+      "function": "operations_and_admin",
+      "background": "PhD mathematician; the first US Chief Data Scientist (from 2015); co-coined the term \"data scientist\"; earlier helped build data teams at LinkedIn and RelateIQ; later a founding executive at the health insurer Devoted Health.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.6,
+       "sales": 0.4,
+       "marketing": 0.65,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.8,
+       "operations": 0.7
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI-for-science company that generates its own experimental data: build automated chemistry labs, designed for robots from the start, whose experiments, failures included, train the company's own AI models, starting with the small-molecule chemistry that drug discovery depends on.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An automated chemistry lab, built for robots from the start, in which chemists run experiments whose results and failures are recorded to train the company's own AI models for small-molecule chemistry.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 344.5,
+      "readiness": 0.0043,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 0.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.7
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.8,
+     "build_hours": 459.3,
+     "seller_ftes": 0.16
+    },
+    "plan": {
+     "build_focus": [],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.05,
+      "raise": 0.1,
+      "recruit": 0.3
+     },
+     "headcount_target": {
+      "engineering_and_product": 0,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "salary_offer": {
+      "engineering_and_product": 125000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 125000.0
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 100000.0
+    },
+    "financials": {
+     "cash": 9845000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 155000.0,
+     "runway_months": 63.5,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "WuXi AppTec: Large China-based contract research and manufacturing organization; a main offshore supplier of drug-discovery chemistry to US drugmakers. Lila Sciences: Flagship Pioneering company building AI with autonomous labs for life, chemical and materials science; $200M seed (Mar 2025) and a $350M Series A (2025). Periodic Labs: AI lab for the physical sciences that trains models on experiments run in its own automated labs, starting with materials; $300M seed (Sep 2025).",
+     "events": [
+      "On May 12, 2026 Isomorphic Labs announced a $2.1B Series B led by Thrive Capital, with Alphabet, GV, MGX, Temasek, CapitalG and the UK Sovereign AI Fund.",
+      "FDA Commissioner Marty Makary resigned, ending his term on May 13, 2026. Deputy Commissioner for Food Kyle Diamantas became acting commissioner on May 15, 2026.",
+      "Kevin Warsh was sworn in as Chair of the Federal Reserve on May 22, 2026, succeeding Jerome Powell."
+     ]
+    }
+   }
+  },
+  {
+   "month": 2,
+   "action": {
+    "plan": {
+     "budget": {
+      "headcount_target": {
+       "engineering_and_product": 15,
+       "go_to_market": 0,
+       "operations_and_admin": 1
+      },
+      "salary_offer": {
+       "engineering_and_product": 250000.0,
+       "operations_and_admin": 166666.67
+      },
+      "marketing_spend": 5000.0,
+      "product_spend": 400000.0
+     },
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.05,
+      "raise": 0.1,
+      "recruit": 0.25
+     }
+    },
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The founders focused all build time on standing up the core automated chemistry lab, which is exactly the main blocker for this product and is well funded with ample product spend, so execution converted to progress efficiently. With strong founder reputation, aggressive salaries, and substantial recruiting focus, the company likely closed its first few founding engineers this month but not the new ops role yet. There were no strategy changes, no research milestones, and the product remains far from customer-ready with no new evidence to revise difficulty or quality. Team morale and function strengths stay high, slightly buoyed by early hiring momentum and a long runway.\ncapital: There is no active fundraising or sale process this month, and the cap table shows no existing investors or SAFEs despite a strong cash position. Founders are spending only a modest fraction of time on fundraising and have focused primarily on building and hiring, so any investor interest remains exploratory and has not yet crystallized into concrete offers. As a result, no new investment or acquisition term sheets are made this month, and no negotiations occur.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 2
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 155000.0,
+      "cash": 9845000.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 647000.0,
+      "cash": 9198000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "Co-founder and CEO (product and AI for science)",
+      "function": "engineering_and_product",
+      "background": "OpenAI's Chief Product Officer from 2024, then led its science research effort until April 2026; earlier led product at Instagram and Twitter and was president of product and business at the satellite company Planet; left a physics PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.4,
+       "research": 0.5,
+       "product_design": 0.9,
+       "sales": 0.6,
+       "marketing": 0.7,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.85,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "Co-founder and CTO (AI research)",
+      "function": "engineering_and_product",
+      "background": "About a decade at Meta: part of the team that started Facebook AI Research, worked on the Llama models, most recently a vice president leading multimodal work at Meta Superintelligence Labs; left a computer science PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.85,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.35,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cso",
+      "kind": "founder",
+      "role": "Co-founder and CSO (medicinal chemistry)",
+      "function": "engineering_and_product",
+      "background": "PhD synthetic chemist with about two decades of medicinal chemistry leadership; took five drug candidates into clinical trials at Gilead and Schrodinger, then a co-founder and medicinal chemistry lead at the biotech company Terremoto Biosciences.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.2,
+       "research": 0.85,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.45,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_coo",
+      "kind": "founder",
+      "role": "Co-founder and COO (data science and operations)",
+      "function": "operations_and_admin",
+      "background": "PhD mathematician; the first US Chief Data Scientist (from 2015); co-coined the term \"data scientist\"; earlier helped build data teams at LinkedIn and RelateIQ; later a founding executive at the health insurer Devoted Health.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.6,
+       "sales": 0.4,
+       "marketing": 0.65,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.8,
+       "operations": 0.7
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI-for-science company that generates its own experimental data: build automated chemistry labs, designed for robots from the start, whose experiments, failures included, train the company's own AI models, starting with the small-molecule chemistry that drug discovery depends on.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An automated chemistry lab, built for robots from the start, in which chemists run experiments whose results and failures are recorded to train the company's own AI models for small-molecule chemistry.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 849.7,
+      "readiness": 0.0106,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 3,
+      "go_to_market": 0,
+      "operations_and_admin": 0
+     },
+     "average_salary": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 0.0
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.7
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.82,
+     "build_hours": 459.3,
+     "seller_ftes": 0.16
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.05,
+      "raise": 0.1,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 15,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 400000.0
+    },
+    "financials": {
+     "cash": 9198000.0,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 647000.0,
+     "runway_months": 14.2,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "WuXi AppTec: Large China-based contract research and manufacturing organization; a main offshore supplier of drug-discovery chemistry to US drugmakers. Lila Sciences: Flagship Pioneering company building AI with autonomous labs for life, chemical and materials science; $200M seed (Mar 2025) and a $350M Series A (2025). Periodic Labs: AI lab for the physical sciences that trains models on experiments run in its own automated labs, starting with materials; $300M seed (Sep 2025).",
+     "events": [
+      "On May 12, 2026 Isomorphic Labs announced a $2.1B Series B led by Thrive Capital, with Alphabet, GV, MGX, Temasek, CapitalG and the UK Sovereign AI Fund.",
+      "FDA Commissioner Marty Makary resigned, ending his term on May 13, 2026. Deputy Commissioner for Food Kyle Diamantas became acting commissioner on May 15, 2026.",
+      "On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1 2026 report).",
+      "SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It closed its first day at $161.11, a market cap of $2.1T.",
+      "The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting the dual blockade of the Strait of Hormuz."
+     ]
+    }
+   }
+  },
+  {
+   "month": 3,
+   "action": {
+    "decisions": [
+     {
+      "name": "start_process",
+      "args": {
+       "kind": "priced",
+       "amount": 150000000.0,
+       "investment_case": "Fund automated US chemistry labs, robotics and compute, and a team of chemists and AI and robotics engineers, so the company's own experiments become training data for AI for science."
+      }
+     }
+    ],
+    "plan": {
+     "founder_focus": {
+      "build": 0.306,
+      "sell": 0.034,
+      "recruit": 0.17,
+      "raise": 0.4
+     }
+    }
+   },
+   "divergences": [
+    "budget step-up held until tape raise 1 closes a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: Most of this month\u2019s work continued on standing up the first automated chemistry lab, which is still the main prerequisite for any data or customers, so build work translated efficiently into durable progress. Hiring remained strong given founder time diverted to fundraising, likely adding a few key early team members in engineering and operations. Morale and functional strengths stayed high with only modest changes, as the company is still in the exciting early build phase and has not yet closed or missed the new financing. No product quality or research inflection points occurred yet because the lab is still far from usable by external customers.\ncapital: The company has an exceptional founding team with top-tier AI, chemistry, and data-science credentials, comparable to or stronger than teams that have recently raised very large seed rounds in adjacent AI-for-science areas. They have significant cash and runway already, but are now devoting substantial founder time (40%) to a large priced round to fund labs, robotics, and compute. Given the founders\u2019 reputations and the active but not frothy financing climate, multiple investors move quickly into diligence within the first month of the process, but it is still early for term sheets on a round of this size. The fundraising process continues with healthy investor interest and no concrete offers yet.",
+   "one_time": 100000.0005,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 3
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 155000.0,
+      "cash": 9845000.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 647000.0,
+      "cash": 9198000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 705666.67,
+      "cash": 8492333.33,
+      "total_headcount": 10,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 150000000.0,
+      "ask_valuation": null,
+      "deadline_month": 5,
+      "investors_engaged": 7,
+      "investment_case": "Fund automated US chemistry labs, robotics and compute, and a team of chemists and AI and robotics engineers, so the company's own experiments become training data for AI for science."
+     },
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "Co-founder and CEO (product and AI for science)",
+      "function": "engineering_and_product",
+      "background": "OpenAI's Chief Product Officer from 2024, then led its science research effort until April 2026; earlier led product at Instagram and Twitter and was president of product and business at the satellite company Planet; left a physics PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.4,
+       "research": 0.5,
+       "product_design": 0.9,
+       "sales": 0.6,
+       "marketing": 0.7,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.85,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "Co-founder and CTO (AI research)",
+      "function": "engineering_and_product",
+      "background": "About a decade at Meta: part of the team that started Facebook AI Research, worked on the Llama models, most recently a vice president leading multimodal work at Meta Superintelligence Labs; left a computer science PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.85,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.35,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cso",
+      "kind": "founder",
+      "role": "Co-founder and CSO (medicinal chemistry)",
+      "function": "engineering_and_product",
+      "background": "PhD synthetic chemist with about two decades of medicinal chemistry leadership; took five drug candidates into clinical trials at Gilead and Schrodinger, then a co-founder and medicinal chemistry lead at the biotech company Terremoto Biosciences.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.2,
+       "research": 0.85,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.45,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_coo",
+      "kind": "founder",
+      "role": "Co-founder and COO (data science and operations)",
+      "function": "operations_and_admin",
+      "background": "PhD mathematician; the first US Chief Data Scientist (from 2015); co-coined the term \"data scientist\"; earlier helped build data teams at LinkedIn and RelateIQ; later a founding executive at the health insurer Devoted Health.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.6,
+       "sales": 0.4,
+       "marketing": 0.65,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.8,
+       "operations": 0.7
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI-for-science company that generates its own experimental data: build automated chemistry labs, designed for robots from the start, whose experiments, failures included, train the company's own AI models, starting with the small-molecule chemistry that drug discovery depends on.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An automated chemistry lab, built for robots from the start, in which chemists run experiments whose results and failures are recorded to train the company's own AI models for small-molecule chemistry.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 1971.6,
+      "readiness": 0.0246,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 5,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.72
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.82,
+     "build_hours": 1246.5,
+     "seller_ftes": 0.11
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.306,
+      "sell": 0.034,
+      "raise": 0.4,
+      "recruit": 0.17
+     },
+     "headcount_target": {
+      "engineering_and_product": 15,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 400000.0
+    },
+    "financials": {
+     "cash": 8492333.33,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 705666.67,
+     "runway_months": 12.0,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "WuXi AppTec: Large China-based contract research and manufacturing organization; a main offshore supplier of drug-discovery chemistry to US drugmakers. Lila Sciences: Flagship Pioneering company building AI with autonomous labs for life, chemical and materials science; $200M seed (Mar 2025) and a $350M Series A (2025). Periodic Labs: AI lab for the physical sciences that trains models on experiments run in its own automated labs, starting with materials; $300M seed (Sep 2025).",
+     "events": [
+      "FDA Commissioner Marty Makary resigned, ending his term on May 13, 2026. Deputy Commissioner for Food Kyle Diamantas became acting commissioner on May 15, 2026.",
+      "The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the Strait of Hormuz.",
+      "On July 14, 2026 Chai Discovery, developer of the Chai-2 de novo antibody-design model, announced a $400M Series C, seven months after a $130M Series B."
+     ]
+    }
+   }
+  },
+  {
+   "month": 4,
+   "action": {
+    "decisions": []
+   },
+   "divergences": [],
+   "warnings": [],
+   "reasoning": "execution: The team continued focusing all build capacity on standing up the automated chemistry lab, which is exactly aligned with the current product goal and well supported by generous product spend. With strong founder reputation and competitive salaries, engineering hiring remains brisk despite fundraising taking significant founder time, and morale and function strengths stay high for this small, early-stage team. No research results or strategy changes surfaced this month, and the product remains too early for quality to be assessed by customers.\ncapital: This is a frontier AI-for-science company with an exceptional founding team and a capital-intensive automated lab plan, similar in ambition (though in a cooler sub-sector) to recent very large science/AI seed rounds. With 7+ investors in diligence and ~10 months of runway, the $150M ask is aggressive but credible enough that top funds propose substantial, slightly smaller rounds at discounted valuations versus 2025 AI-frenzy comps. Investors price this as a large first institutional round on founders and thesis rather than traction, leading to one or two strong term sheets while leaving the broader process active into the deadline month.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 4
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 155000.0,
+      "cash": 9845000.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 647000.0,
+      "cash": 9198000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 705666.67,
+      "cash": 8492333.33,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 797666.67,
+      "cash": 7694666.66,
+      "total_headcount": 13,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": {
+      "kind": "priced",
+      "amount": 150000000.0,
+      "ask_valuation": null,
+      "deadline_month": 5,
+      "investors_engaged": 8,
+      "investment_case": "Fund automated US chemistry labs, robotics and compute, and a team of chemists and AI and robotics engineers, so the company's own experiments become training data for AI for science."
+     },
+     "offers": [
+      {
+       "offer_id": "offer_2",
+       "kind": "priced",
+       "counterparty": "Top-tier multistage VC",
+       "amount": 120000000.0,
+       "valuation": 480000000.0,
+       "liquidation_multiple": 1.0,
+       "option_pool_topup": 0.08,
+       "expires_month": 6,
+       "status": "live"
+      },
+      {
+       "offer_id": "offer_3",
+       "kind": "priced",
+       "counterparty": "Tier-1 life-sciences/tech crossover fund",
+       "amount": 80000000.0,
+       "valuation": 320000000.0,
+       "liquidation_multiple": 1.0,
+       "option_pool_topup": 0.07,
+       "expires_month": 6,
+       "status": "live"
+      }
+     ]
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "Co-founder and CEO (product and AI for science)",
+      "function": "engineering_and_product",
+      "background": "OpenAI's Chief Product Officer from 2024, then led its science research effort until April 2026; earlier led product at Instagram and Twitter and was president of product and business at the satellite company Planet; left a physics PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.4,
+       "research": 0.5,
+       "product_design": 0.9,
+       "sales": 0.6,
+       "marketing": 0.7,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.85,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "Co-founder and CTO (AI research)",
+      "function": "engineering_and_product",
+      "background": "About a decade at Meta: part of the team that started Facebook AI Research, worked on the Llama models, most recently a vice president leading multimodal work at Meta Superintelligence Labs; left a computer science PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.85,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.35,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cso",
+      "kind": "founder",
+      "role": "Co-founder and CSO (medicinal chemistry)",
+      "function": "engineering_and_product",
+      "background": "PhD synthetic chemist with about two decades of medicinal chemistry leadership; took five drug candidates into clinical trials at Gilead and Schrodinger, then a co-founder and medicinal chemistry lead at the biotech company Terremoto Biosciences.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.2,
+       "research": 0.85,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.45,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_coo",
+      "kind": "founder",
+      "role": "Co-founder and COO (data science and operations)",
+      "function": "operations_and_admin",
+      "background": "PhD mathematician; the first US Chief Data Scientist (from 2015); co-coined the term \"data scientist\"; earlier helped build data teams at LinkedIn and RelateIQ; later a founding executive at the health insurer Devoted Health.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.6,
+       "sales": 0.4,
+       "marketing": 0.65,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.8,
+       "operations": 0.7
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "An AI-for-science company that generates its own experimental data: build automated chemistry labs, designed for robots from the start, whose experiments, failures included, train the company's own AI models, starting with the small-molecule chemistry that drug discovery depends on.",
+     "product_strategy": "",
+     "last_change_kind": "none"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An automated chemistry lab, built for robots from the start, in which chemists run experiments whose results and failures are recorded to train the company's own AI models for small-molecule chemistry.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 3840.9,
+      "readiness": 0.048,
+      "quality": null
+     }
+    ],
+    "customer_groups": [],
+    "offers": [],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 8,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.72
+     },
+     "founder_reputation": 0.85,
+     "morale": 0.82,
+     "build_hours": 1869.3,
+     "seller_ftes": 0.11
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.306,
+      "sell": 0.034,
+      "raise": 0.4,
+      "recruit": 0.17
+     },
+     "headcount_target": {
+      "engineering_and_product": 15,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 400000.0
+    },
+    "financials": {
+     "cash": 7694666.66,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 797666.67,
+     "runway_months": 9.6,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "pre_seed",
+     "founders_fraction": 0.9,
+     "employees_fraction": 0.1,
+     "investors_fraction": 0.0,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 0.0,
+     "last_post_money": null,
+     "rounds": []
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "WuXi AppTec: Large China-based contract research and manufacturing organization; a main offshore supplier of drug-discovery chemistry to US drugmakers. Lila Sciences: Flagship Pioneering company building AI with autonomous labs for life, chemical and materials science; $200M seed (Mar 2025) and a $350M Series A (2025). Periodic Labs: AI lab for the physical sciences that trains models on experiments run in its own automated labs, starting with materials; $300M seed (Sep 2025).",
+     "events": [
+      "On July 14, 2026 Chai Discovery, developer of the Chai-2 de novo antibody-design model, announced a $400M Series C, seven months after a $130M Series B."
+     ]
+    }
+   }
+  },
+  {
+   "month": 5,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.272,
+      "sell": 0.068,
+      "recruit": 0.17,
+      "raise": 0.4
+     }
+    },
+    "decisions": [
+     {
+      "name": "respond",
+      "args": {
+       "offer_id": "offer_2",
+       "response": "accept"
+      }
+     },
+     {
+      "name": "set_strategy",
+      "args": {
+       "business_strategy": "A US-based chemistry contract research organization for biotech and pharmaceutical drug-discovery teams: start with lead-optimization analog synthesis, charged per compound delivered at prices close to offshore suppliers, run by experienced chemists in labs built for automation, so that every experiment, failures included, trains the company's models and robots. The company does not develop drugs of its own."
+      }
+     },
+     {
+      "name": "set_offer",
+      "args": {
+       "product": "A US-based chemistry service for biotech and pharmaceutical drug-discovery teams that makes the analogs of a lead molecule the customer chooses, milligram to multi-gram, typically five to fifteen synthetic steps, charged per compound delivered.",
+       "customer": "Biotech and pharmaceutical companies with preclinical small-molecule drug-discovery programs",
+       "customer_unit": "company",
+       "price": 20000.0,
+       "price_basis": "recurring",
+       "pricing_structure": "usage",
+       "motion": "sold"
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "build_focus row for an unbound product dropped",
+    "pursue_customer: waits a month for a row this month creates",
+    "pursue_customer: waits a month for a row this month creates"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team continued focusing all build capacity on bringing the automated chemistry lab online, with strong skills and ample product spend leading to high but not exceptional build efficiency. No customer-facing blockers or research targets were worked on yet, and the new CRO service product was defined but not built. Hiring likely continued at the same steady pace, with several engineers joining and no departures, while acceptance of a very large top-tier round slightly lifted morale and founder reputation. The move to a CRO-focused business model on top of the same automated lab and AI stack is best seen as an adjacent pivot rather than a full change of direction.\ncommercial: The CRO analog-synthesis service (offer_5) was just defined this month on top of an automated lab that is still early and not yet commissioned for external work, with founders mostly focused on building and fundraising and only a sliver of time on sales. That supports a modest outbound- and network-driven lead inflow, essentially no referrals yet, and a below-par win rate given strong incumbent CROs and lack of track record, with reasonable assumed expansion and margin for a usage-priced, automation-augmented services business. The biotech/pharma preclinical small-molecule market is large, global, and enterprise-like, so I sized its TAM in the low-single-digit billions with long sales cycles and low decisions-per-seller. There are no named deals or new competitive shocks this month, so deal_updates and competition remain empty.\ncapital: The company has accepted a $120M Series A-sized priced round at a $480M pre-money valuation from a top-tier multistage VC, which is fully consistent with its exceptional founding team and capital-intensive automated lab thesis, especially given comparable mega-seed rounds in adjacent AI-for-science companies. With a lead term sheet in hand and the process at its deadline, remaining investors either converted to the existing offers or dropped from active diligence, so no new offers emerged this month and active fundraising outreach effectively winds down.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 5
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 155000.0,
+      "cash": 9845000.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 647000.0,
+      "cash": 9198000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 705666.67,
+      "cash": 8492333.33,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 797666.67,
+      "cash": 7694666.66,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 877166.67,
+      "cash": 126817499.99,
+      "total_headcount": 16,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "Co-founder and CEO (product and AI for science)",
+      "function": "engineering_and_product",
+      "background": "OpenAI's Chief Product Officer from 2024, then led its science research effort until April 2026; earlier led product at Instagram and Twitter and was president of product and business at the satellite company Planet; left a physics PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.4,
+       "research": 0.5,
+       "product_design": 0.9,
+       "sales": 0.6,
+       "marketing": 0.7,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.85,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "Co-founder and CTO (AI research)",
+      "function": "engineering_and_product",
+      "background": "About a decade at Meta: part of the team that started Facebook AI Research, worked on the Llama models, most recently a vice president leading multimodal work at Meta Superintelligence Labs; left a computer science PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.85,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.35,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cso",
+      "kind": "founder",
+      "role": "Co-founder and CSO (medicinal chemistry)",
+      "function": "engineering_and_product",
+      "background": "PhD synthetic chemist with about two decades of medicinal chemistry leadership; took five drug candidates into clinical trials at Gilead and Schrodinger, then a co-founder and medicinal chemistry lead at the biotech company Terremoto Biosciences.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.2,
+       "research": 0.85,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.45,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_coo",
+      "kind": "founder",
+      "role": "Co-founder and COO (data science and operations)",
+      "function": "operations_and_admin",
+      "background": "PhD mathematician; the first US Chief Data Scientist (from 2015); co-coined the term \"data scientist\"; earlier helped build data teams at LinkedIn and RelateIQ; later a founding executive at the health insurer Devoted Health.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.6,
+       "sales": 0.4,
+       "marketing": 0.65,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.8,
+       "operations": 0.7
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A US-based chemistry contract research organization for biotech and pharmaceutical drug-discovery teams: start with lead-optimization analog synthesis, charged per compound delivered at prices close to offshore suppliers, run by experienced chemists in labs built for automation, so that every experiment, failures included, trains the company's models and robots. The company does not develop drugs of its own.",
+     "product_strategy": "",
+     "last_change_kind": "adjacent_pivot"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An automated chemistry lab, built for robots from the start, in which chemists run experiments whose results and failures are recorded to train the company's own AI models for small-molecule chemistry.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 6332.8,
+      "readiness": 0.0792,
+      "quality": null
+     },
+     {
+      "product_id": "product_4",
+      "description": "A US-based chemistry service for biotech and pharmaceutical drug-discovery teams that makes the analogs of a lead molecule the customer chooses, milligram to multi-gram, typically five to fifteen synthetic steps, charged per compound delivered.",
+      "difficulty_hours": 6000.0,
+      "effective_hours": 0.0,
+      "readiness": 0.0,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_6",
+      "description": "Biotech and pharmaceutical companies with preclinical small-molecule drug-discovery programs",
+      "customer_unit": "company",
+      "tam_annual_usd": 2500000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_5",
+      "product_id": "product_4",
+      "group_id": "group_6",
+      "price": 20000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 4.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.18,
+      "churn_rate": 0.02,
+      "pipeline": 3,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 20000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.45,
+      "top_blockers": [
+       "Automated lab not yet fully commissioned and validated for external customer work",
+       "No production track record or case studies versus established CROs like WuXi",
+       "Perceived execution and reliability risk of engaging a very new vendor for critical discovery chemistry"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 11,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.72
+     },
+     "founder_reputation": 0.88,
+     "morale": 0.86,
+     "build_hours": 2768.8,
+     "seller_ftes": 0.22
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 1.0
+      }
+     ],
+     "founder_focus": {
+      "build": 0.272,
+      "sell": 0.068,
+      "raise": 0.4,
+      "recruit": 0.17
+     },
+     "headcount_target": {
+      "engineering_and_product": 15,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 400000.0
+    },
+    "financials": {
+     "cash": 126817499.99,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 877166.67,
+     "runway_months": 144.6,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6624,
+     "employees_fraction": 0.1376,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 120000000.0,
+     "last_post_money": 600000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 5,
+       "amount": 120000000.0,
+       "valuation": 480000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "WuXi AppTec: Large China-based contract research and manufacturing organization; a main offshore supplier of drug-discovery chemistry to US drugmakers. Lila Sciences: Flagship Pioneering company building AI with autonomous labs for life, chemical and materials science; $200M seed (Mar 2025) and a $350M Series A (2025). Periodic Labs: AI lab for the physical sciences that trains models on experiments run in its own automated labs, starting with materials; $300M seed (Sep 2025).",
+     "events": [
+      "On September 16, 2026 the FOMC voted 12-0 to raise the federal funds target range 25bp to 3.75-4.00%, its first change since December 2025, saying inflation \"remains elevated.\""
+     ]
+    }
+   }
+  },
+  {
+   "month": 6,
+   "action": {
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 0.7
+      },
+      {
+       "product_id": "product_4",
+       "target": "Deliver the analogs design partners select on time and at quality, and record every synthesis, failures included, as training data.",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.1,
+      "raise": 0.05,
+      "recruit": 0.25
+     },
+     "budget": {
+      "marketing_spend": 5000.0,
+      "product_spend": 3750000.0
+     }
+    },
+    "decisions": [
+     {
+      "name": "pursue_customer",
+      "args": {
+       "offer_id": "offer_5",
+       "customer": "a US biotech company with a preclinical small-molecule program in lead optimization",
+       "ask": "contract",
+       "terms": "Design-partner engagement: the company's chemists work weekly with the customer's chemists and make the analogs the customer selects, charged per compound delivered, about $20,000 a month."
+      }
+     },
+     {
+      "name": "pursue_customer",
+      "args": {
+       "offer_id": "offer_5",
+       "customer": "a pharmaceutical company's discovery chemistry group looking for a US alternative to an offshore chemistry supplier",
+       "ask": "contract",
+       "terms": "Design-partner engagement: the company's chemists work weekly with the customer's chemists and make the analogs the customer selects, charged per compound delivered, about $20,000 a month."
+      }
+     }
+    ]
+   },
+   "divergences": [
+    "held budget step-up applies: tape raise 1 closed a round"
+   ],
+   "warnings": [],
+   "reasoning": "execution: The team stayed focused on building out the automated lab and standing up the chemistry service for future design partners, with strong engineering capacity and ample product spend supporting high conversion of hours into progress. There were no customer launches or resolved blockers yet, so product quality remains unassessed and unchanged, and no discrete research milestones landed. Hiring for engineering/product continued at a strong pace given founder reputation and recruiting focus, while morale and functional strengths remained high and stable.\ncommercial: The CRO chemistry service remains pre-launch with no paying customers, so its commercial parameters largely stay where they were, with only a modest increase in lead inflow supported by higher founder selling time and more seller FTEs. Product and delivery readiness are still unproven for external work, so win rate, churn, expansion, and gross margin remain constrained by execution and credibility risk versus established CROs. The two design-partner contracts are plausible early wins for a highly credentialed team, but buyers are cautious about committing before the lab is clearly commissioned, so decisions slip a couple of months with probabilities modestly above the baseline win rate. No new customer segments or competitive shocks appear this month.\ncapital: The company just closed a very large $120M seed round at a $480M pre-money valuation last month and has over two years of runway with no revenue yet, so there is no operational need or realistic investor appetite for another financing immediately. There is no indication of an active fundraising or sale process, nor of inbound preemptive term sheets or acquisition interest this month. Investors will expect the team to focus on commissioning the lab, validating delivery, and landing the first design-partner contracts before any further capital events. As a result, there are no new offers, no active processes to update, and no counters to prior offers this month.",
+   "one_time": 112500.0,
+   "drift_flags": null,
+   "state": {
+    "clock": {
+     "company_age_months": 6
+    },
+    "company_status": {
+     "status": "operating"
+    },
+    "customer_deals": [
+     {
+      "deal_id": "deal_7",
+      "offer_id": "offer_5",
+      "customer": "a US biotech company with a preclinical small-molecule program in lead optimization",
+      "ask": "contract",
+      "terms": "Design-partner engagement: the company's chemists work weekly with the customer's chemists and make the analogs the customer selects, charged per compound delivered, about $20,000 a month.",
+      "status": "open",
+      "decision_month": 8,
+      "monthly_value": 20000.0,
+      "learning": "The biotech lead-optimization team is engaged and interested in a US-based design-partner arrangement but wants clearer evidence that the automated lab can reliably deliver multi-step analogs before committing, so the decision is slipping by a couple of months while they review validation data and negotiate scope.",
+      "expands": false
+     },
+     {
+      "deal_id": "deal_8",
+      "offer_id": "offer_5",
+      "customer": "a pharmaceutical company's discovery chemistry group looking for a US alternative to an offshore chemistry supplier",
+      "ask": "contract",
+      "terms": "Design-partner engagement: the company's chemists work weekly with the customer's chemists and make the analogs the customer selects, charged per compound delivered, about $20,000 a month.",
+      "status": "open",
+      "decision_month": 8,
+      "monthly_value": 20000.0,
+      "learning": "The pharmaceutical discovery chemistry group sees value in diversifying away from offshore suppliers and is open to a US design partner, but internal stakeholders are cautious about operational risk and are extending their evaluation to review lab readiness, cost competitiveness, and quality controls, pushing the decision out by a few months.",
+      "expands": false
+     }
+    ],
+    "financial_history": [
+     {
+      "company_age_months": 1,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 155000.0,
+      "cash": 9845000.0,
+      "total_headcount": 4,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 2,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 647000.0,
+      "cash": 9198000.0,
+      "total_headcount": 7,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 3,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 705666.67,
+      "cash": 8492333.33,
+      "total_headcount": 10,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 4,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 797666.67,
+      "cash": 7694666.66,
+      "total_headcount": 13,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 5,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 877166.67,
+      "cash": 126817499.99,
+      "total_headcount": 16,
+      "paying_customers": 0
+     },
+     {
+      "company_age_months": 6,
+      "monthly_revenue": 0.0,
+      "arr": 0.0,
+      "monthly_net_burn": 4306666.67,
+      "cash": 122510833.32,
+      "total_headcount": 19,
+      "paying_customers": 0
+     }
+    ],
+    "fundraising": {
+     "process": null,
+     "offers": []
+    },
+    "people": [
+     {
+      "person_id": "founder_ceo",
+      "kind": "founder",
+      "role": "Co-founder and CEO (product and AI for science)",
+      "function": "engineering_and_product",
+      "background": "OpenAI's Chief Product Officer from 2024, then led its science research effort until April 2026; earlier led product at Instagram and Twitter and was president of product and business at the satellite company Planet; left a physics PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.4,
+       "research": 0.5,
+       "product_design": 0.9,
+       "sales": 0.6,
+       "marketing": 0.7,
+       "fundraising": 0.7,
+       "recruiting_leadership": 0.85,
+       "operations": 0.6
+      }
+     },
+     {
+      "person_id": "founder_cto",
+      "kind": "founder",
+      "role": "Co-founder and CTO (AI research)",
+      "function": "engineering_and_product",
+      "background": "About a decade at Meta: part of the team that started Facebook AI Research, worked on the Llama models, most recently a vice president leading multimodal work at Meta Superintelligence Labs; left a computer science PhD program.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.85,
+       "research": 0.9,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.35,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_cso",
+      "kind": "founder",
+      "role": "Co-founder and CSO (medicinal chemistry)",
+      "function": "engineering_and_product",
+      "background": "PhD synthetic chemist with about two decades of medicinal chemistry leadership; took five drug candidates into clinical trials at Gilead and Schrodinger, then a co-founder and medicinal chemistry lead at the biotech company Terremoto Biosciences.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.2,
+       "research": 0.85,
+       "product_design": 0.5,
+       "sales": 0.3,
+       "marketing": 0.3,
+       "fundraising": 0.45,
+       "recruiting_leadership": 0.7,
+       "operations": 0.5
+      }
+     },
+     {
+      "person_id": "founder_coo",
+      "kind": "founder",
+      "role": "Co-founder and COO (data science and operations)",
+      "function": "operations_and_admin",
+      "background": "PhD mathematician; the first US Chief Data Scientist (from 2015); co-coined the term \"data scientist\"; earlier helped build data teams at LinkedIn and RelateIQ; later a founding executive at the health insurer Devoted Health.",
+      "status": "active",
+      "annual_salary": 125000.0,
+      "equity_fraction": 0.225,
+      "joined_month": 0,
+      "skills": {
+       "engineering": 0.6,
+       "research": 0.7,
+       "product_design": 0.6,
+       "sales": 0.4,
+       "marketing": 0.65,
+       "fundraising": 0.5,
+       "recruiting_leadership": 0.8,
+       "operations": 0.7
+      }
+     }
+    ],
+    "strategy": {
+     "business_strategy": "A US-based chemistry contract research organization for biotech and pharmaceutical drug-discovery teams: start with lead-optimization analog synthesis, charged per compound delivered at prices close to offshore suppliers, run by experienced chemists in labs built for automation, so that every experiment, failures included, trains the company's models and robots. The company does not develop drugs of its own.",
+     "product_strategy": "",
+     "last_change_kind": "adjacent_pivot"
+    },
+    "products": [
+     {
+      "product_id": "product_1",
+      "description": "An automated chemistry lab, built for robots from the start, in which chemists run experiments whose results and failures are recorded to train the company's own AI models for small-molecule chemistry.",
+      "difficulty_hours": 80000.0,
+      "effective_hours": 9324.0,
+      "readiness": 0.1166,
+      "quality": null
+     },
+     {
+      "product_id": "product_4",
+      "description": "A US-based chemistry service for biotech and pharmaceutical drug-discovery teams that makes the analogs of a lead molecule the customer chooses, milligram to multi-gram, typically five to fifteen synthetic steps, charged per compound delivered.",
+      "difficulty_hours": 6000.0,
+      "effective_hours": 1107.1,
+      "readiness": 0.1845,
+      "quality": null
+     }
+    ],
+    "customer_groups": [
+     {
+      "group_id": "group_6",
+      "description": "Biotech and pharmaceutical companies with preclinical small-molecule drug-discovery programs",
+      "customer_unit": "company",
+      "tam_annual_usd": 2500000000.0,
+      "sales_cycle_months": 6.0,
+      "decisions_per_seller": 3.0
+     }
+    ],
+    "offers": [
+     {
+      "offer_id": "offer_5",
+      "product_id": "product_4",
+      "group_id": "group_6",
+      "price": 20000.0,
+      "price_basis": "recurring",
+      "pricing_structure": "usage",
+      "motion": "sold",
+      "retired": false,
+      "lead_rate": 6.0,
+      "referral_rate": 0.0,
+      "win_rate": 0.18,
+      "churn_rate": 0.02,
+      "pipeline": 10,
+      "paying_customers": 0,
+      "new_customers": 0,
+      "churned_customers": 0,
+      "starting_revenue_per_customer": 20000.0,
+      "expansion_rate": 0.02,
+      "monthly_revenue": 0.0,
+      "gross_margin": 0.45,
+      "top_blockers": [
+       "Automated lab not yet fully commissioned and validated for external customer work",
+       "No production track record or case studies versus established CROs like WuXi",
+       "Perceived execution and reliability risk of engaging a very new vendor for critical discovery chemistry"
+      ],
+      "advantage": null
+     }
+    ],
+    "team": {
+     "headcount": {
+      "engineering_and_product": 14,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "average_salary": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "strength": {
+      "engineering_and_product": 0.9,
+      "go_to_market": 0.5,
+      "operations_and_admin": 0.72
+     },
+     "founder_reputation": 0.88,
+     "morale": 0.86,
+     "build_hours": 3884.7,
+     "seller_ftes": 0.32
+    },
+    "plan": {
+     "build_focus": [
+      {
+       "product_id": "product_1",
+       "target": "A working US chemistry lab where chemists make small-molecule compounds while cameras and sensors record each experiment as training data for the company's models and robots.",
+       "share": 0.7
+      },
+      {
+       "product_id": "product_4",
+       "target": "Deliver the analogs design partners select on time and at quality, and record every synthesis, failures included, as training data.",
+       "share": 0.3
+      }
+     ],
+     "founder_focus": {
+      "build": 0.45,
+      "sell": 0.1,
+      "raise": 0.05,
+      "recruit": 0.25
+     },
+     "headcount_target": {
+      "engineering_and_product": 15,
+      "go_to_market": 0,
+      "operations_and_admin": 1
+     },
+     "salary_offer": {
+      "engineering_and_product": 250000.0,
+      "go_to_market": 0.0,
+      "operations_and_admin": 166666.67
+     },
+     "marketing_spend": 5000.0,
+     "product_spend": 3750000.0
+    },
+    "financials": {
+     "cash": 122510833.32,
+     "monthly_revenue": 0.0,
+     "arr": 0.0,
+     "monthly_net_burn": 4306666.67,
+     "runway_months": 28.4,
+     "revenue_growth_3m": null,
+     "revenue_growth_annualized": null
+    },
+    "cap_table": {
+     "stage": "seed",
+     "founders_fraction": 0.6624,
+     "employees_fraction": 0.1376,
+     "investors_fraction": 0.2,
+     "safe_principal_outstanding": 0.0,
+     "safe_promised_fraction": 0.0,
+     "preference_stack": 120000000.0,
+     "last_post_money": 600000000.0,
+     "rounds": [
+      {
+       "stage": "seed",
+       "instrument": "priced",
+       "closed_month": 5,
+       "amount": 120000000.0,
+       "valuation": 480000000.0
+      }
+     ]
+    },
+    "market": {
+     "financing_climate": 0.65,
+     "sector_heat": 0.4,
+     "competitor_summary": "WuXi AppTec: Large China-based contract research and manufacturing organization; a main offshore supplier of drug-discovery chemistry to US drugmakers. Lila Sciences: Flagship Pioneering company building AI with autonomous labs for life, chemical and materials science; $200M seed (Mar 2025) and a $350M Series A (2025). Periodic Labs: AI lab for the physical sciences that trains models on experiments run in its own automated labs, starting with materials; $300M seed (Sep 2025).",
+     "events": []
+    }
+   }
+  }
+ ],
+ "status": "ok",
+ "usage": {
+  "total_input_tokens": 117224,
+  "total_output_tokens": 36559,
+  "total_api_calls": 15,
+  "total_retries": 1
+ }
+}

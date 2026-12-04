@@ -1,0 +1,212 @@
+schema_version: startup_replay_tape_v1
+company: Periodic Labs
+opening_month: 2025-05
+last_evaluation_month: 2026-11
+rows:
+- month: 1
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: A closed loop in which a model proposes candidate materials, a robotic lab synthesizes and measures
+        them, and the measurements feed back into training.
+      share: 1.0
+  decisions:
+  - name: set_offer
+    args:
+      product: AI models for physical science trained on real experiments that the company runs in its own automated
+        labs, starting with materials discovery.
+    bind:
+      product: m1
+  - name: start_process
+    args:
+      kind: priced
+      amount: 200000000.0
+- month: 2
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: A closed loop in which a model proposes candidate materials, a robotic lab synthesizes and measures
+        them, and the measurements feed back into training.
+      share: 1.0
+  decisions: []
+- month: 3
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.05
+      raise: 0.1
+      recruit: 0.25
+    budget:
+      headcount_target:
+        engineering_and_product: 19
+        go_to_market: 0
+        operations_and_admin: 2
+      salary_offer:
+        engineering_and_product: 375000.0
+        operations_and_admin: 208333.33
+      product_spend: 5000000.0
+      marketing_spend: 50000.0
+  decisions:
+  - name: respond
+    args:
+      offer_id: <best_live_term_sheet>
+      response: accept
+- month: 4
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: 'Build the closed loop: models propose candidate materials such as higher-temperature superconductors,
+        a robotic lab synthesizes and measures them, and the results, including failures, feed back into training.'
+      share: 0.8
+    - product_id: <product:m4>
+      target: Custom agents that help a semiconductor manufacturer's engineers interpret experimental data and test
+        chip heat-dissipation fixes.
+      share: 0.2
+  decisions:
+  - name: set_strategy
+    args:
+      business_strategy: 'An AI lab for the physical sciences: build AI scientists that propose materials and chemistry
+        experiments, run them in the company''s own autonomous labs and learn from every result, including failures.
+        Materials discovery first, aiming at higher-temperature superconductors, while working with industrial R&D teams
+        such as semiconductor manufacturers.'
+  - name: set_offer
+    args:
+      product: Custom AI agents that help industrial engineers and researchers analyze experimental data and iterate
+        faster, starting with semiconductor chip heat dissipation.
+      customer: Semiconductor manufacturers and other industrial R&D organizations
+      customer_unit: company
+      price: 50000.0
+      price_basis: recurring
+      pricing_structure: flat
+      motion: sold
+    bind:
+      product: m4
+      offer: m4|enterprise
+      group: enterprise
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m4|enterprise>
+      customer: a semiconductor manufacturer working on chip heat dissipation
+      ask: contract
+      terms: 'Paid engagement at $50,000 a month, billed monthly: the company''s agents help the manufacturer''s
+        engineers interpret experimental data and test heat-dissipation fixes.'
+- month: 5
+  plan:
+    founder_focus:
+      build: 0.4
+      sell: 0.05
+      raise: 0.05
+      recruit: 0.25
+    budget:
+      headcount_target:
+        engineering_and_product: 28
+        go_to_market: 0
+        operations_and_admin: 3
+    build_focus:
+    - product_id: <product:m1>
+      target: 'Build the closed loop: models propose candidate materials such as higher-temperature superconductors,
+        a robotic lab synthesizes and measures them, and the results, including failures, feed back into training.'
+      share: 0.8
+    - product_id: <product:m4>
+      target: Custom agents that help a semiconductor manufacturer's engineers interpret experimental data and test
+        chip heat-dissipation fixes.
+      share: 0.2
+  decisions: []
+- month: 6
+  decisions: []
+- month: 7
+  plan:
+    founder_focus:
+      build: 0.35
+      sell: 0.05
+      raise: 0.05
+      recruit: 0.25
+    budget:
+      headcount_target:
+        engineering_and_product: 37
+        go_to_market: 0
+        operations_and_admin: 4
+  decisions:
+  - name: pursue_customer
+    args:
+      customer: A federal science agency's AI-for-science program with its national laboratories
+      ask: partnership
+      partnership_kind: co_development
+      terms: 'Memorandum of understanding to collaborate on AI for science: access to national-laboratory facilities,
+        data and compute in exchange for the company''s materials models and autonomous-lab methods; no money committed.'
+- month: 8
+  decisions:
+  - name: pursue_customer
+    args:
+      offer_id: <offer:m4|enterprise>
+      customer: another semiconductor manufacturer with materials and thermal-engineering R&D
+      ask: contract
+      terms: 'Paid engagement at $50,000 a month, billed monthly: the company''s agents help the manufacturer''s
+        engineers interpret experimental data from its materials and thermal tests.'
+- month: 9
+  decisions: []
+- month: 10
+  plan:
+    founder_focus:
+      build: 0.35
+      sell: 0.05
+      raise: 0.05
+      recruit: 0.2
+    budget:
+      headcount_target:
+        engineering_and_product: 47
+        go_to_market: 0
+        operations_and_admin: 5
+  decisions:
+  - name: start_process
+    args:
+      kind: priced
+      amount: 500000000.0
+- month: 11
+  decisions: []
+- month: 12
+  decisions: []
+- month: 13
+  plan:
+    founder_focus:
+      build: 0.3
+      sell: 0.05
+      raise: 0.05
+      recruit: 0.2
+    budget:
+      headcount_target:
+        engineering_and_product: 56
+        go_to_market: 0
+        operations_and_admin: 6
+  decisions: []
+- month: 14
+  decisions: []
+- month: 15
+  decisions: []
+- month: 16
+  plan:
+    build_focus:
+    - product_id: <product:m1>
+      target: Train a large language model on the company's own laboratory data to analyze experimental results
+        such as X-ray diffraction, and deploy it inside the autonomous labs.
+      share: 0.8
+    - product_id: <product:m4>
+      target: Custom agents that help a semiconductor manufacturer's engineers interpret experimental data and test
+        chip heat-dissipation fixes.
+      share: 0.2
+  decisions: []
+- month: 17
+  plan:
+    founder_focus:
+      build: 0.25
+      sell: 0.05
+      raise: 0.05
+      recruit: 0.1
+    budget:
+      headcount_target:
+        engineering_and_product: 85
+        go_to_market: 0
+        operations_and_admin: 8
+  decisions: []
+- month: 18
+  decisions: []

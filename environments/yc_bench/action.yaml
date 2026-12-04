@@ -1,0 +1,134 @@
+domain: yc_bench
+
+validation_extensions:
+  - "validation:apply_yc_bench_rules"
+
+parameters:
+  - name: company_status
+    parameter_group: commands
+    type: structural
+    description: Observe funds, runway, payroll, and prestige.
+  - name: employee_list
+    parameter_group: commands
+    type: structural
+    description: Observe employee names, tiers, salaries, and active task counts.
+  - name: market_browse
+    parameter_group: commands
+    type: structural
+    description: Browse available market tasks, optionally filtered by domain and limited. Upstream YC-Bench defaults to limit 50.
+    arguments:
+      - name: domain
+        type: enum
+        values: [research, inference, data_environment, training]
+        required: false
+      - name: limit
+        type: integer
+        required: false
+  - name: task_accept
+    parameter_group: commands
+    type: structural
+    description: Accept a market task and start its deadline.
+    arguments:
+      - name: task_id
+        type: string
+        required: true
+  - name: task_assign
+    parameter_group: commands
+    type: structural
+    description: Assign one or more employees to a planned or active task.
+    arguments:
+      - name: task_id
+        type: string
+        required: true
+      - name: employees
+        type: list
+        required: true
+  - name: task_dispatch
+    parameter_group: commands
+    type: structural
+    description: Begin work on a planned task after assignment.
+    arguments:
+      - name: task_id
+        type: string
+        required: true
+  - name: task_cancel
+    parameter_group: commands
+    type: structural
+    description: Cancel an accepted task, applying a prestige penalty.
+    arguments:
+      - name: task_id
+        type: string
+        required: true
+      - name: reason
+        type: string
+        required: false
+  - name: task_list
+    parameter_group: commands
+    type: structural
+    description: Observe accepted tasks.
+    arguments:
+      - name: status
+        type: enum
+        values: [planned, active, completed_success, completed_fail, cancelled]
+        required: false
+  - name: task_inspect
+    parameter_group: commands
+    type: structural
+    description: Observe detailed task progress, deadline, and assignments.
+    arguments:
+      - name: task_id
+        type: string
+        required: true
+  - name: client_list
+    parameter_group: commands
+    type: structural
+    description: Observe client tiers, specialties, and trust.
+  - name: client_history
+    parameter_group: commands
+    type: structural
+    description: Observe per-client success/failure history.
+  - name: finance_ledger
+    parameter_group: commands
+    type: structural
+    description: Observe recent ledger entries.
+  - name: scratchpad_read
+    parameter_group: commands
+    type: structural
+    description: Observe persistent scratchpad notes.
+  - name: scratchpad_write
+    parameter_group: commands
+    type: structural
+    description: Replace persistent scratchpad notes.
+    arguments:
+      - name: content
+        type: string
+        required: true
+        max_length: 20000
+  - name: scratchpad_append
+    parameter_group: commands
+    type: structural
+    description: Append to persistent scratchpad notes.
+    arguments:
+      - name: content
+        type: string
+        required: true
+        max_length: 20000
+  - name: scratchpad_clear
+    parameter_group: commands
+    type: structural
+    description: Clear scratchpad notes.
+  - name: sim_resume
+    parameter_group: commands
+    type: structural
+    description: Advance simulation time to the next event checkpoint.
+
+global_constraints:
+  - name: resume_requires_active_task
+    enforcement: soft
+    rule: >
+      In upstream YC-Bench, sim_resume is rejected unless at least one task is active.
+      The env-specific validation hook enforces this when a command batch contains sim_resume.
+  - name: explicit_task_lifecycle
+    enforcement: soft
+    rule: >
+      A task usually follows task_accept -> task_assign -> task_dispatch -> sim_resume.

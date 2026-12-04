@@ -1,0 +1,465 @@
+default:
+- clock:
+    company_age_months: 1
+  company_status:
+    status: operating
+  strategy:
+    business_strategy: Make AI systems more widely understood, customizable and generally capable, building multimodal
+      systems that work collaboratively with people and adapt to their needs. The lab plans to build frontier models
+      and to publish its research and code openly. About 30 people at the unveiling, roughly two-thirds from frontier
+      labs; the team built widely used AI products, open-source frameworks and frontier models, including ChatGPT.
+    product_strategy: ''
+    last_change_kind: none
+  people:
+  - person_id: founder_ceo
+    kind: founder
+    role: CEO
+    function: engineering_and_product
+    background: Former CTO of OpenAI (left in Sep 2024), leading the teams behind ChatGPT and OpenAI's model releases;
+      briefly OpenAI's interim CEO (Nov 2023).
+    status: active
+    annual_salary: 416666.67
+    equity_fraction: 0.225
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.4
+      product_design: 0.8
+      sales: 0.3
+      marketing: 0.5
+      fundraising: 0.7
+      recruiting_leadership: 0.9
+      operations: 0.5
+  - person_id: founder_chief_scientist
+    kind: founder
+    role: Chief Scientist
+    function: engineering_and_product
+    background: OpenAI co-founder (2015) who co-invented reinforcement-learning methods used in frontier post-training;
+      joined from Anthropic (Feb 2025) after about five months there.
+    status: active
+    annual_salary: 416666.67
+    equity_fraction: 0.225
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.9
+      product_design: 0.5
+      sales: 0.1
+      marketing: 0.3
+      fundraising: 0.5
+      recruiting_leadership: 0.7
+      operations: 0.3
+  - person_id: founder_cto
+    kind: founder
+    role: CTO
+    function: engineering_and_product
+    background: Led post-training at OpenAI.
+    status: active
+    annual_salary: 416666.67
+    equity_fraction: 0.225
+    joined_month: 0
+    skills:
+      engineering: 0.8
+      research: 0.75
+      product_design: 0.5
+      sales: 0.1
+      marketing: 0.2
+      fundraising: 0.3
+      recruiting_leadership: 0.7
+      operations: 0.3
+  - person_id: founder_head_of_research
+    kind: founder
+    role: Head of Research
+    function: engineering_and_product
+    background: Ran OpenAI's safety-systems and applied research.
+    status: active
+    annual_salary: 416666.67
+    equity_fraction: 0.225
+    joined_month: 0
+    skills:
+      engineering: 0.7
+      research: 0.8
+      product_design: 0.5
+      sales: 0.1
+      marketing: 0.2
+      fundraising: 0.3
+      recruiting_leadership: 0.7
+      operations: 0.3
+  team:
+    headcount:
+      engineering_and_product: 24
+      go_to_market: 0
+      operations_and_admin: 2
+    average_salary:
+      engineering_and_product: 413194.44
+      go_to_market: 0.0
+      operations_and_admin: 250000.0
+    strength:
+      engineering_and_product: 0.9
+      go_to_market: 0.0
+      operations_and_admin: 0.5
+    morale: 0.8
+    founder_reputation: 0.95
+    build_hours: 8027.2
+    seller_ftes: 0.0
+  products:
+  - product_id: customizable_ai_platform
+    description: Frontier multimodal model research, with the training infrastructure and tools that let people customize
+      those models for their own needs; research and code published openly.
+    difficulty_hours: 160000.0
+    effective_hours: 8000.0
+    readiness: 0.05
+    quality: 1.0
+  customer_groups: []
+  offers: []
+  customer_deals: []
+  fundraising:
+    process: null
+    offers: []
+  plan:
+    founder_focus:
+      build: 0.5
+      sell: 0.0
+      raise: 0.1
+      recruit: 0.3
+    build_focus: []
+    headcount_target:
+      engineering_and_product: 24
+      go_to_market: 0
+      operations_and_admin: 2
+    salary_offer:
+      engineering_and_product: 475000.0
+      go_to_market: 222222.23
+      operations_and_admin: 250000.0
+    marketing_spend: 100000.0
+    product_spend: 3300000.0
+  financials:
+    cash: 100000000.0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 4647333.32
+    runway_months: 21.5
+    revenue_growth_3m: null
+    revenue_growth_annualized: null
+  financial_history:
+  - company_age_months: 0
+    monthly_revenue: 0.0
+    arr: 0.0
+    monthly_net_burn: 4500000.0
+    cash: 105000000.0
+    total_headcount: 27
+    paying_customers: 0
+  cap_table:
+    stage: pre_seed
+    founders_fraction: 0.9
+    employees_fraction: 0.08
+    investors_fraction: 0.02
+    safe_principal_outstanding: 0.0
+    safe_promised_fraction: 0.0
+    preference_stack: 100000000.0
+    last_post_money: null
+    rounds:
+    - stage: pre_seed
+      instrument: safe
+      closed_month: 0
+      amount: 100000000.0
+      valuation: null
+  market:
+    financing_climate: 0.5
+    sector_heat: 0.6
+    competitor_summary: 'OpenAI: Closed frontier lab with the largest consumer distribution, API, and Microsoft channel;
+      reported in talks for a ~$40B round at ~$300B. Anthropic: Safety-focused frontier lab selling usage-priced API
+      access and an assistant; Series D closed, reported in talks for a new round. Google DeepMind (Gemini): Hyperscaler-bundled
+      frontier models and Vertex AI tuning services. Meta (Llama) and Chinese open-weight labs (DeepSeek, Qwen): Open-weight
+      frontier-adjacent models that make customization cheap and compress API prices. xAI: Well-funded frontier lab with
+      a large compute build-out. Fine-tuning and inference platforms (Together, Fireworks, Modal): Managed fine-tuning
+      and serving of open-weight models for developers, usage priced.'
+    events:
+    - DeepSeek released R1 (Jan 20, 2025), an open-weight, MIT-licensed reasoning model that DeepSeek reported performs
+      comparably to OpenAI o1 on math, coding and reasoning benchmarks.
+    - OpenAI was reported in talks to raise up to $40B at a $300B valuation led by SoftBank (Jan 2025); Safe Superintelligence,
+      founded by former OpenAI researchers, raised $1B before releasing a product (Sep 2024).
+    - Reuters reported on Feb 7, 2025 that Ilya Sutskever's Safe Superintelligence, which had no product or revenue,
+      was in early talks to raise at a valuation of at least $20B, up from $5B when it raised $1B in Sep 2024; on Feb
+      17 Bloomberg reported it was raising more than $1B at a valuation above $30B, led by Greenoaks.
+  _private:
+    requests: []
+    holdings:
+      founder_ceo: 0.225
+      founder_chief_scientist: 0.225
+      founder_cto: 0.225
+      founder_head_of_research: 0.225
+    pool_fraction: 0.08
+    pending_closes: []
+    pending_exit: null
+    one_time_costs: []
+    changed_offers: []
+    tape:
+      '1':
+        financing_climate: selective
+        sector_heat: in_favor
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Reuters reported on Feb 7, 2025 that Ilya Sutskever's Safe Superintelligence, which had no product
+            or revenue, was in early talks to raise at a valuation of at least $20B, up from $5B when it raised $1B in
+            Sep 2024; on Feb 17 Bloomberg reported it was raising more than $1B at a valuation above $30B, led by Greenoaks.
+          active_through: 2
+      '2':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic released Claude 3.7 Sonnet (63.7% SWE-bench Verified, 70.3% high-compute; $3/$15) and
+            a research preview of Claude Code, a terminal coding agent.
+          active_through: 3
+        - event_type: macro_or_capital_markets
+          description: CoreWeave priced its Nasdaq IPO at $40 a share, below its $47-55 range, raising a reported $1.5B,
+            and closed flat at $40 on its first trading day, March 28, 2025.
+          active_through: 3
+        - event_type: macro_or_capital_markets
+          description: OpenAI announced a $40B round at a $300B post-money valuation led by SoftBank, with Microsoft,
+            Coatue, Altimeter, Thrive; $30B of it was due by end-2025.
+          active_through: 3
+        - event_type: technology_shift
+          description: 'Google released Gemini 2.5 Pro Experimental: 1M-token context, 63.8% on SWE-bench Verified with
+            a custom agent, and #1 on LMArena.'
+          active_through: 4
+      '3':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On April 2, 2025 President Trump signed Executive Order 14257, which invoked IEEPA to impose an
+            additional duty on imports from all trading partners, starting at a 10% baseline with higher country-specific
+            rates. The Nasdaq Composite was down 4.8% in midday trading on April 3.
+          active_through: 4
+        - event_type: technology_shift
+          description: Meta released open-weight Llama 4 Scout and Maverick (17B active params, MoE), distilled from
+            the unreleased 288B-active Llama 4 Behemoth.
+          active_through: 5
+        - event_type: technology_shift
+          description: 'OpenAI launched the API-only GPT-4.1 family: GPT-4.1 at $2/$8 per M tokens, plus mini and nano
+            ($0.10/$0.40).'
+          active_through: 5
+        - event_type: macro_or_capital_markets
+          description: Ilya Sutskever's Safe Superintelligence raised $2B at a $32B valuation (up from $5B in Sep 2024)
+            with no product released; Alphabet and Nvidia participated.
+          active_through: 4
+      '4':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: regulatory_decision
+          description: BIS began rescinding the AI Diffusion Rule two days before compliance was due. It also warned
+            that using Huawei Ascend chips anywhere risks violating US export controls.
+          active_through: 6
+        - event_type: technology_shift
+          description: Anthropic released Claude Opus 4 (72.5% SWE-bench) and Sonnet 4 (72.7%) at $15/$75 and $3/$15,
+            and made Claude Code generally available with VS Code/JetBrains integrations.
+          active_through: 6
+      '5':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: competitive
+          description: OpenAI cut o3 API prices 80%, from $10/$40 to $2/$8 per M input/output tokens, and launched o3-pro
+            at $20/$80.
+          active_through: 6
+      '6':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Figma priced its IPO at $33, above its $30-32 range, raising about $1.2B at a valuation of just
+            over $19B. It closed its first trading day, July 31, 2025, at $115.50, a market capitalization of about $68B.
+          active_through: 7
+        - event_type: technology_shift
+          description: xAI released Grok 4 and Grok 4 Heavy, trained with RL on its 200k-GPU Colossus cluster, via SuperGrok,
+            a new SuperGrok Heavy tier, and the xAI API.
+          active_through: 8
+        - event_type: regulatory_decision
+          description: The White House released America's AI Action Plan (90+ actions) with executive orders on fast-tracking
+            data-center permitting and an American AI Exports Program.
+          active_through: 7
+        - event_type: technology_shift
+          description: Moonshot AI released Kimi K2, a 1T-parameter open-weight MoE model (32B active) marketed as 'Open
+            Agentic Intelligence'.
+          active_through: 8
+      '7':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: regulatory_decision
+          description: EU AI Act obligations for general-purpose AI providers took effect Aug 2 2025, with a voluntary
+            Code of Practice. Commission enforcement starts Aug 2026; pre-existing models have until Aug 2027.
+          active_through: 9
+        - event_type: technology_shift
+          description: OpenAI released GPT-5 on Aug 7, 2025 in ChatGPT (the default model for free users) and in the
+            API at $1.25/$10 per M input/output tokens, reporting 74.9% on SWE-bench Verified.
+          active_through: 9
+      '8':
+        financing_climate: selective
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On September 17, 2025 the FOMC cut the federal funds target range 25bp to 4.00-4.25%, its first
+            cut of 2025.
+          active_through: 9
+        - event_type: macro_or_capital_markets
+          description: Mistral AI raised a EUR1.7B Series C at EUR11.7B post-money, led by ASML, with DST, a16z, Bpifrance,
+            General Catalyst, Index, Lightspeed and Nvidia.
+          active_through: 9
+        - event_type: platform_or_supplier
+          description: Nvidia and OpenAI signed an LOI to deploy at least 10GW of Nvidia systems; Nvidia intends to invest
+            up to $100B as capacity comes online, the first GW on Vera Rubin in 2H 2026.
+          active_through: 10
+        - event_type: technology_shift
+          description: Anthropic released Claude Sonnet 4.5 on Sep 29 2025.
+          active_through: 10
+      '9':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: platform_or_supplier
+          description: AMD agreed to supply OpenAI up to 6GW of Instinct GPUs; OpenAI could acquire a ~10% AMD stake
+            if milestones are met.
+          active_through: 11
+        - event_type: macro_or_capital_markets
+          description: Open-weight frontier lab Reflection AI raised $2B at an $8B valuation (15x its $545M valuation
+            7 months earlier), with Nvidia, Sequoia, Lightspeed, GIC, DST.
+          active_through: 10
+      '10':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: Google released Gemini 3 Pro (1501 Elo, top of LMArena) in the Gemini app, AI Studio, Vertex AI
+            and the new Antigravity agentic IDE; the Gemini app had 650M+ monthly users.
+          active_through: 12
+        - event_type: platform_or_supplier
+          description: Anthropic committed to $30B of Azure compute (up to 1GW on Nvidia Grace Blackwell/Vera Rubin).
+            Nvidia committed up to $10B and Microsoft up to $5B in Anthropic.
+          active_through: 12
+        - event_type: platform_or_supplier
+          description: Anthropic released Claude Opus 4.5, leading SWE-bench Verified, priced at $5/$25 per M tokens
+            versus $15/$75 for Opus 4.
+          active_through: 12
+      '11':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.2 (Instant, Thinking, Pro) and GPT-5.2-Codex, about three weeks after Gemini
+            3 Pro, following a reported internal 'code red' memo.
+          active_through: 13
+      '12':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: xAI closed an upsized $20B Series E (target $15B) from Valor, StepStone, Fidelity, QIA, MGX, Baron,
+            with Nvidia and Cisco as strategic investors.
+          active_through: 13
+        - event_type: platform_or_supplier
+          description: OpenAI agreed to buy 750MW of Cerebras computing capacity through 2028 for about $10B.
+          active_through: 14
+      '13':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On February 28, 2026 US missiles and drones and Israeli fighter jets began striking Iran, starting
+            a war between the US and Israel and Iran.
+          active_through: 14
+        - event_type: macro_or_capital_markets
+          description: SpaceX acquired xAI in an all-stock deal (Feb 2, 2026) valuing SpaceX at $1T and xAI at $250B
+            ($1.25T combined).
+          active_through: 14
+      '14':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: OpenAI closed a $122B funding round, the largest venture round on record.
+          active_through: 15
+        - event_type: macro_or_capital_markets
+          description: In late March 2026 Iran blocked the Strait of Hormuz and claimed sovereignty over it.
+          active_through: 15
+      '15':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: technology_shift
+          description: Anthropic disclosed Claude Mythos with no public release planned, giving 40+ companies incl. Microsoft,
+            Apple, Google and AWS access via Project Glasswing.
+          active_through: 17
+        - event_type: technology_shift
+          description: OpenAI released GPT-5.5 Thinking/Pro to paid users (Apr 23, 2026) and the API (Apr 24), reporting
+            82.7% on Terminal-Bench 2.0.
+          active_through: 17
+        - event_type: macro_or_capital_markets
+          description: A two-week ceasefire in the US-Israel-Iran war began on April 8, 2026.
+          active_through: 16
+      '16':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Cerebras Systems priced its Nasdaq IPO at $185, above its $150-160 range, raising at least $5.55B.
+            It closed its first trading day, May 14, 2026, at $311.07, an estimated valuation of $86B.
+          active_through: 17
+        - event_type: macro_or_capital_markets
+          description: DeepSeek completed its first external round, a Series A of about $7B at a $52B post-money valuation.
+          active_through: 17
+      '17':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: On June 1, 2026 Anthropic said it had submitted a confidential IPO filing, a week after announcing
+            a $65B Series H at a $965B post-money valuation. OpenAI had already filed confidentially (per the Carta Q1
+            2026 report).
+          active_through: 18
+        - event_type: macro_or_capital_markets
+          description: SpaceX debuted on Nasdaq on June 12, 2026 in the largest IPO in history, raising about $75B. It
+            closed its first day at $161.11, a market cap of $2.1T.
+          active_through: 18
+        - event_type: macro_or_capital_markets
+          description: The presidents of the US and Iran signed a memorandum to end the war on June 17, 2026, lifting
+            the dual blockade of the Strait of Hormuz.
+          active_through: 18
+      '18':
+        financing_climate: active
+        sector_heat: frenzy
+        market_events:
+        - event_type: macro_or_capital_markets
+          description: Safe Superintelligence raised $5B and Moonshot AI raised $3.5B in July 2026.
+          active_through: 19
+        - event_type: macro_or_capital_markets
+          description: The US-Iran ceasefire collapsed on July 8, 2026 after Iran attacked commercial vessels in the
+            Strait of Hormuz.
+          active_through: 19
+    next_id: 1
+    active_events:
+    - description: DeepSeek released R1 (Jan 20, 2025), an open-weight, MIT-licensed reasoning model that DeepSeek reported
+        performs comparably to OpenAI o1 on math, coding and reasoning benchmarks.
+      through: null
+    - description: OpenAI was reported in talks to raise up to $40B at a $300B valuation led by SoftBank (Jan 2025);
+        Safe Superintelligence, founded by former OpenAI researchers, raised $1B before releasing a product (Sep 2024).
+      through: null
+    - description: Reuters reported on Feb 7, 2025 that Ilya Sutskever's Safe Superintelligence, which had no product
+        or revenue, was in early talks to raise at a valuation of at least $20B, up from $5B when it raised $1B in Sep
+        2024; on Feb 17 Bloomberg reported it was raising more than $1B at a valuation above $30B, led by Greenoaks.
+      through: 2
+    market_changed_month: 1
+    tape_applied_through: 1
+    build_hours: 8061.8
+    build_allocation:
+    - product_id: customizable_ai_platform
+      target: General improvement (no build focus set)
+      share: 1.0
+    products_at_start:
+      customizable_ai_platform:
+        readiness: 0.05
+        quality: 1.0
+    changed_products: []

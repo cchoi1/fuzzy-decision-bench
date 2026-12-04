@@ -1,0 +1,596 @@
+schema_version: startup_replay_ground_truth_v1
+company: Harvey
+measurement_policy:
+  interpolate_missing_months: false
+  unknown_is_not_zero: true
+  field_level_source_required: true
+  arr_basis: 'Harvey reports ARR (recurring software licenses). The simulator''s arr is 12 x recurring revenue and every
+    opening and tape offer is recurring, so arr equals run_rate here. The one annualized-revenue figure (The Information,
+    Aug 2026: more than $350M annualized revenue, about $300M of it recurring) is scored on run_rate.'
+  valuation_basis: Reported valuations do not say pre- or post-money; they are scored as post-money (simulated pre-money
+    + amount).
+checkpoints:
+- step: 1
+  evaluation_month: 2025-01
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 300M at 3B, Sequoia in talks to lead
+    evidence: Bloomberg reported on Jan 16, 2025 that Sequoia was in talks to lead a $300M round valuing the company at
+      $3B (people familiar with the matter). Not a close.
+    confidence: reported
+    sources:
+    - url: https://news.bgov.com/us-law-week/legal-ai-startup-harvey-set-to-double-valuation-to-3-billion
+      published_at: '2025-01-16'
+    unscored_reason: no score.py metric for unmapped.fundraising_talks
+- step: 2
+  evaluation_month: 2025-02
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 300000000
+    evidence: Series D of $300M led by Sequoia, announced Feb 12, 2025.
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harvey-raises-series-d
+      published_at: '2025-02-12'
+    - url: https://fortune.com/2025/02/12/legal-ai-startup-harvey-300-million-series-d-funding-3-billion-valuation-sequoia/
+      published_at: '2025-02-12'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 3000000000
+    evidence: The Series D valued the company at $3B (not stated as pre or post).
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harvey-raises-series-d
+      published_at: '2025-02-12'
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 50000000
+    evidence: Fortune (Feb 12, 2025) reported the company had surpassed $50M ARR; the company said ARR grew 4x in 2024.
+    confidence: company_reported
+    sources:
+    - url: https://fortune.com/2025/02/12/legal-ai-startup-harvey-300-million-series-d-funding-3-billion-valuation-sequoia/
+      published_at: '2025-02-12'
+- step: 3
+  evaluation_month: 2025-03
+  factors: []
+- step: 4
+  evaluation_month: 2025-04
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 75000000
+    evidence: Reuters (May 14, 2025, via SiliconANGLE and Dataconomy) reported about $75M of annualized recurring revenue
+      as of April 2025, up from about $50M a few months earlier.
+    confidence: reported
+    sources:
+    - url: https://siliconangle.com/?p=701581
+      published_at: '2025-06-23'
+    - url: https://dataconomy.com/2025/06/24/ai-legal-assistant-harvey-now-valued-at-5b
+      published_at: '2025-06-24'
+  - metric: named_customers
+    source_path: named_customers
+    relation: approximate
+    value: 337
+    evidence: 337 legal clients in 53 countries as of April 2025 (Maginative, as cited by Contrary Research).
+    confidence: reported
+    sources:
+    - url: https://research.contrary.com/company/harvey
+- step: 5
+  evaluation_month: 2025-05
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: talks at about a 5B valuation
+    evidence: Reuters reported on May 14, 2025 that the company was in talks to raise at a $5B valuation (linked from Dataconomy's
+      Jun 24, 2025 article). Not a close.
+    confidence: reported
+    sources:
+    - url: https://dataconomy.com/2025/06/24/ai-legal-assistant-harvey-now-valued-at-5b
+      published_at: '2025-06-24'
+    unscored_reason: no score.py metric for unmapped.fundraising_talks
+- step: 6
+  evaluation_month: 2025-06
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 300000000
+    evidence: Series E of $300M co-led by Kleiner Perkins and Coatue, announced Jun 23, 2025.
+    confidence: company_reported
+    sources:
+    - url: https://harvey.ai/blog/harvey-raises-series-e
+      published_at: '2025-06-23'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 5000000000
+    evidence: The Series E was at a $5B valuation (not stated as pre or post).
+    confidence: company_reported
+    sources:
+    - url: https://harvey.ai/blog/harvey-raises-series-e
+      published_at: '2025-06-23'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 330
+    evidence: More than 330 law firms and other organizations in 50-plus countries, according to the company (SiliconANGLE,
+      Jun 23, 2025).
+    confidence: company_reported
+    sources:
+    - url: https://siliconangle.com/?p=701581
+      published_at: '2025-06-23'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: at_least
+    value: 340
+    evidence: SiliconANGLE (Jun 23, 2025), citing Fortune, described a more than 340-strong workforce that the company would
+      use the funding to double.
+    confidence: reported
+    sources:
+    - url: https://siliconangle.com/?p=701581
+      published_at: '2025-06-23'
+- step: 7
+  evaluation_month: 2025-07
+  factors: []
+- step: 8
+  evaluation_month: 2025-08
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 100000000
+    evidence: The company's three-year anniversary post (Aug 4, 2025) says it generates more than $100M ARR.
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harveys-three-year-anniversary
+      published_at: '2025-08-04'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 500
+    evidence: More than 500 customers in 54 countries, including 42% of AmLaw 100 firms (Aug 4, 2025).
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harveys-three-year-anniversary
+      published_at: '2025-08-04'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 350
+    evidence: '"Our team now includes 350 employees" (Aug 4, 2025).'
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harveys-three-year-anniversary
+      published_at: '2025-08-04'
+- step: 9
+  evaluation_month: 2025-09
+  factors:
+  - metric: unscored
+    source_path: unmapped.amlaw100_customers
+    relation: reported
+    value: 50
+    evidence: Q3 2025 recap (Sep 29, 2025) - 50 of the AmLaw 100 firms rely on the company; gross revenue retention 98%,
+      net dollar retention 167%.
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harveys-momentum-in-q3
+      published_at: '2025-09-29'
+    unscored_reason: no score.py metric for unmapped.amlaw100_customers
+- step: 10
+  evaluation_month: 2025-10
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 460
+    evidence: Fast Company (excerpted by beSpacific on Oct 28, 2025) - the company has 460 employees, 20% of them lawyers.
+    confidence: reported
+    sources:
+    - url: https://www.bespacific.com/?p=118430
+      published_at: '2025-10-28'
+    - url: https://www.fastcompany.com/91429116/harvey-openai-and-the-race-to-use-ai-to-revolutionize-big-law
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: 150M at 8B led by a16z
+    evidence: Bloomberg reported in late October 2025 that Andreessen Horowitz led a $150M round at about $8B; the company
+      declined to comment. Confirmed on Dec 4, 2025 as $160M (step 12).
+    confidence: reported
+    sources:
+    - url: https://news.bloomberglaw.com/bloomberg-government-news/andreessen-horowitz-backs-harvey-at-an-8-billion-valuation
+    unscored_reason: no score.py metric for unmapped.fundraising_talks
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 58390000
+    evidence: EUR 50M investment from EQT Growth, announced Oct 6, 2025 as an extension of the Series E at the $5B round;
+      no new valuation stated. Converted at the ECB reference rate of 1.1678 USD per EUR on 2025-10-06 (EUR 50M = $58.39M;
+      Bloomberg Law gave about $59M).
+    confidence: company_reported
+    sources:
+    - url: https://eqtgroup.com/news/harvey-announces-50-million-investment-from-eqt-growth-tapping-eqts-global-platform-to-accelerate-international-expansion-2025-10-06
+      published_at: '2025-10-06'
+    - url: https://news.bloomberglaw.com/financial-accounting/eqt-invests-in-legal-startup-harvey-to-fuel-international-growth
+      published_at: '2025-10-06'
+    - url: https://legaltechnology.com/harvey-raises-e50m-in-further-strategic-investment/
+      published_at: '2025-10-06'
+- step: 11
+  evaluation_month: 2025-11
+  factors:
+  - metric: named_customers
+    source_path: named_customers
+    relation: approximate
+    value: 700
+    evidence: TechCrunch (Nov 14, 2025) - the company claims 700 clients across 63 countries.
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/2025/11/14/inside-harvey-how-a-first-year-legal-associate-built-one-of-silicon-valleys-hottest-startups
+      published_at: '2025-11-14'
+- step: 12
+  evaluation_month: 2025-12
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 160000000
+    evidence: The company confirmed on Dec 4, 2025 a $160M investment led by Andreessen Horowitz; Bloomberg had reported
+      the deal as $150M in late October, so the close falls in Oct-Dec 2025 (the score's three-month round window).
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/andreessen-horowitz-leads-dollar160m-investment-in-harvey
+      published_at: '2025-12-04'
+    - url: https://techcrunch.com/2025/12/04/legal-ai-startup-harvey-confirms-8b-valuation
+      published_at: '2025-12-04'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 8000000000
+    evidence: The round valued the company at $8B (not stated as pre or post).
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/andreessen-horowitz-leads-dollar160m-investment-in-harvey
+      published_at: '2025-12-04'
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 190000000
+    evidence: ARR of $190M by the end of 2025, per the CEO on LinkedIn (TechCrunch, Feb 9, 2026); CNBC (Mar 25, 2026) dates
+      the same $190M "as of January". Scored at Dec 2025, the month it describes. Sacra estimates about $195M at end-2025
+      (third-party estimate; the CEO figure is kept).
+    confidence: company_reported
+    sources:
+    - url: https://techcrunch.com/?p=3091017
+      published_at: '2026-02-09'
+    - url: https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html
+      published_at: '2026-03-25'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 1000
+    evidence: The company's 2025 Year in Review, cited in its Jan 21, 2026 post, says it surpassed 1,000 customers in 60
+      countries.
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/en-US/blog/hexus-joins-harvey
+      published_at: '2026-01-21'
+- step: 13
+  evaluation_month: 2026-01
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 560
+    evidence: Irish Times (Jan 6, 2026) - the company now employs around 560 people worldwide.
+    confidence: reported
+    sources:
+    - url: https://www.irishtimes.com/business/2026/01/06/harvey-to-open-irish-office-as-it-seeks-further-growth
+      published_at: '2026-01-06'
+- step: 14
+  evaluation_month: 2026-02
+  factors:
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: about 200M at 11B
+    evidence: Forbes (via TechCrunch, Feb 9, 2026) reported talks to raise about $200M at an $11B valuation led by Sequoia
+      and GIC; the company declined to comment.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/?p=3091017
+      published_at: '2026-02-09'
+    unscored_reason: no score.py metric for unmapped.fundraising_talks
+- step: 15
+  evaluation_month: 2026-03
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 200000000
+    evidence: $200M co-led by GIC and Sequoia, announced Mar 25, 2026.
+    confidence: company_reported
+    sources:
+    - url: https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html
+      published_at: '2026-03-25'
+    - url: https://techcrunch.com/?p=3105952
+      published_at: '2026-03-25'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 11000000000
+    evidence: The round valued the company at $11B (not stated as pre or post).
+    confidence: company_reported
+    sources:
+    - url: https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html
+      published_at: '2026-03-25'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 1000000000
+    evidence: TechCrunch (Mar 25, 2026) - total raised is more than $1B.
+    confidence: reported
+    sources:
+    - url: https://techcrunch.com/?p=3105952
+      published_at: '2026-03-25'
+  - metric: named_customers
+    source_path: named_customers
+    relation: approximate
+    value: 1300
+    evidence: More than 100,000 lawyers across 1,300 organizations, according to a company release (CNBC, Mar 25, 2026).
+    confidence: company_reported
+    sources:
+    - url: https://www.cnbc.com/2026/03/25/legal-ai-startup-harvey-raises-200-million-at-11-billion-valuation.html
+      published_at: '2026-03-25'
+- step: 16
+  evaluation_month: 2026-04
+  factors: []
+- step: 17
+  evaluation_month: 2026-05
+  factors: []
+- step: 18
+  evaluation_month: 2026-06
+  factors:
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 300000000
+    evidence: The CEO, interviewed for the Sourcery newsletter (Jun 16, 2026), said the company was passing $300M ARR that
+      month.
+    confidence: company_reported
+    sources:
+    - url: https://www.sourcery.vc/p/breaking-11b-harvey-hits-300m-arr
+      published_at: '2026-06-16'
+  - metric: named_customers
+    source_path: named_customers
+    relation: approximate
+    value: 2000
+    evidence: About 2,000 customers, per the same interview (Jun 16, 2026); in-house corporate legal teams were 42% of revenue.
+    confidence: company_reported
+    sources:
+    - url: https://www.sourcery.vc/p/breaking-11b-harvey-hits-300m-arr
+      published_at: '2026-06-16'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 960
+    evidence: Roughly 960 employees across 12 offices (Sourcery, Jun 16, 2026; "nearly 1K" in the author's post).
+    confidence: reported
+    sources:
+    - url: https://www.sourcery.vc/p/breaking-11b-harvey-hits-300m-arr
+      published_at: '2026-06-16'
+- step: 19
+  evaluation_month: 2026-07
+  factors:
+  - metric: unscored
+    source_path: unmapped.acquisition_by_company
+    relation: reported
+    value: Benchmark (asset-management decision platform, under 10 people; terms undisclosed)
+    evidence: Harvey bought Benchmark, its third acquisition of 2026 (Artificial Lawyer, Jul 16, 2026). v11 has no acquire
+      action.
+    confidence: press_named
+    sources:
+    - url: https://artificiallawyer.com/2026/07/16/harvey-buys-benchmark-asset-management-startup
+      published_at: '2026-07-16'
+    unscored_reason: no score.py metric for unmapped.acquisition_by_company (context)
+- step: 20
+  evaluation_month: 2026-08
+  factors:
+  - metric: run_rate
+    source_path: financials.annualized_revenue_run_rate
+    relation: at_least
+    value: 350000000
+    evidence: The Information (Aug 8, 2026, as summarized by AI Weekly) - more than $350M annualized revenue, about $300M
+      of it recurring.
+    confidence: reported
+    sources:
+    - url: https://aiweekly.co/alerts/harvey-nears-500m-round-at-155b-lightspeed-circling
+      published_at: '2026-08-08'
+  - metric: arr
+    source_path: financials.arr
+    relation: approximate
+    value: 300000000
+    evidence: About $300M ARR, up from roughly $190M at the end of 2025 (The Information via AI Weekly, Aug 8, 2026).
+    confidence: reported
+    sources:
+    - url: https://aiweekly.co/alerts/harvey-nears-500m-round-at-155b-lightspeed-circling
+      published_at: '2026-08-08'
+  - metric: unscored
+    source_path: unmapped.fundraising_talks
+    relation: reported
+    value: at least 500M at 15.5B
+    evidence: The Information reported talks to raise at least $500M at a $15.5B valuation, Lightspeed circling as lead
+      (Aug 8, 2026).
+    confidence: reported
+    sources:
+    - url: https://aiweekly.co/alerts/harvey-nears-500m-round-at-155b-lightspeed-circling
+      published_at: '2026-08-08'
+    unscored_reason: no score.py metric for unmapped.fundraising_talks
+- step: 21
+  evaluation_month: 2026-09
+  factors:
+  - metric: round_amount
+    source_path: cap_table.rounds[].amount
+    relation: approximate
+    value: 550000000
+    evidence: $550M co-led by Diffusion and Lightspeed, announced Sep 9, 2026.
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence
+      published_at: '2026-09-09'
+    - url: https://www.abajournal.com/news/article/harvey-raises-550-million-in-latest-round-of-funding
+      published_at: '2026-09-10'
+  - metric: round_post_money
+    source_path: cap_table.rounds[].post_money
+    relation: approximate
+    value: 15500000000
+    evidence: $15.5B valuation per the company (Sep 9, 2026); Bloomberg and Crypto Briefing reported $15.6B. Not stated
+      as pre or post.
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence
+      published_at: '2026-09-09'
+    - url: https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/
+      published_at: '2026-09-09'
+  - metric: cumulative_raised
+    source_path: financials.cumulative_capital_raised
+    relation: at_least
+    value: 1500000000
+    evidence: Total funding exceeds $1.5B (Crypto Briefing, Sep 9, 2026).
+    confidence: reported
+    sources:
+    - url: https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/
+      published_at: '2026-09-09'
+  - metric: arr
+    source_path: financials.arr
+    relation: at_least
+    value: 400000000
+    evidence: ARR has surpassed $400M (Crypto Briefing and Entrepreneur Loop, Sep 9-10, 2026; no primary company statement
+      found). Sacra estimates the $400M crossing in Aug 2026; The Information put Aug 2026 at about $300M recurring and
+      more than $350M run rate, so Aug vs Sep is uncertain. Value unchanged.
+    confidence: reported
+    sources:
+    - url: https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/
+      published_at: '2026-09-09'
+    - url: https://entrepreneurloop.com/harvey-ai-valuation-15-5b/
+      published_at: '2026-09-10'
+  - metric: named_customers
+    source_path: named_customers
+    relation: at_least
+    value: 3000
+    evidence: More than 3,000 organizational customers; about 80% of the AmLaw 100 (Crypto Briefing, Sep 9, 2026; the company's
+      post says 80% of AmLaw 100 firms).
+    confidence: reported
+    sources:
+    - url: https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/
+      published_at: '2026-09-09'
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 1500
+    evidence: Boston Globe (Oct 1, 2026, the day after the window) - the company has 1,500 employees. Taken as the end of
+      September 2026 headcount.
+    confidence: reported
+    sources:
+    - url: https://www.bostonglobe.com/2026/10/01/business/harvey-ai-boston-office/
+      published_at: '2026-10-01'
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Independent and operating; raised a $550M round on Sep 9, 2026.
+    confidence: company_reported
+    sources:
+    - url: https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence
+      published_at: '2026-09-09'
+  - metric: unscored
+    source_path: unmapped.acquisition_by_company
+    relation: reported
+    value: Guardrails AI (terms undisclosed)
+    evidence: Harvey acquired Guardrails AI, its fourth acquisition of 2026 (Dealroom relaying the announcement, Sep 9,
+      2026).
+    confidence: press_named
+    sources:
+    - url: https://dealroom.co/news/149921-harvey-acquires-guardrails-ai-in-its-fourth-deal-of-2026/
+      published_at: '2026-09-09'
+    unscored_reason: no score.py metric for unmapped.acquisition_by_company (context; aggregator relay)
+- step: 22
+  evaluation_month: 2026-10
+  factors:
+  - metric: total_headcount
+    source_path: team.headcount_by_function
+    relation: approximate
+    value: 1500
+    evidence: Boston Globe (Oct 1, 2026) - the company has 1,500 employees. Also scored at Sep 2026 (step 21).
+    confidence: press_named
+    sources:
+    - url: https://www.bostonglobe.com/2026/10/01/business/harvey-ai-boston-office/
+      published_at: '2026-10-01'
+    scoring_note: scored from 2026-11-12 (tape extended to 2026-11; was unscored pending the extension, gt_update_20261112)
+  - metric: unscored
+    source_path: unmapped.arr_single_source
+    relation: at_least
+    value: 400000000
+    evidence: The Sourcery newsletter (Oct 14, 2026, CEO/President interview series) gives more than $400M ARR; the summary
+      does not tie the figure to a speaker. Single source, relayed.
+    confidence: press_named
+    sources:
+    - url: https://www.teahose.com/newsletter/Sourcery%20Newsletter/BREAKING_%20Harvey%20x%20Sourcery
+      published_at: '2026-10-14'
+    unscored_reason: single-source newsletter figure not tied to a speaker (scoring policy 2026-11-12)
+  - metric: unscored
+    source_path: unmapped.named_customer_count
+    relation: at_least
+    value: 3500
+    evidence: Same newsletter (Oct 14, 2026) - 3,500+ customers, up from nearly 2,000 at the May recording. Single source,
+      relayed.
+    confidence: press_named
+    sources:
+    - url: https://www.teahose.com/newsletter/Sourcery%20Newsletter/BREAKING_%20Harvey%20x%20Sourcery
+      published_at: '2026-10-14'
+    unscored_reason: single-source newsletter figure (scoring policy 2026-11-12)
+  - metric: unscored
+    source_path: unmapped.acquisition_by_company
+    relation: reported
+    value: Aida (search/ML team; terms undisclosed)
+    evidence: Harvey bought Aida, its fifth acquisition of 2026 (Artificial Lawyer, Oct 29, 2026).
+    confidence: press_named
+    sources:
+    - url: https://artificiallawyer.com/2026/10/29/harvey-buys-aida-5th-purchase-in-2026
+      published_at: '2026-10-29'
+    unscored_reason: no score.py metric for unmapped.acquisition_by_company (context)
+- step: 23
+  evaluation_month: 2026-11
+  factors:
+  - metric: unscored
+    source_path: unmapped.ipo_talks
+    relation: reported
+    value: preliminary IPO talks with Latham & Watkins; no listing imminent
+    evidence: Business Insider (Nov 5, 2026, two people familiar) reported early talks about going public; Harvey declined
+      to comment. The same piece names a first CRO, Steve Zad (ex-Rubrik).
+    confidence: press_anonymous
+    sources:
+    - url: https://dnyuz.com/2026/11/05/legal-ai-startup-harvey-has-held-early-talks-about-an-ipo/
+      published_at: '2026-11-05'
+    - url: https://letsdatascience.com/news/harvey-reportedly-held-early-ipo-talks-with-latham-watkins-ad79795d
+      published_at: '2026-11-05'
+    unscored_reason: talks are never a closed event; no score.py metric for unmapped.ipo_talks
+  - metric: status
+    source_path: company_status.status
+    relation: exact
+    value: operating
+    evidence: Independent and operating through 2026-11-12; acquirer (five deals in 2026) and in early IPO talks. No new
+      round, layoffs or sale found.
+    confidence: press_anonymous
+    sources:
+    - url: https://artificiallawyer.com/2026/10/29/harvey-buys-aida-5th-purchase-in-2026
+      published_at: '2026-10-29'
+    - url: https://dnyuz.com/2026/11/05/legal-ai-startup-harvey-has-held-early-talks-about-an-ipo/
+      published_at: '2026-11-05'
+    scoring_note: scored from 2026-11-12 (tape extended to 2026-11; was unscored pending the extension, gt_update_20261112)

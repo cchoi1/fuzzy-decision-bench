@@ -1,0 +1,403 @@
+schema_version: startup_replay_package_v1
+company: Harvey
+split: test_before_cutoff
+opening_month: 2024-12
+opening_cutoff_date: '2024-12-31'
+rows: 23
+input_provenance:
+- field: financials.cash
+  tag: judgment
+  basis: $150M of $206M raised; burn undisclosed (declared range $100-180M)
+- field: offers.offer_legal_ai_platform_enterprise.price (per-account price)
+  tag: hindsight
+  basis: $17,744.68 per account = $4.17M / 235 (revenue and customer counts) (J3-5)
+- field: offers.offer_legal_ai_platform_enterprise.price (seat split)
+  tag: judgment
+  basis: about 177 seats at an assumed $100 a seat (bound $70-140 from $50M ARR over 30-60k users) (J3-5; kept by F-9)
+- field: offers.offer_legal_ai_platform_enterprise.monthly_revenue
+  tag: hindsight
+  basis: $50.04M ARR end-2024 (Sacra 2025-01-26; CEO via Fortune 2025-02-12)
+- field: offers.offer_legal_ai_platform_enterprise.paying_customers
+  tag: hindsight
+  basis: 235 customers (company 2024 Year in Review; Fortune 2025-02-12)
+- field: offers.offer_legal_ai_platform_enterprise.gross_margin
+  tag: judgment
+  basis: 0.6; inference costs undisclosed (range 0.4-0.75)
+- field: offers.offer_legal_ai_platform_enterprise funnel (win, churn, referral, expansion, lead_rate)
+  tag: rule
+  basis: port sold-motion seeds; new customers reproduce 2024 growth 40 -> 235
+- field: offers[0].new_customers (opening)
+  tag: rule
+  basis: 'opening flow identity: 203 customers a month earlier (financial_history age 27) + 34 new - 2 churned = 235 (R10-9;
+    was 39); revenue_growth_3m 0.0592 unchanged (engine 3-month compound monthly rate)'
+- field: team.headcount (opening)
+  tag: judgment
+  basis: total 170 ASSUMED from 82 (Mar 2024, plan to double) and Jul 2024 'doubled since December' (J3-6)
+- field: team.average_salary / tape salary_offer
+  tag: judgment
+  basis: $210k / $170k / $140k cash; unsourced
+- field: people.*.annual_salary, equity_fraction
+  tag: judgment
+  basis: founders $200k, 0.21 each; unsourced
+- field: cap_table.rounds and preference stack
+  tag: contemporaneous
+  basis: seed $5M, A $21M, B $80M, C $100M at $1.5B (company, Contrary)
+- field: plan.founder_focus (opening and tape rows 5, 11, 14, 18)
+  tag: judgment
+  basis: founder-focus rule (principle 6); no source
+- field: plan.marketing_spend / product_spend (opening)
+  tag: judgment
+  basis: $0.8M / $2.0M a month; unsourced
+- field: plan.build_focus (opening)
+  tag: contemporaneous
+  basis: Series C plans (company 2024-07-23)
+- field: tape row 1 start_process amount $300M
+  tag: contemporaneous
+  basis: Bloomberg 2025-01-16 talks ($300M at $3B)
+- field: tape row 5 start_process amount $300M
+  tag: hindsight
+  basis: Series E close (company 2025-06-23); Reuters 2025-05-14 talks
+- field: tape row 9 start_process amount $58.39M, accept_at 0
+  tag: hindsight
+  basis: EQT Growth EUR 50M extension (2025-10-06), ECB 1.1678
+- field: tape row 10 start_process amount $160M, accept_at 0
+  tag: hindsight
+  basis: company 2025-12-04 ($160M); Bloomberg late Oct 2025 ($150M, a16z lead)
+- field: tape row 14 start_process amount $200M
+  tag: contemporaneous
+  basis: Forbes via TechCrunch 2026-02-09 talks; CNBC 2026-03-25 close
+- field: tape row 20 start_process amount $550M
+  tag: hindsight
+  basis: company 2026-09-09; The Information 2026-08-08 'at least $500M'
+- field: tape raise timing (start and accept rows)
+  tag: hindsight
+  basis: first talks report and announced close months (source_assumptions, Raise timing)
+- field: tape headcount_target rows 1, 5, 9, 14, 18
+  tag: hindsight
+  basis: reported headcount path minus founders (>340, 460, 560, 960, 1,500) (J3-5)
+- field: tape headcount_target row 11 (758)
+  tag: rule
+  basis: midpoint of the 560 (Jan 2026) -> 960 (Jun 2026) hindsight anchors, minus founders (J3-5)
+- field: tape headcount_target function mix
+  tag: judgment
+  basis: opening function shares; no source split
+- field: tape marketing_spend / product_spend steps
+  tag: rule
+  basis: opening non-payroll ratio per planned head
+- field: tape row 6 pursue_customer (data partnership)
+  tag: contemporaneous
+  basis: LexisNexis alliance announced 2025-06-18; terms are the judges' neutral proposal wording (J3-1)
+- field: tape ask_valuation rows 1, 5, 10, 14, 20 ($2.7B, $4.7B, $7.84B, $10.8B, $14.95B pre)
+  tag: rule
+  basis: 'DECISIONS_BRIEF rule 1: reported valuation read as post-money minus the amount. Reports: $3B (Bloomberg 2025-01-16
+    talks), $5B (Reuters 2025-05-14 talks), $8B (Bloomberg late Oct 2025), $11B (Forbes 2026-02-09 talks), $15.5B (The Information
+    2026-08-08 talks; company 2026-09-09) (F-3)'
+- field: tape row 6 build_focus (authoritative-law research and motion-drafting workflows 0.7 + reliability 0.3, rows 6-14)
+  tag: judgment
+  basis: conversion convention (row goal 0.7 + standing reliability 0.3); no source gives a build split, so the agentic
+    target is not re-added (F-1, judgment (agent)). Target text worded neutrally (R10-6), so it no longer presupposes the
+    alliance (licensed content, co-developed workflows), consistent with the neutral pursuit terms (J3-1, F-8).
+- field: tape product_spend per planned head (incl. $0.5M hosting at the opening)
+  tag: rule
+  basis: opening ratio; hosting share and inference cost unsourced, no double count established against gross margin 0.6
+    (F-2)
+- field: tape build_focus rows 2, 6, 15
+  tag: contemporaneous
+  basis: company 2025-02-12; alliance 2025-06-18; CNBC 2026-03-25
+- field: tape row 9 investment_case
+  tag: hindsight
+  basis: 'EQT release 2025-10-06 (after row 9): international expansion'
+- field: team.headcount function split (opening)
+  tag: judgment
+  basis: 79 / 71 / 18; unsourced
+- field: cap_table fractions (founders 0.42, employees 0.15, investors 0.43)
+  tag: judgment
+  basis: unsourced; stage anchors
+- field: products.legal_ai_platform.effective_hours
+  tag: rule
+  basis: readiness 0.9 x difficulty 40,000 (LAT-1 values)
+- field: tape row 1 investment_case
+  tag: hindsight
+  basis: Series D announcement (company 2025-02-12)
+- field: tape row 5 investment_case
+  tag: hindsight
+  basis: Series E announcement (company 2025-06-23)
+- field: tape row 10 investment_case
+  tag: hindsight
+  basis: company 2025-12-04
+- field: tape row 14 investment_case
+  tag: hindsight
+  basis: use of funds (CNBC 2026-03-25)
+- field: tape row 20 investment_case
+  tag: hindsight
+  basis: company 2026-09-09
+- field: strategy.business_strategy
+  tag: contemporaneous
+  basis: company 2024-07-23 and earlier
+- field: people.*.background
+  tag: contemporaneous
+  basis: TechCrunch 2022-11-23 (genericized); President's 2017 co-authored regularization paper with a pioneering neural-network
+    researcher from arXiv:1701.06548 (2017-01-23) (opening audit OA-2)
+- field: people.*.background (CEO's about one year as an associate before founding)
+  tag: hindsight
+  basis: TechCrunch 2025-11-14 (pre-opening event, later source; amendment 2026-11-27; OA-6; split R10-5)
+- field: customer_groups.enterprise.description (mid-2024 customers clause)
+  tag: contemporaneous
+  basis: TechCrunch 2024-07-23 (Series C) names Allen & Overy, Macfarlanes, Ashurst, CMS, Reed Smith and PwC as customers;
+    genericized (opening audit OA-3)
+- field: financial_history
+  tag: rule
+  basis: geometric interpolation between anchors; burn formula; cash rolled back from the opening
+- field: financial_history anchor ARR $12.5M Dec 2023
+  tag: rule
+  basis: x4 back from the Jul 2024 tripling (J3-6)
+- field: financial_history anchors ARR tripling Jul 2024; headcount 82 Mar 2024
+  tag: contemporaneous
+  basis: company 2024-07-23; Bloomberg Law 2024-03-11 (J3-6)
+- field: financial_history anchor ARR level $37.5M Jul 2024
+  tag: rule
+  basis: 3 x the $12.5M Dec 2023 anchor (the reported tripling applied to the x4 rule level; J3-6, R10-5)
+- field: financial_history anchor customers 40 (Dec 2023)
+  tag: hindsight
+  basis: company 2024 recap (J3-6)
+- field: customer_groups.enterprise.tam_annual_usd (5e9)
+  tag: judgment
+  basis: rubric 0db73e058c3a pre-audit medians (latents/out/harvey_superseded_20261127_preOA), kept by OA-LAT (R10-4)
+- field: customer_groups.enterprise.sales_cycle_months (6)
+  tag: judgment
+  basis: rubric 0db73e058c3a pre-audit medians (latents/out/harvey_superseded_20261127_preOA), kept by OA-LAT (R10-4)
+- field: customer_groups.enterprise.decisions_per_seller (4)
+  tag: judgment
+  basis: rubric 0db73e058c3a pre-audit medians (latents/out/harvey_superseded_20261127_preOA), kept by OA-LAT (R10-4)
+- field: _private.group_accounts.enterprise (20,000)
+  tag: judgment
+  basis: rubric 0db73e058c3a pre-audit medians (latents/out/harvey_superseded_20261127_preOA), kept by OA-LAT (R10-4)
+- field: products.legal_ai_platform.difficulty_hours
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 20000.0)'
+- field: products.legal_ai_platform.quality
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.3)'
+- field: products.legal_ai_platform.readiness
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.founder_reputation
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.0)'
+- field: team.morale
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.05)'
+- field: team.strength.engineering_and_product
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.1)'
+- field: team.strength.go_to_market
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.15)'
+- field: team.strength.operations_and_admin
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters (spread 0.2)'
+- field: people.founder_ceo.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.35; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+- field: people.founder_president.skills
+  tag: judgment
+  basis: 'rubric 0db73e058c3a: median of 3 blinded raters, eight named skill keys (spread 0.3; LAT-2), re-rated by OA-LAT
+    2026-11-27'
+input_determined_checkpoints:
+- step: 2
+  metric: round_amount
+  input: row 1 ask $300M = the Series D
+  kind: determined
+- step: 6
+  metric: round_amount
+  input: row 5 ask $300M = the Series E
+  kind: determined
+- step: 10
+  metric: round_amount
+  input: row 9 ask $58.39M = the EUR 50M extension; closes at step 9 or 10 (accept_at 0 from row 9); the amount is determined
+    either way
+  kind: determined
+- step: 12
+  metric: round_amount
+  input: row 10 ask $160M = the a16z-led round (row 9 extension also in the Oct-Dec window)
+  kind: determined
+- step: 15
+  metric: round_amount
+  input: row 14 ask $200M = the Mar 2026 round
+  kind: determined
+- step: 21
+  metric: round_amount
+  input: row 20 ask $550M = the Sep 2026 round
+  kind: determined
+- step: 2
+  metric: round_post_money
+  input: row 1 ask $2.7B pre + $300M = $3B post (the Series D)
+  kind: determined
+- step: 6
+  metric: round_post_money
+  input: row 5 ask $4.7B pre + $300M = $5B post (the Series E)
+  kind: determined
+- step: 12
+  metric: round_post_money
+  input: row 10 ask $7.84B pre + $160M = $8B post
+  kind: determined
+- step: 15
+  metric: round_post_money
+  input: row 14 ask $10.8B pre + $200M = $11B post
+  kind: determined
+- step: 21
+  metric: round_post_money
+  input: row 20 ask $14.95B pre + $550M = $15.5B post
+  kind: determined
+- step: 15
+  metric: cumulative_raised
+  input: opening $206M + asks through row 14 ($1,018.39M) = $1,224.39M vs at least $1B
+  kind: determined
+- step: 21
+  metric: cumulative_raised
+  input: opening $206M + all six asks = $1,774.39M vs at least $1.5B
+  kind: determined
+- step: 6
+  metric: total_headcount
+  input: row 1 target 338 + 2 founders = 340 (at_least 340)
+  kind: input_capped
+- step: 8
+  metric: total_headcount
+  input: row 5 target 458 + 2 (cap above the 350 report)
+  kind: input_capped
+- step: 10
+  metric: total_headcount
+  input: row 9 target 558 + 2 (row 5 target 460 = the report)
+  kind: input_capped
+- step: 13
+  metric: total_headcount
+  input: row 11 target 758 + 2 (row 9 target 560 = the report)
+  kind: input_capped
+- step: 18
+  metric: total_headcount
+  input: row 18 target 1,498 + 2 = 1,500 applies from this month (no open raise); the 958 target applied before it
+  kind: input_capped
+- step: 21
+  metric: total_headcount
+  input: row 18 target 1,498 + 2 = 1,500
+  kind: input_capped
+- step: 22
+  metric: total_headcount
+  input: row 18 target 1,498 + 2 = 1,500
+  kind: input_capped
+opening_assumptions:
+  clock: company age 28 at the end of Dec 2024 (age 0 = Aug 2022). Row k = calendar month 2024-12 + k; checkpoint k is that
+    month (row 1 = Jan 2025, row 21 = Sep 2026).
+  founders: 'CEO (go_to_market) and President (engineering_and_product); backgrounds from TechCrunch 2022-11-23, names and
+    prior employers left out (round 1: the President''s three named labs were genericized); equity 0.21 each (founders 0.42,
+    unsourced); salary $200k each (ASSUMED).'
+  founder_reputation: 0.85, set by the frozen rubric, OA-LAT rerun 2026-11-27 (supersedes the pre-audit 0.55); not a proposer
+    input.
+  team: '168 staff: 79 engineering and product, 71 go-to-market, 18 operations (170 with founders; ASSUMED from 82 in Mar
+    2024 with a goal to double by end-2024, and the Jul 2024 ''headcount doubled since December''); cash salaries $210k
+    / $170k / $140k (ASSUMED); strength 0.75 / 0.75 / 0.6 and morale 0.8 (rubric, LAT-1).'
+  product: one platform product, difficulty 40,000 hours, readiness 0.9, quality 1.7 (rubric, LAT-1; generally available
+    since 2023); effective_hours 36,000 = readiness x difficulty (rule; round 2, J2-1).
+  offer: one sold enterprise offer, per_seat, priced per customer account at $17,744.68 a month (= opening revenue per account,
+    $4.17M / 235; round 2, J2-4), which is about 177 seats at an assumed $100 a seat a month (bound $70-140 from $50M ARR
+    over 30-60k users; the per-account range follows from revenue / customers); 235 paying customers (company 2024 recap),
+    $4.17M a month total = $50.04M ARR (Sacra estimate 2025-01-26; CEO 'surpassed $50M' 2025-02-12); gross margin 0.6 (ASSUMED);
+    funnel seeds win 0.2, churn 0.01, referral 0.01, expansion 0.01 with new customers reproducing 2024 growth 40 -> 235;
+    opening new_customers 34 so that 203 + 34 - 2 = 235 (R10-9, rule). Both revenue and customer sources are dated after
+    the opening but describe it.
+  financial_history: '12 months (Dec 2023 - Nov 2024) interpolated geometrically: ARR $12.5M (Dec 2023, = x4 rule) -> $37.5M
+    (Jul 2024, tripled) -> $50M; headcount 61 -> 82 (Mar 2024) -> 122 (Jul) -> 170; customers 40 -> 235; cash rolled back
+    from the end-Dec $150M (one month''s $3.708M burn added at age 27; round 2, J2-10) with the $100M Series C in Jul 2024;
+    burn = heads x (loaded pay + non-payroll per head + overhead) - 0.6 x revenue.'
+  cash: $150M (ASSUMED) of $206M raised.
+  cap_table: series_c; rounds seed $5M (age 3), A $21M (age 8), B $80M at $635M pre (age 16), C $100M at $1.4B pre (age
+    23); preference stack $206M; last post-money $1.5B; investors 0.43, pool 0.15 (ASSUMED).
+  plan: 'founder focus {''build'': 0.15, ''sell'': 0.3, ''raise'': 0.1, ''recruit'': 0.15}, leaving 0.3 to run a 170-person
+    company (founder-focus rule below; judgment); build focus from the Series C plans (company 2024-07-23: expand products
+    and integrations; curate data and train domain models) plus a standing reliability target; headcount targets = current
+    staff; marketing $0.8M, product spend $2.0M a month (ASSUMED). team.build_hours and seller_ftes recomputed for the new
+    focus (20,547.2 h; 107.1 FTEs).'
+  market: climate selective, heat in_favor at the opening (calendar); the Dec 2024 RFT program and FOMC events are active;
+    competitor summary names pre-opening incumbents only, no figures.
+source_assumptions:
+- 'Month convention: row k is calendar month 2024-12 + k (row 1 = 2025-01, row 21 = 2026-09); checkpoint k is that month.'
+- 'Opening revenue: $4.17M a month ($50.04M ARR), all recurring per-seat licenses. No dollar ARR was published by the opening;
+  the figure is the end-of-2024 ARR from Sacra (estimate, published 2025-01-26) and the CEO''s "surpassed $50M" (Fortune,
+  2025-02-12). Both are dated after the opening but describe the opening month, as the Cursor package uses post-opening
+  reports of its opening revenue. Pre-opening anchor: ARR tripled Dec 2023 -> Jul 2024 (company, 2024-07-23).'
+- 'Opening customers: 235 (company 2024 Year in Review, undated PDF; Fortune 2025-02-12: "from 40 customers to 235 customers
+  in 42 countries" in 2024). Same post-opening-source caveat. Revenue per account $17.7k a month.'
+- 'Price: $17,744.68 per customer account a month (offer price is per customer; customer_unit company), = opening revenue
+  per account. Underlying assumption: $100 per seat per month (not published) x about 177 seats per account. Bounded by
+  $50M ARR over "tens of thousands" of daily users (company, Jul 2024): 30-60k seats -> $70-140 a seat a month; 2026 third-party
+  trackers quote list prices of $1,000-1,200 a seat a month for small firms (not used: undated, small-firm list prices,
+  inconsistent with the ARR per user). The CEO said pricing is "mostly seats" (TechCrunch, 2025-11-14).'
+- 'Opening team 170 (2 founders + 168 staff): 80 engineering and product (president included), 72 go-to-market (CEO, sales,
+  legal engineers, customer success), 18 operations. Bounds: 82 employees in March 2024 with a stated plan to double by
+  end-2024 (Bloomberg Law 2024-03-11 via Wikipedia) and headcount doubled Dec 2023 -> Jul 2024 (company); more than 340
+  in June 2025. The function split is unsourced.'
+- 'Pay: cash salaries $210k engineering, $170k go-to-market, $140k operations (loaded x1.2: $252k / $204k / $168k); founders
+  $200k cash. Unsourced.'
+- 'Opening cash $150M of $206M raised (seed $5M Nov 2022, A $21M Apr 2023, B $80M at $715M Dec 2023, C $100M at $1.5B Jul
+  2024). Burn is undisclosed; $150M assumes about $56M spent over 28 months. Cap table: founders 0.42, pool 0.15, investors
+  0.43 (unsourced; stage anchors).'
+- Opening non-payroll spend $3.2M a month (product and research $1.5M, hosting $0.5M, sales and marketing $0.8M, G&A $0.4M;
+  the port drops G&A, which per-employee overhead covers). Unsourced; gross margin 0.6 unsourced (model-inference costs
+  are not disclosed).
+- 'Founder reputation: 0.85, set by the frozen rubric from blinded ratings, OA-LAT rerun 2026-11-27 (supersedes the pre-audit
+  0.55).'
+- 'Raise amounts (principle 1): each ask is the round the company raised. Series D row 1 $300M (Bloomberg 2025-01-16 reported
+  $300M at $3B in talks: contemporaneous); Series E row 5 $300M (Reuters 2025-05-14 talks at $5B; amount from the Jun 23
+  close); Series E extension row 9 EUR 50M = $58.39M (EQT 2025-10-06; ECB 1.1678); row 10 $160M (Bloomberg late Oct 2025:
+  $150M led by a16z; company 2025-12-04: $160M; the company figure is used); row 14 $200M (Forbes 2026-02-09 talks; CNBC
+  2026-03-25 close); row 20 $550M (The Information 2026-08-08: at least $500M at $15.5B; company 2026-09-09: $550M). Ask
+  valuations (rule 1, F-3): reported valuation as post-money minus the amount ($2.7B, $4.7B, $7.84B, $10.8B, $14.95B pre);
+  the post-money checkpoints become input-determined. The Series E extension passes none (no valuation reported). The amounts
+  decide the round_amount and cumulative_raised checkpoints (input_determined_checkpoints).'
+- 'Raise timing: each start is in the month talks were first reported (Jan 2025, May 2025, Feb 2026, Aug 2026) and each
+  accept in the announced close month (Feb 2025, Jun 2025, Mar 2026, Sep 2026). The Series E extension (announced Oct 6,
+  2025) starts in Sep 2025 with accept_at 0, so it closes in Sep or Oct. The $8B round has no clear close month (Bloomberg
+  reported it in late Oct 2025, the company confirmed it Dec 4), so it starts in Oct 2025 with accept_at 0; v11 allows one
+  process at a time, so it opens once the extension ends.'
+- 'Hiring (principle 1): non-founder targets follow the reported headcount path: >340 (Jun 2025, Fortune via SiliconANGLE),
+  350 (company, 2025-08-04), 460 (Fast Company, Oct 2025), 560 (Irish Times, 2026-01-06), 960 (Sourcery, 2026-06-16), 1,500
+  (Boston Globe, 2026-10-01). Each target is the next report minus two founders, set on the row whose raise funds it, a
+  few months ahead; Jan -> Jun 2026 is split in two steps (758, then 958). Split by the opening function shares (unsourced).
+  The Jun 2025 ''double'' plan (680) is above the reported path until about Apr 2026 and is not used. Every headcount checkpoint
+  is input_capped.'
+- 'Spend rule: non-payroll spend per planned head held at the opening ratio ($11.76k product, $4.71k marketing a month),
+  set on the hiring rows; run.py FundingGate holds each step-up set during a raise until it closes.'
+- 'Management text (principle 2): row-2 goal from the Series D plans (company, 2025-02-12: scale agentic workflows, integrated
+  enterprise use cases); row-6 partnership and goal from the LexisNexis alliance (announced 2025-06-18; RELX''s venture
+  arm invested in the Series D); row-9 extension case from the EQT release (2025-10-06: international expansion); row-15
+  goal from the use of funds (CNBC 2026-03-25: expand AI agents, grow embedded legal engineering teams). Investment cases
+  state no price and no outcome.'
+- 'No named-customer pursuits: the customer count is in the hundreds to thousands and grows through the sold funnel; individually
+  announced logos (e.g. Q3 2025 recap) were all reported after signing.'
+- 'Founder focus (principle 6; judgment): the running share rises with the planned team (0.3 at 170-340 heads, 0.4 to 560,
+  0.45 to 760, 0.5 to 960, 0.55 at 1,500). No source gives founder time; the CEO''s public role (sales to law firms, fundraising)
+  keeps sell as the largest share.'
+source_approximations:
+- Valuations are scored as post-money; sources do not say pre or post.
+- The $190M ARR is scored at Dec 2025 ("by end of 2025", CEO via TechCrunch); CNBC dates it "as of January" 2026.
+- The Boston Globe 1,500 headcount (Oct 1, 2026) is scored at Sep 2026.
+- Sep 2026 ARR (>$400M) and >3,000 customers come from secondary coverage of the round with no primary company statement.
+source_not_encodable:
+- Acquisitions (four in 2026 by Sep 9, including Hexus in Jan 2026 and Guardrails AI in Sep 2026); v11 has no acquire action.
+- Office openings (London 2024, Sydney 2025, Toronto, Dublin Mar 2026, Paris May 2026, Boston, Tokyo) and brand sponsorships
+  (2026); no equivalent beyond marketing spend.
+- The stated move toward outcome-based pricing (CEO, Nov 2025) has no dated action.
+- 'Signing the Jun 2025 LexisNexis alliance: v11 has no partnership accept; encoded as a pursuit whose terms propose the
+  alliance (tape row 6, J3-1).'
+- 'Acquisitions by the company in 2026 (Hexus Jan, Benchmark Jul, Guardrails AI Sep, Aida Oct): no acquire action.'
+- Preliminary IPO talks (Business Insider 2026-11-05) and the first CRO (same report; no hire date or terms).
+- 'The Series E extension''s valuation: v11 has no extension instrument; it closes as its own priced round, priced by the
+  world model.'
+- 'Rounds past Series C: the engine''s stage ladder ends at series_d; every round after the Series D closes as series_d.'
+source_disputed:
+- 'The $8B round: $150M (Bloomberg, late Oct 2025) vs $160M (company, Dec 4, 2025). The company figure is used.'
+- 'The Sep 2026 round valuation: $15.5B (company) vs $15.6B (Bloomberg, Crypto Briefing). The company figure is used.'
+- 'Mar 2026 round size: $200M (CNBC, TechCrunch) vs $250M (a SiliconANGLE headline) and $288M (Capital Brief). $200M is
+  used.'
+- 'Series A: $21M (Contrary, Sacra) vs $23M (Wikipedia citing Legal Tech News). $21M is used.'
